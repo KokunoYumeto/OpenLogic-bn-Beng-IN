@@ -15,7 +15,7 @@ source_content = "upstream/content"
 
 [conversion]
 source_manifest = "evidence/FULL_SOURCE_MANIFEST.jsonl"
-source_manifest_sha256 = "1f47d78c3d5aadcb9c900d5e0d3698735454c958a962c300bfb68bb09648a0cb"
+source_manifest_sha256 = "02f708ba414ae7689fbc24e379cfeebd1d77b71b542768c3acb0e0ccb11ca4e8"
 attribution_policy = "preserve-recorded-else-unresolved"
 
 [pins.olp]

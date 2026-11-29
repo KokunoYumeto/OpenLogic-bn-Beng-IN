@@ -10,6 +10,9 @@
 
 \olsection{প্রমাণতাত্ত্বিক ধারণা}
 
+এই স্বতন্ত্র অংশে দ্বিপাশবিশিষ্ট ধ্রুপদি সিকোয়েন্ট কলন
+$\Log{LK}$-এর প্রমাণতাত্ত্বিক ধারণাগুলি আলোচনা করা হচ্ছে।
+
 \begin{explain}
 যেভাবে আমরা কয়েকটি গুরুত্বপূর্ণ অর্থতাত্ত্বিক ধারণা (বৈধতা,
 অনুসিদ্ধান্ত, পরিতৃপ্তিযোগ্যতা) সংজ্ঞায়িত করেছি, এবার তেমনি তাদের
@@ -66,11 +69,11 @@ $\Gamma_0 \Sequent !A$ দিয়ে এমন যেকোনো সিকো
 উপসেট~$\Gamma_0 \subseteq \Gamma$ আছে যেন $\Log{LK}$
 $\Gamma_0 \Sequent \quad$ !!{derive}s করে। $\Gamma$ অসঙ্গত না হলে,
 অর্থাৎ প্রত্যেক সসীম~$\Gamma_0 \subseteq \Gamma$-র জন্য $\Log{LK}$
-$\Gamma_0 \Sequent \quad$ !!{derive} করে না হলে, সেটিকে \emph{সঙ্গত}
+$\Gamma_0 \Sequent \quad$ !!{derive} না করে, তবে সেটিকে \emph{সঙ্গত}
 বলি।
 \end{defn}
 
-\begin{prop}[প্রতিবিম্ব ধর্ম]
+\begin{prop}[প্রতিবিম্বধর্ম]
 \ollabel{prop:reflexivity}
 $!A \in \Gamma$ হলে $\Gamma \Proves !A$।
 \end{prop}
@@ -136,7 +139,7 @@ $\Gamma \Proves {!A}$।
 \end{proof}
 
 \begin{prob}
-\olref[fol][seq][ptn]{prop:incons} প্রমাণ করো।
+\olref{prop:incons} প্রমাণ করো।
 \end{prob}
 
 \begin{prop}[সংহতি]

@@ -7,11 +7,11 @@
 \begin{document}
 
 \olfileid{fol}{syn}{sem}
-\olsection{অর্থগত ধারণা}
+\olsection{অর্থতাত্ত্বিক ধারণা}
 
 \begin{explain}
 প্রথম-ক্রমের ভাষার !!{structure}s-এর সংজ্ঞা দেওয়া থাকলে বাক্যের কয়েকটি
-মৌলিক অর্থগত ধর্ম এবং বাক্যগুলির মধ্যেকার সম্বন্ধ সংজ্ঞায়িত করতে পারি।
+মৌলিক অর্থতাত্ত্বিক ধর্ম এবং বাক্যগুলির মধ্যেকার সম্পর্ক সংজ্ঞায়িত করতে পারি।
 এর মধ্যে সবচেয়ে সরল হলো বাক্যের \emph{বৈধতা}। কোনো বাক্য প্রত্যেক
 !!{structure}-এ পরিতৃপ্ত হলে সেটি বৈধ। বৈধ বাক্য তার অ-যৌক্তিক
 সংকেতগুলিকে যেভাবেই ব্যাখ্যা করা হোক না কেন পরিতৃপ্ত হয়। তাই বৈধ
@@ -26,30 +26,30 @@
 !!{structure}~$\Struct M$-এর জন্য $\Sat{M}{!A}$।
 \end{defn}
 
-\begin{defn}[ফলশ্রুতি]
-বাক্যসমষ্টি~$\Gamma$ থেকে বাক্য~$!A$ \emph{অনুসৃত হয়},
+\begin{defn}[অনুসিদ্ধান্ত]
+বাক্যের সেট~$\Gamma$ থেকে বাক্য~$!A$ \emph{অনুসৃত হয়},
 $\Gamma \Entails !A$, যদি এবং কেবল যদি $\Sat{M}{\Gamma}$ এমন প্রত্যেক
 !!{structure}~$\Struct M$-এর জন্য $\Sat{M}{!A}$।
 \end{defn}
 
 
 \begin{defn}[পরিতৃপ্তিযোগ্যতা]
-বাক্যসমষ্টি~$\Gamma$ \emph{পরিতৃপ্তিযোগ্য}, যদি কোনো
+বাক্যের সেট~$\Gamma$ \emph{পরিতৃপ্তিযোগ্য}, যদি কোনো
 !!{structure}~$\Struct M$-এর জন্য $\Sat{M}{\Gamma}$। $\Gamma$
 পরিতৃপ্তিযোগ্য না হলে তাকে \emph{অপরিতৃপ্তিযোগ্য} বলে।
 \end{defn}
 
 \begin{prop}
-কোনো বাক্য $!A$ তখনই বৈধ, যখন প্রত্যেক বাক্যসমষ্টি~$\Gamma$-র জন্য
+কোনো বাক্য $!A$ তখনই বৈধ, যখন প্রত্যেক বাক্যের সেট~$\Gamma$-র জন্য
 $\Gamma \Entails !A$।
 \end{prop}
 
 \begin{proof}
-সম্মুখ দিকের জন্য ধরি $!A$ বৈধ এবং $\Gamma$ একটি বাক্যসমষ্টি। এমন
+সম্মুখ দিকের জন্য ধরি $!A$ বৈধ এবং $\Gamma$ একটি বাক্যের সেট। এমন
 !!a{structure}~$\Struct M$ নিই যাতে $\Sat{M}{\Gamma}$। $!A$ বৈধ বলে
 $\Sat{M}{!A}$; অতএব $\Gamma \Entails !A$।
 
-বিপরীত দিকের বিপরীত-প্রতিপাদ্যের জন্য ধরি $!A$ অবৈধ; তাই এমন
+বিপরীত দিকের প্রতিবিপরীত রূপের জন্য ধরি $!A$ অবৈধ; তাই এমন
 !!a{structure}~$\Struct M$ আছে যাতে $\Sat/{M}{!A}$। যখন
 $\Gamma = \{ \ltrue \}$, তখন $\ltrue$ বৈধ বলে $\Sat{M}{\Gamma}$।
 অতএব এমন !!a{structure}~$\Struct M$ আছে যাতে $\Sat{M}{\Gamma}$,
@@ -63,7 +63,7 @@ $\Gamma \Entails !A$ তখনই, যখন $\Gamma \cup \{\lnot !A\}$
 \end{prop}
 
 \begin{proof}
-সম্মুখ দিকের জন্য ধরি $\Gamma \Entails !A$ এবং বিপরীত অনুমান করি যে,
+সম্মুখ দিকের জন্য ধরি $\Gamma \Entails !A$ এবং বিপরীতটি পূর্বধারণা হিসেবে নিই যে,
 এমন !!a{structure}~$\Struct M$ আছে যাতে $\Sat{M}{\Gamma
   \cup \{ \lnot !A \}}$। যেহেতু $\Sat{M}{\Gamma}$ এবং
 $\Gamma \Entails !A$, তাই $\Sat{M}{!A}$। আবার
@@ -104,7 +104,7 @@ $\Gamma' \Entails !A$।
 \end{proof}
 
 
-\begin{thm}[অর্থগত নিঃসরণ উপপাদ্য]
+\begin{thm}[অর্থতাত্ত্বিক নিঃসরণ উপপাদ্য]
 \ollabel{thm:sem-deduction}
 $\Gamma \cup \{!A\} \Entails !B$ তখনই, যখন
 $\Gamma \Entails !A \lif !B$।
@@ -126,7 +126,7 @@ $\Gamma \cup \{ !A \} \Entails !B$।
 \end{proof}
 
 \begin{prop}\ollabel{prop:quant-terms}
-  ধরি $\Struct{M}$ একটি !!a{structure}, $!A(x)$ একটি মুক্ত চলরাশি~$x$-সহ
+  ধরি $\Struct{M}$ একটি !!a{structure}, $!A(x)$ শুধু একটি মুক্ত চলরাশি~$x$-সহ
   !!a{formula} এবং $t$ একটি বদ্ধ পদ। তাহলে:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$!A(t) \Entails \lexists[x][!A(x)]$}{}

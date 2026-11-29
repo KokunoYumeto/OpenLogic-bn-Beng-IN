@@ -1,0 +1,16 @@
+unit	action	reason
+OLP-0705	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0708	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0699	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0683	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0684	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0693	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0187	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0190	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0207	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0236	adopted and completed	Full candidate and received unit compared with 2e19d095; retained valid candidate annotations and carried current formula details.
+OLP-0300	adopted and completed	Full candidate read against received Bengali and 2e19d095. Its removal of the BN230 empty-disjunction notice is correct; retained valid repairs, removed false allegations, and completed the independently identified boundedness/proof-basis repairs.
+OLP-0308	adopted and completed	Compared the complete candidate, received unit and 2e19d095. Its only substantive synchronization is removal of BN240 after the English fixed axiomatizable; this is correct. Applied settled Bengali terminology while preserving অসম্পূর্ণতা.
+OLP-0332	accepted and revised	Started from candidate; parenthesis synchronization correct. Retained BN-SRC-255 correct bound-variable repair and fixed further false iff in order-definition proof.
+OLP-0333	accepted and revised	Candidate deletion of obsolete BN-SRC-256 note agrees with current English repair; full body reread, orthography and universal validity scope clarified.
+OLP-0338	accepted	Read full candidate against current English and received unit. It carries current scope and display machinery and retains the six propositions and original proof.

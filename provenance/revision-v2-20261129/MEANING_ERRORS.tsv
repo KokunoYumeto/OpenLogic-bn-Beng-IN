@@ -1,0 +1,111 @@
+unit	english	old	new
+OLP-0013	Skipping ahead, here is why.	"আগের
+আলোচনা কিছুটা এগিয়ে নিয়ে কারণটি বলা যায়।"	পরের আলোচনার আগে এখানে কারণটি সংক্ষেপে বলা যায়।
+OLP-0014	either not Rxy or not Ryx	হয় $\lnot Rxy$, নয়তো $\lnot Ryx$	$\lnot Rxy$ অথবা $\lnot Ryx$, অন্তত একটি সত্য হয়
+OLP-0014	either Rxy or Ryx	হয় $Rxy$, নয়তো~$Ryx$ হয়	$Rxy$ অথবা~$Ryx$, অন্তত একটি সত্য হয়
+OLP-0014	for all x in A, not Rxx	সকল $x \in A$-এর জন্য $Rxx$ সত্য না হয়	প্রত্যেক $x \in A$-এর জন্য $Rxx$ মিথ্যা হয়
+OLP-0044	By contrast, the continuum “morally ought” to have the Completeness Property.	অন্যদিকে, সতত সমষ্টির পূর্ণতা ধর্ম থাকা ``নৈতিকভাবে উচিত''।	অন্যদিকে, ধারণাগতভাবে সতত সমষ্টির পূর্ণতা ধর্ম থাকার কথা।
+OLP-0045	If S is a non-empty set of cuts with an upper bound...	$S$ যদি ঊর্ধ্বসীমাযুক্ত কর্তনগুলির একটি অশূন্য সেট হয়, তবে $S$-এর একটি লঘিষ্ঠ ঊর্ধ্বসীমা আছে।	$S$ যদি কর্তনগুলির একটি অশূন্য সেট হয় এবং $S$-এর একটি ঊর্ধ্বসীমা থাকে, তবে $S$-এর একটি লঘিষ্ঠ ঊর্ধ্বসীমা আছে।
+OLP-0057	A formula is satisfied in valuation v iff its value is True.	"কোনো !!^a{formula} যদি !!a{valuation}~$\pAssign{v}$-এ
+$\pValue{v}(!A) = \True$ হয়, তবে সেটি সেখানে পরিতৃপ্ত;"	"কোনো !!^a{formula} !!a{valuation}~$\pAssign{v}$-এ পরিতৃপ্ত হয় তখনই এবং কেবল তখনই, যখন
+$\pValue{v}(!A) = \True$;"
+OLP-0058	A defined symbol is not officially part of the language.	সংজ্ঞায়িত সংকেত সরকারি ভাবে ভাষাটির অংশ নয়;	বিধিবদ্ধ সংজ্ঞা অনুযায়ী সংজ্ঞায়িত সংকেত ভাষাটির অংশ নয়;
+OLP-0099	These signed formulas are arranged in a (downward growing) tree.	"এই
+!!{formula}s নিচের"	"এই চিহ্নিত
+!!{formula}s নিচের"
+OLP-0150	Formulas, in turn, are formed from predicates together with terms...	আবার !!^{formula}s, !!{predicate}s-এর সঙ্গে পদ মিলিয়ে ... !!{formula}s গঠিত হয়	আবার !!^{formula}s গঠনের ক্ষেত্রে, !!{predicate}s-এর সঙ্গে পদ মিলিয়ে ... !!{formula}s গঠিত হয়
+OLP-0162	Then a structure ... is the one ...	তাহলে ... গঠনের সংজ্ঞাক্ষেত্র ...	উদাহরণ হিসেবে ... এমন গঠন নিই, যার সংজ্ঞাক্ষেত্র ...
+OLP-0101	cannot correctly infer [False P(a,a)] ... using [False forall rule]	[False P(a,a)] ব্যবহার করে [False forall rule] অনুমান করা যায় না	[False P(a,a)] সিদ্ধান্তটি [False forall rule] ব্যবহার করে ... অনুমান করা যায় না
+OLP-0176	drinks wine	মদ্যপান করে / মদ্যপান করেন	ওয়াইন পান করে / ওয়াইন পান করেন
+OLP-0180	A is possibly true	$!A$ \emph{সম্ভবত} সত্য	$!A$-এর সত্য হওয়া \emph{সম্ভব}
+OLP-0678	Vacuous discharge requires left weakening; a falsity conclusion has empty succedent under the stated proposition.	"  না থাকে), অথবা~$!A$
+  যদি $\lfalse$ হয়, তবে
+  অনুপস্থিত অনুমান বাঁ-দুর্বলীকরণে আনি এবং
+  সিদ্ধান্তের ডান অংশ ফাঁকাই রাখি। যেমন:"	"  না থাকে), তবে অনুপস্থিত অনুমিতি বাঁ-দুর্বলীকরণে আনি।
+  $!A$ যদি $\lfalse$ হয়, সিদ্ধান্তের ডান অংশ ফাঁকাই রাখি। যেমন:"
+OLP-0690	Propositions as Types	সূত্র-হিসেবে-টাইপ	টাইপ হিসেবে প্রস্তাবনা
+OLP-0686	proofs-as-programs; propositions as types	প্রমাণ-হিসেবে-প্রোগ্রাম; সূত্র-হিসেবে-টাইপ	প্রোগ্রাম হিসেবে প্রমাণ; টাইপ হিসেবে প্রস্তাবনা
+OLP-0688	inferences carried out so far	কোন অনুমিতিগুলি হয়েছে	কোন বিধিপ্রয়োগগুলি হয়েছে
+OLP-0200	a sentence that separates two sets of sentences	দুটি !!{sentence}s-এর সমষ্টি	!!{sentence}s-এর দুটি সেট
+OLP-0205	L assigns each language a set L(L) of sentences; models_L relates structures for the language and elements of that set.	"$\tuple{L, \models_L}$, যেখানে $L$ এমন একটি ফাংশন যা প্রতিটি
+!!{language}~$\Lang{L}$-কে $L(\Lang{L})$-এর !!{sentence}s-এর একটি
+সেটের সঙ্গে যুক্ত করে, এবং $\models_L$ হলো $\Lang{L}$-এর
+!!{structure}s ও !!{language}~$\Lang{L}$ এবং $L(\Lang{L})$-এর
+!!{element}s-উপাদানগুলির মধ্যে একটি সম্পর্ক।"	"$\tuple{L, \models_L}$, যেখানে $L$ এমন একটি অপেক্ষক যা প্রতিটি
+!!{language}~$\Lang{L}$-কে !!{sentence}s-এর একটি সেট~$L(\Lang{L})$
+দেয়, এবং $\models_L$ হলো !!{language}~$\Lang{L}$-এর
+!!{structure}s ও $L(\Lang{L})$-এর !!{element}s-এর মধ্যে একটি সম্পর্ক।"
+OLP-0209	discussion of arithmetization of syntax	অধিতাত্ত্বিক গঠনের পাটিগণিতায়নের আলোচনা	সংকেতবিন্যাসের পাটিগণিতায়নের আলোচনা
+OLP-0223	the unary primitive recursive function with notation coded as i, if i codes such a notation	"কিন্তু $i$ দিয়ে সংকেতায়িত
+কোনো সংকেতলিপি থাকলে, অর্থাৎ $i$ যদি এমন কোনো সংকেতলিপির সংকেত হয়, তবে
+$f_i$-কে সেই সংকেতলিপির এক-স্থানীয় আদিম
+পুনরাবৃত্ত অপেক্ষক এবং অন্যথায় ধ্রুবক $0$ অপেক্ষক ধরা যায়।"	"কিন্তু $i$ যদি কোনো এক-স্থানীয় আদিম পুনরাবৃত্ত অপেক্ষকের
+সংকেতলিপির সংকেত হয়, তবে $f_i$-কে সেই অপেক্ষক এবং অন্যথায়
+ধ্রুবক $0$ অপেক্ষক ধরা যায়।"
+OLP-0248	whenever y < y', phi_x(y) is defined, and if phi_x(y') is defined, then phi_x(y) < phi_x(y')	"\item $\Setabs{x}{\text{যখনই $y < y'$, এবং $\cfind{x}(y) \fdefined$ ও
+    $\cfind{x}(y') \fdefined$, তখন $\cfind{x}(y) < \cfind{x}(y')$}}$"	"\item $\Setabs{x}{\text{যখনই $y < y'$, তখন $\cfind{x}(y) \fdefined$ এবং,
+    যদি $\cfind{x}(y') \fdefined$, তবে $\cfind{x}(y) < \cfind{x}(y')$}}$"
+OLP-0265	not every function can be computed by Turing machines, and not every problem can be decided by Turing machines	"প্রতিটি অপেক্ষক
+টুরিং যন্ত্রে গণনা করা যায় না এবং প্রতিটি সমস্যা টুরিং যন্ত্রে নির্ণয় করা
+যায় না।"	"টুরিং যন্ত্রে
+গণনা করা যায় না এমন অপেক্ষক আছে এবং টুরিং যন্ত্রে নির্ণয় করা যায় না
+এমন সমস্যাও আছে।"
+OLP-0265	simple cardinality considerations	"সহজ মাত্রা-
+বিবেচনা"	"সহজ অঙ্কবাচকতার
+বিবেচনা"
+OLP-0272	derivations can be effectively enumerated	!!{derivation}s কার্যকরভাবে গণনা করা যায়	!!{derivation}s কার্যকরভাবে তালিকায়িত করা যায়
+OLP-0273	has Proves B iff B is true in every finite structure	"যাতে প্রতিটি সসীম !!{structure}~$\Struct{M}$-এর জন্য
+  $\Proves !B$ যদি এবং কেবল যদি $\Sat{M}{!B}$।"	"যাতে $\Proves !B$ ঠিক তখনই যখন প্রতিটি সসীম
+  !!{structure}~$\Struct{M}$-এ $\Sat{M}{!B}$।"
+OLP-0276	completeness would imply that such a method exists	"সেগুলির ক্ষেত্রে পূর্ণতা এমন পদ্ধতির অস্তিত্ব থেকে অনুসৃত
+হতো"	"সেগুলির ক্ষেত্রে পূর্ণতা থেকে এমন পদ্ধতির অস্তিত্ব অনুসৃত
+হতো"
+OLP-0277	a sub-formula that is a conditional; the consequent of that conditional	একটি প্রকল্পবিশিষ্ট উপ-!!{formula}; প্রকল্পটির অনুবর্তী	একটি শর্তবচন-রূপী উপ-!!{formula}; শর্তবচনের অনুপক্ষ
+OLP-0278	the consistency of Gamma	সঙ্গিতও প্রকাশ করা যায়	সঙ্গতিও প্রকাশ করা যায়
+OLP-0279	the formulas which represent D in Gamma are all among A0,A1,...	"$D$-কে !!{represents}s করা !!{formula}s-গুলি $\Gamma$-র
+মধ্যেই $!A_0(x)$, $!A_1(x)$, \dots তালিকায় আছে।"	"$\Gamma$-তে $D$-কে !!{represents}s করা সব !!{formula}s
+$!A_0(x)$, $!A_1(x)$, \dots তালিকায় আছে।"
+OLP-0279	not every interesting theory is incomplete or undecidable	প্রত্যেক \emph{আগ্রহজনক} তত্ত্ব অসম্পূর্ণ বা অণির্ণেয় নয়।	সব \emph{আগ্রহজনক} তত্ত্বই যে অসম্পূর্ণ বা অনির্ণেয়, তা নয়।
+OLP-0647	weaker than saying Q proves the universal sentence (which is false)	প্রমাণযোগ্য বলা অপেক্ষা দুর্বল (শেষোক্তটি মিথ্যা), তা আবারও লক্ষ করো।	"প্রমাণযোগ্য বলার চেয়ে দুর্বল, তা আবারও লক্ষ করো; এখানে ওই
+সর্বজনীন বাক্যটি $\Th{Q}$-তে প্রমাণযোগ্য—এই দাবিটিই মিথ্যা।"
+OLP-0296	formal derivation; leaving the formalization to the reader	প্রথাগত নিষ্পাদন; প্রথাগত রূপ দেওয়া	আনুষ্ঠানিক নিষ্পাদন; আনুষ্ঠানিক রূপ দেওয়া
+OLP-0299	phi_e(n) is defined iff there is an s such that T(e,n,s)	"$n$ দেওয়া থাকলে আমরা জানি, এমন একটি~$s$ আছে যাতে $T(e, n, s)$ যদি এবং কেবল
+যদি $\cfind{e}(n) \fdefined$;"	"$n$ দেওয়া থাকলে আমরা জানি, $\cfind{e}(n) \fdefined$ ঠিক তখনই, যখন
+এমন একটি~$s$ আছে যার জন্য $T(e,n,s)$;"
+OLP-0313	is inadequate unless it allows one to derive all true statements about the structure	"স্বতঃসিদ্ধের ব্যবস্থা তখনই যথেষ্ট, যখন সেটি থেকে ওই গঠন সম্বন্ধে সব সত্য
+উক্তি নিষ্পাদন করা যায়।"	"স্বতঃসিদ্ধের ব্যবস্থা যথেষ্ট নয়, যদি না সেটি থেকে ওই গঠন সম্বন্ধে সব সত্য
+উক্তি নিষ্পাদন করা যায়।"
+OLP-0313	“Yields falsehood when preceded by its quotation” yields falsehood when preceded by its quotation.	"``নিজের উদ্ধৃত রূপটি আগে বসালে মিথ্যা দেয়''-এর আগে তার উদ্ধৃত রূপটি
+বসালে মিথ্যা দেয়।"	"``নিজের উদ্ধৃত রূপটি আগে বসালে মিথ্যা দেয়'' নিজের উদ্ধৃত রূপটি আগে
+বসালে মিথ্যা দেয়।"
+OLP-0314	The diagonalization of a phrase is the phrase preceded by its own quotation.	"``{}`নিজের উদ্ধৃত রূপটি আগে বসালে মিথ্যা দেয়'—এর আগে তার নিজের
+উদ্ধৃত রূপটি বসালে মিথ্যা দেয়।'' / ``{}`নিজের উদ্ধৃত রূপটি আগে বসালে মিথ্যা দেয়'—এর আগে তার নিজের উদ্ধৃত
+রূপটি বসালে মিথ্যা দেয়।''"	"``{}`নিজের উদ্ধৃত রূপটি আগে বসালে মিথ্যা দেয়' নিজের উদ্ধৃত রূপটি
+আগে বসালে মিথ্যা দেয়।'' / ``{}`নিজের উদ্ধৃত রূপটি আগে বসালে মিথ্যা দেয়' নিজের উদ্ধৃত রূপটি আগে
+বসালে মিথ্যা দেয়।''"
+OLP-0319	consistent, !!{axiomatized} theory extending Q, with a formula satisfying P1–P3	সঙ্গতিপূর্ণ, !!{axiomatizable} তত্ত্ব	সঙ্গত, !!{axiomatized} তত্ত্ব
+OLP-0326	N is nonempty and N equals the complement of s(X).	"আর আগের
+  উদাহরণের মতো যেকোনো $N \neq \emptyset$-এর জন্য কথাটি সিদ্ধ হয়
+  (যাতে $\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$) এবং
+  $N = \Domain{M} \setminus s(X)$।"	"কথাটি সিদ্ধ হয় তখনই, যখন $N \neq \emptyset$
+  (যাতে $\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$) এবং,
+  আগের উদাহরণের মতো, $N = \Domain{M} \setminus s(X)$—দুটি শর্তই পূরণ হয়।"
+OLP-0414			
+OLP-0418			
+OLP-0472	must contain at most one formula A	ডান দিকে সর্বাধিক একটি !!{formula}~$!A$ থাকতে পারে। / বাম দিকে সর্বাধিক একটি !!{formula}~$!A$ থাকতে পারে।	ডান দিকে ঠিক একটি !!{formula}~$!A$ থাকতে পারে। / বাম দিকে ঠিক একটি !!{formula}~$!A$ থাকতে পারে।
+OLP-0497	The set of axioms ... are all formulas of the following forms	নিচের রূপগুলির সব !!{formula}s আছে:	নিচের রূপগুলির !!{formula}s নিয়েই গঠিত:
+OLP-0524	The eventual truth criterion requires: for every antecedent-admitting sphere there is a sequence member contained in it (the corrected BN-SRC-769 statement).	"ধারাটির কোনও সদস্য প্রত্যেক পূর্বপক্ষ-স্বীকারক গোলকের মধ্যে
+অন্তর্ভুক্ত হয়, এমনভাবে ধারাটি নেওয়া হলে"	"প্রত্যেক পূর্বপক্ষ-স্বীকারক গোলকের মধ্যে ধারাটির অন্তত একটি সদস্য
+অন্তর্ভুক্ত থাকে, এমনভাবে ধারাটি নেওয়া হলে"
+OLP-0528	The only ¬q-world is w2, making it the only antecedent witness for ¬q counterfactually implies ¬p.	এই জগৎটিই নঞর্থক অনুপক্ষ সত্য হওয়ার একমাত্র জগৎ	এই জগৎটিই নঞর্থক পূর্বপক্ষ সত্য হওয়ার একমাত্র জগৎ
+OLP-0560	noting that f_{succ(beta)}(beta)=f_{succ(alpha)}(beta) for all beta<alpha	শেষ সমতায়	এখানে
+OLP-0599	pieces ... cannot all be measurable	"মোটামুটি, খণ্ডগুলির প্রত্যেকটির আলাদা আয়তন
+দেওয়ার অর্থ নেই।"	"মোটামুটি, খণ্ডগুলির সবকটির জন্য আলাদা আলাদা আয়তন
+নির্ধারণ করা যায় না।"
+OLP-0617	nice expressions on either side, surrounded by a pair of parentheses	"(বন্ধনী থাকলে), আর প্রত্যেক $\circ$-এর দুই পাশে জোড়া
+বন্ধনী-ঘেরা ``সঠিক'' অভিব্যক্তি পাওয়া যায়।"	"(বন্ধনী থাকলে), আর প্রত্যেক $\circ$-এর দুই পাশে
+``সঠিক'' অভিব্যক্তি থাকে এবং পুরো গঠনটি একজোড়া
+বন্ধনী দিয়ে ঘেরা থাকে।"
+OLP-0627	first female Hungarian mathematician to become an Academic Doctor ... and the first woman ... Academy	হাঙ্গেরির প্রথম নারী গণিতবিদ হিসেবে ... পদমর্যাদা পান এবং ... সদস্য নির্বাচিত হন।	হাঙ্গেরির নারী গণিতবিদদের মধ্যে তিনিই প্রথম ... পদমর্যাদা পান। তিনি ... সদস্যও নির্বাচিত হন।
+OLP-0631	physical sciences	প্রাকৃতিক বিজ্ঞান	ভৌত বিজ্ঞান
+OLP-0634	the (first) derivative	(প্রথম) অবকলনের	(প্রথম) অবকলজের

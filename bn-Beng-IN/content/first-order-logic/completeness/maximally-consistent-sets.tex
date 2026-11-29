@@ -80,7 +80,7 @@ $\Gamma^*$-এর সব !!{sentence}s-কে (এবং তাই $\Gamma$-র 
 \notin \Gamma$। $\Gamma$ সর্বাধিক সঙ্গত বলে $\Gamma
 \cup \{!A\}$ অসঙ্গত; অর্থাৎ $\Gamma \cup \{!A\} \Proves
 \lfalse$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-contr},prfND/{fol:ntd:prv:prop:provability-contr}}
+\tagrefs{prfSC/{fol:seq:prv:prop:provability-contr},prfND/{fol:ntd:prv:prop:provability-contr},prfAX/{fol:axd:prv:prop:provability-contr},prfTab/{fol:tab:prv:prop:provability-contr}}
 অনুসারে $\Gamma$ অসঙ্গত। এটি $\Gamma$-র সঙ্গতির পূর্বধারণার বিরোধী।
 অতএব $!A \notin \Gamma$ হতে পারে না; তাই $!A \in \Gamma$।
 
@@ -91,7 +91,7 @@ $\lnot !A \notin \Gamma$ দুটিই সত্য। $\Gamma$ সর্ব�
 $\Gamma \cup \{!A\}$ এবং $\Gamma \cup \{\lnot !A\}$ উভয়ই
 অসঙ্গত। ফলে $\Gamma \cup \{!A\} \Proves \lfalse$ এবং $\Gamma \cup
 \{\lnot !A\} \Proves \lfalse$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-exhaustive},prfND/{fol:ntd:prv:prop:provability-exhaustive}}
+\tagrefs{prfSC/{fol:seq:prv:prop:provability-exhaustive},prfND/{fol:ntd:prv:prop:provability-exhaustive},prfAX/{fol:axd:prv:prop:provability-exhaustive},prfTab/{fol:tab:prv:prop:provability-exhaustive}}
 অনুসারে $\Gamma$ অসঙ্গত—এটি স্ববিরোধ। তাই এমন কোনো
 !!a{sentence}~$!A$ হতে পারে না; প্রত্যেক $!A$-এর জন্য $!A \in
 \Gamma$ অথবা $\lnot !A \in \Gamma$।
@@ -103,14 +103,14 @@ $!B \in \Gamma$ উভয়ই সত্য:
 
 সামনের অভিমুখে ধরি $(!A \land !B) \in \Gamma$। তাহলে
 $\Gamma \Proves !A \land !B$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-left},prfND/{fol:ntd:prv:prop:provability-land-left}}
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-left},prfND/{fol:ntd:ppr:prop:provability-land-left},prfAX/{fol:axd:ppr:prop:provability-land-left},prfTab/{fol:tab:ppr:prop:provability-land-left}}
 অনুসারে $\Gamma \Proves !A$ এবং $\Gamma \Proves !B$।
 \olref{prop:mcs-prov-in} অনুসারে $!A \in \Gamma$ এবং $!B \in
 \Gamma$, যা প্রয়োজন ছিল।
 
 উল্টো অভিমুখে ধরি $!A \in \Gamma$ এবং $!B \in
 \Gamma$। তাহলে $\Gamma \Proves !A$ এবং $\Gamma \Proves !B$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-right},prfND/{fol:ntd:prv:prop:provability-land-right}}
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-right},prfND/{fol:ntd:ppr:prop:provability-land-right},prfAX/{fol:axd:ppr:prop:provability-land-right},prfTab/{fol:tab:ppr:prop:provability-land-right}}
 অনুসারে $\Gamma \Proves !A \land !B$। \olref{prop:mcs-prov-in}
 অনুসারে $(!A \land !B) \in \Gamma$।}}
 
@@ -119,17 +119,18 @@ $\Gamma \Proves !A \land !B$।
 $(!A \lor !B) \in \Gamma$ যদি এবং কেবল যদি $!A \in \Gamma$ অথবা
 $!B \in \Gamma$।
 
-সামনের অভিমুখের বিপরীত-প্রতিজ্ঞাপনের জন্য ধরি, $!A
+সামনের অভিমুখের প্রতিবিপরীতকরণের জন্য ধরি, $!A
 \notin \Gamma$ এবং $!B \notin \Gamma$। দেখাতে চাই $(!A \lor
 !B) \notin \Gamma$। $\Gamma$ সর্বাধিক সঙ্গত বলে $\Gamma
 \cup \{!A\} \Proves \lfalse$ এবং $\Gamma \cup \{!B\} \Proves \lfalse$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}}
+দ্বিতীয় দাবি থেকে $\lnot !A$ ও $\lnot !B$ উভয়ই $\Gamma$-তে আছে।
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor},prfAX/{fol:axd:ppr:prop:provability-lor},prfTab/{fol:tab:ppr:prop:provability-lor}}-এর (১) অংশ
 অনুসারে $\Gamma \cup \{(!A \lor !B)\}$ অসঙ্গত। অতএব প্রয়োজনমতো
 $(!A \lor !B) \notin \Gamma$।
 
 উল্টো অভিমুখে ধরি $!A \in \Gamma$ অথবা $!B \in
 \Gamma$। তাহলে $\Gamma \Proves !A$ অথবা $\Gamma \Proves !B$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}}
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor},prfAX/{fol:axd:ppr:prop:provability-lor},prfTab/{fol:tab:ppr:prop:provability-lor}}-এর (২) অংশ
 অনুসারে $\Gamma \Proves !A \lor !B$। \olref{prop:mcs-prov-in}
 অনুসারে $(!A \lor !B) \in \Gamma$, যা প্রয়োজন ছিল।}}
 
@@ -141,20 +142,20 @@ $(!A \lif !B) \in \Gamma$ যদি এবং কেবল যদি $!A \notin 
 সামনের অভিমুখে ধরি $(!A \lif !B) \in \Gamma$; আর বিপরীতভাবে
 ধরি $!A \in \Gamma$ এবং $!B \notin \Gamma$। এই অনুমানগুলি থেকে
 $\Gamma \Proves !A \lif !B$ এবং $\Gamma \Proves !A$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-mp},prfND/{fol:ntd:prv:prop:provability-mp}}
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left},prfAX/{fol:axd:ppr:prop:provability-lif-left},prfTab/{fol:tab:ppr:prop:provability-lif-left}}
 অনুসারে $\Gamma \Proves !B$। কিন্তু \olref{prop:mcs-prov-in}
 অনুসারে $!B \in \Gamma$, যা $!B \notin \Gamma$-র বিরোধী।
 
 উল্টো অভিমুখে প্রথমে $!A \notin \Gamma$ ক্ষেত্রটি বিবেচনা করি।
 \olref{prop:mcs-either-or} অনুসারে $\lnot !A \in \Gamma$ এবং
 তাই $\Gamma \Proves \lnot !A$।
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}}
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right},prfAX/{fol:axd:ppr:prop:provability-lif-right},prfTab/{fol:tab:ppr:prop:provability-lif-right}}
 অনুসারে $\Gamma \Proves !A \lif !B$। আবার \olref{prop:mcs-prov-in}
 অনুসারে প্রয়োজনমতো $(!A \lif !B) \in \Gamma$ পাই।
 
 এবার $!B \in \Gamma$ ক্ষেত্রটি বিবেচনা করি। তাহলে $\Gamma \Proves !B$
 এবং
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}}
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right},prfAX/{fol:axd:ppr:prop:provability-lif-right},prfTab/{fol:tab:ppr:prop:provability-lif-right}}
 অনুসারে $\Gamma \Proves !A \lif !B$। \olref{prop:mcs-prov-in}
 অনুসারে $(!A \lif !B) \in \Gamma$।}}
 \end{enumerate}

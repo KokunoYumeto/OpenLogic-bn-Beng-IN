@@ -12,16 +12,16 @@
 
 ইন্টারপোলেশন উপপাদ্যের প্রমাণে এগোনোর আগে কিছু প্রাথমিক কাজ দরকার।
 $!A$ ও $!B$-এর একটি ইন্টারপোল্যান্ট হলো এমন একটি !!a{sentence}~$!C$ যাতে
-$!A \Entails !C$ এবং $!C \Entails !B$। বিপরীতকরণ অনুসারে, শেষের
+$!A \Entails !C$ এবং $!C \Entails !B$। প্রতিবিপরীতকরণ অনুসারে, শেষের
 বক্তব্যটি সত্য হওয়ার সমতুল্য হলো $\lnot !B \Entails \lnot !C$।
 এই বৈশিষ্ট্যযুক্ত !!^a{sentence}~$!C$-কে $!A$ ও $\lnot !B$-কে
 \emph{পৃথক করে} বলা হয়। অতএব $!A$ ও $!B$-এর একটি ইন্টারপোল্যান্ট খোঁজা
 মানে এমন একটি !!a{sentence} খোঁজা, যা $!A$ ও $\lnot !B$-কে পৃথক করে।
-যেমন প্রায়ই হয়, আরও সাধারণ রূপটি বিবেচনা করা সুবিধাজনক: দুটি
-!!{sentence}s-এর \emph{সমষ্টি}-কে পৃথক করে এমন একটি বাক্য।
+যেমন প্রায়ই হয়, আরও সাধারণ রূপটি বিবেচনা করা সুবিধাজনক: !!{sentence}s-এর
+দুটি \emph{সেট}-কে পৃথক করে এমন একটি বাক্য।
 
 \begin{defn}
-দুটি বাক্যের সমষ্টি $\Gamma$ এবং $\Delta$-কে একটি বাক্য $!C$
+বাক্যের দুটি সেট $\Gamma$ এবং $\Delta$-কে একটি বাক্য $!C$
 \emph{পৃথক করে} যদি এবং কেবল যদি $\Gamma \Entails !C$ এবং
 $\Delta \Entails \lnot !C$। এমন কোনো !!{sentence} না থাকলে
 $\Gamma$ ও $\Delta$-কে \emph{অপৃথকযোগ্য} বলা হয়।
@@ -60,7 +60,7 @@ $\Lang{L}'_0$-তেও তারা অপৃথকযোগ্য।
 পৃথকযোগ্য। তাহলে $!C \in \Lang{L}_0$-এর জন্য
 $\Gamma \Entails \Subst{!C}{c}{x}$ এবং
 $\Delta \Entails \lnot \Subst{!C}{c}{x}$, যেখানে $c$ একটি নতুন
-!!{constant} (এখানে $!C$-তে একাধিক এমন নতুন !!{constant} থাকলে একই
+!!{constant} (এখানে পৃথককারী বাক্যে একাধিক এমন নতুন !!{constant} থাকলে একই
 যুক্তি প্রযোজ্য)। সংহতি থেকে $\Gamma$-এর একটি \emph{সসীম}
 উপসেট $\Gamma_0$ এবং $\Delta$-এর একটি সসীম উপসেট $\Delta_0$ আছে,
 যাতে $\Gamma_0 \Entails \Subst{!C}{c}{x}$ এবং
@@ -71,10 +71,10 @@ $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$। $\Gamma_0$-এর
   !G & \Entails \Subst{!C}{c}{x}, & !H  \Entails \lnot \Subst{!C}{c}{x}.
 \end{align*}
 প্রথমটি থেকে সাধারণীকরণের সাহায্যে $!G \Entails \lforall[x][!C]$
-পাই, আর দ্বিতীয়টি থেকে বিপরীতকরণের সাহায্যে
+পাই, আর দ্বিতীয়টি থেকে প্রতিবিপরীতকরণের সাহায্যে
 $\Subst{!C}{c}{x} \Entails \lnot !H$; অতএব
-$\lforall[x][!C] \Entails \lnot !H$। আবার বিপরীতকরণে
-$!H \Entails \lnot \lforall[x][!C]$। একঘেয়েমি সূত্রে,
+$\lforall[x][!C] \Entails \lnot !H$। আবার প্রতিবিপরীতকরণে
+$!H \Entails \lnot \lforall[x][!C]$। একঘেয়েতা সূত্রে,
 \begin{align*}
   \Gamma & \Entails \lforall[x][!C], &
   \Delta & \Entails \lnot \lforall[x][!C],
@@ -97,12 +97,12 @@ $!H \Entails \lnot \lforall[x][!C]$। একঘেয়েমি সূত্�
 বিরোধের জন্য ধরি, $!C$ $\Gamma \cup \{
 \lexists[x][!S], \Subst{!S}{c}{x}\}$ এবং $\Delta$-কে পৃথক করে,
 যদিও $\Gamma \cup \{\lexists[x][!S] \}$ ও $\Delta$
-অপৃথকযোগ্য। দুটি ঘটনা আলাদা করি:
+অপৃথকযোগ্য। দুটি ক্ষেত্র আলাদা করি:
 \begin{enumerate}
 \item $c$ যদি $!C$-তে না থাকে, তবে
-  $\Gamma \cup \{\lexists[x][!S], \lnot!C \}$ সন্তোষণীয়
+  $\Gamma \cup \{\lexists[x][!S], \lnot!C \}$ পরিতৃপ্তিযোগ্য
   (নইলে $!C$ $\Gamma \cup \{\lexists[x][!S] \}$ ও $\Delta$-কে
-  পৃথক করত)। $\Subst{!S}{c}{x}$ যোগ করলেও এটি সন্তোষণীয় থাকে, তাই
+  পৃথক করত)। $\Subst{!S}{c}{x}$ যোগ করলেও এটি পরিতৃপ্তিযোগ্য থাকে, তাই
   শেষ পর্যন্ত $!C$ $\Gamma \cup \{ \lexists[x][!S],
   \Subst{!S}{c}{x} \}$ ও $\Delta$-কে পৃথক করে না।
 \item $c$ যদি $!C$-তে থাকে, তবে $!C$-এর রূপ

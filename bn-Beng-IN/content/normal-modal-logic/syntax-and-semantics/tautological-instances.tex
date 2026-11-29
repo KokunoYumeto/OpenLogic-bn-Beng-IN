@@ -8,15 +8,15 @@
 
 \olfileid{nml}{syn}{tau}
 
-\olsection{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত উদাহরণ}
+\olsection{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত দৃষ্টান্ত}
 
 \begin{explain}
-মোডাল অপারেটরবিহীন কোনো সূত্র প্রত্যেক সত্যমান-নির্ধারণে সত্য হলে সেটি
+মোডাল অপারেটরবিহীন কোনো সূত্র প্রত্যেক সত্যমান-আরোপে সত্য হলে সেটি
 সর্বতঃসত্য। স্পষ্টতই, প্রত্যেক সর্বতঃসত্য সূত্র প্রত্যেক মডেলের প্রত্যেক
 জগতে সত্য। কিন্তু $\Box$ ও~$\Diamond$-যুক্ত !!{formula}s-এর জন্য
 সর্বতঃসত্যতার ধারণাটি সংজ্ঞায়িত নয়। যেমন, বর্জিত মধ্যম নীতির একটি
 উদাহরণ $\Box p \lor \lnot \Box p$ কি বৈধ? এখানে
-\emph{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত উদাহরণ} ধারণাটি কাজে লাগে:
+\emph{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত দৃষ্টান্ত} ধারণাটি কাজে লাগে:
 এটি কোনো (মোডাল অপারেটরবিহীন) সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত
 !!a{formula}। এমন প্রত্যেকটি উদাহরণ বৈধ—বিষয়টি অপ্রত্যাশিত না হলেও
 এর প্রমাণ প্রয়োজন।
@@ -36,7 +36,7 @@
   ধরা যাক, $!A$ একটি মোডাল অপারেটরবিহীন !!{formula}, যার
   !!{propositional
   variable}s $p_1$, \dots, $p_n$; আর $!D_1$,
-  \dots, $!D_n$ মোডাল !!{formula}s। যেকোনো নির্ধারণ $\pAssign{v}$,
+  \dots, $!D_n$ মোডাল !!{formula}s। যেকোনো সত্যমান-আরোপ $\pAssign{v}$,
   মডেল $\mModel{M} = \tuple{W, R, V}$ এবং $w \in W$-এর জন্য,
   $\pAssign{v}(p_i) = \True$ তখনই এবং কেবল তখনই, যখন
   $\mSat{M}{!D_i}[w]$—এমন হলে $\pSat{v}{!A}$ তখনই এবং কেবল তখনই, যখন
@@ -45,7 +45,7 @@
 \end{lem}
 
 \begin{proof}
-  $!A$-এর ওপর আবেশ প্রয়োগ করি।
+  $!A$-এর ওপর আরোহ প্রয়োগ করি।
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\pSat/{v}{\lfalse}$
       এবং $\mSat/{M}{\lfalse}[w]$—দুটিই সত্য।}}{}
@@ -69,7 +69,7 @@
         &\qquad \text{$\pSat{v}{}$-এর সংজ্ঞা অনুসারে};\\
         \Leftrightarrow {} & \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আবেশ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -85,7 +85,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ এবং } \\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আবেশ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \land !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -100,7 +100,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ অথবা }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আবেশ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lor !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -116,7 +116,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ অথবা }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আবেশ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lif !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -138,7 +138,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ এবং }\\
         & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad\text{আবেশ-অনুমান অনুসারে}\\
+        &\qquad\text{আরোহ-অনুমান অনুসারে}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{(!B \liff !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -148,14 +148,14 @@
   \end{proof}
 
 \begin{prop}\ollabel{prop:valid-taut}
-  সর্বতঃসত্য সূত্রের সব প্রতিস্থাপনজাত উদাহরণ বৈধ।
+  সর্বতঃসত্য সূত্রের সব প্রতিস্থাপনজাত দৃষ্টান্ত বৈধ।
 \end{prop}
 
 \begin{proof}
-  বিপরীত-প্রতিজ্ঞার সাহায্যে প্রমাণ করি। ধরা যাক, $!A$ এমন যে কোনো মডেল
+  প্রতিবিপরীত রূপের সাহায্যে প্রমাণ করি। ধরা যাক, $!A$ এমন যে কোনো মডেল
   $\mModel{M}$ ও জগৎ~$w$-এর জন্য
   $\mSat/{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
-  \subst{!D_n}{p_n}}}[w]$। এমন একটি নির্ধারণ $\pAssign{v}$ নিই যাতে
+  \subst{!D_n}{p_n}}}[w]$। এমন একটি সত্যমান-আরোপ $\pAssign{v}$ নিই যাতে
   $\pAssign{v}(p_i) = \True$ তখনই এবং কেবল তখনই, যখন
   $\mSat{M}{!D_i}[w]$ (আর $q \notin \{p_1, \dots, p_n \}$ হলে
   $\pAssign{v}$ নির্বিচারে সত্যমান নির্ধারণ করে)। তখন

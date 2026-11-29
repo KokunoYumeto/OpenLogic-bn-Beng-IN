@@ -30,7 +30,7 @@
 
 সিকোয়েন্ট কলনে এই সব প্রমাণতাত্ত্বিক ধর্ম কয়েকটি বিশেষ সিকোয়েন্টের
 !!{derivability} দিয়ে সংজ্ঞায়িত। তাই উপরের (1)--(3) প্রমাণ করতে
-!!{derivable} সিকোয়েন্টের অর্থতাত্ত্বিক ধর্ম নিয়ে কিছু প্রমাণ করতে হবে।
+!!{derivable} সিকোয়েন্টের অর্থগত ধর্ম নিয়ে কিছু প্রমাণ করতে হবে।
 প্রথমে সিকোয়েন্টের \emph{বৈধতা} সংজ্ঞায়িত করব, তারপর দেখাব যে প্রত্যেক
 !!{derivable} সিকোয়েন্ট বৈধ। এই ফল থেকে (1)--(3) অনুসিদ্ধান্ত হিসেবে
 পাওয়া যাবে।
@@ -38,7 +38,7 @@
 
 \begin{defn}
 কোনো \iftag{FOL}{!!^a{structure}~$\Struct
-  M$}{!!^a{valuation}~$\pAssign{v}$} ঠিক তখনই একটি সিকোয়েন্ট
+  M$}{!!^a{valuation}~$\pAssign{v}$} তখনই এবং কেবল তখনই একটি সিকোয়েন্ট
 $\Gamma \Sequent \Delta$ \emph{পরিতৃপ্ত করে}, যখন হয় কোনো
 $!A \in \Gamma$-র জন্য $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, নয়তো
 কোনো $!A \in \Delta$-র জন্য $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
@@ -62,6 +62,9 @@ $\Theta \Sequent \Xi$-এর কোনো !!a{derivation}~$\pi$ ধরি। $\p
 কারণ প্রত্যেক \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}-এর জন্য হয়
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, নয়তো
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
+
+\iftag{prvFalse}{প্রারম্ভিক সিকোয়েন্ট $\lfalse\Sequent\quad$-ও বৈধ, কারণ তার পূর্বপক্ষ সত্য হতে পারে না।}{}
+\iftag{prvTrue}{প্রারম্ভিক সিকোয়েন্ট $\quad\Sequent\ltrue$ বৈধ, কারণ তার উত্তরপক্ষ সর্বদা সত্য।}{}
 
 অনুমানের সংখ্যা~0-র বেশি হলে সবচেয়ে নিচের অনুমানের ধরন অনুসারে ক্ষেত্রবিচার
 করি। আরোহের অনুমান অনুসারে সেই অনুমানের পূর্বধারণাগুলি বৈধ ধরে নিতে
@@ -100,7 +103,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $!C \in \Xi$-র জন্য $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$। অতএব
   $\Theta \Sequent \Xi$ বৈধ।
   % BN-SRC-031 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-031):} হিমায়িত ইংরেজি উৎস দুর্বলীকরণের দুই রূপ একসঙ্গে বিবেচনা করেও $\Theta = !A,\Gamma$ বলেছে। এই সমতা শুধু বাঁ দুর্বলীকরণে সত্য; ডান দুর্বলীকরণে $\Theta$ হলো অপরিবর্তিত পূর্বাংশ। বাংলা প্রমাণে সমতাটির প্রয়োগ তাই সঠিক শাখায় সীমিত করা হয়েছে; উভয় শাখায় $\Gamma$-র সূত্রগুলি $\Theta$-তে থাকে বলে যুক্তিটি অক্ষুণ্ণ।} % BN-SRC-031 TARGET-CORRECTION-END
+  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-031):} হিমায়িত ইংরেজি উৎস দুর্বলীকরণের দুই রূপ একসঙ্গে বিবেচনা করেও $\Theta = !A,\Gamma$ বলেছে। এই সমতা শুধু বাঁ দুর্বলীকরণে সত্য; ডান দুর্বলীকরণে $\Theta$ হলো অপরিবর্তিত পূর্বপক্ষ। বাংলা প্রমাণে সমতাটির প্রয়োগ তাই সঠিক শাখায় সীমিত করা হয়েছে; উভয় শাখায় $\Gamma$-র সূত্রগুলি $\Theta$-তে থাকে বলে যুক্তিটি অক্ষুণ্ণ।} % BN-SRC-031 TARGET-CORRECTION-END
 \item শেষ অনুমানটি \LeftR{\lnot}। তখন শেষ অনুমানের পূর্বধারণা হলো
   $\Gamma \Sequent \Delta, !A$ এবং সিদ্ধান্ত হলো
   $\lnot !A, \Gamma \Sequent \Delta$; অর্থাৎ !!{derivation}-টি শেষ হয়
@@ -155,11 +158,11 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, আর $\Xi = \Delta$ বলে
   $!C \in \Xi$-ও। ফলে প্রত্যেক ক্ষেত্রেই
   \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} সিকোয়েন্ট
-  $!A \land !B, \Gamma \Sequent \Delta$ পরিতৃপ্ত করে। যেহেতু
+  $!A \land !B, \Gamma \Sequent \Delta$, অর্থাৎ $\Theta \Sequent \Xi$, পরিতৃপ্ত করে। যেহেতু
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} যথেচ্ছ ছিল,
-  $!A \land !B, \Gamma \Sequent \Delta$ বৈধ।
+  $\Theta \Sequent \Xi$ বৈধ।
   % BN-SRC-029 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-029):} এই ক্ষেত্রের শেষ লাইনে হিমায়িত ইংরেজি উৎস পূর্বধারণার অবশিষ্ট সিকোয়েন্ট $\Gamma \Sequent \Delta$-কে বৈধ বলেছে। প্রমাণটি সদ্য দেখিয়েছে যে যথেচ্ছ গঠন বা সত্যমান-আরোপ $!A \land !B,\Gamma \Sequent \Delta$ পরিতৃপ্ত করে; বাংলা লাইনে তাই এই সিদ্ধান্ত-সিকোয়েন্টটিই পুনরুদ্ধার করা হয়েছে।} % BN-SRC-029 TARGET-CORRECTION-END
+  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-029):} এই ক্ষেত্রের শেষ লাইনে পূর্ববর্তী ইংরেজি উৎস পূর্বধারণার অবশিষ্ট সিকোয়েন্ট $\Gamma \Sequent \Delta$-কে বৈধ বলেছে। প্রমাণটি সদ্য দেখিয়েছে যে যথেচ্ছ গঠন বা সত্যমান-আরোপ $!A \land !B,\Gamma \Sequent \Delta$ পরিতৃপ্ত করে; বর্তমান ইংরেজি এবং বাংলা উভয় পাঠেই এই সিদ্ধান্ত-সিকোয়েন্টটিকে বৈধ বলা হয়েছে।} % BN-SRC-029 TARGET-CORRECTION-END
   $!B$ থেকে $!A \land !B$ অনুমান করার ক্ষেত্রটিও একইভাবে হয়; শুধু
   $!A$-এর বদলে $!B$ বসাতে হবে।
 \item শেষ অনুমানটি \RightR{\lor}। এর দুটি রূপ আছে: পূর্বধারণার ডানদিকে
@@ -208,9 +211,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   \Gamma$-র জন্য $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$। (d)-তে
   কোনো $!C \in \Delta$-র জন্য $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$।
   প্রত্যেক ক্ষেত্রেই \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
-  $\Gamma \Sequent \Delta, !A \lif !B$ পরিতৃপ্ত করে। যেহেতু
+  $\Gamma \Sequent \Delta, !A \lif !B$, অর্থাৎ $\Theta \Sequent \Xi$, পরিতৃপ্ত করে। যেহেতু
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} যথেচ্ছ ছিল,
-  $\Gamma \Sequent \Delta, !A \lif !B$ বৈধ। \iftag{FOL}{%
+  $\Theta \Sequent \Xi$ বৈধ। \iftag{FOL}{%
 \item শেষ অনুমানটি \LeftR{\lforall}। তখন এমন কোনো !!a{formula}~$!A(x)$
   এবং বদ্ধ পদ~$t$ আছে, যেন~$\pi$ শেষ হয়
   \begin{prooftree}
@@ -229,7 +232,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\Sat/{M}{!A(t)}$, তাই $\Sat/{M}{\lforall[x][!A(x)]}$। (b) ও
   (c)-তেও $\Struct{M}$ সিকোয়েন্ট $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$ পরিতৃপ্ত করে। যেহেতু $\Struct M$ যথেচ্ছ ছিল,
-  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$ বৈধ।
+  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, অর্থাৎ $\Theta \Sequent \Xi$, বৈধ।
 \item শেষ অনুমানটি \RightR{\lexists}: অনুশীলনী।
 \item শেষ অনুমানটি \RightR{\lforall}। তখন এমন কোনো
   !!a{formula}~$!A(x)$ এবং কোনো !!a{constant}~$a$ আছে, যেন~$\pi$ শেষ হয়
@@ -294,7 +297,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\Pi \Sequent \Lambda$ পরিতৃপ্ত করতে হবে। আবারও
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} সিদ্ধান্তটি পরিতৃপ্ত করে।
   % BN-SRC-030 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-030):} কর্তনের (b) ক্ষেত্রে হিমায়িত ইংরেজি উৎসে ডান পূর্বধারণা থেকে অবশিষ্ট সিকোয়েন্টকে ভুল করে $\Pi \setminus \Lambda$ লেখা হয়েছে। এটি সেট-বিয়োগ এবং এখানে কোনো সিকোয়েন্ট নয়; প্রদর্শিত কর্তন-বিধি ও পরিতৃপ্তির যুক্তি অনুসারে বাংলা প্রমাণে $\Pi \Sequent \Lambda$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-030 TARGET-CORRECTION-END
+  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-030):} কর্তনের (b) ক্ষেত্রে পূর্ববর্তী ইংরেজি উৎসে ডান পূর্বধারণা থেকে অবশিষ্ট সিকোয়েন্টকে ভুল করে $\Pi \setminus \Lambda$ লেখা হয়েছে। এটি সেট-বিয়োগ এবং এখানে কোনো সিকোয়েন্ট নয়; প্রদর্শিত কর্তন-বিধি ও পরিতৃপ্তির যুক্তি অনুসারে বর্তমান ইংরেজি ও বাংলা উভয় প্রমাণেই $\Pi \Sequent \Lambda$ আছে।} % BN-SRC-030 TARGET-CORRECTION-END
 \item শেষ অনুমানটি \RightR{\land}। তখন~$\pi$ শেষ হয়
   \begin{prooftree}
     \AxiomC{}
@@ -308,7 +311,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
     M$}{!!a{valuation}~$\pAssign{v}$} বিবেচনা করি।
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} যদি $\Gamma \Sequent
   \Delta$ পরিতৃপ্ত করে, তবে কাজ শেষ। তাই ধরা যাক সেটি এই সিকোয়েন্ট
-  পরিতৃপ্ত করে না। আরোহের অনুমানে $\Gamma \fCenter \Delta, !A$ বৈধ,
+  পরিতৃপ্ত করে না। আরোহের অনুমানে $\Gamma \Sequent \Delta, !A$ বৈধ,
   তাই $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। একইভাবে, $\Gamma
   \Sequent \Delta, !B$ বৈধ বলে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$।
   অতএব $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$।
@@ -335,6 +338,18 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   বৈধ, তাই $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$। অতএব
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$, যা-ই দেখাতে চেয়েছিলাম।
 \end{enumerate}
+
+\iftag{prvIff}{%
+শেষ বিধি $\LeftR{\liff}$ হলে সিদ্ধান্তকে মিথ্যা করা কোনো
+\iftag{FOL}{গঠন}{সত্যমান-আরোপে} $\Gamma$-র সব বাক্য সত্য,
+$\Delta$-র সব বাক্য মিথ্যা এবং $!A,!B$-এর সত্যমান সমান হতো।
+দুটিই মিথ্যা হলে প্রথম পূর্বধারণা মিথ্যা হয়; দুটিই সত্য হলে দ্বিতীয়টি
+মিথ্যা হয়। উভয় সম্ভাবনাই আরোহের অনুমানের বিরোধী।
+শেষ বিধি $\RightR{\liff}$ হলে মিথ্যা সিদ্ধান্তে $!A,!B$-এর সত্যমান
+ভিন্ন হতো; $!A$ সত্য ও $!B$ মিথ্যা হলে প্রথম পূর্বধারণা, বিপরীত
+ক্ষেত্রে দ্বিতীয় পূর্বধারণা মিথ্যা হয়। তাই এই বিধিও বৈধতা সংরক্ষণ করে।
+}{}
+
 \end{proof}
 
 \tagprob{FOL}

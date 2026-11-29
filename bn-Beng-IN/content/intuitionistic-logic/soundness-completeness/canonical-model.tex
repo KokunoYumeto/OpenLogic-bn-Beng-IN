@@ -10,18 +10,18 @@
 
 \olsection{প্রামাণিক মডেল}
 
-আমাদের মডেলের জগৎগুলি হবে স্বাভাবিক সংখ্যার সসীম ক্রম~$\sigma$;
+আমাদের মডেলের জগৎগুলি হবে স্বাভাবিক সংখ্যার সসীম অনুক্রম~$\sigma$;
 অর্থাৎ $\sigma \in \Nat^*$। লক্ষ করুন, $\Nat^*$-র আরোহী সংজ্ঞা:
 \begin{enumerate}
 \item $\emptyseq \in \Nat^*$।
 \item $\sigma \in \Nat^*$ এবং $n \in \Nat$ হলে $\sigma.n \in
   \Nat^*$ (এখানে $\sigma.n$ হলো $\sigma \concat \tuple{n}$, আর
-  $\sigma \concat \sigma'$ হলো $\sigma$ ও $\sigma'$-র সংযোজন)।
+  $\sigma \concat \sigma'$ হলো $\sigma$ ও $\sigma'$-র সংযুক্তি)।
 \item অন্য কিছু $\Nat^*$-তে নেই।
 \end{enumerate}
 তাই $\Nat^*$-র ওপর আরোহী সংজ্ঞা দেওয়া যায়।
 
-সমস্ত !!{formula}s-এর জোড়ার একটি গণনা
+সমস্ত !!{formula}s-এর জোড়ার একটি তালিকায়ন
 % BN-SRC-759: স্বাভাবিক সংখ্যার ক্রমে শূন্যও আছে; জোড়ার তালিকা শূন্য থেকে শুরু।
 $\tuple{!B_0, !C_0}$, $\tuple{!B_1, !C_1}$, \dots, ধরি।
 !!{formula}s-এর সেট~$\Delta$ দেওয়া থাকলে, $\Delta(\sigma)$
@@ -53,10 +53,10 @@ $\Delta(\sigma) \subseteq \Delta(\sigma.n)$। $\Delta$
   ধরি, $\Delta$ প্রাইম। $\Delta$-র জন্য \emph{প্রামাণিক মডেল}
   $\mModel{M(\Delta)}$ এভাবে সংজ্ঞায়িত:
   \begin{enumerate}
-  \item $W = \Nat^*$, স্বাভাবিক সংখ্যার সসীম ক্রমগুলির সেট।
+  \item $W = \Nat^*$, স্বাভাবিক সংখ্যার সসীম অনুক্রমগুলির সেট।
   \item $R$ এমন একটি আংশিক ক্রম যেখানে $R\sigma\sigma'$ তখনই,
     যখন $\sigma$, $\sigma'$-র প্রারম্ভিক খণ্ড
-    (অর্থাৎ কোনো ক্রম~$\sigma''$-র জন্য
+    (অর্থাৎ কোনো অনুক্রম~$\sigma''$-র জন্য
     $\sigma' = \sigma \concat \sigma''$)।
   \item $V(p) = \Setabs{\sigma}{p \in \Delta(\sigma)}$।
   \end{enumerate}

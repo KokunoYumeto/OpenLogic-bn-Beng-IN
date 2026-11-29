@@ -38,7 +38,7 @@ $\Gamma \Sequent \Delta$
 $\ \Sequent !A$ এবং $!B \Sequent \ $
 উভয়ই সত্য। \LeftR{\lif}-এর
 সিদ্ধান্ত তার পূর্বধারণাগুলির
-যৌগের সমতুল্য। এই ধরন
+সংযোজনের সমতুল্য। এই ধরন
 \Log{G3c}-র বিধিগুলির বিশুদ্ধতা
 নিশ্চিত করে: সব পূর্বধারণা
 সত্য হলে সিদ্ধান্তও সত্য।
@@ -48,11 +48,11 @@ $\ \Sequent !A$ এবং $!B \Sequent \ $
 সংযোজকের সত্যশর্ত এভাবে কয়েকটি
 সিকোয়েন্টে বলা যায়। কারণ
 চিরায়ত যুক্তিবিদ্যার প্রতিটি
-সত্যমান-অপেক্ষককে যৌগীয়
+সত্যমান-অপেক্ষককে সংযোজনী
 স্বাভাবিক রূপের !!a{formula}
-দিয়ে প্রকাশ করা যায়: আণবিক
-ও নঞর্থিত আণবিক !!{formula}s-এর
-বিযোজনগুলির যৌগ। যেমন,
+দিয়ে প্রকাশ করা যায়: পরমাণু
+ও নঞর্থিত পরমাণু !!{formula}s-এর
+বিয়োজনগুলির সংযোজন। যেমন,
 $!A \oplus !B$ তখনই সত্য ধরি,
 যখন $!A$ ও $!B$-এর ঠিক একটি
 সত্য—“বর্জনমূলক অথবা”।
@@ -66,24 +66,22 @@ $\oplus$-এর সিকোয়েন্ট-কলনের
 বিধি দেওয়া যায় এভাবে:
 \begin{align*}
 &
+\Axiom$!A, \Gamma \fCenter \Delta, !B$
+\Axiom$!B, \Gamma \fCenter \Delta, !A$
+\RightLabel{\LeftR{\oplus}}
+\BinaryInf$!A \oplus !B, \Gamma \fCenter \Delta$
+\DisplayProof
+\\
+&
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \Axiom$!A, !B, \Gamma \fCenter \Delta$
 \RightLabel{\RightR{\oplus}}
 \BinaryInf$\Gamma \fCenter \Delta, !A \oplus !B$
 \DisplayProof
-\\
-& \Axiom$!A, \Gamma \fCenter \Delta, !B$
-\Axiom$!B, \Gamma \fCenter \Delta, !A$
-\RightLabel{\LeftR{\oplus}}
-\BinaryInf$!A \oplus !B, \Gamma \fCenter \Delta$
-\DisplayProof
 \end{align*}
 এই বিধিগুলিও বিশুদ্ধ ও পূর্ণ
 হবে। প্রতিটির সিদ্ধান্ত তখনই
 সত্য, যখন তার সব পূর্বধারণা সত্য।
-% BN-SRC-627 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-627):} XOR-এর দ্বিতীয় বিধির সিদ্ধান্তে \( !A\oplus !B \) বাম দিকে, কিন্তু উৎসে লেবেল \(\RightR{\oplus}\) পুনরাবৃত্ত। বিধিটির লেবেল \(\LeftR{\oplus}\) করা হয়েছে; দুই পূর্বধারণা ও সিদ্ধান্ত অপরিবর্তিত।}
-% BN-SRC-627 TARGET-CORRECTION-END
 
 \begin{prob}
 ধরি, $!A \downarrow !B$ তখনই
@@ -188,13 +186,13 @@ $\ \Sequent !A \lor \lnot !A, !A \lor \lnot !A$।
 দুর্বলীকরণ বা সংকোচন ছাড়া \Log{G1c}-তে
 !!{prove} করা যায় না। যেমন,
 $!A \Sequent !B \lif !A$ সিকোয়েন্টে দুই সূত্রকে
-পৃথক ও আণবিক ধরি। দুর্বলীকরণ ও সংকোচন ছাড়া
+পৃথক ও পরমাণু ধরি। দুর্বলীকরণ ও সংকোচন ছাড়া
 \Log{G1c}-তে এর !!a{proof} থাকলে
 শেষ বিধি \RightR{\lif} হতে হবে
 (কারণ কেবল $!B \lif !A$-ই
-মুখ্য হতে পারে)। এর জন্য
+প্রধান হতে পারে)। এর জন্য
 $!B, !A \Sequent !A$ পূর্বধারণা
-দরকার। এই আণবিক সিকোয়েন্ট স্বতঃসিদ্ধ নয় এবং
+দরকার। এই পরমাণু সিকোয়েন্ট স্বতঃসিদ্ধ নয় এবং
 কোনো যৌক্তিক বিধির সিদ্ধান্তও নয়; তাই উল্লিখিত
 দুটি গঠনগত বিধি ছাড়া তার প্রমাণ হয় না।
 $!A \Sequent !A$ স্বতঃসিদ্ধ থেকে
@@ -208,7 +206,7 @@ $!A \Sequent !A$ স্বতঃসিদ্ধ থেকে
 \DisplayProof
 \]
 % BN-SRC-905 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-905):} শেষ বিধি সম্বন্ধে উদাহরণের দাবিটি গঠনগত বিধি বাদ দেওয়া প্রমাণের জন্য, এবং এখানে দুই সূত্র পৃথক ও আণবিক। এই শর্তেই প্রয়োজনীয় পূর্বধারণাটি স্বতঃসিদ্ধ বা কোনো যৌক্তিক বিধির সিদ্ধান্ত হতে পারে না।}
+\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-905):} শেষ বিধি সম্বন্ধে উদাহরণের দাবিটি গঠনগত বিধি বাদ দেওয়া প্রমাণের জন্য, এবং এখানে দুই সূত্র পৃথক ও পরমাণু। এই শর্তেই প্রয়োজনীয় পূর্বধারণাটি স্বতঃসিদ্ধ বা কোনো যৌক্তিক বিধির সিদ্ধান্ত হতে পারে না।}
 % BN-SRC-905 TARGET-CORRECTION-END
 
 \Log{G3c}-তে সংকোচন ও দুর্বলীকরণের

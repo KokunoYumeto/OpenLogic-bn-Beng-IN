@@ -1,0 +1,39 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "packages": {
+    "beautifulsoup4": "4.15.0",
+    "soupsieve": "4.1.3",
+    "PyMuPDF": "1.26.6",
+    "fonttools": "4.61.1",
+    "lxml": "6.1.1",
+    "Pillow": "13.0.0"
+  },
+  "xelatex": [
+    "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+    "kpathsea version 6.4.0/dev"
+  ],
+  "xetex": [
+    "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+    "kpathsea version 6.4.0/dev"
+  ],
+  "bibtex": [
+    "BibTeX 0.99d (TeX Live 2025/dev/Debian)",
+    "kpathsea version 6.4.0/dev"
+  ],
+  "pdftoppm": [
+    "pdftoppm version 26.05.0",
+    "Copyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org"
+  ],
+  "fonts": [
+    {
+      "name": "NotoSerifBengali-Bold.ttf",
+      "sha256": "f752131cd292f3e0fd7a25c8fc86f5424062bc06e29f6dfadcb3c09ff4881dd0",
+      "version": "Version 2.001; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D beng -f none -a qsq -X \"\""
+    },
+    {
+      "name": "NotoSerifBengali-Regular.ttf",
+      "sha256": "04935aea18655c451d05b1d4bb5bdc835226a221663f89a2ecfbcfdc4483e399",
+      "version": "Version 2.001; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D beng -f none -a qsq -X \"\""
+    }
+  ]
+}

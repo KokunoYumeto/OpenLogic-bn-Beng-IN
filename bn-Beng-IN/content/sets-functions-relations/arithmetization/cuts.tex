@@ -30,7 +30,7 @@
 \begin{align*}
 	\alpha \leq \beta \text{ যদি এবং কেবল যদি }\alpha \subseteq \beta
 \end{align*}
-ক্রমের এই সংজ্ঞাটি দিয়ে কেন্দ্রীয় ফলটি \emph{বিবৃত} করা যায়: কর্তনের সেটের পূর্ণতা ধর্ম আছে। পুরোপুরি খুলে বললে বক্তব্যটির আকার এমন। $S$ যদি ঊর্ধ্বসীমাযুক্ত কর্তনগুলির একটি অশূন্য সেট হয়, তবে $S$-এর একটি লঘিষ্ঠ ঊর্ধ্বসীমা আছে। আরও বিস্তারিতভাবে: একটি কর্তন $\lambda$ আছে, যা $S$-এর একটি ঊর্ধ্বসীমা, অর্থাৎ $(\forall \alpha \in S)\alpha \subseteq
+ক্রমের এই সংজ্ঞাটি দিয়ে কেন্দ্রীয় ফলটি \emph{বিবৃত} করা যায়: কর্তনের সেটের পূর্ণতা ধর্ম আছে। পুরোপুরি খুলে বললে বক্তব্যটির আকার এমন। $S$ যদি কর্তনগুলির একটি অশূন্য সেট হয় এবং $S$-এর একটি ঊর্ধ্বসীমা থাকে, তবে $S$-এর একটি লঘিষ্ঠ ঊর্ধ্বসীমা আছে। আরও বিস্তারিতভাবে: একটি কর্তন $\lambda$ আছে, যা $S$-এর একটি ঊর্ধ্বসীমা, অর্থাৎ $(\forall \alpha \in S)\alpha \subseteq
 \lambda$, এবং $\lambda$ এমন কর্তনগুলির মধ্যে লঘিষ্ঠ, অর্থাৎ $(\forall \beta \in \Real)((\forall \alpha \in S)\alpha \subseteq \beta \lif \lambda \subseteq \beta)$। এবার ফলটির প্রমাণ:
 
 \begin{thm}\ollabel{realcompleteness}
@@ -38,14 +38,14 @@
 \end{thm}
 
 \begin{proof}
-ধরি, $S$ ঊর্ধ্বসীমাযুক্ত কর্তনগুলির যেকোনো অশূন্য সেট। ধরি $\lambda
+ধরি, $S$ কর্তনগুলির যেকোনো অশূন্য সেট, এবং $S$-এর একটি ঊর্ধ্বসীমা আছে। ধরি $\lambda
 = \bigcup S$।
 %\Setabs{p \in \Rat}{(\exists \alpha \in S)p \in \alpha}$$
 প্রথমে দাবি করি যে $\lambda$ একটি কর্তন:
 \begin{enumerate}
 \item $S$ অশূন্য বলে অন্তত একটি কর্তন $S$-তে আছে, তাই
 $\emptyset \neq \lambda$। % BN-SRC-009 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-009):} হিমায়িত ইংরেজি উৎস এখানে $S$-এর ঊর্ধ্বসীমা থাকার কারণে $S$-তে অন্তত একটি কর্তন আছে বলে। আসলে এই সিদ্ধান্তটি সরাসরি $S$ অশূন্য—এই অনুমান থেকে আসে; বাংলা পাঠে সেই সঠিক কারণ দেওয়া হয়েছে।} % BN-SRC-009 TARGET-CORRECTION-END
+\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-009):} হিমায়িত ইংরেজি উৎস এখানে $S$-এর ঊর্ধ্বসীমা থাকার কারণে $S$-তে অন্তত একটি কর্তন আছে বলে। এই সিদ্ধান্তটি সরাসরি $S$ অশূন্য—এই অনুমান থেকে আসে; বাংলা পাঠে সেই সঠিক কারণ দেওয়া হয়েছে, এবং বর্তমান ইংরেজিতেও তা সংশোধিত হয়েছে।} % BN-SRC-009 TARGET-CORRECTION-END
 $S$ কর্তনের একটি সেট বলে $\lambda
 \subseteq \Rat$। $S$-এর একটি ঊর্ধ্বসীমা আছে বলে এমন কোনো $p \in \Rat$ আছে যা প্রত্যেক কর্তন $\alpha \in S$ থেকে অনুপস্থিত। তাই $p\notin \lambda$, এবং সুতরাং
 $\lambda \subsetneq \Rat$।
@@ -81,8 +81,8 @@ $p \in \lambda$।
 	\alpha \times \beta &\defis
 	\begin{cases}
 		\mathord{-}\alpha \times \mathord{-}\beta &\text{যদি }\alpha < 0_\Real\text{ এবং }\beta < 0_\Real\\
-		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{যদি }\alpha < 0_\Real \text{ এবং }\beta > 0_\Real\\
-		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{যদি }\alpha > 0_\Real \text{ এবং }\beta < 0_\Real
+		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{যদি }\alpha < 0_\Real \text{ এবং }\beta \geq 0_\Real\\
+		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{যদি }\alpha \geq 0_\Real \text{ এবং }\beta < 0_\Real
 	\end{cases}
 \end{align*}
 এরপর যাচাই করতে হবে যে এই সংজ্ঞাগুলির প্রত্যেকটি সর্বদা একটি কর্তন দেয়। এবং সবশেষে সহজ (কিন্তু দীর্ঘ) একটি প্রদর্শনে দেখাতে হবে যে এইভাবে সংজ্ঞায়িত কর্তনগুলি ঠিক যেমন হওয়া উচিত তেমন আচরণ করে। তবে এসবই আমরা \olref[check]{sec}-এ রেখেছি।

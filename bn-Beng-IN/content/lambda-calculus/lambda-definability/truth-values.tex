@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid{lam}{ldf}{tvr}
-\olsection{সত্যমান ও সম্বন্ধ}
+\olsection{সত্যমান ও সম্পর্ক}
 
 বিশুদ্ধ ল্যাম্বডা ক্যালকুলাসে সত্যমানগুলিকে নিচের মতো সাংকেতিত করা যায়:
 \begin{align*}
@@ -22,7 +22,7 @@
 পায়, আর $\fn{false}\, M N$ সর্বদা~$N$-এ হ্রাস পায়।
 
 \begin{defn}
-কোনো সম্বন্ধ $R \subseteq \Nat^k$-কে !!{lambda definable} বলি, যদি এমন
+কোনো সম্পর্ক $R \subseteq \Nat^k$-কে !!{lambda definable} বলি, যদি এমন
 একটি পদ~$R$ থাকে যাতে
 \begin{align*}
   R\, \num{n_1} \dots \num{n_k} & \bred \fn{true}
@@ -30,11 +30,9 @@
   R\, \num{n_1} \dots \num{n_k} & \bred \fn{false}
 \end{align*}
 অন্যথায়।
-% BN-SRC-308 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-308):} হিমায়িত সংজ্ঞা সম্বন্ধটিকে প্রথমে $R\subseteq\Nat^n$ বললেও উভয় হ্রাস এবং সত্যতার শর্তে আর্গুমেন্টগুলি $n_1,\dots,n_k$। বাংলা পাঠে ঘোষিত স্থানসংখ্যাকে ওই সর্বত্র-ব্যবহৃত~$k$-এর সঙ্গে মিলিয়ে $R\subseteq\Nat^k$ করা হয়েছে।} % BN-SRC-308 TARGET-CORRECTION-END
 \end{defn}
 
-যেমন, $\fn{IsZero} = \{0\}$ সম্বন্ধটি $0$-এর ক্ষেত্রে, এবং কেবল
+যেমন, $\fn{IsZero} = \{0\}$ সম্পর্কটি $0$-এর ক্ষেত্রে, এবং কেবল
 $0$-এর ক্ষেত্রেই সত্য; এটি নিচের পদটির দ্বারা !!{lambda definable}:
 \[
   \fn{IsZero} \ident \lambd[n][n (\lambd[x][\fn{false}])\, \fn{true}].

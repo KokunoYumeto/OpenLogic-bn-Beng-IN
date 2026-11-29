@@ -69,21 +69,21 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমী
   $s$ যদি !!a{structure}~$\Struct M$-এর জন্য !!a{variable} আরোপ
   এবং $m \in \Domain{M}$ হয়, তবে আরোপ~$\Subst{s}{m}{x}$ হলো
   নিচে সংজ্ঞায়িত !!{variable} আরোপ:
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{যদি } y \ident x\\
     s(y) & \text{অন্যথায়},
   \end{cases}\]
   $X$ যদি একটি $n$-স্থানীয় সম্পর্ক-!!{variable} এবং $M \subseteq
   \Domain{M}^n$ হয়, তবে $\Subst{s}{M}{X}$ হলো নিচে সংজ্ঞায়িত
   !!{variable} আরোপ:
-  \[\Subst{s}{M}{y} = \begin{cases}
+  \[\Subst{s}{M}{X}(y) = \begin{cases}
     M & \text{যদি } y \ident X\\
     s(y) & \text{অন্যথায়}.
   \end{cases}\]
   $u$ যদি একটি $n$-স্থানীয় অপেক্ষক-!!{variable} এবং $f\colon
   \Domain{M}^n \to \Domain{M}$ হয়, তবে $\Subst{s}{f}{u}$ হলো নিচে
   সংজ্ঞায়িত !!{variable} আরোপ:
-  \[\Subst{s}{f}{y} = \begin{cases}
+  \[\Subst{s}{f}{u}(y) = \begin{cases}
     f & \text{যদি } y \ident u\\
     s(y) & \text{অন্যথায়}.
   \end{cases}\]
@@ -142,7 +142,7 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমী
   $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$।
   যেমন, $\Domain{M} = \{1, 2, 3\}$ নাও। কোনো !!{predicate}s,
   !!{function}s বা !!{constant}s জড়িত নেই বলে এখানে শুধু
-  $\Struct{M}$-এর সংজ্ঞাক্ষেত্রটিই প্রাসঙ্গিক। এবার $s_1(X) = \{1, 2\}$ এবং
+  $\Struct{M}$-এর আধারটিই প্রাসঙ্গিক। এবার $s_1(X) = \{1, 2\}$ এবং
   $s_1(Y) = \{3\}$ হলে
   $\Sat{M}{\lforall[z][(\Atom{X}{z}
       \liff \lnot \Atom{Y}{z})]}[s_1]$।
@@ -161,10 +161,9 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমী
   \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$ তখনই,
   যখন এমন কোনো $N \subseteq \Domain{M}$ আছে যাতে
   $\Sat{M}{(\lexists[y][\Atom{Y}{y}] \land \lforall[z][(\Atom{X}{z}
-  \liff \lnot \Atom{Y}{z})])}[\Subst{s}{N}{Y}]$। আর আগের
-  উদাহরণের মতো যেকোনো $N \neq \emptyset$-এর জন্য কথাটি সিদ্ধ হয়
-  (যাতে $\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$) এবং
-  $N = \Domain{M} \setminus s(X)$। অন্যভাবে বললে,
+  \liff \lnot \Atom{Y}{z})])}[\Subst{s}{N}{Y}]$। কথাটি সিদ্ধ হয় তখনই, যখন $N \neq \emptyset$
+  (যাতে $\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$) এবং,
+  আগের উদাহরণের মতো, $N = \Domain{M} \setminus s(X)$—দুটি শর্তই পূরণ হয়। অন্যভাবে বললে,
   $\Sat{M}{\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
   \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$ তখনই,
   যখন $\Domain{M} \setminus s(X)$ অশূন্য, অর্থাৎ $s(X) \neq

@@ -1,0 +1,106 @@
+unit	english_change	bengali_change
+OLP-0002	Added \olimport[proof-theory]{proof-theory} after set-theory.	Added the same import at the same position.
+OLP-0018	Branch definition: z\in X\setminus B -> z\in A\setminus B.	Same correction in the complete branch definition.
+OLP-0024	Add $A \neq \emptyset$ in injection/left-inverse proposition and proof (ef227b0).	Existing nonempty-domain repair retained and expressed using the exact current English formula in both places.
+OLP-0032	(0,2)→(0,1) in first-stage second pair; duplicated (2,m)→(3,m).	First correction applied; second already present via OLSIZ-003 and retained with its historical provenance.
+OLP-0039	Delete redundant if in iff if before m∈N_n (58595b9).	Already expressed once as হলে এবং কেবল তখনই; retained correct current equivalence.
+OLP-0042	Restore missing to in using ab to stand for (a×b).	Received Bengali already expresses the intended abbreviation relation correctly; retained.
+OLP-0043	Order explanation r−s→s−r, matching displayed difference.	Already s−r in received Bengali; retained and updated note to report current English fix.
+OLP-0045	Since S has an upper bound → Since S is non-empty.	Bengali already used nonemptiness correctly; retained and updated source note.
+OLP-0047	(tedious) of checking → (tedious) task of checking.	Received Bengali already supplies checking steps; retained full meaning.
+OLP-0048	relations→classes; remove duplicate we; 0_Rat→0_Real; theorem/exercise explicitly equivalence classes under Realequiv.	Existing noun/zero repairs retained, explicit Realequiv added to both theorem and exercise, historical notices updated.
+OLP-0054	A≈C/nested macro replaced by cardeq A C and explicit separate conclusions; proof adds B≈C and A≈B parentheticals.	All current macros and both parentheticals carried exactly.
+OLP-0061	Local determination: occurs in some formula A → occurs in A.	Received Bengali already refers to the fixed A (A-টিতে), not some arbitrary formula; retained that scope.
+OLP-0077	Global fol/seq/ptn reference replaced by local prop:incons.	Applied identical reference change.
+OLP-0081	Conclusions named Θ⇒Ξ in left conjunction/right implication/left universal cases; Π setminus Λ corrected to Π⇒Λ; inline fCenter corrected to Sequent; nonbreaking case spacing.	Carried conclusion identities and inline Sequent macro, preserved existing correct cut sequent, updated both historical notices; Bengali punctuation already keeps case labels attached.
+OLP-0089	Intro{lfalse} replaced by Elim{lnot} in completed implication/disjunction derivation.	Existing correct Bengali Elim{lnot} retained; historical notice updated.
+OLP-0106	left left side→left side	Already single left-side phrase; historical notice now acknowledges current upstream repair.
+OLP-0163	Satisfaction formula moved outside the prvEx alternatives; seven historical formula/witness corrections also incorporated upstream.	Moved the formula outside both alternatives; retained all seven already-correct Bengali mathematical repairs and updated historical note tense.
+OLP-0173	being a !!{nonenumerable} structure → being !!a{nonenumerable} structure	Canonical article-bearing semantic token carried; Bengali meaning unchanged.
+OLP-0120	Gamma \Proves !B → Gamma \Proves !A \lif !B	Already present: অর্থাৎ $\Gamma \Proves !A \lif !B$।; retained.
+OLP-0643	\lforall[x][\Subst{!A}{x}{c} \lif ...] → \lforall[x][\Subst{!A}{x}{c}] \lif ...	The corrected Ax1 macro boundary was already present; retained. The historical note now identifies the current-upstream repair accurately.
+OLP-0133	\Sat/{M}{\Atom{R}{t}} → \Sat/{M}{\Atom{R}{t\prime}}	Already present: $\Sat/{M}{\Atom{R}{t\prime}}$; retained (the source spells the prime with an apostrophe).
+OLP-0685	Removed “and not yet included in the main PDF build”.	Removed এখনও মূল PDF নির্মাণে অন্তর্ভুক্ত নয়।
+OLP-0705	\ollabel{tab:G1c} -> \ollabel{tab:G1i}	Correct tab:G1i already present; candidate updates historical correction annotation.
+OLP-0708	Right-disjunction becomes two alternatives with Delta; label tab:G3i.	Two alternatives already existed; their current Delta contexts carried exactly, label already correct, obsolete annotations updated.
+OLP-0699	XOR left rule moved first and its LeftR label corrected.	Candidate carries current ordering and removes obsolete BN-SRC-627 note; mathematical content already correct.
+OLP-0701	Principal universal contraction tree: RightR exists -> RightR forall; existential contraction B -> B(t) in prose and tree.	All three corrections already present in received Bengali; retained and marked annotations historical.
+OLP-0655	Repeated for in disjunction inversion removed.	Received Bengali already contains one grammatical occurrence; retained.
+OLP-0663	Gamma entails B corrected to Gamma entails A implies B.	Correct received formula retained; annotation now records that current English is fixed.
+OLP-0665	Exactly n-1 dirty inferences replaced by fewer than n; two spelling errors corrected.	At most n-1 already correct; retained and annotation updated.
+OLP-0677	Second are deleted in the cuts transition sentence.	Retained grammatical Bengali expressing the intended classification; recorded the newly fragmentary English sentence.
+OLP-0675	Deleted one repeated implication permutation row from the active longtable.	Removed the identical duplicated row, preserving the other copy and all commented source material.
+OLP-0683	Fresh k+1/k+2 indices, atomic identity closure, correct right-existential rule label, fallback constant in C; punctuation and spelling.	These substantive repairs already existed; retained them and removed obsolete source-error notices using the checked candidate.
+OLP-0679	Removed repeated If.	Received Bengali already contains the conditional once; retained.
+OLP-0684	Corrected sign/closure/algorithm details and switched the two diagrams to maxwidth wrappers.	Adopted checked candidate carrying wrappers and removing now-obsolete source-error notices; retained no-new-instance and no-applicable-formula guards.
+OLP-0686	Removed duplicate and in the domain/range sentence.	The received sentence already expresses domain and range once.
+OLP-0697	Injection payload N, consistent x_1/x_2 case binders, conditional type uniqueness, tab:tN3ip reference.	Retained N and the already-correct conditional/reference; carried current x_1/x_2 names and removed obsolete notices. Opening well-typedness guard retained.
+OLP-0693	Table label changed from tab:tN2ip to tab:tN3ip.	The distinct label was already correct; adopted candidate removal of stale correction notice.
+OLP-0187	Function interpretation M→M-prime and missing closing parenthesis repaired upstream.	Retained both already-correct formulas; removed BN-SRC-113/114 notices using the candidate.
+OLP-0190	Added q=p for an already-mapped element and arbitrary b when p is empty.	Both cases already correct; retain them in the candidate and remove obsolete BN-SRC-117 notice.
+OLP-0207	Subsequence refers to M_n rather than unindexed M.	Candidate correctly carries the indexed family; retained it while making the compatible-copy order explicit.
+OLP-0213	Section title Primitive Recursion Functions → Primitive Recursive Functions.	Existing আদিম পুনরাবৃত্ত অপেক্ষক already expresses the corrected title and is retained.
+OLP-0214	Primitive Recursion Notations → Primitive Recursive Notations.	Existing আদিম পুনরাবৃত্ত অপেক্ষকের সংকেতলিপি already has the intended adjectival meaning.
+OLP-0236	Russell biconditional $X\notin S$ → $S\notin S$.	The Bengali formula was already correct. Removed the obsolete source-error notice using the supplied candidate.
+OLP-0300	The bounded-universal zero case now says empty conjunction rather than empty disjunction.	শূন্যপদী সংযোজন was already correct; adopted candidate removal of the obsolete BN230 correction notice.
+OLP-0308	Proof hypothesis axiomatized changed to axiomatizable; This theorems changed to This theorem.	Both Bengali statements were already correct. Adopted the candidate removal of the obsolete BN240 notice and retained the correct axiomatizable token.
+OLP-0311	Presburger sentences now described as true in the standard model rather than true in the language of arithmetic.	মানক মডেলে সত্য was already present and remains. Removed the obsolete BN243 source-correction notice.
+OLP-0332	Move closing parenthesis out of inline math in X=Domain(M).	Candidate carries the same closing-math-before-parenthesis repair.
+OLP-0333	Balance Sat{M}{!P lif !A} by closing the argument before math mode.	Body was already correct under BN-SRC-256; candidate removes obsolete adjacent note.
+OLP-0338	Restrict both injection formulas to X; clarify scope in prose; first display becomes multline.	Candidate carries prose scope and multline; restricted formulas were already present, and obsolete BN-SRC-259/260 notes removed.
+OLP-0357	Correct designate/demonstrates spelling and add application-parenthesis pair in formation exercise.	Prose already translated intended words, and exercise already carried exact pair under BN-SRC-919. Updated note to state current English now agrees.
+OLP-0375	New prop:mult-exp-ld jointly states iterated-addition multiplication and iterated-multiplication exponentiation, with proof exercise and referenced problem; direct exponentiation moved to editorial with exponent-zero caveat. Old e f / f^e prose corrected to e b / b^e.	"\begin{prop}\ollabel{prop:mult-exp-ld}
+গুণ ও ঘাতের অপেক্ষককে নিচের পদগুলি !!{lambda define} করে:
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ এবং}\\
+  \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+  অনুশীলনী।
+\end{proof}
+
+\begin{prob}
+  \olref{prop:mult-exp-ld}-এ দেওয়া গুণ ও ঘাতের সংজ্ঞাগুলি কেন কাজ
+  করে, ব্যাখ্যা করো।
+\end{prob}
+
+\begin{editorial}
+ঘাতের অপেক্ষকের জন্য একটি আশ্চর্যজনক সরল $\lambd$-পদ হলো:
+\[
+  \fn{Exp} \ident \lambd[be][e b].
+\]
+প্রথম নিবেশ~$b$ হলো ভিত্তি এবং দ্বিতীয়~$e$ হলো সূচক। সংখ্যার এই
+সাংকেতিকরণ অনুসারে স্বজ্ঞামূলকভাবে $e b$ হলো $b^e$। তবে শুধু
+বিটা-হ্রাস দিয়ে চার্চ সংখ্যাপদে পৌঁছানোর শর্তে সূচক~$0$-এর জন্য এটি
+কাজ করে না: ফলটি চার্চ একের $\eta$-সমতুল্য হলেও তার বিটা-স্বাভাবিক
+রূপ চার্চ এক নয়। উপরের পুনরাবৃত্ত গুণের সংজ্ঞাটি এই ক্ষেত্রেও কাজ করে।
+\end{editorial}
+
+"
+OLP-0375	Alternate multiplication operand Add a corrected to Add b.	Correct received Add b retained; obsolete BN-SRC-306 note removed.
+OLP-0377	Relation arity changed from n to k.	Correct $R \subseteq \Nat^k$ retained; obsolete BN-SRC-308 note removed.
+OLP-0378	Composition representer range G_k→G_{k-1}, conclusion H→h; recursion step and iteration prose h→g.	Correct existing formulas and g-based state prose retained; BN-SRC-309 and BN-SRC-310 notes removed.
+OLP-0379	Mult operand Add a→Add b; Church comparison uses Y_C instead of Y.	Already corrected formulas retained; BN-SRC-311 note narrowed to remaining raw-zero issue and BN-SRC-312 note removed.
+OLP-0380	Minimized function and representing term normalized to h/H; recursive call now passes f.	Changed coherent prior g/G choice to h/H to track current English and removed obsolete BN-SRC-313/317 notes; recursive f already present retained.
+OLP-0443	Negation-membership proof now concludes \lnot !A \in \Gamma.	The Bengali formula was already correct; removed obsolete BN354 comment only.
+OLP-0451	should partition becomes could try to partition; nonbreaking space before [w].	Used ভাগ করার চেষ্টা করতে পারি; retained the established [w] notation and valid received source corrections.
+OLP-0453	Seven indcase wrappers moved outside their exercise iftag branches.	Applied all seven structural moves, preserving Bengali case proofs and exercise text.
+OLP-0454	Minor spacing and comma changes in the parity explanation.	Meaning and mathematical content already match; retained natural Bengali punctuation.
+OLP-0459	Original w2 self-loop added; proof items reordered to symmetry/transitivity/Euclideanity.	Both were already corrected in received Bengali. Retained them, updated BN724 to the still-missing quotient loop, and removed obsolete BN364 comment.
+OLP-0464	Opening countermodel changed from mSat to mSat/ on A.	Received Bengali already had mSat/; kept it and removed the now-obsolete BN-SRC-366 comment.
+OLP-0483	Jaako Hintikka → Jaakoo Hintikka	Existing correct Jaakko Hintikka retained under EFR-003; carrying the upstream typo would regress the edition.
+OLP-0495	\tuple{1, M_2} → \tuple{1, M_1}	Already corrected in received Bengali (BN-SRC-393); verified against the current upstream change.
+OLP-0515	Countermodel conclusion \mSat{M}{!A}[w] → \mSat/{M}{!A}[w]	Already corrected in received Bengali (BN-SRC-413); current upstream and Bengali agree.
+OLP-0572	\Setabs{y}{(\exists x \in A)\phi(x,y} → \Setabs{y}{(\exists x \in A)\phi(x,y)}	The exact closing parenthesis is already present; retained unchanged (BN-SRC-445/EFR-281).
+OLP-0576	Relation carrier D→D^2	Already D×D, the same Cartesian square; retained.
+OLP-0576	Already tagged pieces combined by \disjointsum→\cup	Already combined by \cup; retained.
+OLP-0576	(alpha×{0}) union {0} → alpha×{0}	Already (alpha×{0}) union emptyset; equivalent corrected expression retained.
+OLP-0577	\setrank{A \times B}\max(...) → \setrank{A \times B}=\max(...)	The required equality was already present in the received exercise; retained.
+OLP-0584	\olref{finitecardisoequal}→\olref[z][infinity-again]{defnomega}	Added \olref[z][infinity-again]{defnomega} to the existing correct finite-successor contrapositive.
+OLP-0606	Removed duplicated that in some object that has the property; corrected asusmption to assumption. A whitespace normalization accompanies the first change.	Both corrections were already reflected in the grammatical Bengali existence-proof paragraph and witness-dependency explanation. Retained their correct meaning; assumption terminology is now অনুমিতি in the latter paragraph.
+OLP-0610	Reverse (b) inclusion restored and extra closing parenthesis removed.	Both changes were already correct in received Bengali; retained without duplicating the deltas.
+OLP-0623	After a couple years abroad → After a two-year research fellowship	কয়েক বছর বিদেশে কাটিয়ে চার্চ → দু’বছরের গবেষণা ফেলোশিপ শেষে চার্চ
+OLP-0623	August 1 → August 11	১১ আগস্ট already present and retained; note now says আগের ইংরেজি পাঠের ১ আগস্ট
+OLP-0623	Entscheidungsproblem (Church’s Thesis) → Entscheidungsproblem and ... lambda calculus and Church’s Thesis	Existing distinct descriptions of কার্যকর গণনাযোগ্যতা and সিদ্ধান্ত সমস্যা retained; historical note edition clarified

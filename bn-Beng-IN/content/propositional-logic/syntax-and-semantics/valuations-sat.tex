@@ -158,36 +158,36 @@ $!A$-এর উপর আরোহ প্রয়োগ করি।
 \tagitem{prvTrue}{%
   \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$।}}{}
 
-\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ তখনই,
+\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ তখনই এবং কেবল তখনই,
   যখন $\pAssign{v}(\Obj p_i) = \True$।}
 
 \tagitem{prvNot}{%
-  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ তখনই, যখন
+  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ তখনই এবং কেবল তখনই, যখন
     $\pSat/{v}{!B}$।}}{}
 
 \tagitem{prvAnd}{%
-  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ তখনই, যখন
+  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ তখনই এবং কেবল তখনই, যখন
     $\pSat{v}{!B}$ এবং $\pSat{v}{!C}$।}}{}
 
 \tagitem{prvOr}{%
-  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ তখনই, যখন
+  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ তখনই এবং কেবল তখনই, যখন
     $\pSat{v}{!B}$ অথবা $\pSat{v}{!C}$ (অথবা উভয়ই)।}}{}
 
 \tagitem{prvIf}{%
-  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ তখনই, যখন
+  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ তখনই এবং কেবল তখনই, যখন
     $\pSat/{v}{!B}$ অথবা $\pSat{v}{!C}$ (অথবা উভয়ই)।}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ তখনই, যখন হয়
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ তখনই এবং কেবল তখনই, যখন হয়
     $\pSat{v}{!B}$ ও $\pSat{v}{!C}$ উভয়ই সত্য, নয়তো
     $\pSat{v}{!B}$ ও $\pSat{v}{!C}$ কোনোটিই সত্য নয়।}}{}
 \end{enumerate}
 $\Gamma$ যদি !!{formula}s-এর একটি সেট হয়, তবে $\pSat{v}{\Gamma}$
-তখনই, যখন প্রতিটি~$!A \in \Gamma$-এর জন্য $\pSat{v}{!A}$।
+তখনই এবং কেবল তখনই, যখন প্রতিটি~$!A \in \Gamma$-এর জন্য $\pSat{v}{!A}$।
 \end{defn}
 
 \begin{prop}\ollabel{prop:sat-value}
-  $\pSat{v}{!A}$ তখনই, যখন $\pValue{v}(!A) = \True$।
+  $\pSat{v}{!A}$ তখনই এবং কেবল তখনই, যখন $\pValue{v}(!A) = \True$।
 \end{prop}
 
 \begin{proof}

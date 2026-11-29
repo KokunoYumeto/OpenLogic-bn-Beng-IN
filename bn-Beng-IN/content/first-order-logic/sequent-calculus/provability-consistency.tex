@@ -49,24 +49,28 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
 \end{prop}
 
 \begin{proof}
-প্রথমে ধরা যাক $\Gamma \Proves !A$; অর্থাৎ $\Gamma \Sequent !A$-এর
+প্রথমে ধরা যাক $\Gamma \Proves !A$; অর্থাৎ কোনো সসীম
+$\Gamma_0 \subseteq \Gamma$-র জন্য $\Gamma_0 \Sequent !A$-এর
 কোনো !!a{derivation}~$\pi_0$ আছে। একটি $\LeftR{\lnot}$ বিধি যোগ করলে
-$\lnot !A, \Gamma \Sequent \quad$-এর কোনো !!a{derivation} পাই;
+$\lnot !A, \Gamma_0 \Sequent \quad$-এর কোনো !!a{derivation} পাই;
 অর্থাৎ $\Gamma \cup \{\lnot !A\}$ অসঙ্গত।
 
-$\Gamma \cup \{\lnot !A\}$ অসঙ্গত হলে $\lnot !A, \Gamma
-\Sequent \quad$-এর কোনো !!a{derivation}~$\pi_1$ আছে। নিচেরটি
-$\Gamma \Sequent !A$-এর কোনো !!a{derivation}:
+$\Gamma \cup \{\lnot !A\}$ অসঙ্গত হলে কোনো সসীম
+$\Gamma_1 \subseteq \Gamma$-র জন্য $\lnot !A, \Gamma_1
+\Sequent \quad$-এর কোনো !!a{derivation}~$\pi_1$ আছে; প্রয়োজনে
+বাঁ দুর্বলীকরণে $\lnot !A$ যোগ করি। নিচেরটি
+$\Gamma_1 \Sequent !A$-এর কোনো !!a{derivation}:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_1 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_1 \fCenter !A$
 \end{prooftree}
+যেহেতু $\Gamma_1 \subseteq \Gamma$, তাই $\Gamma \Proves !A$।
 \end{proof}
 
 \begin{prob}

@@ -18,8 +18,8 @@
 \end{editorial}
 
 \begin{explain}
-বৈধতা, যৌক্তিক ফলশ্রুতি ও পরিতৃপ্তিযোগ্যতার মতো কয়েকটি গুরুত্বপূর্ণ
-অর্থতাত্ত্বিক ধারণা সংজ্ঞায়িত করেছি। এখন তাদের অনুরূপ
+বৈধতা, অনুসিদ্ধান্ত ও পরিতৃপ্তিযোগ্যতার মতো কয়েকটি গুরুত্বপূর্ণ
+অর্থগত ধারণা সংজ্ঞায়িত করেছি। এখন তাদের অনুরূপ
 \emph{প্রমাণতাত্ত্বিক ধারণা} সংজ্ঞায়িত করি। এগুলি !!{structure}s-এ
 !!{sentence}s-এর পরিতৃপ্তির ভিত্তিতে নয়, কয়েকটি বিশেষ বদ্ধ
 !!{tableau}x-এর অস্তিত্বের ভিত্তিতে সংজ্ঞায়িত। এই দুই ধরনের ধারণা যে
@@ -35,10 +35,10 @@ $\Proves !A$ এবং উপপাদ্য না হলে $\Proves/ !A$ ল�
 \end{defn}
 
 \begin{defn}[!!^{derivability}]
-!!^a{sentence}~$!A$ কোনো !!{sentence}s-এর সমষ্টি~$\Gamma$ থেকে
-\emph{!!{derivable}} হলে, অর্থাৎ $\Gamma \Proves !A$ হবে তখনই, যখন
-কোনো সসীম সমষ্টি $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ এবং
-নিচের সমষ্টিটির জন্য একটি বদ্ধ !!{tableau} থাকে:
+!!^a{sentence}~$!A$ কোনো !!{sentence}s-এর সেট~$\Gamma$ থেকে
+\emph{!!{derivable}} হলে, অর্থাৎ $\Gamma \Proves !A$ হবে তখনই এবং কেবল তখনই, যখন
+কোনো সসীম সেট $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ এবং
+নিচের সেটটির জন্য একটি বদ্ধ !!{tableau} থাকে:
 \[
 \{
   \sFmla{\False}{!A},
@@ -51,9 +51,9 @@ $\Gamma \Proves/ !A$ লিখি।
 \end{defn}
 
 \begin{defn}[সঙ্গতি]
-!!{sentence}s-এর কোনো সমষ্টি~$\Gamma$ \emph{অসঙ্গত} হবে তখনই, যখন
-কোনো সসীম সমষ্টি $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ এবং
-নিচের সমষ্টিটির জন্য একটি বদ্ধ !!{tableau} থাকে:
+!!{sentence}s-এর কোনো সেট~$\Gamma$ \emph{অসঙ্গত} হবে তখনই এবং কেবল তখনই, যখন
+কোনো সসীম সেট $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ এবং
+নিচের সেটটির জন্য একটি বদ্ধ !!{tableau} থাকে:
 \[
 \{
   \sFmla{\True}{!B_1}, \dots,
@@ -63,13 +63,13 @@ $\Gamma \Proves/ !A$ লিখি।
 $\Gamma$ অসঙ্গত না হলে তাকে \emph{সঙ্গত} বলি।
 \end{defn}
 
-\begin{prop}[প্রতিবিম্ব ধর্ম]
+\begin{prop}[প্রতিবিম্বধর্ম]
 \ollabel{prop:reflexivity}
 $!A \in \Gamma$ হলে $\Gamma \Proves !A$।
 \end{prop}
 
 \begin{proof}
-$!A \in \Gamma$ হলে $\{!A\}$ হলো~$\Gamma$-র সসীম উপসমষ্টি এবং
+$!A \in \Gamma$ হলে $\{!A\}$ হলো~$\Gamma$-র সসীম উপসেট এবং
 !!{tableau}
 \begin{oltableau}
   [\sFmla{\False}{\formula{A}}, just = \TAss
@@ -87,7 +87,7 @@ $\Delta \Proves !A$।
 \end{prop}
 
 \begin{proof}
-~$\Gamma$-র যেকোনো সসীম উপসমষ্টি~$\Delta$-রও সসীম উপসমষ্টি।
+~$\Gamma$-র যেকোনো সসীম উপসেট~$\Delta$-রও সসীম উপসেট।
 \end{proof}
 
 \begin{prop}[পরিযায়িতা]
@@ -99,19 +99,19 @@ $\Gamma \Proves !A$ এবং $\{!A\} \cup
 \begin{proof}
 $\{!A\} \cup \Delta \Proves !B$ হলে
 $\Delta_0=\{!C_1,\dots,!C_n\}\subseteq\Delta$ এমন একটি সসীম
-উপসমষ্টি আছে, যার জন্য
+উপসেট আছে, যার জন্য
 \begin{align*}
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}
 \intertext{-এর একটি বদ্ধ !!{tableau} থাকে। আর $\Gamma \Proves !A$
-হলে $\{!D_1,\dots,!D_m\}\subseteq\Gamma$ এমন একটি সসীম উপসমষ্টি
+হলে $\{!D_1,\dots,!D_m\}\subseteq\Gamma$ এমন একটি সসীম উপসেট
 আছে, যার জন্য}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}
 \end{align*}
 -এর একটি বদ্ধ !!{tableau} থাকে।
 % BN-SRC-049 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-049):} হিমায়িত ইংরেজি গদ্যে পৃথক বাক্যগুলির তালিকা $!D_1,\dots,!D_m$-কেই $\Gamma$-র উপসমষ্টি বলা হয়েছে। আগের $\Delta_0$-সংজ্ঞা ও পরের ট্যাবলো-অনুমিতির সঙ্গে মিলিয়ে বাংলা লক্ষ্যে সমষ্টি-বন্ধনী পুনরুদ্ধার করে $\{!D_1,\dots,!D_m\}\subseteq\Gamma$ লেখা হয়েছে।} % BN-SRC-049 TARGET-CORRECTION-END
+\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-049):} হিমায়িত ইংরেজি গদ্যে পৃথক বাক্যগুলির তালিকা $!D_1,\dots,!D_m$-কেই $\Gamma$-র উপসেট বলা হয়েছে। আগের $\Delta_0$-সংজ্ঞা ও পরের ট্যাবলো-অনুমিতির সঙ্গে মিলিয়ে বাংলা লক্ষ্যে সেট-বন্ধনী পুনরুদ্ধার করে $\{!D_1,\dots,!D_m\}\subseteq\Gamma$ লেখা হয়েছে।} % BN-SRC-049 TARGET-CORRECTION-END
 
 এবার নিচের অনুমিতিযুক্ত !!{tableau} বিবেচনা করো:
 \[
@@ -126,7 +126,9 @@ $\sFmla{\True}{!A}$ এবং অন্যটিতে $\sFmla{\False}{!A}$। �
 \{\sFmla{\False}{!B}, \sFmla{\True}{!A},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n}\}
 \]
-এই অনুমিতিগুলির জন্য বদ্ধ !!{tableau} আছে বলে সেটি সেই শাখায় জুড়ে
+\iftag{FOL}{ট্যাবলো জোড়ার আগে সহায়ক ধ্রুবকগুলির নাম প্রয়োজনে বদলে নিই,
+যেন নতুন অনুমিতি বা অন্য ট্যাবলোর সঙ্গে সংঘর্ষ না হয় এবং
+পরিমাণসূচকের বিধির নতুনত্ব-শর্ত বজায় থাকে। }{}এই অনুমিতিগুলির জন্য বদ্ধ !!{tableau} আছে বলে সেটি সেই শাখায় জুড়ে
 দেওয়া যায়; $\sFmla{\True}{!A}$ দিয়ে যাওয়া প্রতিটি শাখা বদ্ধ হয়।
 অন্য শাখায় নিচের সবগুলি পাওয়া যায়:
 \[
@@ -168,22 +170,22 @@ $\Gamma$ অসঙ্গত হবে তখনই এবং কেবল তখ
   \ollabel{prop:proves-compact}
   \begin{enumerate}
   \item $\Gamma \Proves !A$ হলে $\Gamma_0\subseteq\Gamma$ এমন একটি
-    সসীম উপসমষ্টি আছে যেন $\Gamma_0 \Proves !A$।
-  \item ~$\Gamma$-র প্রতিটি সসীম উপসমষ্টি সঙ্গত হলে $\Gamma$ সঙ্গত।
+    সসীম উপসেট আছে যেন $\Gamma_0 \Proves !A$।
+  \item ~$\Gamma$-র প্রতিটি সসীম উপসেট সঙ্গত হলে $\Gamma$ সঙ্গত।
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
     \item $\Gamma \Proves !A$ হলে
-      $\Gamma_0=\{!B_1,\dots,!B_n\}$ এমন একটি সসীম উপসমষ্টি এবং
-      নিচের সমষ্টিটির জন্য একটি বদ্ধ !!{tableau} আছে:
+      $\Gamma_0=\{!B_1,\dots,!B_n\}$ এমন একটি সসীম উপসেট এবং
+      নিচের সেটটির জন্য একটি বদ্ধ !!{tableau} আছে:
       \[
       \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
       \]
       এই !!{tableau}-টিই $\Gamma_0 \Proves !A$ দেখায়।
-    \item $\Gamma$ অসঙ্গত হলে কোনো সসীম উপসমষ্টি
-      $\Gamma_0=\{!B_1,\dots,!B_n\}$-এর জন্য নিচের সমষ্টিটির একটি
+    \item $\Gamma$ অসঙ্গত হলে কোনো সসীম উপসেট
+      $\Gamma_0=\{!B_1,\dots,!B_n\}$-এর জন্য নিচের সেটটির একটি
       বদ্ধ !!{tableau} আছে:
       \[
       \{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}

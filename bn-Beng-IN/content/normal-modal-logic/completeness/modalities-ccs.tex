@@ -8,13 +8,13 @@
 
 \olfileid{nml}{com}{mod}
 
-\olsection{মোডাল অপারেটর ও পূর্ণ সঙ্গত সমষ্টি}
+\olsection{মোডাল অপারেটর ও পূর্ণ সঙ্গত সেট}
 
 \begin{explain}
-যখন আমরা স্বাভাবিক মোডাল যুক্তি~$\Sigma$-র পূর্ণ $\Sigma$-সঙ্গত সমষ্টি~$\Delta$-গুলিকে জগৎ ধরে একটি মডেল~$\mModel{M^\Sigma}$ গড়ি, তখন ওই ‘জগৎ’গুলির মধ্যে একটি অভিগম্যতা-সম্বন্ধ~$R^\Sigma$-ও সংজ্ঞায়িত করতে হয়। আমরা চাই, অভিগম্যতা-সম্বন্ধ (এবং মানায়ন $V^\Sigma$) এমনভাবে সংজ্ঞায়িত হোক যাতে $\mSat{M^\Sigma}{!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $!A \in
+যখন আমরা স্বাভাবিক মোডাল যুক্তি~$\Sigma$-র পূর্ণ $\Sigma$-সঙ্গত সেট~$\Delta$-গুলিকে জগৎ ধরে একটি মডেল~$\mModel{M^\Sigma}$ গড়ি, তখন ওই ‘জগৎ’গুলির মধ্যে একটি অভিগম্যতা-সম্পর্ক~$R^\Sigma$-ও সংজ্ঞায়িত করতে হয়। আমরা চাই, অভিগম্যতা-সম্পর্ক (এবং সত্যমান-আরোপ $V^\Sigma$) এমনভাবে সংজ্ঞায়িত হোক যাতে $\mSat{M^\Sigma}{!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $!A \in
 \Delta$। কীভাবে তা করা যায়? % BN-SRC-356: উৎসে V^\Sigma-র গণিতের ভিতরে গদ্যের সমাপ্তি-বন্ধনী আছে; সেটি বাইরে আনা হয়েছে।
 
-অভিগম্যতা-সম্বন্ধ সংজ্ঞায়িত হয়ে গেলে, কোনো জগতে সত্যতার সংজ্ঞা নিশ্চিত করে যে \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন সব $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন অন্তত একটি $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}। $\mSat{M^\Sigma}{!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $!A \in \Delta$—এটি প্রমাণ করতে হলে বিশেষত মোডাল অপারেটর দিয়ে শুরু হওয়া !!{formula}s-এর জন্যও এটি সত্য হতে হবে; অর্থাৎ \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $\Box !A
+অভিগম্যতা-সম্পর্ক সংজ্ঞায়িত হয়ে গেলে, কোনো জগতে সত্যতার সংজ্ঞা নিশ্চিত করে যে \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন সব $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন অন্তত একটি $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}। $\mSat{M^\Sigma}{!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $!A \in \Delta$—এটি প্রমাণ করতে হলে বিশেষত মোডাল অপারেটর দিয়ে শুরু হওয়া !!{formula}s-এর জন্যও এটি সত্য হতে হবে; অর্থাৎ \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $\Box !A
   \in \Delta$}{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $\Diamond !A
   \in \Delta$}। এই দাবিকে \iftag{prvBox}{$\Box !A$}{$\Diamond !A$}-এর জন্য কোনো জগতে সত্যতার সংজ্ঞার সঙ্গে মেলালে পাই:
 \[
@@ -24,8 +24,8 @@
   \Diamond!A \in \Delta \text{ তখনই এবং কেবল তখনই, যখন } !A \in \Delta' \text{ এমন
     অন্তত একটি } \Delta' \text{-এর জন্য, যেখানে } R^\Sigma\Delta\Delta'}
 \]
-\iftag{prvBox}{বাম থেকে ডান দিকটি বিবেচনা করুন: এতে বলা হচ্ছে, $\Box !A \in \Delta$ হলে যেকোনো $!A$ ও $R^\Sigma\Delta\Delta'$ এমন যেকোনো $\Delta'$-এর জন্য $!A \in \Delta'$। আমরা যদি স্থির করি, $R^\Sigma\Delta\Delta'$ তখনই এবং কেবল তখনই, যখন প্রতিটি $\Box!A \in \Delta$-র জন্য $!A \in \Delta'$, তাহলে এই দাবি সত্য হবে। ‘তখনই এবং কেবল তখনই’-এর ডান দিকের শর্তটি সংক্ষেপে লেখা যায়: $\Setabs{!A}{\Box!A \in \Delta}
-  \subseteq \Delta'$।}{ডান থেকে বাম দিকটি বিবেচনা করুন: এতে বলা হচ্ছে, যেকোনো $!A$ এবং $R^\Sigma\Delta\Delta'$ এমন যেকোনো $\Delta'$-তে $!A \in \Delta'$ হলে $\Diamond!A \in \Delta$। আমরা যদি স্থির করি, $R^\Sigma\Delta\Delta'$ তখনই এবং কেবল তখনই হবে, যখন প্রতিটি $!A \in \Delta'$-এর জন্য $\Diamond!A \in \Delta$, তাহলে এই দাবি সত্য হবে।
+\iftag{prvBox}{বাম থেকে ডান দিকটি বিবেচনা করো: এতে বলা হচ্ছে, $\Box !A \in \Delta$ হলে যেকোনো $!A$ ও $R^\Sigma\Delta\Delta'$ এমন যেকোনো $\Delta'$-এর জন্য $!A \in \Delta'$। আমরা যদি স্থির করি, $R^\Sigma\Delta\Delta'$ তখনই এবং কেবল তখনই, যখন প্রতিটি $\Box!A \in \Delta$-র জন্য $!A \in \Delta'$, তাহলে এই দাবি সত্য হবে। ‘তখনই এবং কেবল তখনই’-এর ডান দিকের শর্তটি সংক্ষেপে লেখা যায়: $\Setabs{!A}{\Box!A \in \Delta}
+  \subseteq \Delta'$।}{ডান থেকে বাম দিকটি বিবেচনা করো: এতে বলা হচ্ছে, যেকোনো $!A$ এবং $R^\Sigma\Delta\Delta'$ এমন যেকোনো $\Delta'$-তে $!A \in \Delta'$ হলে $\Diamond!A \in \Delta$। আমরা যদি স্থির করি, $R^\Sigma\Delta\Delta'$ তখনই এবং কেবল তখনই হবে, যখন প্রতিটি $!A \in \Delta'$-এর জন্য $\Diamond!A \in \Delta$, তাহলে এই দাবি সত্য হবে।
   % BN-SRC-706 TARGET-CORRECTION-BEGIN
   \emph{উৎস-সংশোধন:} উৎসের শুধু ‘হলেই’ শর্ত অভিগম্যতার অতিরিক্ত জোড়া বাদ দেয় না। প্রয়োজনীয় সংজ্ঞায় দুই দিকের শর্তই বলা হয়েছে।
   % BN-SRC-706 TARGET-CORRECTION-END
@@ -38,7 +38,7 @@
 \end{explain}
 
 \begin{defn}
-  $\Gamma$ যদি !!{formula}s-এর একটি সমষ্টি হয়, তবে ধরি
+  $\Gamma$ যদি !!{formula}s-এর একটি সেট হয়, তবে ধরি
   \begin{align*}
     \Box\Gamma & = \Setabs{\Box !B}{!B \in \Gamma}\\
     \Diamond\Gamma & = \Setabs{\Diamond !B}{!B \in \Gamma}\\
@@ -48,13 +48,13 @@
   \end{align*}
 \end{defn}
 
-অন্যভাবে বললে, $\Box\Gamma$ হলো $\Gamma$-র প্রতিটি !!{formula}—অর্থাৎ~$\Gamma$-তে থাকা প্রতিটি সূত্র—এর আগে $\Box$ বসিয়ে পাওয়া সমষ্টি; আর $\Box^{-1}\Gamma$-তে আছে $\Gamma$-র $\Box$-দিয়ে শুরু হওয়া সব !!{formula}s, যেগুলির শুরুর $\Box$ সরানো হয়েছে। এই সংজ্ঞা নিজে খুব গুরুত্বপূর্ণ নয়, কিন্তু সংকেতকে অনেক সরল করবে।
+অন্যভাবে বললে, $\Box\Gamma$ হলো $\Gamma$-র প্রতিটি !!{formula}—অর্থাৎ~$\Gamma$-তে থাকা প্রতিটি সূত্র—এর আগে $\Box$ বসিয়ে পাওয়া সেট; আর $\Box^{-1}\Gamma$-তে আছে $\Gamma$-র $\Box$-দিয়ে শুরু হওয়া সব !!{formula}s, যেগুলির শুরুর $\Box$ সরানো হয়েছে। এই সংজ্ঞা নিজে খুব গুরুত্বপূর্ণ নয়, কিন্তু সংকেতকে অনেক সরল করবে।
 
-লক্ষ করুন, $\Box\Box^{-1}\Gamma \subseteq \Gamma$:
+লক্ষ করো, $\Box\Box^{-1}\Gamma \subseteq \Gamma$:
 \[
 \Box\Box^{-1}\Gamma = \Setabs{\Box!B}{\Box!B \in \Gamma}
 \]
-অর্থাৎ এটি $\Gamma$-র কেবল সেই !!{formula}s-এর সমষ্টি যেগুলি~$\Box$ দিয়ে শুরু।
+অর্থাৎ এটি $\Gamma$-র কেবল সেই !!{formula}s-এর সেট যেগুলি~$\Box$ দিয়ে শুরু।
 
 \begin{lem}\ollabel{lem:box1}
   $\Gamma \Proves[\Sigma] !A$ হলে $\Box\Gamma \Proves[\Sigma] \Box
@@ -99,8 +99,8 @@
   ধরা যাক $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত। ‘কেবল তখনই’ দিকটি সহজ: $\Box !A \in \Gamma$ এবং $\Box^{-1}\Gamma \subseteq \Delta$ ধরি। $\Box!A \in \Gamma$ হওয়ায় $!A
   \in \Box^{-1}\Gamma \subseteq \Delta$; তাই $!A \in \Delta$।
 
-  ‘যখন’ দিকটি বিপরীতক্রমে প্রমাণ করি: ধরা যাক $\Box!A \notin \Gamma$। $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় নিষ্পাদনের অধীনে বদ্ধ; তাই $\Gamma
-  \Proves/[\Sigma] \Box !A$। \olref{lem:box2} থেকে $\Box^{-1}\Gamma \Proves/[\Sigma] !A$। \olref[prf][con]{prop:consistencyfacts}\olref[prf][con]{prop:consistencyfacts-b} অনুযায়ী $\Box^{-1}\Gamma \cup \{ \lnot!A \}$ $\Sigma$-সঙ্গত। লিন্ডেনবাউমের সহায়ক উপপাদ্য থেকে এমন একটি পূর্ণ $\Sigma$-সঙ্গত সমষ্টি~$\Delta$ আছে যাতে $\Box^{-1}\Gamma \cup \{ \lnot!A \} \subseteq
+  ‘যখন’ দিকটি প্রতিবিপরীত রূপে প্রমাণ করি: ধরা যাক $\Box!A \notin \Gamma$। $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় নিষ্পাদনের অধীনে বদ্ধ; তাই $\Gamma
+  \Proves/[\Sigma] \Box !A$। \olref{lem:box2} থেকে $\Box^{-1}\Gamma \Proves/[\Sigma] !A$। \olref[prf][con]{prop:consistencyfacts}\olref[prf][con]{prop:consistencyfacts-b} অনুযায়ী $\Box^{-1}\Gamma \cup \{ \lnot!A \}$ $\Sigma$-সঙ্গত। লিন্ডেনবাউমের সহায়ক উপপাদ্য থেকে এমন একটি পূর্ণ $\Sigma$-সঙ্গত সেট~$\Delta$ আছে যাতে $\Box^{-1}\Gamma \cup \{ \lnot!A \} \subseteq
   \Delta$। সঙ্গতির কারণে $!A \notin \Delta$।
 \end{proof}
 }{%
@@ -116,7 +116,7 @@
   ধরা যাক $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত। ডান থেকে বাম দিকটি সহজ: $\Delta$ পূর্ণ $\Sigma$-সঙ্গত, $\Diamond\Delta \subseteq \Gamma$, এবং $!A \in \Delta$ ধরি। তাহলে $\Diamond!A \in \Diamond\Delta \subseteq \Gamma$; অর্থাৎ $\Diamond!A \in \Gamma$।
 
   বাম থেকে ডান দিকটির জন্য $\Diamond !A \in \Gamma$ ধরি। আমাদের দেখাতে হবে, এমন একটি পূর্ণ $\Sigma$-সঙ্গত $\Delta$ আছে যাতে $!A \in \Delta$ এবং $\Diamond\Delta \subseteq \Gamma$। $\Diamond !A \in \Gamma$ এবং $\Gamma$ $\Sigma$-সঙ্গত হওয়ায় $\Box\lnot !A \notin \Gamma$। $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় নিষ্পাদনের অধীনে বদ্ধ; তাই $\Gamma
-  \Proves/[\Sigma] \Box\lnot !A$। \olref{lem:box2} থেকে $\Box^{-1}\Gamma \Proves/[\Sigma] \lnot !A$। \olref[prf][con]{prop:consistencyfacts}\olref[prf][con]{prop:consistencyfacts-b} অনুযায়ী $\Box^{-1}\Gamma \cup \{ !A \}$ $\Sigma$-সঙ্গত। লিন্ডেনবাউমের সহায়ক উপপাদ্য থেকে এমন একটি পূর্ণ $\Sigma$-সঙ্গত সমষ্টি~$\Delta$ আছে যাতে $\Box^{-1}\Gamma \cup \{ !A \} \subseteq
+  \Proves/[\Sigma] \Box\lnot !A$। \olref{lem:box2} থেকে $\Box^{-1}\Gamma \Proves/[\Sigma] \lnot !A$। \olref[prf][con]{prop:consistencyfacts}\olref[prf][con]{prop:consistencyfacts-b} অনুযায়ী $\Box^{-1}\Gamma \cup \{ !A \}$ $\Sigma$-সঙ্গত। লিন্ডেনবাউমের সহায়ক উপপাদ্য থেকে এমন একটি পূর্ণ $\Sigma$-সঙ্গত সেট~$\Delta$ আছে যাতে $\Box^{-1}\Gamma \cup \{ !A \} \subseteq
   \Delta$। স্পষ্টতই $!A \in \Delta$। $\Diamond\Delta
   \subseteq \Gamma$ দেখাতে এর বিপরীতটি ধরি: কোনো $!B \in \Delta$-র জন্য $\Diamond !B \notin \Gamma$। তাহলে $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় $\Box\lnot !B \in \Gamma$। ফলে $\lnot
   !B \in \Box^{-1}\Gamma \subseteq \Delta$-ও হবে, যা $\Delta$-কে অসঙ্গত করবে।
@@ -132,7 +132,7 @@
   !A \in \Gamma$। এখন, $\Box\lnot!A \in \Gamma$ হলে পূর্বধারণা থেকে $\lnot!A \in \Delta$; কিন্তু $!A \in \Delta$ হওয়ায় তা $\Delta$-র সঙ্গতির বিরুদ্ধে। অতএব প্রয়োজনমতো $\Box\lnot!A \notin \Gamma$।
 
   ‘যখন’ দিক: $\Diamond\Delta
-  \subseteq \Gamma$ ধরি। বিপরীতক্রমে যুক্তি দিই: $!A
+  \subseteq \Gamma$ ধরি। প্রতিবিপরীত রূপটি প্রমাণ করি: $!A
   \notin \Delta$ ধরে $\Box!A \notin \Gamma$ দেখাব। $!A \notin \Delta$ হলে সর্বাধিকত্ব থেকে $\lnot!A \in \Delta$; তাই পূর্বধারণা থেকে $\Diamond\lnot!A \in \Gamma$। কিন্তু স্বাভাবিক মোডাল যুক্তিতে $\Diamond\lnot!A$ এবং $\lnot\Box !A$ সমতুল্য। শেষের সূত্রটি $\Gamma$-তে থাকলে সঙ্গতির কারণে প্রয়োজনমতো $\Box!A \notin\Gamma$।
 \end{proof}
 
@@ -154,11 +154,11 @@
 }{}}{}
 
 \begin{prob}
-  দেখান, $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হলে
+  দেখাও, $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হলে
   \iftag{prvBox}{$\Diamond !A \in \Gamma$ তখনই এবং কেবল তখনই, যখন $\Box^{-1}\Gamma
     \subseteq \Delta$ এবং $!A \in \Delta$ এমন একটি পূর্ণ $\Sigma$-সঙ্গত $\Delta$ আছে।}{$\Box !A \in
     \Gamma$ তখনই এবং কেবল তখনই, যখন $\Box^{-1} \Gamma \subseteq \Delta$ এমন প্রতিটি পূর্ণ $\Sigma$-সঙ্গত $\Delta$-র জন্য $!A \in \Delta$।} \emph{এখানে
-    \olref[nml][com][mod]{lem:box-iff-diamond} ব্যবহার করবেন না}।
+    \olref[nml][com][mod]{lem:box-iff-diamond} ব্যবহার কোরো না}।
 \end{prob}
 
 \end{document}

@@ -20,10 +20,10 @@ $n,m\in\omega$ হোক। তবে $n=m$ তখনই, যখন $\cardeq{n}{
 \begin{proof}
 \emph{বাম থেকে ডান} দিকটি সরল। \emph{ডান থেকে বাম}
 প্রমাণ করতে ধরি, $n\neq m$ হলেও $\cardeq{n}{m}$।
-ত্রিবিকল্প নীতিতে $n\in m$ অথবা $m\in n$; সাধারণত্ব না হারিয়ে
+ত্রিবিভাজনতে $n\in m$ অথবা $m\in n$; সাধারণত্ব না হারিয়ে
 $n\in m$ ধরি। তাহলে $n\subsetneq m$ এবং
 একটি !!a{bijection} $f\colon m\to n$ আছে। এতে $m$
-দেদেকিন্ড-অসীম হয়, যা
+ডেডেকিন্ড-অসীম হয়, যা
 \olref[z][infinity-again]{naturalnumbersarentinfinite}-এর
 বিরোধী।
 \end{proof}
@@ -44,7 +44,7 @@ $n\in\omega$ হলে $n$ একটি অঙ্কবাচক সংখ্য
 	\item\ollabel{card:notinomega} $\card{A}\notin\omega$,
 	অর্থাৎ $A$-র অঙ্কবাচকতা স্বাভাবিক সংখ্যা নয়;
 	\item\ollabel{card:omegaplus} $\omega\leq\card{A}$;
-	\item\ollabel{card:infinite} $A$ দেদেকিন্ড-অসীম।
+	\item\ollabel{card:infinite} $A$ ডেডেকিন্ড-অসীম।
 \end{enumerate}
 \end{thm}
 
@@ -67,7 +67,7 @@ $\card{A}$ স্বাভাবিক সংখ্যা, অর্থাৎ $\
 তবে মনে রাখুন, সংজ্ঞাটি $\ZFC$-র প্রেক্ষাপটে দেওয়া।
 প্রত্যেক সেটের অঙ্কবাচকতা আছে, এটি নিশ্চিত করতে
 আমাদের সুক্রমবিন্যাস লেগেছে। সুক্রমবিন্যাস ছাড়া এমন
-সেট থাকতে পারে, যা সসীমও নয়, দেদেকিন্ড-অসীমও নয়।
+সেট থাকতে পারে, যা সসীমও নয়, ডেডেকিন্ড-অসীমও নয়।
 \olref[choice][]{chap}-এ বিষয়টি আবার দেখব। আপাতত
 সুক্রমবিন্যাস ব্যবহার করেই চলি।
 
@@ -80,22 +80,22 @@ $\omega$ ক্ষুদ্রতম অসীম অঙ্কবাচক স�
 
 \begin{proof}
 $\omega$ একটি অঙ্কবাচক সংখ্যা। কারণ $\omega$
-দেদেকিন্ড-অসীম; কোনো $n\in\omega$-র সঙ্গে
-$\cardeq{\omega}{n}$ হলে $n$-ও দেদেকিন্ড-অসীম হতো,
+ডেডেকিন্ড-অসীম; কোনো $n\in\omega$-র সঙ্গে
+$\cardeq{\omega}{n}$ হলে $n$-ও ডেডেকিন্ড-অসীম হতো,
 যা \olref[z][infinity-again]{naturalnumbersarentinfinite}-এর
 বিরোধী। এখন সংজ্ঞা অনুযায়ী $\omega$ ক্ষুদ্রতম
 অসীম অঙ্কবাচক সংখ্যা।
 \end{proof}
 
 \begin{cor}
-প্রত্যেক অসীম অঙ্কবাচক সংখ্যা একটি সীমা-ক্রমসংখ্যা।
+প্রত্যেক অসীম অঙ্কবাচক সংখ্যা একটি সীমা ক্রমসংখ্যা।
 \end{cor}
 
 \begin{proof}
 $\alpha$ একটি অসীম উত্তরসূরি ক্রমসংখ্যা হোক, অর্থাৎ
 কোনো $\beta$-র জন্য $\alpha=\beta\ordplus 1$।
 % BN-SRC-454: সসীম পূর্বসূরির উত্তরসূরি সসীম; পুরোনো reference এই implication দেয় না।
-এই পূর্বসূরি সসীম হলে তার উত্তরসূরিও সসীম হতো;
+\olref[z][infinity-again]{defnomega} অনুযায়ী এই পূর্বসূরি সসীম হলে তার উত্তরসূরিও সসীম হতো;
 অতএব $\beta$ অসীম। তাই
 \olref[ord-arithmetic][using-addition]{ordinfinitycharacter}
 অনুযায়ী $\cardeq{\beta}{\beta\ordplus 1}$। এখন
@@ -114,7 +114,7 @@ $A$ !!{enumerable} তখনই, যখন $\card{A}\leq\omega$;
 \end{prop}
 
 \begin{proof}
-ত্রিবিকল্প নীতিতে দুটি দাবি তুল্য, তাই $A$ !!{enumerable}
+ত্রিবিভাজনতে দুটি দাবি তুল্য, তাই $A$ !!{enumerable}
 তখনই, যখন $\card{A}\leq\omega$, শুধু এটিই দেখালেই চলে।
 \emph{ডান থেকে বাম}: $\card{A}\leq\omega$ হলে
 \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}
@@ -149,7 +149,7 @@ $\cardfont{a}$ একটি !!a{enumerable} অসীম অঙ্কবাচ�
 সংখ্যা হোক। $\cardfont{a}$ অসীম বলে $\omega\leq\cardfont{a}$।
 আবার $\cardfont{a}$ !!a{enumerable} অঙ্কবাচক সংখ্যা বলে
 $\cardfont{a}=\card{\cardfont{a}}\leq\omega$।
-তাই ত্রিবিকল্প নীতিতে $\cardfont{a}=\omega$।
+তাই ত্রিবিভাজনতে $\cardfont{a}=\omega$।
 \end{proof}
 
 অঙ্কবাচক সংখ্যা অবশ্যই অসীমসংখ্যক। তাই প্রশ্ন হতে পারে:
@@ -157,7 +157,7 @@ $\cardfont{a}=\card{\cardfont{a}}\leq\omega$।
 দেখায়, প্রশ্নটিই হয়তো নতুন করে ভাবা দরকার।
 
 \begin{prop}\ollabel{unioncardinalscardinal}
-$X$-এর প্রত্যেক সদস্য অঙ্কবাচক সংখ্যা হলে
+$X$-এর প্রত্যেক উপাদান অঙ্কবাচক সংখ্যা হলে
 $\bigcup X$-ও অঙ্কবাচক সংখ্যা।
 \end{prop}
 

@@ -64,7 +64,7 @@ $\lim_{x \rightarrow c} g(x) = \ell$
 	\draw[->, gray] (-2.5,0) -- (2.5,0) node[right] {$x$};
 	\draw[->, gray] (0,-.2) -- (0,2.5) node[above] {$|x|$};
 
-	% BN-SRC-488: the two middle foreach items need explicit labels.
+	% BN-SRC-488 reviewed: explicit labels retained for clarity; pgffor repeats a missing field.
 	\foreach \x/\xtext in {-2/-2, -1/-1, 1/1, 2/2}
 	\draw[shift={(\x,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {{$\xtext$}};
 
@@ -75,7 +75,7 @@ $\lim_{x \rightarrow c} g(x) = \ell$
 	\end{tikzpicture}
 \end{center}
 তাই সংজ্ঞাটির মোটামুটি অর্থ:
-যুক্তির মান~$c$ থেকে
+আর্গুমেন্টের মান~$c$ থেকে
 $0$-এর চেয়ে বেশি এবং
 $\delta$-র কম দূরত্বে
 বেছে নিলে (অর্থাৎ,
@@ -134,7 +134,7 @@ $-1$; তাই সীমাটি
 অপেক্ষক~$f$ অবিচ্ছিন্ন,
 যদি ফলাফলে নির্দিষ্ট
 নির্ভুলতা চাইলে
-যুক্তির মানে যথেষ্ট
+আর্গুমেন্টের মানে যথেষ্ট
 নির্ভুলতা দাবি করে
 তা নিশ্চিত করা যায়।
 আরও নির্ভুলভাবে:

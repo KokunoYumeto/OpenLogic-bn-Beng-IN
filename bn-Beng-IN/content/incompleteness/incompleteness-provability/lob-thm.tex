@@ -16,12 +16,12 @@
 \[
 \Th{T} \Proves \lnot \OProv[\Th{T}](\gn{!G}) \liff !G.
 \]
-$\Th{T}$ সঙ্গতিপূর্ণ হলে এটি !!{derivable} নয়, কারণ $\Th{T} \Proves !G$ হলে (a)
+$\Th{T}$ সঙ্গত হলে এটি !!{derivable} নয়, কারণ $\Th{T} \Proves !G$ হলে (a)
 !!{derivability} শর্ত~(১) অনুসারে $\Th{T} \Proves
 \OProv[\Th{T}](\gn{!G})$, এবং (b) $\Th{T} \Proves !G$-এর সঙ্গে
 $\Th{T} \Proves \lnot \OProv[\Th{T}](\gn{!G}) \liff !G$ মিলে দেয়
 $\Th{T} \Proves \lnot \OProv[\Th{T}](\gn{!G})$; তাই $\Th{T}$
-অসঙ্গতিপূর্ণ হতো। এবার স্বাভাবিক প্রশ্ন হলো,
+অসঙ্গত হতো। এবার স্বাভাবিক প্রশ্ন হলো,
 $\OProv[\Th{T}](y)$-এর কোনো স্থির-বিন্দুর অবস্থা কী; অর্থাৎ এমন
 !!a{sentence}~$!H$-এর অবস্থা কী যাতে
 \[
@@ -30,13 +30,13 @@ $\OProv[\Th{T}](y)$-এর কোনো স্থির-বিন্দুর �
 এটি !!{derivable} হলে শর্ত~(১) অনুসারে $\Th{T} \Proves
 \OProv[\Th{T}](\gn{!H})$; কিন্তু উপরের সমতুল্যতায় মোডাস পোনেন্স
 প্রয়োগ করলেও একই সিদ্ধান্ত পাওয়া যায়। ফলে, অন্তত গ্যোডেল বাক্যের
-ক্ষেত্রের একই যুক্তি দিয়ে, $\Th{T}$ অসঙ্গতিপূর্ণ—এটি পাওয়া যায় না।
+ক্ষেত্রের একই যুক্তি দিয়ে, $\Th{T}$ অসঙ্গত—এটি পাওয়া যায় না।
 অবশ্য এর থেকে $\Th{T}$ যে $!H$-কে !!{derive} \emph{করে}, তা প্রমাণিত
 হয় না।
 % BN-SRC-252 TARGET-CORRECTION-BEGIN
 \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-252):}
 হিমায়িত ইংরেজি বলে যে গ্যোডেল বাক্যটি নিষ্পাদনযোগ্য নয়, কিন্তু দেওয়া
-যুক্তি কেবল দেখায় যে সেটি নিষ্পাদনযোগ্য হলে $\Th{T}$ অসঙ্গতিপূর্ণ হতো।
+যুক্তি কেবল দেখায় যে সেটি নিষ্পাদনযোগ্য হলে $\Th{T}$ অসঙ্গত হতো।
 বাংলা পাঠে তাই প্রয়োজনীয় সঙ্গতির শর্তটি স্পষ্ট করা হয়েছে।}
 % BN-SRC-252 TARGET-CORRECTION-END
 
@@ -55,7 +55,7 @@ $\Th{T}$ নিজে কী !!{derive} করতে পারে তা নি�
 \begin{thm}\ollabel{thm:lob}
 ধরি $\Th{T}$ হলো $\Th{Q}$-কে প্রসারিত করে এমন !!a{axiomatizable} তত্ত্ব,
 এবং $\OProv[\Th{T}](y)$ এমন একটি সূত্র যা
-\olref[2in]{sec}-এর P1--P3 শর্ত পূরণ করে। $\Th{T}$ যদি
+\olref[prc]{sec}-এর P1--P3 শর্ত পূরণ করে। $\Th{T}$ যদি
 $\OProv[\Th{T}](\gn{!A}) \lif !A$-কে !!{derive}s করে, তবে বস্তুত
 $\Th{T}$ $!A$-কে !!{derive}s করে।
 \end{thm}
@@ -74,7 +74,7 @@ $\Th{T}$ $!A$-কে !!{derive}s করে।
   আছেন।
 \item যেহেতু আমরা $X$-কে সত্য ধরে নিয়েছি, তাই (২) ও~(৩) থেকে মোডাস
   পোনেন্সে সিদ্ধান্ত নিতে পারি যে সান্তা ক্লজ আছেন।
-\item আমরা অনুমান~(২), ``$X$ সত্য,'' থেকে (৪), ``সান্তা ক্লজ আছেন,''
+\item আমরা অনুমিতি~(২), ``$X$ সত্য,'' থেকে (৪), ``সান্তা ক্লজ আছেন,''
   নিষ্পাদন করেছি। শর্তাধীন প্রমাণে দেখালাম: ``$X$ সত্য হলে সান্তা ক্লজ
   আছেন।''
 \item কিন্তু এটিই বাক্য~$X$। অতএব আমরা দেখালাম $X$ সত্য।
@@ -83,14 +83,14 @@ $\Th{T}$ $!A$-কে !!{derive}s করে।
 ``সত্য''-র বদলে ``!!{derivable}'' এবং ``সান্তা ক্লজ আছেন''-এর
 বদলে~$!A$ বসিয়ে এই ধারণাটিকে বিধিবদ্ধ করলে ল্যোবের উপপাদ্যের প্রমাণ
 পাওয়া যায়। কৌশলটি হলো !!{formula}~$\OProv[\Th{T}](y) \lif !A$-এর উপর
-স্থির-বিন্দু লেমা প্রয়োগ করা। তার স্থির-বিন্দুটি আগের রূপরেখার বাক্য~$X$-এর
+স্থির-বিন্দু সহায়ক উপপাদ্য প্রয়োগ করা। তার স্থির-বিন্দুটি আগের রূপরেখার বাক্য~$X$-এর
 অনুরূপ।
 \end{explain}
 
 \begin{proof}[\olref{thm:lob}-এর প্রমাণ]
 ধরি $!A$ এমন !!a{sentence} যাতে $\Th{T}$ সূত্র
 $\OProv[\Th{T}](\gn{!A}) \lif !A$-কে !!{derive}s করে। $!B(y)$ হিসেবে
-!!{formula}~$\OProv[\Th{T}](y) \lif !A$ নিই, এবং স্থির-বিন্দু লেমা
+!!{formula}~$\OProv[\Th{T}](y) \lif !A$ নিই, এবং স্থির-বিন্দু সহায়ক উপপাদ্য
 ব্যবহার করে এমন !!a{sentence}~$!D$ পাই যাতে $\Th{T}$ সূত্র
 $!D \liff !B(\gn{!D})$-কে !!{derive}s করে। তখন নিচের প্রতিটিই $\Th{T}$-তে
 !!{derivable}:
@@ -111,7 +111,7 @@ $!D \liff !B(\gn{!D})$-কে !!{derive}s করে। তখন নিচের
   & \OProv[\Th{T}](\gn{!D}) \lif \OProv[\Th{T}](\gn{!A}) \ollabel{L-7} \\
   &\qquad\text{\olref{L-5} ও \olref{L-6} থেকে}\notag\\
   & \OProv[\Th{T}](\gn{!A}) \lif !A \ollabel{L-8}\\
-  &\qquad\text{উপপাদ্যের অনুমান দ্বারা} \notag\\
+  &\qquad\text{উপপাদ্যের অনুমিতি দ্বারা} \notag\\
   & \OProv[\Th{T}](\gn{!D}) \lif !A \ollabel{L-9}\\
   &\qquad\text{\olref{L-7} ও \olref{L-8} থেকে}\notag\\
   & (\OProv[\Th{T}](\gn{!D}) \lif !A) \lif !D \ollabel{L-10}\\
@@ -120,7 +120,7 @@ $!D \liff !B(\gn{!D})$-কে !!{derive}s করে। তখন নিচের
   & \qquad\text{\olref{L-9} ও \olref{L-10} থেকে}\notag \\
   & \OProv[\Th{T}](\gn{!D}) \ollabel{L-12}\\
   & \qquad\text{শর্ত~P1 দ্বারা \olref{L-11} থেকে}\notag \\
-  & !A \qquad\qquad\text{\olref{L-8} ও \olref{L-12} থেকে}\notag
+  & !A \qquad\qquad\text{\olref{L-9} ও \olref{L-12} থেকে}\notag
 \end{align}
 \end{proof}
 
@@ -128,7 +128,7 @@ $!D \liff !B(\gn{!D})$-কে !!{derive}s করে। তখন নিচের
 প্রমাণ পাওয়া যায় (যেসব তত্ত্বের P1--P3 শর্ত পূরণকারী
 !!a{derivability} বিধেয় আছে তাদের জন্য): $\Th{T} \Proves
 \OProv[\Th{T}](\gn{\lfalse}) \lif \lfalse$ হলে $\Th{T} \Proves
-\lfalse$। $\Th{T}$ সঙ্গতিপূর্ণ হলে $\Th{T} \Proves/ \lfalse$। তাই
+\lfalse$। $\Th{T}$ সঙ্গত হলে $\Th{T} \Proves/ \lfalse$। তাই
 $\Th{T} \Proves/ \OProv[\Th{T}](\gn{\lfalse}) \lif \lfalse$, অর্থাৎ
 $\Th{T} \Proves/ \OCon[\Th{T}]$। $\OProv[\Th{T}](x)$-এর স্থির-বিন্দু
 $!H$ যে !!{derivable}, তাও এর সাহায্যে দেখানো যায়। কারণ
@@ -144,7 +144,7 @@ $!H$ যে !!{derivable}, তাও এর সাহায্যে দেখ�
 % the second incompleteness theorem instead of the fixed-point lemma.
 
 \begin{prob}
-ধরি $\Th{T}$ হলো গণনসাধ্যভাবে স্বতঃসিদ্ধায়িত একটি তত্ত্ব, এবং
+ধরি $\Th{T}$ হলো গণনাযোগ্যভাবে স্বতঃসিদ্ধায়িত একটি তত্ত্ব, এবং
 $\OProv[\Th{T}]$ হলো $\Th{T}$-এর জন্য !!a{derivability} বিধেয়। নিচের
 চারটি উক্তি বিবেচনা করো:
 \begin{enumerate}

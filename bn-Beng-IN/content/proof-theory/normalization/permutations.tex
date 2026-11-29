@@ -95,9 +95,8 @@ $\delta$-তে উপপ্রমাণ~$\delta_1$-র
 তাই $\delta$-র সংশ্লিষ্ট কর্তনের
 মাত্রা ও দৈর্ঘ্যও একই থাকে।
 সুতরাং নতুন !!{proof}-এর
-কর্তনমাত্রা বাড়েনি এবং
-নতুন !!{proof}-এর
-কর্তনদৈর্ঘ্য পুরোনো
+কর্তনমাত্রা বাড়েনি। কর্তনমাত্রা অপরিবর্তিত থাকলে
+নতুন !!{proof}-এর কর্তনদৈর্ঘ্য পুরোনো
 !!{proof}-এর চেয়ে কমেছে।
 
 \begin{prob}
@@ -105,7 +104,7 @@ $\delta$-তে উপপ্রমাণ~$\delta_1$-র
 কর্তনের দৈর্ঘ্য~$1$ কমে।
 \Elim{\land}-কে \Elim{\lor}-এর
 উপরে সরালে আসলে দুটি কর্তনখণ্ডের
-দৈর্ঘ্য কমে; তাই এ ক্ষেত্রে
+দৈর্ঘ্য কমে; তাই কর্তনমাত্রা অপরিবর্তিত থাকলে
 !!{proof}-এর কর্তনদৈর্ঘ্য অন্তত~$2$
 কমে। এমন একটি বিন্যাসেই
 !!a{proof}-এর কর্তনদৈর্ঘ্য
@@ -310,37 +309,6 @@ $\longrightarrow$\\[6ex]
 \AxiomC{$!D \lor !E$}
 \AxiomC{$\Discharge{!D}{x}$}
 \shortDeduce
-\DeduceC{$!B \lif !C$}
-\AxiomC{$\Discharge{!E}{y}$}
-\shortDeduce
-\DeduceC{$!B \lif !C$}
-\DischargeRule{\Elim{\lor}}{x\,y}
-\TrinaryInfC{$!B \lif !C$}
-\AxiomC{$!B$}
-\RightLabel{\Elim{\lif}}
-\BinaryInfC{$!C$}
-\DisplayProof
-$\longrightarrow$\\[6ex]
-\AxiomC{$!D \lor !E$}
-\AxiomC{$\Discharge{!D}{x}$}
-\shortDeduce
-\DeduceC{$!B \lif !C$}
-\AxiomC{$!B$}
-\RightLabel{\Elim{\lif}}
-\BinaryInfC{$!C$}
-\AxiomC{$\Discharge{!E}{y}$}
-\shortDeduce
-\DeduceC{$!B \lif !C$}
-\AxiomC{$!B$}
-\RightLabel{\Elim{\lif}}
-\BinaryInfC{$!C$}
-\DischargeRule{\Elim{\lor}}{x\,y}
-\TrinaryInfC{$!C$}
-\DisplayProof
-\\[10ex]
-\AxiomC{$!D \lor !E$}
-\AxiomC{$\Discharge{!D}{x}$}
-\shortDeduce
 \DeduceC{$\lforall[x][!B(x)]$}
 \AxiomC{$\Discharge{!E}{y}$}
 \shortDeduce
@@ -437,11 +405,11 @@ $\longrightarrow$\\[6ex]
 আশঙ্কা হতে পারে, আইগেনচল~$c$
 হয়তো~$!D$-তেই আছে। কারণ মূল
 $\Elim{\lexists}$-এর উপরে
-অনুমান~$!D$ অবমুক্ত হয়; তাই
+অনুমিতি~$!D$ অবমুক্ত হয়; তাই
 মূল !!{proof}-এ
 \Elim{\lexists} বিধির প্রধান
 পূর্বধারণার উপরে খোলা কোনো
-অনুমানে আইগেনচলটি ঘটে না,
+অনুমিতিতে আইগেনচলটি ঘটে না,
 এবং সেখানে আইগেনচল-শর্ত
 পূরণ হয়। কিন্তু নতুন
 !!{proof}-এ \Elim{\lexists}
@@ -456,17 +424,15 @@ $\Elim{\lexists}$-এর উপরে
 পূর্বধারণার উপরে ঘটে।
 বিশেষত~$c$, $\delta_3$
 বা~$\delta_4$-তে ঘটতে পারে না।
-% BN-SRC-576 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-576):} এই N1i অধ্যায়ে অস্তিত্বসূচক নিষ্কাশনের বিধি \Elim{\lexists}; উৎসের অনুশীলন ও আইগেনচল-যুক্তিতে দুটি স্থানে সাধারণ \Elim{\exists} নির্দেশ আছে। প্রদর্শিত বৃক্ষ ও N1i বিধি-সারণির সঙ্গে মিলিয়ে দুটিই \Elim{\lexists} করা হয়েছে।}
-% BN-SRC-576 TARGET-CORRECTION-END
+% BN-SRC-576: equivalent bare existential rule macros; no source error.
 
 এই উদাহরণে আরও একটি বিষয়
 দেখা যায়: নতুন !!{proof}-এ
 $\delta_5$-এর দুটি অনুলিপি
 আছে। $\delta_5$-এ সর্বাধিক
 কর্তন থাকলে তার মানে
-কর্তনদৈর্ঘ্য আমরা
-\emph{কমাইনি}! তাই
+কর্তনদৈর্ঘ্য যে কমেছে, তা আর
+নিশ্চিত করে বলা যায় না! তাই
 $\delta_5$-এ সর্বাধিক কর্তন
 নেই জেনেই বিন্যাস-রূপান্তর
 প্রয়োগ করতে হবে। এ জন্য

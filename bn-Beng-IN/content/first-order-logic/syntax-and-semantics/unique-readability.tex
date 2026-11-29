@@ -43,7 +43,7 @@ $!D \lif !D$; কিন্তু এটি \emph{একই সঙ্গে} $!B 
 দুটি ভিন্ন উপায়ে $!D \lif !D \lif !D$ সূত্রটিকে $!B \lif !C$-এর
 সঙ্গে মেলানো গেলে এক ক্ষেত্রে $\lif$-এর প্রথম সংঘটনটি, অন্য ক্ষেত্রে
 দ্বিতীয় সংঘটনটি !!{main operator} হয়। অথচ আমরা চাই, !!{main operator}
-যেন !!{formula}-টির একটি \emph{ফলন} হয়; অর্থাৎ প্রত্যেকটি !!{formula}-এ
+যেন অ-পরমাণু !!{formula}-টির একটি \emph{অপেক্ষক} হয়; অর্থাৎ প্রত্যেকটি অ-পরমাণু !!{formula}-এ
 !!{main
   operator}-এর ঠিক একটিমাত্র সংঘটন থাকতে হবে।
 \end{explain}
@@ -82,20 +82,20 @@ $l(!A)$ দিয়ে $!A$-তে বাঁ বন্ধনীর সংখ্
 \item \indcase{!A}{\eq[t_1][t_2]}{$l(\indfrm) = l(t_1) + l(t_2) =
   r(t_1) + r(t_2) = r(\indfrm)$।}
 
-\tagitem{prvNot}{\indcase{!A}{\lnot !B}{আরোহ-অনুমান থেকে
+\tagitem{prvNot}{\indcase{!A}{\lnot !B}{আরোহের অনুমান থেকে
     $l(!B) = r(!B)$। তাই $l(\indfrm) = l(!B) = r(!B) =
     r(\indfrm)$।}}{}
 
-\item \indcase{!A}{(!B \ast !C)}{আরোহ-অনুমান থেকে $l(!B) =
+\item \indcase{!A}{(!B \ast !C)}{আরোহের অনুমান থেকে $l(!B) =
   r(!B)$ এবং $l(!C) = r(!C)$। তাই $l(\indfrm) = 1 + l(!B) + l(!C) =
   1 + r(!B) + r(!C) = r(\indfrm)$।}
 
-\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{আরোহ-অনুমান থেকে
+\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{আরোহের অনুমান থেকে
     $l(!B) = r(!B)$। তাই $l(\indfrm) = l(!B) = r(!B) =
     r(\indfrm)$।}}{}
 
 % Print case for \lexists if prvEx and not prvAll
-\tagitem{prvAll,notprvEx}{}{\indcase{!A}{\lexists[x][!B]}{আরোহ-অনুমান
+\tagitem{prvAll,notprvEx}{}{\indcase{!A}{\lexists[x][!B]}{আরোহের অনুমান
     থেকে $l(!B) = r(!B)$। তাই $l(\indfrm) = l(!B) = r(!B) =
     r(\indfrm)$।}}
 
@@ -179,7 +179,7 @@ $!A$ একই সঙ্গে
 একটি খোলা বন্ধনী~(, \iftag{prvNot}{$\lnot$,}{} অথবা কোনো পরিমাণসূচক
 দিয়ে শুরু হবে। অন্য দিকে, নিচের সংকেতগুলির কোনোটি দিয়ে শুরু হওয়া
 প্রত্যেক !!{formula} অবশ্যই পরমাণু: !!a{predicate}, !!a{function},
-!!a{constant}\iftag{prvFalse}{, $\lfalse$}{}\iftag{prvTrue}{, $\ltrue$}{}।
+!!a{constant}, !!a{variable}\iftag{prvFalse}{, $\lfalse$}{}\iftag{prvTrue}{, $\ltrue$}{}।
 
 তাই আমাদের আসলে শুধু দেখাতে হবে, $!A$ যদি $(!B \ast !C)$ রূপের এবং
 একই সঙ্গে $(!B' \mathbin{\ast'} !C')$ রূপের হয়, তাহলে $!B \ident

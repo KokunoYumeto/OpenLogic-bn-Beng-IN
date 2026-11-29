@@ -8,7 +8,7 @@
 
 \olfileid{pt}{ps}{cpl}
 
-\olsection{সম্পূর্ণতা}
+\olsection{পূর্ণতা}
 
 এবার দেখাই, প্রমাণ-অন্বেষণ
 অ্যালগরিদমটি নির্ভরযোগ্য:
@@ -25,14 +25,14 @@ $\Sat/{M}{!A}$।
 $\Gamma$-র সব !!{formula}s সত্য,
 $\Delta$-র সব !!{formula}s মিথ্যা;
 তাই $\Gamma \Sequent \Delta$
-বৈধ নয়। \Log{G3c} যথার্থ
+বৈধ নয়। \Log{G3c} বিশুদ্ধ
 বলে $\Gamma \Sequent \Delta$-র
 কোনো !!{proof} নেই।
 % BN-SRC-591 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-591):} মিথ্যা উত্তরাংশের শর্তে উৎসের $! \in \Delta$ অসম্পূর্ণ সূত্র; পরের $\Sat/{M}{!A}$-এর সঙ্গে মিলিয়ে $!A \in \Delta$ করা হয়েছে।}
+\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-591):} মিথ্যা উত্তরপক্ষের শর্তে উৎসের $! \in \Delta$ অসম্পূর্ণ সূত্র; পরের $\Sat/{M}{!A}$-এর সঙ্গে মিলিয়ে $!A \in \Delta$ করা হয়েছে।}
 % BN-SRC-591 TARGET-CORRECTION-END
 
-!!{formula}s-এর জোড়া
+!!{formula}s-এর দুটি সেট
 $\Theta, \Xi$ এবং
 !!{constant}s-এর সেট~$C$ থেকে
 $\Struct{M}$ সংজ্ঞায়িত করি।
@@ -64,7 +64,7 @@ $\Pi_n \Sequent \Lambda_n$-র
 % BN-SRC-596: earlier error claim withdrawn; original source convention restored.
 
 অ্যালগরিদম যদি কেবল
-পারমাণবিক !!{formula}s-যুক্ত
+পরমাণু !!{formula}s-যুক্ত
 একটি সর্বোচ্চ সিকোয়েন্টে
 থেমে যায়, সেখানে শেষ হওয়া
 শাখাটি ব্যর্থতা-শাখা।
@@ -78,7 +78,7 @@ $\Pi_n \Sequent \Lambda_n$-র
 সসীম-শাখাবিশিষ্ট: প্রতিটি
 নোডের অব্যবহিত উপরে
 একটি বা দুটি সন্তান-সিকোয়েন্ট।
-K\H{o}nig-এর লেমা অনুযায়ী
+K\H{o}nig-এর সহায়ক উপপাদ্য অনুযায়ী
 প্রতিটি অনন্ত সসীম-শাখাবিশিষ্ট
 বৃক্ষের অনন্ত শাখা আছে।
 অন্বেষণ অনন্তকাল চললে
@@ -112,7 +112,7 @@ $t_m \in \Domain{M}$,
 তবে $\Assign{f}{M}(t_1, \dots, t_m) =
 f(t_1, \dots, t_m)$।
 % BN-SRC-593 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-593):} $m$-স্থানীয় ফাংশনের ফলপদে উৎসের শেষ যুক্তি $t_n$; আগের যুক্তিতালিকা অনুযায়ী $t_m$ করা হয়েছে।}
+\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-593):} $m$-স্থানীয় অপেক্ষকের ফলপদে উৎসের শেষ আর্গুমেন্ট $t_n$; আগের আর্গুমেন্টের তালিকা অনুযায়ী $t_m$ করা হয়েছে।}
 % BN-SRC-593 TARGET-CORRECTION-END
 \item $R$ যদি
 $\Gamma \Sequent \Delta$-তে
@@ -121,15 +121,15 @@ $m$-স্থানীয় !!{predicate} হয়,
 \Setabs{\tuple{t_1, \dots, t_m} \in
 \Domain{M}^m}{R(t_1, \dots, t_m) \in \Theta}$।
 % BN-SRC-594 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-594):} $m$-স্থানীয় বিধেয়ের ব্যাখ্যায় উৎসের ডোমেন-ঘাত ও শেষ যুক্তি $n$ হলেও বাঁ টিউপল $m$-দৈর্ঘ্যের; সংজ্ঞা ও পরের ব্যাখ্যায় সর্বত্র $m$ নেওয়া হয়েছে।}
+\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-594):} $m$-স্থানীয় বিধেয়ের ব্যাখ্যায় উৎসের আধার-ঘাত ও শেষ আর্গুমেন্ট $n$ হলেও বাঁ টিউপল $m$-দৈর্ঘ্যের; সংজ্ঞা ও পরের ব্যাখ্যায় সর্বত্র $m$ নেওয়া হয়েছে।}
 % BN-SRC-594 TARGET-CORRECTION-END
 \end{enumerate}
 $\Struct{M}$ একটি
-\emph{পদ-মডেল}: তার ডোমেন
+\emph{পদ-মডেল}: তার আধার
 পদের সেট, আর !!{constant}s
 ও !!{function}s-এর ব্যাখ্যা
 এমন যে $\Value{t}{M} = t$।
-$\Theta$-র পারমাণবিক
+$\Theta$-র পরমাণু
 !!{formula}s দিয়ে
 $\Assign{R}{M}$ এমনভাবে
 সংজ্ঞায়িত যে
@@ -149,7 +149,7 @@ $\Sat{M}{R(t_1, \dots, t_m)}$
 \begin{proof}
   $\depth{!A}$-র উপর আরোহ করি।
 
-প্রথমে ধরি $!A$ পারমাণবিক,
+প্রথমে ধরি $!A$ পরমাণু,
 অর্থাৎ $!A \ident \lfalse$ অথবা
 $!A \ident R(t_1, \dots, t_m)$।
 
@@ -166,7 +166,7 @@ $\Sat{M}{R(t_1, \dots, t_m)}$
 \Theta$। ফলে $!A \in
 \Theta$ হলে $\Sat{M}{!A}$।
 
-$!A$ পারমাণবিক হলে,
+$!A$ পরমাণু হলে,
 $!A \in \Pi_n$ থেকে
 $!A \in \Pi_{n+1}$,
 আর $!A \in \Lambda_n$ থেকে
@@ -182,7 +182,7 @@ $\Pi_n \Sequent \Lambda_n$
 স্বতঃসিদ্ধ হতো; কিন্তু
 ব্যর্থতা-শাখায় স্বতঃসিদ্ধ
 থাকতে পারে না।
-অতএব পারমাণবিক~$!A$-এর
+অতএব পরমাণু~$!A$-এর
 জন্য $!A \notin \Theta
 \cap \Xi$। ফলে
 $!A \in \Xi$ হলে
@@ -199,30 +199,30 @@ $!A$-র চেয়ে কম
 ক্ষেত্রভেদ করে $!A$-র
 জন্যও (1) ও (2) দেখাই।
 
-প্রথমে লক্ষ করি, অ-পারমাণবিক
+প্রথমে লক্ষ করি, অ-পরমাণু
 $!A^i$ যদি $\Pi_n \Sequent \Lambda_n$-তে
-থাকে, তবে $i$ সেখানে অ-পারমাণবিক
+থাকে, তবে $i$ সেখানে অ-পরমাণু
 সূত্রগুলির ক্ষুদ্রতম সূচক না হওয়া
 পর্যন্ত $!A^i$ পরের
 $\Pi_{n+1} \Sequent \Lambda_{n+1}$-এও
 থাকে। প্রতি পর্যায়ে যোগ হওয়া
-সর্বোচ্চ সিকোয়েন্টে অ-পারমাণবিক সূত্রের ক্ষুদ্রতম
+সর্বোচ্চ সিকোয়েন্টে অ-পরমাণু সূত্রের ক্ষুদ্রতম
 সূচক বাড়ে; তাই অবশেষে
 এমন $\Pi_n \Sequent \Lambda_n$
 পাই যেখানে $!A^i$ আছে
-এবং $i$ অ-পারমাণবিক সূত্রগুলির ক্ষুদ্রতম।
+এবং $i$ অ-পরমাণু সূত্রগুলির ক্ষুদ্রতম।
 $n+1$-তম পর্যায়ে অ্যালগরিদম
 $!A^i$ হ্রাস করে।
 অর্থাৎ, $!A \in \Theta$
 হলে কোনো $n$-এ
 $\Pi_n = \Pi_n', !A^i$
-এবং $i$ অ-পারমাণবিক সূত্রগুলির ক্ষুদ্রতম সূচক।
+এবং $i$ অ-পরমাণু সূত্রগুলির ক্ষুদ্রতম সূচক।
 একইভাবে, $!A \in \Xi$
 হলে কোনো $n$-এ
 $\Lambda_n = \Lambda_n', !A^i$
-এবং $i$ অ-পারমাণবিক সূত্রগুলির ক্ষুদ্রতম সূচক।
+এবং $i$ অ-পরমাণু সূত্রগুলির ক্ষুদ্রতম সূচক।
 % BN-SRC-598 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-598):} ন্যায্যতার যুক্তিতে ক্ষুদ্রতম সূচকটি শুধু অ-পারমাণবিক সূত্রগুলির মধ্যে নেওয়া হয়েছে; কম সূচকের পারমাণবিক সূত্র কখনো হ্রাস পায় না।}
+\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-598):} ন্যায্যতার যুক্তিতে ক্ষুদ্রতম সূচকটি শুধু অ-পরমাণু সূত্রগুলির মধ্যে নেওয়া হয়েছে; কম সূচকের পরমাণু সূত্র কখনো হ্রাস পায় না।}
 % BN-SRC-598 TARGET-CORRECTION-END
 
 \begin{enumerate}
@@ -329,7 +329,7 @@ $\Lambda_n = \Lambda_n', !A^i$
 
 \begin{cor}\ollabel{cor:complete}
 \Log{G3c}-র প্রমাণ-অন্বেষণ
-অ্যালগরিদম সম্পূর্ণ:
+অ্যালগরিদম পূর্ণ:
 সেটি ব্যর্থ হয়ে থেমে গেলে
 বা কখনো না থামলে শুরুর
 সিকোয়েন্ট~$\Gamma \Sequent \Delta$
@@ -357,13 +357,13 @@ $\Lambda_n = \Lambda_n', !A^i$
   এবং $\Delta \subseteq \Xi$।)
   অতএব $\Gamma \Sequent \Delta$
   বৈধ নয়। \Log{G3c}-র
-  যথার্থতা থেকে
+  বিশুদ্ধতা থেকে
   $\Gamma \Sequent \Delta$-র
   কোনো !!{proof} নেই।
 \end{proof}
 
 \begin{cor}
-\Log{G3c} সম্পূর্ণ:
+\Log{G3c} পূর্ণ:
 $\Gamma \Sequent \Delta$
 বৈধ হলে
 $\Log{G3c} \Proves

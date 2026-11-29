@@ -109,12 +109,45 @@
 \end{defish}
 
 লক্ষ করো, $\Intro{\lnot}$ ও $\FalseCl$ খুবই সদৃশ। পার্থক্য হলো,
-$\Intro{\lnot}$ একটি নেতিবাচক !!{sentence}~$\lnot !A$ নিষ্পাদন
-করে, কিন্তু $\FalseCl$ একটি সদর্থক !!{sentence}~$!A$ নিষ্পাদন করে।
+$\Intro{\lnot}$ একটি নঞর্থক !!{sentence}~$\lnot !A$ নিষ্পাদন
+করে, কিন্তু $\FalseCl$ সংশ্লিষ্ট !!{sentence}~$!A$ নিষ্পাদন করে।
 
 যখনই কোনো বিধিতে কোনো অনুমিতি অবমুক্ত করা যেতে পারে বলে দেখানো হয়,
 তখন সেটিকে অনুমতি হিসেবে ধরি, বাধ্যবাধকতা হিসেবে নয়। যেমন,
 $\Intro{\lif}$ বিধিতে পূর্বধারণা~$!B$-এর !!{derivation}-এ~$!A$
 রূপের শূন্য-সহ যেকোনো সংখ্যক অনুমিতি অবমুক্ত করতে পারি।
+
+
+\iftag{prvTrue}{%
+\subsection{মৌলিক $\ltrue$-এর বিধি}
+কোনো পূর্বধারণা ছাড়াই $\ltrue$ প্রবর্তন করা যায়; এটি অনুমিতি নয়।
+\begin{center}
+\AxiomC{}
+\RightLabel{\Intro{\ltrue}}
+\UnaryInfC{$\ltrue$}
+\DisplayProof
+\end{center}
+}{}
+\iftag{prvIff}{%
+\subsection{মৌলিক $\liff$-এর বিধি}
+\begin{center}
+\AxiomC{$!A\lif !B$}
+\AxiomC{$!B\lif !A$}
+\RightLabel{\Intro{\liff}}
+\BinaryInfC{$!A\liff !B$}
+\DisplayProof
+\end{center}
+\begin{center}
+\AxiomC{$!A\liff !B$}
+\RightLabel{\Elim{\liff}}
+\UnaryInfC{$!A\lif !B$}
+\DisplayProof
+\qquad
+\AxiomC{$!A\liff !B$}
+\RightLabel{\Elim{\liff}}
+\UnaryInfC{$!B\lif !A$}
+\DisplayProof
+\end{center}
+}{}
 
 \end{document}

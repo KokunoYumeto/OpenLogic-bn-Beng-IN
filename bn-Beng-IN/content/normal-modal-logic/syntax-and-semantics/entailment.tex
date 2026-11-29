@@ -46,7 +46,7 @@
   হওয়ায় $\mSat{M}{\lnot p}[w']$—এটি স্ববিরোধ।
 
   !!a{formula}~$!B$ থেকে আরেকটি~$!A$ অনুসিদ্ধান্ত হয় না দেখাতে
-  একটি বিপরীত উদাহরণ দিতে হয়। অর্থাৎ, এমন মডেল
+  একটি প্রতিদৃষ্টান্ত দিতে হয়। অর্থাৎ, এমন মডেল
   $\mModel{M} = \tuple{W, R, V}$ দেখাতে হয় যার কোনো $w \in W$-তে
   $\mSat{M}{!B}[w]$, অথচ $\mSat/{M}{!A}[w]$। দেখাই যে
   $p \lif \Diamond p \Entails/ \Box p \lif p$।
@@ -66,14 +66,14 @@
     \end{tikzpicture}
   \end{center}
   \caption{$p \lif \Diamond p
-  \Entails/ \Box p \lif p$-এর বিপরীত উদাহরণ।} % BN-SRC-341
+  \Entails \Box p \lif p$ দাবিটির প্রতিদৃষ্টান্ত।} % BN-SRC-341 rejected: the original caption refutes the entailment claim.
   \ollabel{fig:counterex}
   \end{figure}
 
-  অনেক সময় আরও সরল বিপরীত উদাহরণই যথেষ্ট।
+  অনেক সময় আরও সরল প্রতিদৃষ্টান্তই যথেষ্ট।
   $\mModel{M'} = \tuple{W', R', V'}$ মডেলে % BN-SRC-340
   $W' = \{w\}$, $R' = \emptyset$ এবং $V'(p) = \emptyset$ ধরলেও
-  বিপরীত উদাহরণ পাওয়া যায়। $\mSat/{M'}{p}[w]$ বলে
+  প্রতিদৃষ্টান্ত পাওয়া যায়। $\mSat/{M'}{p}[w]$ বলে
   $\mSat{M'}{p \lif \Diamond p}[w]$। $w$ থেকে কোনো জগৎ
   অভিগম্য নয় বলে $\mSat{M'}{\Box p}[w]$; তাই
   $\mSat/{M'}{\Box p \lif p}[w]$।

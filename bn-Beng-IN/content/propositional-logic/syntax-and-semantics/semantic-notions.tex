@@ -23,7 +23,7 @@
   হয় কিন্তু সর্বতঃসত্য না হয়;
 \item $\Gamma$ যদি !!{formula}s-এর একটি সেট হয়, তবে
   $\Gamma \Entails !A$ (“$\Gamma$ থেকে $!A$ অর্থগতভাবে অনুসৃত হয়”)
-  তখনই, যখন $\pSat{v}{\Gamma}$ হয় এমন প্রত্যেক
+  তখনই এবং কেবল তখনই, যখন $\pSat{v}{\Gamma}$ হয় এমন প্রত্যেক
   !!{valuation}~$\pAssign{v}$-এর জন্য $\pSat{v}{!A}$ হয়।
 \item $\Gamma$ যদি !!{formula}s-এর একটি সেট হয়, তবে এমন
   !!a{valuation}~$\pAssign{v}$ থাকলে $\Gamma$ \emph{পরিতৃপ্তিযোগ্য},
@@ -46,7 +46,7 @@
 \begin{prop}
 \ollabel{prop:semanticalfacts}
 \begin{enumerate}
-\item $!A$ তখনই সর্বতঃসত্য, যখন
+\item $!A$ সর্বতঃসত্য তখনই এবং কেবল তখনই, যখন
   $\emptyset \Entails !A$;
 \item যদি $\Gamma \Entails !A$ ও $\Gamma \Entails !A \lif !B$ হয়,
   তবে $\Gamma \Entails !B$;
@@ -69,7 +69,7 @@
 \end{prob}
 
 \begin{prop}\ollabel{prop:entails-unsat}
-  $\Gamma \Entails !A$ তখনই, যখন $\Gamma \cup \{\lnot !A\}$
+  $\Gamma \Entails !A$ তখনই এবং কেবল তখনই, যখন $\Gamma \cup \{\lnot !A\}$
   অপরিতৃপ্তিযোগ্য।
 \end{prop}
 
@@ -82,7 +82,7 @@
 \end{prob}
 
 \begin{thm}[অর্থগত নিঃসরণ উপপাদ্য]
-  \ollabel{thm:sem-deduction} $\Gamma \Entails !A \lif !B$ তখনই,
+  \ollabel{thm:sem-deduction} $\Gamma \Entails !A \lif !B$ তখনই এবং কেবল তখনই,
   যখন $\Gamma \cup \{!A\} \Entails !B$।
 \end{thm}
 

@@ -12,7 +12,7 @@
 
 $\Gamma \Sequent !A$ লিখি যদি এমন একটি স্বাভাবিক
 নিষ্পাদনের !!{derivation} থাকে যার !!{undischarged}
-অনুমানগুলির সমষ্টি $\Gamma$ এবং সিদ্ধান্ত $!A$;
+অনুমিতিগুলির সেট $\Gamma$ এবং সিদ্ধান্ত $!A$;
 $\Gamma$ ফাঁকা হলে লিখি $\Sequent !A$।
 
 $\Gamma \cup \{!A_1, \dots, !A_n\}$-কে
@@ -20,10 +20,10 @@ $\Gamma, !A_1, \dots, !A_n$ লিখি; আর
 $\Gamma \cup \Delta$-কে লিখি $\Gamma, \Delta$।
 
 ধরি, $\Gamma \Sequent !A \land !A$ আছে, অর্থাৎ
-$\Gamma$-কে !!{undischarged} অনুমানের সমষ্টি এবং
+$\Gamma$-কে !!{undischarged} অনুমিতির সেট এবং
 $!A \land !A$-কে অন্তিম-!!{formula} রেখে
 !!a{derivation} আছে। তার শেষে $\Elim{\land}$
-প্রয়োগ করলে একই !!{undischarged} অনুমান থেকে
+প্রয়োগ করলে একই !!{undischarged} অনুমিতি থেকে
 $!A$ সিদ্ধান্তযুক্ত !!a{derivation} পাই। অন্য
 কথায়, $\Gamma \Sequent !A \land !B$ থেকে
 $\Gamma \Sequent !A$ পাওয়া যায়।
@@ -42,12 +42,12 @@ $\Elim{\land}$ লেবেলটি স্বাভাবিক নিষ্প
 
 একইভাবে, ধরি $\Gamma, !A \Sequent !B$ আছে;
 অর্থাৎ $\Gamma, !A$ হলো !!{undischarged}
-অনুমানের সমষ্টি এবং $!B$ হলো অন্তিম-!!{formula}
+অনুমিতির সেট এবং $!B$ হলো অন্তিম-!!{formula}
 এমন !!a{derivation} আছে। $\Intro{\lif}$ বিধি
-প্রয়োগ করলে $\Gamma$-কে !!{undischarged} অনুমান
+প্রয়োগ করলে $\Gamma$-কে !!{undischarged} অনুমিতি
 এবং $!A \lif !B$-কে অন্তিম-!!{formula} রেখে
 !!a{derivation} পাই, অর্থাৎ $\Gamma \Sequent
-!A \lif !B$। এই লিখনরীতিতে অনুমানের
+!A \lif !B$। এই লিখনরীতিতে অনুমিতির
 !!{discharge} আরও স্পষ্ট হয়েছে।
 \begin{prooftree}
   \Axiom $\Gamma, !A \fCenter !B$
@@ -105,7 +105,7 @@ $\Elim{\land}$ লেবেলটি স্বাভাবিক নিষ্প
   \DisplayProof
 \end{gather*}
 
-যেকোনো অনুমান নিজেই $!A$ থেকে $!A$-এর
+যেকোনো অনুমিতি নিজেই $!A$ থেকে $!A$-এর
 !!a{derivation}; তাই সব সময় $!A \Sequent !A$।
 
 \begin{prooftree}
@@ -117,7 +117,7 @@ $\Elim{\land}$ লেবেলটি স্বাভাবিক নিষ্প
 !!{derivation}s আছে তার একটি কলন হিসেবে ধরা
 যায়। এগুলি স্বাভাবিক নিষ্পাদনেরই বিকল্প
 লিখনরীতি: প্রতিটি ধাপে কেবল যে
-!!{formula} !!{derive}d হয়েছে সেটিই নয়, যে !!{undischarged} অনুমানগুলি
+!!{formula} !!{derive}d হয়েছে সেটিই নয়, যে !!{undischarged} অনুমিতিগুলি
 থেকে সেটি !!{derive} করা হয়েছে, সেগুলিও লেখা
 থাকে।
 

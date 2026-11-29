@@ -1,0 +1,361 @@
+unit	id	before	after	action	reason
+OLP-0008	EFR-314	A is an arbitrary set of sets in the intersection definition.	A is a nonempty set of sets.	applied	An empty intersection has no ambient set in this absolute definition.
+OLP-0012	EFR-306	I appears without a definition in K and H.	Uses \Id{\Nat} in all three places.	applied	Agrees with the identity-relation notation already introduced.
+OLP-0014	EFR-307	Such nonreflexive, nonirreflexive relations asserted without domain-size condition.	A must have at least two elements.	applied	A singleton has only empty/identity relations; for empty A the sole relation is both reflexive and irreflexive.
+OLP-0015	EFR-303	a,b,n all described as positive integers.	a,b are natural numbers; n is positive.	applied	The quotient includes the class of zero, so the relation must be defined at zero.
+OLP-0016	EFR-304	Extension order on A* asserted never linear.	It is not in general linear.	applied	For a unary alphabet every two finite words are prefix-comparable; the empty alphabet gives one empty word.
+OLP-0018	EFR-308	Every downward-closed subset is called a subtree, including the empty subset.	Every nonempty downward-closed subset is called a subtree.	applied	The stated tree definition requires a root; the empty subset has none.
+OLP-0021	EFR-293	একটি স্বাভাবিক সংখ্যা~$x$ দেওয়া হলে $g$, $x$-এর উত্তরসূরির উত্তরসূরির পূর্বসূরি দেবে	একটি স্বাভাবিক সংখ্যা~$x$ দেওয়া হলে $g$, $x$-এর উত্তরসূরির উত্তরসূরির পূর্বসূরি দেবে	already so	Input variable x is already consistently named, matching definition.
+OLP-0021	EFR-295	কেবল অঋণাত্মক (প্রধান) বর্গমূলটি দিলে	কেবল অঋণাত্মক (প্রধান) বর্গমূলটি দিলে	already so	The principal square root of zero is zero; received Bengali already correct.
+OLP-0023	EFR-296	$A \times B$-এর অন্তর্ভুক্ত A ও B-এর মধ্যে একটি সম্পর্ক	$A \times B$-এর অন্তর্ভুক্ত $A$ ও $B$-এর মধ্যে একটি সম্পর্ক	already mathematically correct; typesetting repaired	A graph is a relation between A and B, not on A×B.
+OLP-0023	EFR-297	অপেক্ষকের সীমাবদ্ধনে শুধু ইনপুট স্থানাঙ্কটি C-তে সীমিত হয়	অপেক্ষকের সীমাবদ্ধনে শুধু ইনপুট স্থানাঙ্কটি $C$-তে সীমিত হয়	already mathematically correct; typesetting repaired	Domain-only function restriction differs from two-coordinate relation restriction; explicit distinction preserved.
+OLP-0024	EFR-298	\olref{prop:bijection-inverse} অনুসারে তার একটি অনন্য বিপরীত আছে	\olref{prop:bijection-inverse} ও \olref{prop:inverse-unique} অনুসারে তার একটি অনন্য বিপরীত আছে	applied	The first proposition proves existence; inverse-unique supplies uniqueness.
+OLP-0031	EFR-330	$< k$ স্বাভাবিক সংখ্যাগুলির যোগফল	$\le k$ স্বাভাবিক সংখ্যাগুলির যোগফল	applied	For k=1, sum of naturals <1 is 0, whereas k(k+1)/2 is 1.
+OLP-0031	EFR-329	দেখাও যে $f$-এর বিপরীত $A \times B$-এর একটি তালিকায়ন।	অপেক্ষক $f$-এর বিপরীত ব্যবহার করে দেখাও যে $A \times B$ তালিকায়নযোগ্য।	applied	Inverse has domain ran(f), not necessarily all Nat; revised exercise matches errata patch.
+OLP-0033	EFR-326	\olref[enm-alt]{sec}	\olref[nen-alt]{sec}	applied	Correct parallel section.
+OLP-0033	EFR-327	যেকোনো !!{enumerable} সেট~$A$-এর জন্য	যেকোনো অশূন্য !!{enumerable} সেট~$A$-এর জন্য	applied	The empty set is enumerable by convention but is not the image of nonempty PosInt.
+OLP-0034	EFR-333	$f(Z)$-কে সেই অনুক্রম $s$ নিই, যার জন্য $s(n) = 1$	$f(Z)$-কে সেই অনুক্রম $s$ নিই, যার জন্য $s(n) = 1$	already so	Received OLSIZ-004 consistently names output sequence s.
+OLP-0034	EFR-334	h(n) = \underbrace{000\dots0}_{\text{$n$টি $0$}}111\dots	h(n) = \underbrace{000\dots0}_{\text{$n$টি $0$}}111\dots	already so	Received OLSIZ-005 supplies infinite tail, so every output belongs to Bin^omega and map is not surjective.
+OLP-0035	EFR-319	"যার জন্য $g(x) = y$ হয় এমন কোনো $x
+  \in A$ থাকত না"	"যার জন্য $f(x) = y$ হয় এমন কোনো $x
+  \in A$ থাকত না"	applied in alternate branch; primary branch already corrected	The bijection f maps A to B; g need not exist when A is empty.
+OLP-0036	EFR-316	এবং $A$ !!{nonenumerable} হয় যদি এবং কেবল যদি	এবং নির্বাচন স্বতঃসিদ্ধ ব্যবহার করে বলতে পারি, $A$ !!{nonenumerable} হয় যদি এবং কেবল যদি	applied	A Dedekind-finite infinite set need not admit Nat→A without choice.
+OLP-0036	EFR-317	"যদি $x \in \overline{A}$ হয়, তবে তাকে~$\overline{A}$-এর সংজ্ঞায়ক ধর্ম পূরণ করতে হবে, অর্থাৎ $x \in A$ ও $x \notin
+  g(x)$।"	অন্যদিকে, $x \notin g(x)$ হলে, যেহেতু $x \in A$, তাই সংজ্ঞা অনুসারে $x \in \overline{A}$।	converse case applied; quantifier domain A already correct	Both directions now prove for every x∈A that x∈g(x) iff x∉Abar; received BN-SRC-002 already repaired the domain.
+OLP-0039	EFR-322	N_0 = \{ & \mathbf{0}, & 1, & 2, & & & & \dots\}	N_0 = \{ & \mathbf{0}, & 1, & 2, & 3, & 4, & 5, & \dots\}	applied, including missing5 in N3	Each m must occur in its own column iff it belongs to N_n.
+OLP-0039	EFR-323	\oliflabeldef{sfr:card-arithmetic:card-opps:sec}	\oliflabeldef{sth:card-arithmetic:opps:sec}	applied; received braces already balanced and last sentence moved inside footnote per patch	Conditional footnote must appear when the actual cardinal operations section is present.
+OLP-0039	EFR-324	$n$-তম প্রতীকক্রমের $m$-তম অঙ্কটি	$n$-তম প্রতীকক্রমের $m$-তম অঙ্কটি	already so	Corrected row/column roles already present via BN-SRC-003.
+OLP-0039	EFR-325	প্রত্যেক $0$-কে $1$ এবং প্রত্যেক $1$-কে~$0$	প্রত্যেক $0$-কে $1$ এবং প্রত্যেক $1$-কে~$0$	already so	Both complementary flips already correct via BN-SRC-004.
+OLP-0040	EFR-332	$f(N)$-কে সেই প্রতীকক্রম $s$ নিই, যার জন্য $s(n) = 1$	$f(N)$-কে সেই প্রতীকক্রম $s$ নিই, যার জন্য $s(n) = 1$	already so	Received BN-SRC-005 already removes stray output index k.
+OLP-0047	EFR-290	a≤b or a=b or a≥b	a<b or a=b or a>b	applied	Three alternatives for trichotomy must be the strict/equality cases.
+OLP-0098	EFR-111	natural deduction	tableaux	already so	Received Bengali correctly names the prfTab system; retained after checking chapter and tag.
+OLP-0103	EFR-106	\sFmla{\True}{!A \lor !B}, \sFmla{\True}{\lnot !B}, \sFmla{\False}{!A}	\sFmla{\True}{!A \lor !B}, \sFmla{\True}{\lnot !B}, \sFmla{\False}{!A}	already so	Received BN-SRC-046 already separates the two true signed formulas. The exercise was fully checked in batch25; final coverage audit links that same correction to its listed French erratum.
+OLP-0105	EFR-099	D1,…,Dm subseteq Γ	{D1,…,Dm} subseteq Γ	already so	Received Bengali uses an explicit finite set, equivalent to the erratum’s individual-membership formulation.
+OLP-0106	EFR-102	Γ1 ends Cn	Γ1 ends Cm	already so	Received Bengali already matches the independently sized displayed C-family.
+OLP-0106	EFR-103	T-neg applied to F A; line n+1	T-neg applied to T¬A; line n+2	applied	Received rule premise already correct; inserted line corrected to n+2. The source grammar typo has no Bengali counterpart.
+OLP-0107	EFR-104	Eight sFmla{True{A}} / sFmla{False{A}} calls	Eight sFmla{True}{A} / sFmla{False}{A} calls	already so	All eight corrected two-argument calls in the two conjunction and two disjunction trees verified in received Bengali.
+OLP-0109	EFR-109	Mixed A/B in universal cases	A consistently in both cases	already so	Received Bengali uses A for principal formula, instance, failure witness and substitution throughout both universal cases.
+OLP-0109	EFR-110	Three unconditional structure references	FOL structure / PL valuation	applied	Applied conditional nouns at the three specified generic locations; individual case formulas unchanged.
+OLP-0118	EFR-055	$!B_i = !A$; অনুমোদিত কোনো অনুমান-বিধি	$!B_i = !A$; অনুমোদিত কোনো অনুমানবিধি	already so	Both the missing marker and MP-only scope were already corrected; terminology normalized.
+OLP-0119	EFR-053	\lif (!A \lif !C))$	\lif (!A \lif !C))$	already so	Received formula is balanced and correct; no repeat alteration needed.
+OLP-0122	EFR-056	\olref[prp]{ax:land1} ও~\olref[prp]{ax:land2}; মোডাস পোনেন্স	\olref[prp]{ax:land1} ও~\olref[prp]{ax:land2}; মোডাস পোনেন্স	already so	Second projection and ponens spelling already correct.
+OLP-0122	EFR-057	\olref[prp]{ax:lnot2}	\olref[prp]{ax:lnot2}	already so	The negation explosion schema has the correct label.
+OLP-0124	EFR-066	\lforall[x][!B(x)] (twice); \Sat{M\'}{!B(c)}	\lforall[x][!B(x)] (twice); \Sat{M\'}{!B(c)}	already so	All three configured formula metavariables were already restored.
+OLP-0140	EFR-077	\lforall[x][(!A(x) \lif !B(x))]; \lexists[x][!B(x)]	\lforall[x][(!A(x) \lif !B(x))]; \lexists[x][!B(x)]	already so	All universal scopes close after the conditional and existential conclusions have no surplus bracket in the received Bengali.
+OLP-0143	EFR-078	!!{predicate}s-এর স্থানসংখ্যা একের বেশি হতে পারে	!!{predicate}s-এর স্থানসংখ্যা একের বেশি হতে পারে	already so	The correct bearer of arity is already present.
+OLP-0143	EFR-079	$0$, $1$ বা~$2$	$0$, $1$ বা~$2$	already so	The received assignment range already equals the declared domain.
+OLP-0146	EFR-080	\lforall[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]	\lforall[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]	already so	Received universal instantiation premise is well formed.
+OLP-0156	EFR-092	শেষ সূচক $m<n$; $\Frm[L]$; $!A_n \ident (!A_j \land !A_k)$	শেষ সূচক $m<n$; $\Frm[L]$; $!A_n \ident (!A_j \land !A_k)$	already so	The induction measure, language parameter and syntactic identity are all already corrected.
+OLP-0156	EFR-093	$m_0,\dotsc,m_{k-1}<i$; $f(t_{m_0},\dotsc,t_{m_{k-1}})$	$m_0,\dotsc,m_{k-1}<i$; $f(t_{m_0},\dotsc,t_{m_{k-1}})$	already so	The existing zero-based range gives exactly k arguments and is mathematically equivalent to the erratum’s one-based range.
+OLP-0164	EFR-089	"এবার ধরি, $!A$-এর চেয়ে কম জটিল সব !!{formula}s $!B$-এর জন্য
+$\Sat{M}{!B}[s_1]$ তখনই, যখন $\Sat{M}{!B}[s_2]$।"	"এবার ধরি, $!A$-এর চেয়ে কম জটিল প্রত্যেক !!{formula} $!B$ এবং তার
+মুক্ত চলরাশিগুলিতে একমত যেকোনো দুটি চলরাশি-আরোপ $s_1$, $s_2$-এর জন্য
+$\Sat{M}{!B}[s_1]$ তখনই, যখন $\Sat{M}{!B}[s_2]$।"	carried	The induction hypothesis must apply to all agreeing assignments, including modified ones. The accompanying t_i-to-t1 correction was already present.
+OLP-0170	EFR-087	"এটি অভিপ্রেত !!{structure}s-গুলিকে সম্পূর্ণভাবে ধারণ করে: প্রত্যেক
+কঠোর রৈখিক ক্রম এই স্বতঃসিদ্ধ-পদ্ধতির একটি মডেল; এবং বিপরীত দিকে,
+$X$ সেটের উপর $R$ একটি কঠোর রৈখিক ক্রম হলে $\Domain M = X$ ও
+$\Assign{<}{M} = R$-সহ গঠন~$\Struct M$ এই তত্ত্বের একটি মডেল।"	"এটি অভিপ্রেত !!{structure}s-গুলিকে সম্পূর্ণভাবে ধারণ করে: অশূন্য
+সেট $X$-এর উপর $R$ একটি কঠোর রৈখিক ক্রম হলে $\Domain M = X$ ও
+$\Assign{<}{M} = R$-সহ গঠন~$\Struct M$ এই তত্ত্বের একটি মডেল।
+বিপরীত দিকে, $\Struct M$ এই তত্ত্বের মডেল হলে $\Assign{<}{M}$,
+$\Domain M$-এর উপর একটি কঠোর রৈখিক ক্রম।"	carried	The previous vice-versa sentence repeated the same direction. The revised sentence gives the converse and states nonemptiness.
+OLP-0171	EFR-083	একটি মৌলিক সংখ্যা (অর্থাৎ, $1$ ও~$n$ ছাড়া অন্য কোনো সংখ্যা	একটি মৌলিক সংখ্যা (অর্থাৎ, $n>1$ এবং $1$ ও~$n$ ছাড়া অন্য কোনো সংখ্যা	carried	1 has no divisors other than1 but is not prime; n>1 supplies the missing necessary condition.
+OLP-0172	EFR-084	অপেক্ষক-শর্তে সব গোলবন্ধনী মেলানো; পৃথকীকরণে !A(x)))]]]	একই সংশোধিত অপেক্ষক-শর্ত ও পৃথকীকরণ সূত্র অক্ষত	already so	Both actual missing round-parenthesis defects were already corrected; no valid formula is reverted.
+OLP-0110	EFR-097	$\sFmla{\True}{!A(s_2)}$ রূপের দ্বিতীয় পূর্বশর্ত—	$\sFmla{\True}{!A(s_1)}$ রূপের দ্বিতীয় পূর্বশর্ত—	carried	Line3 is true s1=s1, obtained by substituting s1 in A(x)=x=s1.
+OLP-0110	EFR-098	$\eq[s_1][s_2]$ (অর্থাৎ পংক্তি~$2$)	$\eq[s_1][s_2]$ (অর্থাৎ পংক্তি~$2$)	already so	The correct transitivity premise was already restored.
+OLP-0111	EFR-108	$\sFmla{\True}{!A(t_2)}$	$\sFmla{\True}{!A(t_2)}$	already so	The correct sign and ordinary Bengali sentence continuation were already present.
+OLP-0115	EFR-050	"\begin{defn}[পরিমাণসূচকের বিধি]
+\item"	"\begin{defn}[পরিমাণসূচকের বিধি]
+\begin{enumerate}
+\item"	carried	Both item commands were outside any list; enumerate now encloses them.
+OLP-0120	EFR-051	\lif (!A \lif (!C \lif \lforall[x][!D(x)])),	\lif (!A \lif (!C \lif \lforall[x][!D(x)])),	already so	The missing outer parenthesis had already been restored.
+OLP-0123	EFR-058	সত্য-ধ্রুবকটি স্বতঃসিদ্ধ হওয়ায় মোডাস পোনেন্স থেকে	সত্যধ্রুবকটি বা উল্লিখিত সর্বতোসত্য সূত্রটি নিষ্পাদনযোগ্য হওয়ায় মোডাস পোনেন্স থেকে	already so; clarified defined truth	The correct final MP justification was present; the wording now also covers a defined truth abbreviation.
+OLP-0123	EFR-059	নিচের প্রতিটি বক্তব্যে দেখানো পদটি বদ্ধ:	নিচের প্রতিটি বক্তব্যে দেখানো পদটি বদ্ধ:	already so	The shared closed-term condition was already explicit.
+OLP-0643	EFR-061	3. & $\Gamma_0 \Proves !A$ & MP 1, 2	3. & $\Gamma_0 \Proves !A$ & MP 1, 2	already so	The correct left-conjunct conclusion was already present.
+OLP-0643	EFR-062	ধরি, $\Subst{!A}{y}{c}$-এ	ধরি, $\Subst{!A}{y}{c}$-এ	already so	The proof already matches its lemma substitution.
+OLP-0643	EFR-065	$\Gamma_0 \cup\{!A\} \Proves \lfalse$ ... $\Gamma_0 \Proves \lnot !A$	$\Gamma_0 \cup\{!A\} \Proves \lfalse$ ... $\Gamma_0 \Proves \lnot !A$	already so	All four lines already prove the stated direction.
+OLP-0125	EFR-054	যেকোনো বদ্ধ পদ~$t$ ও সেট~$\Gamma$-র জন্য; বদ্ধ পদদুটির জন্য	যেকোনো বদ্ধ পদ~$t$ ও সেট~$\Gamma$-র জন্য; বদ্ধ পদদুটির জন্য	already so	The current Bengali already has the required scope in both propositions.
+OLP-0133	OTHER-OLVIS-0133-COMMA	t_{i+1},\dots,t_n	t_{i+1},\dots,t_n	already so	The unwanted second comma had already been removed in the first function term.
+OLP-0176	EFR-071	(\Atom{\Obj{DrinksWine}}{a} \lor \lnot \Atom{\Obj{EatsWurst}}{x})]]	(\Atom{\Obj{DrinksWine}}{a} \lor \lnot \Atom{\Obj{EatsWurst}}{x}))]]	carried; inner delimiter already so	The conditional opens a parenthesis before MarriedTo and another before the disjunction, so two closing round parentheses are required.
+OLP-0177	EFR-074	\lforall[x][\lforall[y][(x' = y' \lif x = y)]]	\lforall[x][\lforall[y][(x' = y' \lif x = y)]]	already so	The declared prime notation was already restored in the second arithmetic axiom.
+OLP-0177	EFR-076	\Obj{R}{t_1,\dots,t_k}	\Atom{R}{t_1,\dots,t_k}	carried	Obj does not format predicate application; Atom restores the required parentheses.
+OLP-0178	EFR-067	১৯৩০-এর দশকে	১৯৪০ সালে	carried	The supplied erratum identifies Church’s1940 JSL paper.
+OLP-0178	EFR-069	$\tau$ টাইপের যেকোনো~$x$-এর জন্য	$\tau$ টাইপের যেকোনো~$x$-এর জন্য	already so	The input type already agrees with the declared lambda type tau→sigma.
+OLP-0655	EFR-225	"$\pheight{\pi_2}=0$ হলে $!A,\Gamma\Sequent\Delta$ স্বতঃসিদ্ধ।
+$!A$ প্রধান সূত্র না হলে কোনো পরমাণবিক $!C$ একই সঙ্গে
+$\Gamma$ ও~$\Delta$-র !!a{element}; তাই $\Gamma\Sequent\Delta$
+নিজেই স্বতঃসিদ্ধ। $!A$ প্রধান হলে
+$\Delta=\Delta',!A$। সেক্ষেত্রে $\pi_1$-এর শেষে
+$\Gamma\Sequent\Delta',!A,!A$ থাকে। সংকোচন-বিধির গ্রহণযোগ্যতা
+\olref[seq][inv]{prop:G3c-cont-adm} প্রয়োগ করে
+$\Gamma\Sequent\Delta',!A$-র কর্তনমুক্ত প্রমাণ পাই।
+"	"$\pheight{\pi_2}=0$ হলে $!A,\Gamma\Sequent\Delta$ স্বতঃসিদ্ধ।
+$!A$ প্রধান সূত্র না হলে কোনো পরমাণু $!C$ একই সঙ্গে
+$\Gamma$ ও~$\Delta$-র !!a{element}; তাই $\Gamma\Sequent\Delta$
+নিজেই স্বতঃসিদ্ধ। $!A$ প্রধান হলে
+$\Delta=\Delta',!A$। সেক্ষেত্রে $\pi_1$-এর শেষে
+$\Gamma\Sequent\Delta',!A,!A$ থাকে। সংকোচন-বিধির অনুমোদনযোগ্যতা
+\olref[seq][inv]{prop:G3c-cont-adm} প্রয়োগ করে
+$\Gamma\Sequent\Delta',!A$-র কর্তনমুক্ত প্রমাণ পাই।
+"	already so	Freshly verified that referenced alternative B removes the tracked falsity on the right and covers this omitted branch.
+OLP-0655	EFR-226	No existential case in the enumeration.	"  \item $!A \ident \lexists[x][!B(x)]$। আগের ক্ষেত্রের দ্বৈত রূপ:
+  $\pi_2$-তে \olref{lem:inv-G3c-cut} প্রয়োগ করি। $\pi_1$-তে
+  $\lexists[x][!B(x)]$-এর যে উপস্থিতিগুলি থেকে কর্তনসূত্রটি এসেছে,
+  সেগুলি চিহ্নিত করি। পূর্বধারণায় চিহ্নিত $!B(t)$ আছে, এমন
+  \RightR{\lexists} অনুমানগুলি $!B(t)$-এর উপর কম মাত্রার
+  কর্তন দিয়ে প্রতিস্থাপন করি।
+"	applied	Dual of universal marking: invert left existential in pi_2, trace right existential in pi_1, replace introductions by cuts on instances.
+OLP-0655	EFR-227	"(এবার এটি সত্যিই সঠিক !!{proof})। সংকোচন-বিধির গ্রহণযোগ্যতা
+  প্রয়োগ করে"	"(এবার এটি সত্যিই সঠিক !!{proof})। সংকোচন-বিধির অনুমোদনযোগ্যতা (এর প্রমাণ বেশি মাত্রার কর্তন না এনে
+  কর্তনযুক্ত প্রমাণের ক্ষেত্রেও প্রযোজ্য)
+  প্রয়োগ করে"	applied	The inversion and contraction construction carries over with inherited cut ranks.
+OLP-0185	EFR-170	"যেকোনো অশূন্য $N
+\subseteq \Domain{M}$"	"যেকোনো অশূন্য $N
+\subseteq \Domain{M}$"	already so	Received Bengali excludes the empty subset, as required for a structure domain.
+OLP-0189	EFR-164	  ধরা যাক, $\Lang{L}$ একটি সসীম বিশুদ্ধ সম্পর্কমূলক !!{language}; অর্থাৎ;   $n$-এর উপর আরোহ দিয়ে।	"  ধরা যাক, $\Lang{L}$ একটি সসীম !!{language}; অর্থাৎ;   একটি নির্দিষ্ট সসীম চলরাশির সেটের মধ্যে যেসব !!{formula}s-এর সব মুক্ত
+  !!{variable}s রয়েছে, সেগুলির জন্য~$n$-এর উপর আরোহ দিয়ে।"	applied	Language may have constants, and the induction uses formulas over a fixed finite variable set.
+OLP-0189	EFR-165	     !!{variable}s $x_1$, \dots,~$x_n$-এর মধ্যে থাকলে	"     !!{variable}s $x_1$, \dots,~$x_k$-এর মধ্যে থাকলে, যেখানে $k$ হলো
+     $\mathbf{a}$ ও~$\mathbf{b}$-এর দৈর্ঘ্য,"	applied	Tuple length k must not be confused with recursion index n.
+OLP-0189	EFR-166	"যৌক্তিক সমতুল্যতা-অবধি সসীম; তাই প্রতিটি
+  সমতুল্যতা-শ্রেণি থেকে একটি প্রতিনিধি"	"যৌক্তিক সমতুল্যতা-অবধি সসীম; তাই প্রতিটি
+  সমতুল্যতা-শ্রেণি থেকে একটি প্রতিনিধি"	already so	Received representative-conjunction construction already supplies the correction.
+OLP-0189	EFR-167	"  \item প্রত্যেক $n$-স্থানীয় !!{function} $f$-এর জন্য: $a_1$, \dots,
+    $a_n$ যদি~$p$-এর সংজ্ঞাক্ষেত্রে থাকে, তবে"	"  \item প্রত্যেক $n$-স্থানীয় !!{function} $f$-এর জন্য: $a_1$, \dots,
+    $a_n$ এবং $\Assign f M (a_1, \dots,a_n)$ যদি~$p$-এর সংজ্ঞাক্ষেত্রে থাকে, তবে"	applied	p of the function value must be defined.
+OLP-0189	EFR-168	$n = 2r+1$ হলে	$n = 2r+1$ হলে	already so	Received equivalent reindexing starts the even stages with b_0 and reaches every b_r; retain it rather than cosmetically replacing with b_(r-1).
+OLP-0189	EFR-169	"  এবং $b_1$, \dots, $b_n$ এমন যে কোনো আংশিক সমরূপতা~$p$ প্রত্যেক
+  $a_i$-কে $b_i$-তে পাঠায়, আবার"	"  এবং $b_1$, \dots, $b_n$ এমন যে \olref{defn:partialisom}-এর মতো
+  কোনো সেট~$I$-এর অন্তর্ভুক্ত একটি আংশিক সমরূপতা~$p \in I$ প্রত্যেক
+  $a_i$-কে $b_i$-তে পাঠায়, আবার"	applied	An arbitrary finite partial isomorphism does not preserve quantified formulas.
+OLP-0653	EFR-195	"\item $\prec$-ক্রমটি খণ্ডগুলির উপরেও আরোপ করা যায়: $x \prec y$
+  এবং তারা ভিন্ন খণ্ডে থাকলে $x$-এর খণ্ড $y$-এর খণ্ডের চেয়ে ছোট।"	"\item $\prec$-ক্রমটি খণ্ডগুলির উপরেও আরোপ করা যায়: $x \prec y$
+  এবং তারা ভিন্ন খণ্ডে থাকলে $x$-এর খণ্ড $y$-এর খণ্ডের চেয়ে ছোট।"	already so / duplicate-location clarification	This legacy section repeats the same quotient-order flaw listed as EFR-195 for OLP-0196. The received Bengali already requires different blocks and remains correct. BN-SRC-511 is linked here rather than duplicated in ENGLISH_ERRATA_NEW.
+OLP-0192	EFR-190	\Assign{+}{M}(a^n, a^m)	\Assign{+}{M}(a^n, a^m)	already so	Received addition and multiplication both have correctly typed string arguments.
+OLP-0192	EFR-191	কিন্তু অমানক মডেলে তা হয় না: $\Struct{M}$ অমানক হলে	কিন্তু $\Th{Q}$-এর অমানক মডেলে তা হয় না: $\Struct{M}$ যদি $\Th{Q}$-এর অমানক মডেল হয়	applied	Q is needed to infer a nonstandard element from failure of isomorphism.
+OLP-0192	EFR-193	\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]	\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]	already so	Received witness formula already includes proof-code x.
+OLP-0193	EFR-209	যা~$s$-এর বিস্তৃতিতে নেই	যা~$s$-এর বিস্তৃতিতে নেই	already so	Received Bengali correctly refers to range rather than domain.
+OLP-0194	EFR-205	"!!{structure}-এ কেবল মানক !!{element}s থাকে। ফলে কোনো অমানক
+!!{structure}-এ অন্তত একটি অমানক উপাদান থাকতেই হবে। বস্তুত একটি অমানক
+!!{element}-এর অস্তিত্বই !!{structure}-টি অমানক হওয়ার নিশ্চয়তা দেয়।"	"!!{structure}-এ কেবল মানক !!{element}s থাকে। ফলে একটি অমানক
+!!{element}-এর অস্তিত্বই !!{structure}-টি অমানক হওয়ার নিশ্চয়তা দেয়।
+বিপরীতভাবে, \olref[stm]{prop:thq-standard} অনুসারে $\Th{Q}$-এর কোনো
+অমানক মডেলে অন্তত একটি অমানক উপাদান থাকতেই হবে; নির্বিচার
+!!{structure}s-এর ক্ষেত্রে এই দাবি সত্য নয়।"	applied	A nonstandard arbitrary structure may have only numeral values; Q supplies the converse.
+OLP-0194	EFR-206	নিম্নগামী লোয়েনহাইম--স্কোলেম উপপাদ্যে মডেলটি গণনীয় নেওয়া যায়।	নিম্নগামী লোয়েনহাইম--স্কোলেম উপপাদ্যে মডেলটি গণনীয় নেওয়া যায়।	already so	Received final step establishes countability in the countable language.
+OLP-0194	EFR-207	$x=\Assign{c}{M}$; $x \neq \Value{\num{n}}{M}$	$x=\Assign{c}{M^c}$; $x \neq \Value{\num{n}}{M^c}$	applied	The reduct has no interpretation of the fresh symbol c.
+OLP-0195	EFR-201	$y=n$ মানক, না $y=a$	$y=n$ মানক, না $y=a$	already so	K has a as its only nonstandard element.
+OLP-0195	EFR-202	(b \nsplus a)^\nssucc	(b \nsplus a)^\nssucc	already so	The row is the b+a-successor case and already matches its operation table.
+OLP-0196	EFR-194	"এমন সেট~$[x]$ সব সময়ই আছে; কারণ $\Domain{M}$-এর প্রত্যেক
+!!{element}~$y$-এর একটি অনন্য উত্তরসূরি~$y^\nssucc$ আছে এবং শূন্য নয়
+এমন প্রত্যেকটির একটি অনন্য পূর্বসূরি~$^\nssucc y$ আছে। পরপর"	"এমন সেট~$[x]$ সব সময়ই আছে; কারণ $\Domain{M}$-এর প্রত্যেক অমানক
+!!{element}~$y$-এর একটি অনন্য উত্তরসূরি~$y^\nssucc$ এবং একটি অনন্য
+পূর্বসূরি~$^\nssucc y$ আছে, আর দুটিই আবার অমানক। পরপর"	applied	The received nonzero restriction was valid, but the erratum also supplies nonstandard closure under both operations.
+OLP-0196	EFR-195	$[x] \nsless [y]$ যদি এবং কেবল যদি $x \nsless y$;	$[x] \nsless [y]$ যদি এবং কেবল যদি $[x] \neq [y]$ এবং $x \nsless y$;	applied	Strict quotient order requires different blocks.
+OLP-0196	EFR-196	কোনো বৃহত্তম খণ্ড নেই।	$\Struct{M}$ অমানক হলে কোনো বৃহত্তম খণ্ড নেই।	applied	The standard model is an exception.
+OLP-0196	EFR-197	$x \nsplus y = z \nsplus z$	$x \nsplus y = z \nsplus z$	already so	All four received operation macros are already nsplus; revised only the overstrong error notice.
+OLP-0196	EFR-198	কোনো গণনীয় অমানক মডেলের অমানক খণ্ডগুলি	কোনো গণনীয় অমানক মডেলের অমানক খণ্ডগুলি	already so	Countability restriction is already explicit.
+OLP-0196	EFR-199	\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y])]]	\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y])]]	already so	No surplus parenthesis in received Bengali.
+OLP-0196	EFR-200	শূন্য নয় এমন যেকোনো~$x$-এর জন্য	শূন্য নয় এমন যেকোনো~$x$-এর জন্য	already so	The predecessor claim already excludes zero.
+OLP-0197	EFR-188	যেকোনো গণনীয় !!{structure}	যেকোনো গণনীয় অসীম !!{structure}	applied	A finite domain cannot be bijective with a denumerable one.
+OLP-0197	EFR-189	$g(n)=n+1$; \Setabs{\tuple{x,a}}{x \in \Domain{K}}	$g(n)=n-1$; \Setabs{\tuple{x,a}}{x \in \Domain{K}}	applied	Corrected the uncorrected map direction; the received set-builder variable x was already correct.
+OLP-0200	EFR-176	\lforall[x][!C] \Entails \lnot !H; \lexists[x][!S]	\lforall[x][!C] \Entails \lnot !H; \lexists[x][!S]	already so	Received Bengali already has the defined finite conjunction H and the fully specified existential macro.
+OLP-0201	EFR-172	\Assign{P}{M} = h(\Assign{P}{M'_1})	\Assign{P}{M} = h(\Assign{P}{M'_1})	already so	Received formula uses the source structure M-prime-1; this correct transport is preserved.
+OLP-0201	EFR-174	"$\Lang{L}_1$-এর !!{sentence}s-গুলিকে $!A_0$, $!A_1$, $!A_2$, \,\dots
+এবং $\Lang{L}_2$-এর !!{sentence}s-গুলিকে $!B_0$, $!B_1$, $!B_2$,"	"$\Lang{L}'_1$-এর !!{sentence}s-গুলিকে $!A_0$, $!A_1$, $!A_2$, \,\dots
+এবং $\Lang{L}'_2$-এর !!{sentence}s-গুলিকে $!B_0$, $!B_1$, $!B_2$,"	applied	Full expanded-language enumeration is necessary for maximal consistency and witness closure.
+OLP-0202	EFR-171	\cup\{P\}$-!!{formula}s-এর কোনো সমষ্টি	\cup\{P\}$-!!{sentence}s-এর কোনো সেট	applied	Both definitions and the proof concern sets of sentences.
+OLP-0205	EFR-179	"জন্য $\Lang{L}$-এর একটি \emph{সসীম} উপসেট $\Lang{L'}$ আছে, যাতে
+  $\Struct{M} \models_L !E$ সম্পর্কটি"	"জন্য $\Lang{L}$-এর একটি \emph{সসীম} উপসেট $\Lang{L'}$ আছে, যাতে
+  $!E \in L(\Lang{L'})$ এবং $\Struct{M} \models_L !E$ সম্পর্কটি"	applied	Later finite-language reduction needs E to be a sentence of that language.
+OLP-0205	EFR-180	এবং $!E \in L(\Lang{L})$-এর জন্য এমন $!F \in L(\Lang{L})$ আছে যাতে; \Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}	এবং $!E \in L(\Lang{L})$-এর জন্য এমন $!F \in L(\Lang{L'})$ আছে যাতে; \Domain{N} = \Setabs{a\in \Domain{M}}{\tuple{a, b_1, \dots, b_n} \in X}	applied	Correct both the quantified sentence language and the relational slice interpretation.
+OLP-0206	EFR-185	স্বাভাবিক যুক্তিতন্ত্রের একটি !!{sentence} $!D_1$	স্বাভাবিক যুক্তিতন্ত্রের একটি !!{sentence} $!D_1$	already so	Received D1 is correctly an L-sentence.
+OLP-0206	EFR-186	"ধর্ম} আছে যদি যেকোনো সন্তোষণীয় $\Gamma$-র একটি !!a{enumerable}
+মডেল থাকে।"	"ধর্ম} আছে যদি কোনো তালিকায়নযোগ্য ভাষার বাক্যের যেকোনো
+সন্তোষণীয় সেট~$\Gamma$-র একটি !!a{enumerable} মডেল থাকে।"	applied	Uncountably many pairwise-distinct constants refute the unrestricted property even for first-order logic.
+OLP-0207	EFR-181	যাদের $\QuantRank{!E} \le n$, তাদের সংযোজন ধরি (এই সংযোজন সসীম), যাতে	"যাদের $\QuantRank{!E} \le n$, তাদের যৌক্তিক সমতুল্যতা-শ্রেণিগুলির
+প্রত্যেকটি থেকে একটি প্রতিনিধি নিয়ে সেই প্রতিনিধিদের সসীম সংযোজন ধরি, যাতে"	applied	Only equivalence classes are finite.
+OLP-0207	EFR-182	ধরা যাক স্বাভাবিক যুক্তিতন্ত্র	ধরা যাক স্বাভাবিক যুক্তিতন্ত্র	already so	The received lemma and theorem already include normality, and the candidate preserves it.
+OLP-0207	EFR-183	"!!{structure}~$\Struct{M}$-এ আরও একটি ত্রিস্থানিক সম্পর্ক $J$ আছে,
+যাতে $J(n, \mathbf{a}, \mathbf{b})$ সত্য ঠিক তখনই যখন
+$I_n(\mathbf{a}, \mathbf{b})$ সত্য।; J(n^*-k, \mathbf{a}, \mathbf{b})"	"!!{structure}~$\Struct{A}$-এ আরও একটি চার-স্থানীয় সম্পর্ক $J$ আছে,
+যাতে $J(m, n, \mathbf{a}, \mathbf{b})$ সত্য ঠিক তখনই যখন
+$\mathbf{a}$ ও $\mathbf{b}$ যথাক্রমে $\Domain{M_m}$ ও
+$\Domain{N_m}$-এর উপাদানের অনুক্রম এবং $\Struct{M}_m$ ও
+$\Struct{N}_m$-এর জন্য $I_n(\mathbf{a}, \mathbf{b})$ সত্য।; J(n^*, n^*-k, \mathbf{a}, \mathbf{b})"	applied	Fix the pair at n-star and reduce only its rank by tuple length; use four-place J consistently in D.
+OLP-0211	EFR-042	$h(x)$-কে $h(x+1)$ থেকে সংজ্ঞায়িত করা হয়	$h(x+1)$-কে $h(x)$ থেকে সংজ্ঞায়িত করা হয়	applied	The source and received Bengali reverse the dependence at the end of the first paragraph.
+OLP-0212	EFR-032	$h(x_0, \dots, x_{k-1}) = f(y_0, \dots, y_{k-1})$; $\Proj{k}{i}$ অপেক্ষকগুলিকে	$h(x_0, \dots, x_{n-1}) = f(y_0, \dots, y_{k-1})$; $\Proj{n}{i}$ অপেক্ষকগুলিকে	applied	Both input arity and projection family use n.
+OLP-0217	EFR-039	অনধিক সম্বন্ধ $x \leq y$	অনধিক সম্পর্ক $x \leq y$	already so	The received Bengali already correctly names ≤; only the canonical relation noun changes.
+OLP-0218	EFR-031	m_R(\vec{x}, y+1) = y+1	m_R(\vec{x}, y+1) = y+1	already so	The x-vector in the third case was already repaired; preserve it.
+OLP-0219	EFR-040	ভাগ করার ভাগশেষ $> 0$ হলে; $z$ থাকলে স্পষ্টতই তা অবশ্যই $\leq y$।	ভাগ করার ভাগশেষ $> 0$ হলে; $z$ থাকলে $\leq y$ এমন একটি $z$-ও পাওয়া যায়।	applied	Division y by x already correct; change the witness assertion to existence of a witness ≤y, which includes x=y=0.
+OLP-0220	EFR-044	"    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}"	"    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})"	applied	The t-coordinates must still be checked when s is empty; require the initial prime divisors so least search cannot select a nonsequence such as 3.
+OLP-0221	EFR-045	যা মূল থেকে $n$টি নোড দূরের সব উপবৃক্ষের অনুক্রম গণনা করে।	যা মূল থেকে সর্বাধিক $n$টি শীর্ষ দূরের সব উপবৃক্ষের অনুক্রম গণনা করে।	applied	The recurrence retains previous levels as well as their immediate subtrees; both descriptions now say up to n.
+OLP-0223	EFR-035	"পরে আমরা দেখব যে গণনসাধ্য উপায়ে এই
+পুনরাবৃত্তিগুলি এড়ানো যায় না;"	"পরে আমরা দেখব যে কোন সংকেতলিপিগুলি একই অপেক্ষক প্রকাশ করে,
+তা গণনাযোগ্য উপায়ে নির্ণয় করা যায় না;"	applied	The accepted erratum distinguishes undecidable equality of presentations from effective enumeration without repetition; the zero-function undecidability example remains.
+OLP-0232	EFR-029	$s^m_n(e, a_0, \dots, a_{m-1})$; $e$-কে কোনো টুরিং যন্ত্রের বর্ণনা হিসেবে ভাবলে	$s^m_n(e, a_0, \dots, a_{m-1})$; $e$-কে কোনো টুরিং যন্ত্রের বর্ণনা হিসেবে ভাবলে	already so	Both program-index corrections and the conditional If sense are already present.
+OLP-0233	EFR-030	"একস্থানী আংশিক পুনরাবৃত্ত
+অপেক্ষক"	"একস্থানী আংশিক পুনরাবৃত্ত
+অপেক্ষক"	already so	The received Bengali already supplies partial in the final example; preserve it.
+OLP-0234	EFR-019	আংশিক গণনসাধ্য অপেক্ষকদের জন্য সার্বজনীন	আংশিক গণনাযোগ্য অপেক্ষকদের জন্য সার্বজনীন	already so	The essential universal correction is already present; only the computability term changes.
+OLP-0239	EFR-015	$\cfind{e}((z)_0) \fdefined = y$	$\cfind{e}((z)_0) \fdefined = y$	already so	The certified input projection is already correct. The prose inputs-for-which is also already grammatical.
+OLP-0240	EFR-021	\len{z} = 2	z = \tuple{(z)_0, (z)_1}	applied	Additional large prime factors can leave len(z)=2 while making z a non-code; reconstructing the pair excludes them.
+OLP-0242	EFR-011	$T(d, x, h(x))$; $\cfind{d}$ ও $\cfind{e}$	$T(d, x, h(x))$; $\cfind{d}$ ও $\cfind{e}$	already so	Both proof and informal explanation already preserve the indices fixed in the domain declarations.
+OLP-0243	EFR-025	$K_0 = \Setabs{\tuple{e,x}}{x \in W_e}$	$K_0 = \Setabs{\tuple{e,x}}{x \in W_e}$	already so	The received equivalent description already uses index first, input second. The two prose typos are also not present in Bengali.
+OLP-0244	EFR-024	কোনো আংশিক অপেক্ষক~$g$-এর; $f\colon \Nat \to \Nat$ একটি বহু-এক হ্রাসকরণ হলে	কোনো আংশিক গণনাযোগ্য অপেক্ষক~$g$-এর; $f\colon \Nat \to \Nat$, $A$ থেকে~$B$-তে একটি বহু-এক হ্রাসকরণ হলে	applied	Apply partial computability in the proof; the type was already correct and is kept, with A/B identified explicitly. Introductory says-that typo was already translated correctly.
+OLP-0245	EFR-012	$K_0$-কে অনেকটা একইভাবে~$K$-তে হ্রাস করা যায়।; $K$ থেকে~$K_0$-তে একটি হ্রাসকরণ দাও।	$K_0$-কে~$K_1$-এ হ্রাস করার মতোই~$K$-তেও হ্রাস করা যায়; তাই $K$-ও পূর্ণ।; $K_0$ থেকে~$K$-তে একটি হ্রাসকরণ দাও।	applied	The proof direction was already fixed, but the exercise still had the opposite reduction.
+OLP-0245	EFR-013	"উত্তর হ্যাঁ; কিন্তু 1950-এর দশকের মাঝামাঝি সময়ে
+ফ্রিডবার্গ ও মুচনিক স্বাধীনভাবে এটি প্রতিষ্ঠা করার আগে তা জানা যায়নি।"	"উত্তর হ্যাঁ: পোস্ট 1944 সালে এটি দেখিয়েছিলেন। বহু-এক হ্রাসযোগ্যতার
+বদলে আরও উদার টুরিং হ্রাসযোগ্যতা দিয়ে পূর্ণতা সংজ্ঞায়িত করলে,
+1950-এর দশকের মাঝামাঝি সময়ে ফ্রিডবার্গ ও মুচনিক স্বাধীনভাবে এই ফল
+প্রতিষ্ঠা করেন।"	applied	Apply the accepted distinction between Post 1944 many-one incompleteness and Friedberg–Muchnik Turing incompleteness.
+OLP-0246	EFR-018	g(w) = s(e,(w)_0,(w)_1); হলো $K_0$ থেকে~$K_1$-তে একটি হ্রাসকরণ।	"g(w) =
+\begin{cases}
+s(e,(w)_0,(w)_1) & \text{যদি $w = \tuple{(w)_0, (w)_1}$}\\
+a & \text{অন্যথায়,}
+\end{cases}; হলো $K_0$ থেকে~$K_1$-তে একটি হ্রাসকরণ, যেখানে $a$ সর্বত্র অসংজ্ঞায়িত
+অপেক্ষকের একটি সূচক। ($w$ কোনো জোড়ার সংকেত না হলে $w \notin K_0$
+এবং $g(w) = a \notin K_1$।)"	applied	Without the guard, a non-code could decode to a halting pair and land in K1 despite not belonging to K0.
+OLP-0248	EFR-026	$\cfind{s(e,x)}(y) \simeq h_x(y)$	$\cfind{s(e,x)}(y) \simeq h_x(y)$	already so	The received specialization already uses the prescribed partial equality.
+OLP-0250	EFR-007	যেকোনো আংশিক গণনসাধ্য অপেক্ষক ধরি; প্রার্থী অপেক্ষকটি এই স্থির সূচকে অসংজ্ঞায়িত হলে নির্মিত সেটটি শূন্য	যেকোনো আংশিক গণনাযোগ্য অপেক্ষক ধরি; প্রার্থী অপেক্ষকটি এই স্থির সূচকে অসংজ্ঞায়িত হলে নির্মিত সেটটি শূন্য	already so	The original Bengali already contains both the full candidate class and the missing-selector-value case.
+OLP-0251	EFR-014	$\cfind{e}(y) \simeq g(e,y)$	$\cfind{e}(y) \simeq g(e,y)$	already so	The fixed-point identity already uses the prescribed partial equality.
+OLP-0254	EFR-343	তাঁর মা-বাবার বসার ঘরে	তাঁর মা-বাবার বসার ঘরে	already so	The Bengali already says both parents, so no singular possessive error is present.
+OLP-0254	EFR-344	"ব্লেচলি পার্কে টুরিং ও তাঁর সহকর্মীরা সংকেতভেদী কলসাস বানানোর (১৯৪৩); এর আগের যন্ত্রগুলিকে প্রতিটি নতুন
+কাজের জন্য হাতে তার জুড়ে নতুনভাবে সাজাতে হতো।"	"ব্লেচলি পার্কের জন্য টমি ফ্লাওয়ার্সের সংকেতভেদী কলসাস বানানোর (১৯৪৩); এর আগের যন্ত্রগুলি ছিদ্রযুক্ত ফিতা থেকে
+প্রোগ্রাম পড়ত, অথবা প্রতিটি নতুন কাজের জন্য হাতে তার জুড়ে নতুনভাবে
+সাজাতে হতো।"	applied	Apply both accepted historical corrections exactly as the supplied patched reference.
+OLP-0254	EFR-345	শুরুতে হেডটি নিবেশের জন্য নির্ধারিত বাঁদিকের প্রথম ঘরটি পড়ে	শুরুতে হেডটি ইনপুটের জন্য নির্ধারিত বাঁদিকের প্রথম ঘরটি পড়ে	already so	The head is already on the first input square, not on the tape-end marker.
+OLP-0255	EFR-346	দশা~$q_0$; \TMtrans{q_1}{\TMstroke}{\TMright}, \TMtrans{q_1}{\TMblank}{\TMright}, \TMtrans{q_0}{\TMstroke}{\TMright}	দশা~$q_0$; \TMtrans{q_1}{\TMstroke}{\TMright}, \TMtrans{q_1}{\TMblank}{\TMright}, \TMtrans{q_0}{\TMstroke}{\TMright}	already so	Initial trace state and three visible machine-table cells already match the transition function.
+OLP-0257	EFR-339	\tuple{\TMendtape \frown \TMblank, 1, q_0}; চিহ্নটির ঠিক ডান পাশে	\tuple{\TMendtape \frown \TMblank, 1, q_0}; চিহ্নটির ঠিক ডান পাশে	already so	The received Bengali already adds the scanned blank for empty input and states the right-hand position.
+OLP-0258	EFR-347	\olref[tur][mac][una]{fig:doubler-disc}-এর দ্বিগুণকারী যন্ত্র ও	\olref[tur][mac][rep]{ex:doubler}-এর দ্বিগুণকারী যন্ত্র ও	applied	The construction in ex:mover expressly starts with the original doubler from the preceding section.
+OLP-0261	EFR-337	\text{যদি $q \in Q$ এবং $\delta(q,\sigma)$ সংজ্ঞায়িত হয়}	\text{যদি $q \in Q$ এবং $\delta(q,\sigma)$ সংজ্ঞায়িত হয়}	already so	The received first branch already excludes the undefined-transition case handled by the third branch.
+OLP-0270	EFR-353	নিচের আকারের সব !!{formula}-র সংযোজন	নিচের আকারের সব !!{formula}-র সংযোজন	already so	The expressions have x,y free and are already called formulas.
+OLP-0270	EFR-354	!A(x', y)	!A(x', y)	already so	The actual retained formula is A(x-prime,y), excluding the old head/written square.
+OLP-0271	EFR-354	!A(x',y); !A(\num{l}',\num{n})	!A(x',y); !A(\num{l}',\num{n})	already so	Both left-move frame conditions already exclude the written square.
+OLP-0271	EFR-360	প্রতিটি~$n$-এর জন্য, $M$ যদি $n$-তম ধাপের আগে না থেমে থাকে; ধরা যাক $n\ge 0$	প্রতিটি~$n$-এর জন্য, $M$ যদি $n$-তম ধাপের আগে না থেমে থাকে; ধরা যাক $n\ge 0$	already so	The received lemma already includes the halting configuration and the first induction step.
+OLP-0272	EFR-359	ফিতার বাঁদিকের প্রথম ঘর পড়তে পড়তে থামে।	ফিতার ঘর~$1$ পড়তে পড়তে থামে।	applied	The composed decider D must start at the first input square 1.
+OLP-0273	EFR-354	!A(x', y) \land !B(y')	!A(x', y) \land !B(y')	already so	The first left branch already has the correct written-square exclusion and freshness conjunct.
+OLP-0273	EFR-356	"যেখানে $n$ হলো $k+1$ ও
+  $w$-এর দৈর্ঘ্যের মধ্যে বড়টি; n=\max(k+1,\len{w})"	"যেখানে $n$ হলো $k$ ও
+  $w$-এর দৈর্ঘ্যের মধ্যে বড়টির চেয়ে এক বেশি; n=\max(k,\len{w})+1"	applied	The endpoint must lie beyond both the run time and the input length, as in the patched English reference.
+OLP-0273	EFR-357	\delta(q_0,\TMblank)=\tuple{q_0,\TMblank,\TMstay}; \Assign{\prime}{M''}(1)=1; !T'(M,w)\land !E(M,w); ধনাত্মক সময়~$n$	\delta(q_0,\TMblank)=\tuple{q_0,\TMblank,\TMstay}; \Assign{\prime}{M''}(1)=1; !T'(M,w)\land !E(M,w); ধনাত্মক সময়~$n$	already so	The single state, structure name, strengthened-theory markers, E marker and positive freshness-time restriction are already present throughout.
+OLP-0276	EFR-129	"১৯০২ সালে রাসেল
+ফ্রেগের যৌক্তিক ব্যবস্থায় কূটাভাসটি আবিষ্কার করেন।"	"১৯০২ সালে রাসেল
+ফ্রেগেকে তাঁর যৌক্তিক ব্যবস্থার কূটাভাসটি জানান; রাসেল সেটি আবিষ্কার করেছিলেন
+১৯০১ সালে।"	applied	Applied the supplied accepted correction distinguishing the discovery from the letter to Frege.
+OLP-0279	EFR-134	!A_n(\num{n}); \lnot !A_n(\num{n})\in\Gamma	!A_n(\num{n}); \lnot !A_n(\num{n})\in\Gamma	already so	Both lost family subscripts were already restored.
+OLP-0279	EFR-135	"সব তত্ত্ব—যেমন $\Th{PA}$ ও $\Th{TA}$—ও তা করে এবং তাই !!{decidable} নয়।
+(এই তত্ত্বগুলি standard model-এ সত্য হওয়ায় সবগুলিই সঙ্গতিপূর্ণ।)"	"সব তত্ত্ব—যেমন $\Th{PA}$ ও $\Th{TA}$—ও তা করে; তাই সঙ্গত হলে তারা
+!!{decidable} নয়। (যেহেতু $\Th{Q}$, $\Th{PA}$ ও $\Th{TA}$ মানক মডেলে
+সত্য, সেহেতু এই তিনটি তত্ত্ব সঙ্গত।)"	applied	Inconsistent extensions prove every sentence and are decidable; the undecidability conclusion needs consistency.
+OLP-0282	EFR-122	সারণি শেষ হয় $\tuple{0,10}$-এ; মৌলিক সত্যতা ও দ্বিশর্তবচনের সংকেত অনুপস্থিত।	\iftag{prvTrue}{\scode{\ltrue}=\tuple{0,11}}{}; \iftag{prvIff}{\scode{\liff}=\tuple{0,12}}{}	applied	Applied the supplied guarded codes without changing the existing symbol numbers.
+OLP-0283	EFR-123	এমন $n$ ও সংখ্যা~$z = \tuple{z_1, \dots, z_n}$ আছে	এমন $n$, $j$ ও সংখ্যা~$z = \tuple{z_1, \dots, z_n}$ আছে	applied	The function index in f_j^n must be quantified together with n.
+OLP-0284	EFR-120	এমন $n$, $j < x$ এবং $z < x$ আছে যাতে $\len{z}=n$	"এমন $n$, $j < x$ এবং $z \le p_{k-1}^{k(x+1)}$ আছে, যেখানে
+  $k=\len{x}$, যাতে $\len{z}=n$"	applied	The received len(z)=n repair was already right; the accepted correction also replaces the invalid strict z<x bound.
+OLP-0284	EFR-121	\bforall{i<\len{x}}{\bforall{z<x}{(\bexists{j<z}{z=\Gn{\Obj v_j}}	\fn{Frm}(x) \land \bforall{i<\len{x}}{\bforall{z<x}{(\bexists{j<z}{z=\Gn{\Obj v_j}}	applied	Non-formula numbers must not pass the sentence test vacuously.
+OLP-0647	EFR-136	তাই $\lforall[y][\eq/[(y' +x)][0]]$। $x$, $0$ না হলে; \text{আরোহের অনুমান থেকে}; সঙ্গতিপূর্ণ পদ্ধতি	এটিও দ্বিতীয় স্বতঃসিদ্ধের বিরোধী। তাই $\lforall[y][\eq/[(y' +x)][0]]$।; \text{আরোহের অনুমান ও স্বতঃসিদ্ধ ৫ থেকে}; সঙ্গত পদ্ধতি	applied / already so	Applied the two missing proof details; the received consistency condition already excludes the inconsistent-theory counterexample.
+OLP-0297	EFR-136	যে সঙ্গতিপূর্ণ !!{derivation} পদ্ধতিতে ...; সঙ্গতিপূর্ণ স্বতঃসিদ্ধায়িত তত্ত্ব	"বিপরীত দিকে, এমন কোনো সঙ্গত তত্ত্বে !!{derivation} সঠিক কি না
+গণনাযোগ্যভাবে পরীক্ষা করা গেলে, তাতে উপস্থাপনযোগ্য প্রত্যেক অপেক্ষক
+গণনাযোগ্য।; সঙ্গত স্বতঃসিদ্ধযোগ্য তত্ত্ব"	already so / duplicate-location clarification	This paragraph repeats the same missing-consistency flaw listed for 0647. Received Bengali already excludes inconsistent theories; the wording now identifies the inherited theory scope and computable proof checking accurately.
+OLP-0304	EFR-140	\begin{defn}\ollabel{thm:oconsis-q}	\begin{thm}\ollabel{thm:oconsis-q}	applied	The later theorem reference must point to the undecidability theorem, not to the omega-consistency definition.
+OLP-0311	EFR-138	$\Th{ZFC}$-এর কোনো সঙ্গতিপূর্ণ নির্ণেয় প্রসারণ নেই।	$\Th{ZFC}$-এর কোনো সঙ্গত নির্ণেয় প্রসারণ নেই।	already so	The received Bengali already supplies the necessary consistency condition. Without it, the inconsistent theory of all sentences is a decidable extension of ZFC.
+OLP-0324	EFR-242	Both arguments already Obj{v_0}.	Both arguments remain Obj{v_0}.	already so	\Obj v_0 and v_0 for the same variable. *\Obj{v_0} (as in lines 42-48).* Commit `b2bdd89`.
+OLP-0326	EFR-244	Update display LHS used Subst{s}{m}{y}, Subst{s}{M}{y}, Subst{s}{f}{y}.	Update LHS now Subst{s}{m}{x}(y), Subst{s}{M}{X}(y), Subst{s}{f}{u}(y).	applied	Modified assignments defined as s[m/y], s[M/y], s[f/y] = ... instead of s[m/x](y), s[M/X](y), s[f/u](y). *Corrected.* Commit `b2bdd89`.
+OLP-0329	EFR-241	Terminal self-map already stated in Bengali under BN-SRC-254.	Retained terminal self-map in forward Count proof.	already so	f(m_k) = m_{k+1} is undefined for the last element of a finite enumeration. *f(m_k) = m_k for the last element, as in lines 66-67.* Commit `0b3dfc1`.
+OLP-0331	EFR-233	Downward LS overview omitted language-cardinality hypothesis.	The theorem is stated for an enumerable language.	applied	'if Gamma has an infinite model it has a denumerable model' fails for uncountable languages. *Sets of sentences of an enumerable language.* Commit `90aac0f`.
+OLP-0332	EFR-234	Recursion clause already used w at both places.	Retained forall w: u(w′)=u(w)′.	already so	forall w (u(x') = u(x)'): the recursion clause uses x instead of the bound w. *u(w') = u(w)'.* Commit `88f51df`.
+OLP-0334	EFR-231	Finite fragment already Gamma_0 twice, with k=1 empty-index case.	Retained those correct references and empty-index case.	already so	For a finite Gamma_0 the bound reads 'A^{>=k} in Gamma but no A^{>=n} in Gamma for n > k'; Gamma contains all of them. *Gamma_0 (2x).* Commit `90aac0f`.
+OLP-0340	EFR-235	Cont proof already said subsets of s(X).	Retained s(X); Bengali had no equivalent of English by/be typo.	already so	Proof of Cont(Y): 'subsets of s(Z)' for s(X); 'ruled out be'. *s(X); by.* Commit `3f6c95d`.
+OLP-0340	EFR-236	Received Bengali already uses Cont(Y) and bijection of entire domain onto Y; introductory prose still allowed repeated codes.	Retained correct stronger bijection witness and clarified repeated codes are excluded in continuum characterization prose.	applied	The sentence said to hold iff |M| = |R| holds whenever |M| >= |R| (take u the identity), and Pow alone allows repeated codes. *Exists Y (Cont(Y) and an injection u of the domain into Y).* Commit `3f6c95d`.
+OLP-0340	EFR-237	Pow display omitted closing outer implication parenthesis.	Added closing parenthesis exactly as correction branch.	applied	Missing closing parenthesis in Pow(Y, R, X). *Added.* Commit `3f6c95d`.
+OLP-0391	EFR-152	উল্লিখিত চারটি সংযোজক ব্যবহার করে বচনচল থেকে গঠিত যেকোনো সূত্র ... যার ক্ষেত্রে $\pAssign v(p) \in \{\True,\False\}$	উল্লিখিত চারটি সংযোজক ব্যবহার করে বচনচল থেকে গঠিত যেকোনো সূত্র ... যার ক্ষেত্রে প্রতিটি বচনচল~$p$-এর জন্য $\pAssign v(p) \in \{\True,\False\}$	applied	'v(p) in {T, F}' with p unbound; extra connectives (e.g. a constant with a non-classical value) break the conclusion. *For every variable p; formulas built with the four connectives.* Commit `2ac6388`.
+OLP-0391	EFR-153	$\pSat{v}{\Gamma}[\Log L]$ এবং $\pSat/{v}{!B}[\Log L]$	$\pSat{v}{\Gamma}[\Log L]$ এবং $\pSat/{v}{!B}[\Log L]$	already so	Satisfaction by a valuation written with the consequence symbol. *\pSat (valuations-sat.tex:40-44).* Commit `2ac6388`.
+OLP-0397	EFR-154	$\pValue v(!B)[\LogKs] = \False$ অথবা $\pValue v(!C)[\LogKs] = \False$; $\pValue v(!B)[\LogKs] = \True$ এবং $\pValue v(!C)[\LogKs] = \True$	$\pValue v(!B)[\LogKs] = \False$ অথবা $\pValue v(!C)[\LogKs] = \False$; $\pValue v(!B)[\LogKs] = \True$ এবং $\pValue v(!C)[\LogKs] = \True$	already so	Conjunction case: v(B) twice where v(C) is meant. *v(C).* Commit `d2ae552`.
+OLP-0397	EFR-155	RM3 সারণি: True→Undef=False; Undef→Undef=Undef; Undef→False=False	RM3 সারণি: True→Undef=False; Undef→Undef=Undef; Undef→False=False	already so	'3-valued R-Mingle' is given the Lukasiewicz truth functions; in RM3, T -> U and U -> F are F and U -> U is U (Lukasiewicz: U, U, T). *RM3 conditional table given.* Commit `d2ae552`.
+OLP-0397	EFR-157	যদি $\pValue v(!A)[\LogKs] = \False$ ... $\pValue {v\prime}(!A)[\LogCL]=\False$; আবার ... $\True$ ... $\True$	যদি $\pValue v(!A)[\LogKs] = \False$ ... $\pValue {v\prime}(!A)[\LogCL]=\False$; আবার ... $\True$ ... $\True$	already so	Induction basis: v(p) = v'(p) is false when v(p) = U; only the values T and F are kept. *Corrected.* Commit `d2ae552`.
+OLP-0652	EFR-151	\olref[fol][seq][ptn]{prop:incons} প্রমাণ করো।	\olref{prop:incons} প্রমাণ করো।	applied	The exercise refers to prop:incons of the first-order sequent calculus, not the one just above. (File not included by open-logic-complete; compiled on its own.) *Local reference.* Commit `bcf0f0f`.
+OLP-0416	EFR-224	\tagitem{prvNot}; $\mSat{M}{}[w]$-এর সংজ্ঞা অনুসারে; \pSat{v}{!B \liff !C}	\tagitem{prvNot}; $\mSat{M}{}[w]$-এর সংজ্ঞা অনুসারে; \pSat{v}{!B \liff !C}	already so	Negation case tagged prvFalse; its last step cites propositional satisfaction; the biconditional case starts with B -> C. *prvNot; \mSat{M}{}[w]; B <-> C.* Commit `3da76b3`.
+OLP-0418	EFR-223	$\mModel{M'} = \tuple{W', R', V'}$ মডেলে	$\mModel{M'} = \tuple{W', R', V'}$ মডেলে	already so	The one-world model written as the set {W', R', V'}. *Tuple.* Commit `f5656f5`.
+OLP-0421	EFR-211	$W = \{w\}$, $R = \emptyset$ এবং $V(p)=\emptyset$; ঠিক $R=\{\tuple{u,v},\tuple{v,u}\}$	$W = \{w\}$, $R = \emptyset$ এবং $V(p)=\emptyset$; ঠিক $R=\{\tuple{u,v},\tuple{v,u}\}$	already so	The examples are non-reflexive only if R is empty on {w} and R = {<u,v>, <v,u>} on {u, v}; the text leaves R open. *Relations stated.* Commit `7db531b`.
+OLP-0423	EFR-210	$\mSat{M}{\Box !A}[w]$; যেমন $V(q)=\emptyset$)।	$\mSat{M}{\Box !A}[w]$; যেমন $V(q)=\emptyset$)।	already so	Seriality case: \mSat{M}{\Box !A} without [w]; a parenthesis inside $...$. *[w]; parenthesis outside.* Commit `7db531b`.
+OLP-0426	EFR-212	\Sat{M}{\lforall[y][(\Atom{Q}{x,y}\lif\Atom{X}{y})]\lif\Atom{X}{x}}[s]	\Sat{M}{\lforall[y][(\Atom{Q}{x,y}\lif\Atom{X}{y})]\lif\Atom{X}{x}}[s]	already so	Satisfaction claim without its assignment. *[s].* Commit `4961f11`.
+OLP-0426	EFR-213	\tagitem{prvTrue}{\indcase{!A}{\ltrue}	\tagitem{prvTrue}{\indcase{!A}{\ltrue}	already so	prvTrue clause written \indcase{!A}{\lfalse}. *\ltrue.* Commit `7db531b`.
+OLP-0426	EFR-214	প্রত্যেক !!{structure}~$\mModel{M'}$-তে	প্রত্যেক !!{structure}~$\Struct{M'}$-তে	applied	The first-order structure M' written with \mModel. *\Struct{M'}.* Commit `4961f11`.
+OLP-0471	EFR-216	"এই অধ্যায়ে $\Log{LK}$ থেকে
+পাওয়া সিকোয়েন্ট কলনটি \Cut বিধি ছাড়া সম্পূর্ণ নয়।"	"এই অধ্যায়ে $\Log{LK}$ থেকে
+পাওয়া সিকোয়েন্ট কলনটি \Cut বিধি ছাড়া পূর্ণ নয়।"	already so; terminology reconciled	'S5 is not known to have a sequent calculus that results from LK which is complete without Cut': cut-free standard sequent calculi for S5 exist (A. Indrzejczak, 'Simple Decision Procedure for S5 in Standard Cut-Free Sequent Calculus', Bulletin of the Section of Logic 45(2), 2016, 125-140; Restall 2007). *Restricted to the calculus of this chapter; other cut-free calculi need additional rules or devices.* Commit `04ad03d`.
+OLP-0473	EFR-221	\RightLabel{\LeftR{\lnot}} (উভয় সংশ্লিষ্ট ধাপে)	\RightLabel{\LeftR{\lnot}} (উভয় সংশ্লিষ্ট ধাপে)	already so	Derivation of Dual: two steps from A on the right to ~A on the left labelled negation right. *Negation left.* Commit `2267020`.
+OLP-0474	EFR-217	\iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{}	\iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{}	already so in all six rows	Each row of the table lists only the Box rule as basic rule, also when Diamond is primitive. *\iftag: Box and/or Diamond.* Commit `04ad03d`.
+OLP-0474	EFR-219	\RightLabel{\LeftR{\Exchange}}	\RightLabel{\LeftR{\Exchange}}	already so	An exchange on the left labelled right. *\LeftR{\Exchange}.* Commit `04ad03d`.
+OLP-0483	EFR-003	Jaakko Hintikka	Jaakko Hintikka	already so	Bengali already has the spelling specified by the erratum.
+OLP-0488	EFR-002	$a \in G$ in both forth/back clauses	$a \in G$ in both forth/back clauses	already so	Both undefined-A defects were already corrected in Bengali.
+OLP-0489	EFR-004	\iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}।; Bengali জ্ঞানের	\iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}।; Bengali জ্ঞানের	already so	Biconditional and knowledge prose already correct; no English spelling is imported into prose.
+OLP-0490	EFR-005	Models already said to differ, but the main-body inference cited K_b p only in the first restriction; the later note supplied the reason.	"কিন্তু উভয় সীমিত মডেলেই প্রথম জগৎ থেকে কর্তা~$b$-এর একমাত্র অভিগম্য জগৎ সেই প্রথম জগৎ নিজেই, যেখানে $p$ সত্য। তাই আগের মতোই $\mSat{M \mid p}{\Knows_b
+p}[w'_1]$, এবং দ্বিতীয় সীমিত মডেলেও কর্তা~$b$ জানে যে $p$। অতএব"	applied	Make the corrected argument explicit where the conclusion is inferred.
+OLP-0496	EFR-141	$!A_1 \land !A_2$-এর একটি নির্মাণ	$!A_1 \land !A_2$-এর একটি নির্মাণ	already so	Both the duplicated-conjunct error and the missing English preposition are already correctly rendered.
+OLP-0649	EFR-143	$\mSat{M}{!A}[w]$	$\mSat{M}{!A}[w]$	already so	Correct satisfaction macro already present.
+OLP-0510	EFR-144	Subformula truth types T(w), inclusion accessibility, Sigma-only truth lemma and exercise already present.	Same corrected construction; duplicate Bengali sentence removed and display iff translated.	already so	The invalid atomic quotient was already replaced by the mathematically correct filtration in the received edition.
+OLP-0519	EFR-048	বস্তুগত শর্তবচনের ব্যবহার	বস্তুগত শর্তবচনের ব্যবহার	already so	Received Bengali already says conditional, not condition.
+OLP-0533	EFR-287	সেট, যেগুলি নিজেদের সদস্য নয়	সেট, যেগুলি নিজেদের সদস্য নয়	already so	The erroneous double negation was already removed.
+OLP-0533	EFR-288	দুষ্টচক্র নীতি গ্রহণ করি	দুষ্টচক্র নীতি গ্রহণ করি	already so	The reversal rejecting→accepting was already corrected.
+OLP-0551	EFR-276	${b_1} \lessdot {b_2}$, কারণ f-এর বিস্তৃতি $B_{{b_2}}$।	${b_1} \lessdot {b_2}$, কারণ চিত্রণটির বিস্তৃতি $B_{{b_2}}$।	already so	B_b2 is the range of f; the formal correction already existed. This run only improves the Bengali noun phrase.
+OLP-0559	EFR-284	\olref[sfr][infinite][dedekind]{sec}	\olref[sfr][infinite][induction]{sec}	applied	The referenced recursive arithmetic definitions occur in sfr:infinite:induction, as verified in the corrected English branch.
+OLP-0560	EFR-286	A &\text{যদি $x$ অপেক্ষক না হয় অথবা তার} / \text{সংজ্ঞাক্ষেত্র শূন্য বা অক্রমসংখ্যা হয়; অন্যথায়:}	A &\text{যদি $x$ অপেক্ষক না হয় অথবা তার} / \text{সংজ্ঞাক্ষেত্র শূন্য বা অক্রমসংখ্যা হয়; অন্যথায়:}	already so	Empty-domain functions are already assigned the required base value A.
+OLP-0562	EFR-283	(\exists x \in B)(x \subseteq V_\delta	(\exists x \in B)(x \subseteq V_\delta	already so	The originally unbound lower-case b was already repaired to the Foundation-selected set B.
+OLP-0564	EFR-285	অতএব $\setrank{x} \in \alpha$।	অতএব $\setrank{x} \in \alpha$।	already so	The contradictory source x∉V_alpha was already replaced by the needed rank inequality.
+OLP-0569	EFR-279	"এই নীতি সরাসরি প্রতিস্থাপনকে সমর্থন করে।
+কারণ"	"নির্বাচনের স্বতঃসিদ্ধ ধরে নিলে এই নীতি সরাসরি প্রতিস্থাপনকে সমর্থন করে।
+কারণ"	applied	For injection-based cardinal comparison, a surjection A→tau[A] alone does not establish an injection back without Choice; choosing least preimages works if A is well-orderable. Added Choice in the body and preserved the alternative informal surjection reading. EFR-279 already records the source defect, so no duplicate new erratum.
+OLP-0572	EFR-280	"তাই প্রতিফলনের আপাতদৃষ্টিতে দুর্বলতর
+একটি রূপ নিই:"	"তাই প্রতিফলনের আপাতদৃষ্টিতে দুর্বলতর
+একটি রূপ নিই:"	already so	The principle is already correctly called Reflection.
+OLP-0572	EFR-282	\exists x\phi_i(\overline{a}_i, x) \rightarrow (\exists x \in V) \phi_i(\overline{a}_i, x); S &= \bigcup_{m < \omega} S_m.	\exists x\phi_i(\overline{a}_i, x) \rightarrow (\exists x \in V) \phi_i(\overline{a}_i, x); S &= \bigcup_{m < \omega} S_m.	already so	Both the stray parenthesis and unbound n in the union were already repaired.
+OLP-0573	EFR-277	(N\text{ পরিযায়ী})^M	(N\text{ পরিযায়ী})^M	already so	The received exponent is already the outer model M.
+OLP-0573	EFR-278	"X\text{ পরিযায়ী} \lif \sigma^X; মতো $\theta$ থেকে $\psi$ সংজ্ঞায়িত
+	করে দেখানো যায়,"	"X\text{ পরিযায়ী ও উপসেট-অধোবদ্ধ} \lif \sigma^X; মতো $\theta$ থেকে $\psi$ সংজ্ঞায়িত করি, তবে
+	দুই জায়গাতেই ``পরিযায়ী-র বদলে ``পরিযায়ী ও উপসেট-অধোবদ্ধ নিই।
+	তাহলে দেখানো যায়,"	applied	Potency is required for all Separation instances and is now present in both minimality predicates, the proof and the exercise.
+OLP-0576	EFR-271	"সংজ্ঞা। ঠিকভাবে করলে দুটি পথেই একই ফল আসে। কারণ
+\olref[ordinals][ordtype]{thmOrdinalRepresentation}
+নিশ্চিত করে, এই পুনরাবৃত্তি-সমীকরণগুলি \emph{অনন্য}
+ক্রমসংখ্যা নির্ধারণ করে।"	"সংজ্ঞা। ঠিকভাবে করলে দুটি পথেই একই ফল আসে। কারণ
+সরল ট্রান্সফাইনাইট আরোহে দেখানো যায়, এই পুনরাবৃত্তি-সমীকরণগুলি
+\emph{অনন্য} ক্রমসংখ্যা নির্ধারণ করে।"	applied	The induction argument proves uniqueness of recursive operations; ordinal representation proves uniqueness of each order type.
+OLP-0578	EFR-275	\bigcup_{\delta < \beta}(\alpha \ordtimes \delta)	\bigcup_{\delta < \beta}(\alpha \ordtimes \delta)	already so	The zero-factor limit defect is already repaired by the union formula.
+OLP-0579	EFR-273	f \colon \beta \to \alpha; \ordtype{\text{finfun}(\beta, \alpha), \sqsubset}	f \colon \beta \to \alpha; \ordtype{\text{finfun}(\beta, \alpha), \sqsubset}	already so	Argument direction already repaired consistently in definition and exercise.
+OLP-0579	EFR-274	\bigcup_{0<\delta < \beta}\ordexpo{\alpha}{\delta}	\bigcup_{0<\delta < \beta}\ordexpo{\alpha}{\delta}	already so	The equivalent uniform positive-index formula already fixes the zero-base boundary, and its proof is explicitly explained.
+OLP-0584	EFR-254	অর্থাৎ $A$-র অঙ্কবাচকতা স্বাভাবিক সংখ্যা নয়;	অর্থাৎ $A$-র অঙ্কবাচকতা স্বাভাবিক সংখ্যা নয়;	already so	Correct subject and finite-equicardinality content already present.
+OLP-0589	EFR-248	f\mapsto\tuple{f_\cardfont{b},f_\cardfont{c}}	f\mapsto\tuple{f_\cardfont{b},f_\cardfont{c}}	already so	Correct ordered pair already replaces the product of functions.
+OLP-0589	EFR-249	\funfromto{\cardfont{b}\times\cardfont{c}}{\cardfont{a}}	\funfromto{\cardfont{b}\times\cardfont{c}}{\cardfont{a}}	already so	Correct literal Cartesian domain already present.
+OLP-0589	EFR-250	\olref[card-arithmetic][opps]{lem:SizePowerset2Exp}	\olref[card-arithmetic][opps]{cantorcor}	applied	Direct citation for the late strict inequality; earlier weak-bound citation unchanged.
+OLP-0589	EFR-251	$\cardfont{a}$ অসীম এবং $n\in\omega$ অশূন্য হলে	$\cardfont{a}$ অসীম এবং $n\in\omega$ অশূন্য হলে	already so	The zero exponent is already excluded explicitly.
+OLP-0590	EFR-246	অসীম $\cardfont{b}<\cardfont{a}$ হলে; \bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}	অসীম $\cardfont{b}<\cardfont{a}$ হলে; \bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}	already so	Infinite predecessor restriction, initial omega case and both limit unions already corrected.
+OLP-0590	EFR-247	বিশেষত অসীম $\cardfont{a}$ এবং / অশূন্য $\cardfont{b}<\cardfont{a}$-র জন্য	বিশেষত অসীম $\cardfont{a}$ এবং / অশূন্য $\cardfont{b}<\cardfont{a}$-র জন্য	already so	The false zero-exponent and finite-base cases are already excluded.
+OLP-0591	EFR-252	\tau_0(A) & \defis \cardsucc{\card{A}}	\tau_0(A) & \defis \cardsucc{\card{A}}	already so	The earlier cardinal-successor repair is mathematically sufficient and fully proved; changing it to ordinal successor is unnecessary.
+OLP-0591	EFR-253	স্বজ্ঞায় $W$ ধনাত্মক ক্রমসংখ্যাগুলি থেকে	স্বজ্ঞায় $W$ ধনাত্মক ক্রমসংখ্যাগুলি থেকে	already so	The fixed-point target restriction already excludes zero.
+OLP-0594	EFR-263	অশূন্য সেটের ক্ষেত্রে তাই $\Setabs{x}{\cardeq{A}{x}}$-র কোনো স্তরাঙ্ক	অশূন্য সেটের ক্ষেত্রে তাই $\Setabs{x}{\cardeq{A}{x}}$-র কোনো স্তরাঙ্ক	already so	The received body excludes empty A and the retained tagged-copy proof establishes the stated general nonempty case.
+OLP-0595	EFR-260	$B \subseteq A$-র জন্য	$B \subseteq A$-র জন্য	already so	The underlying subset is A, already correct.
+OLP-0595	EFR-261	\xi,\eta\in\alpha\text{ এবং }\xi\in\eta	\xi,\eta\in\alpha\text{ এবং }\xi\in\eta	already so	Fresh explicitly bound domain elements already replace the conflicting alpha,beta names.
+OLP-0597	EFR-257	সংযোগটি $\Real$-এর সমসংখ্যক।	সংযোগটি $\Real$-এর সমসংখ্যক।	already so	The choice-free Real≈P(omega) equivalence is stated in the note, so this is the correct representative-free claim.
+OLP-0597	EFR-258	\card{\bigcup_{i < n}A_i}	\card{\bigcup_{i < n}A_i}	already so	The running union index was already repaired.
+OLP-0599	EFR-256	\tan(\pi(r-\nicefrac{1}{2}))	\tan(\pi(r-\nicefrac{1}{2}))	already so	The extra closing parenthesis was already removed.
+OLP-0600	EFR-264	$\rho\in\rotationsgroup_1$-এর জন্য	$\rho\in\rotationsgroup_1$-এর জন্য	already so	Correct defined half-group symbol already present.
+OLP-0600	EFR-265	কমপক্ষে দুই উৎপাদকযুক্ত / অ-আবেলীয় \emph{মুক্ত দল}	কমপক্ষে দুই উৎপাদকযুক্ত / অ-আবেলীয় \emph{মুক্ত দল}	already so	The cyclic/trivial exceptions are already excluded.
+OLP-0600	EFR-266	"মতো প্রয়োগ করে পৃষ্ঠটিকে চার ভাগে
+ভাগ করি, যেগুলি ``সরিয়ে'' পৃষ্ঠের
+দুটি প্রতিলিপি পাই। এভাবেই"	"মতো প্রয়োগ করার আগে অ-অভেদ ঘূর্ণনে স্থির থাকা গণনীয়সংখ্যক
+বিন্দু বাদ দিই। অবশিষ্ট পৃষ্ঠকে চার ভাগে ভাগ করে
+সেগুলি ``সরিয়ে'' সেই অবশিষ্ট পৃষ্ঠের দুটি প্রতিলিপি পাই।
+বাদ দেওয়া বিন্দুগুলির জন্য নিচের বাড়তি ধাপটি নিয়ে তবেই"	applied	The free action exists only after removing the countable exceptional fixed-point set; the full restoration proof is retained.
+OLP-0600	EFR-267	$E$-র জন্য $\mu(E)\in\Real$ মান দিতে	$E$-র জন্য একটি অঋণাত্মক মান $\mu(E)\in\Real$ দিতে	applied	Nonnegativity is now explicit before the zero/positive case split, not only afterward.
+OLP-0600	EFR-269	প্রত্যেক $\rho\in\rotationsgroup$-র জন্য (দুইবার)	প্রত্যেক $\rho\in\rotationsgroup$-র জন্য (দুইবার)	already so	The rotation variable already ranges over rotations, not selector points.
+OLP-0600	EFR-270	পূর্ণ আবর্তনের / \emph{মূলদ ভগ্নাংশের} সমান কোণে; $[0,\pi)$	পূর্ণ আবর্তনের / \emph{মূলদ ভগ্নাংশের} সমান কোণে; $[0,\pi)$	already so	Both full and half-group definitions already use rational fractions of a full turn.
+OLP-0718	EFR-300	শূন্য থেকে $n$ পর্যন্ত স্বাভাবিক সংখ্যাগুলির যোগফল; শূন্য থেকে শূন্য পর্যন্ত যোগফল	শূন্য থেকে $n$ পর্যন্ত স্বাভাবিক সংখ্যাগুলির যোগফল; শূন্য থেকে শূন্য পর্যন্ত যোগফল	already so	The prose explicitly matches the displayed zero-through-n summation.
+OLP-0718	EFR-301	\frac{k^2 + k + 2k +2}{2}	\frac{k^2 + k + 2k +2}{2}	already so	The numerator already expands and factors correctly.
+OLP-0616	EFR-158	``সব $l<0$-এর জন্য $P(l)$'' সত্য	``সব $l<0$-এর জন্য $P(l)$'' সত্য	already so	The bound argument is already l, and the surrounding explanation establishes vacuous truth.
+OLP-0618	EFR-159	প্রত্যেক অশূন্য প্রকৃত প্রারম্ভিক / খণ্ডে; কোনো অশূন্য প্রকৃত / প্রারম্ভিক খণ্ড নেই	প্রত্যেক অশূন্য প্রকৃত প্রারম্ভিক / খণ্ডে; কোনো অশূন্য প্রকৃত / প্রারম্ভিক খণ্ড নেই	already so	Both proposition and proof already exclude the actual empty-prefix counterexample.
+OLP-0635	EFR-118	0 < |x - c| < \delta	0 < |x - c| < \delta	already so	Received Bengali already excludes the centre in the limit formula; preserved and independently checked. The adjacent Bengali prose already states positive distance strictly less than delta; BN857 is consolidated into this listed correction.
+OLP-0636	EFR-119	\emph{অবিচ্ছিন্নভাবে}	\emph{অবিচ্ছিন্নভাবে}	already so	Correct continuous-map term already present; retain without importing the English smoothness error.
+OLP-0639	EFR-116	প্রতিটি $x \in \unitline$-এর জন্য	প্রতিটি $x \in \unitline$-এর জন্য	already so	Received Bengali already uses the input interval, not the output square.

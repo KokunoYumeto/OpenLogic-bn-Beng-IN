@@ -85,4 +85,23 @@
 \DisplayProof
 \end{defish}
 
+
+\iftag{prvIff}{%
+\subsection{মৌলিক $\liff$-এর বিধি}
+\begin{center}
+\Axiom$\Gamma\fCenter\Delta,!A,!B$
+\Axiom$!A,!B,\Gamma\fCenter\Delta$
+\RightLabel{\LeftR{\liff}}
+\BinaryInf$!A\liff !B,\Gamma\fCenter\Delta$
+\DisplayProof
+\end{center}
+\begin{center}
+\Axiom$!A,\Gamma\fCenter\Delta,!B$
+\Axiom$!B,\Gamma\fCenter\Delta,!A$
+\RightLabel{\RightR{\liff}}
+\BinaryInf$\Gamma\fCenter\Delta,!A\liff !B$
+\DisplayProof
+\end{center}
+}{}
+
 \end{document}

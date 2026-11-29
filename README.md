@@ -6,9 +6,13 @@
 
 [Open Logic Project](https://github.com/OpenLogicProject/OpenLogic)-এর হিমায়িত মূলের সব **৭২২টি বিষয়বস্তু-একক** এই ভারতীয় বাংলা সংস্করণে আছে। একই সংস্করণের HTML-এ নেটিভ MathML, EPUB-এ পুনঃপ্রবাহযোগ্য পাঠ, এবং A4 PDF-এ ৮৯১ পৃষ্ঠা আছে। সম্পাদনযোগ্য সমষ্টিগত LaTeX ও মূল ইংরেজি–বাংলা উৎসসহ সংরক্ষণ-সংগ্রহও দেওয়া হয়েছে।
 
+## ২৯ নভেম্বর ২০২৬-এর সংশোধন
+
+ওপেন লজিক প্রকল্পের বর্তমান ইংরেজি পাঠের (কমিট `2e19d095`, ২৪ নভেম্বর ২০২৬) সঙ্গে মিলিয়ে ৭২২টি এককের প্রত্যেকটি পুরো পর্যালোচনা ও সংশোধন করা হয়েছে: ৩,৯০০টি নথিভুক্ত পরিবর্তন, তার মধ্যে অর্থগত ৫২টি ভুলের সংশোধন। ইংরেজি উৎসের ২৩২টি জ্ঞাত সংশোধনীর প্রত্যেকটি মিলিয়ে দেখা হয়েছে; বর্তমান ইংরেজিতে যেগুলো তখনও প্রযোজ্য ছিল, সেগুলো প্রয়োগ করা হয়েছে। ইংরেজি উৎসে আরও ৬৪৯টি ভুল নথিভুক্ত হয়েছে। প্রতিটি একক একক-পরীক্ষক দিয়ে যাচাই করা হয়েছে। সংশোধন করেছে GPT-6 Astra (OpenAI, ChatGPT-এর Pro মোড; এই মোডে প্রচেষ্টার মাত্রা দেখায় না)। প্রকাশের আগে Claude Opus 5.5 (Anthropic, প্রচেষ্টা max) সংকলন-লগ গুনে দেখেছে (কোনো ত্রুটি, ওভারফুল বক্স, অনির্ধারিত উল্লেখ বা অনুপস্থিত অক্ষর নেই), পৃষ্ঠা দেখেছে, এবং শিরোনাম-পৃষ্ঠার স্বীকৃতি «এআই-সহায়ক অনুবাদ» থেকে «এআই-কৃত অনুবাদ» করেছে, কারণ অনুবাদ, সংশোধন ও পর্যালোচনা এআই-এর কাজ। কেবল শিরোনাম-পৃষ্ঠা নতুন করে সংকলিত; বাকি ৮৯৬ পৃষ্ঠা সংশোধনকারী মডেলের সংকলন থেকে অপরিবর্তিত ([বিবরণ](provenance/revision-v2-20261129/TITLE_PAGE_CORRECTION.md))। `upstream/`-এ এখন `2e19d095`-এর ইংরেজি, মূল ভাণ্ডারের হুবহু বাইটে; সংশোধনের সারণি ও নথি `provenance/revision-v2-20261129/`-এ। HTML ও EPUB এখনও ১.০.১-এর পাঠ দেখায়।
+
 ## উৎস ও যাচাইয়ের পরিসর
 
-মূল কর্তৃপক্ষ OpenLogicProject/OpenLogic-এর `9620cc73f9c8e0ad003c514a5d3748f29611c4c0` সংস্করণ। ৭২২-একক উৎস-তালিকার SHA-256 `5a6fef5c16c15a5b2f90f874c268512cfd6ed2e846bdfa850a67304a4c05a155`। `upstream/`-এর ইংরেজি মূল অপরিবর্তিত; `bn-Beng-IN/content/`-এ অনুবাদ।
+মূল কর্তৃপক্ষ OpenLogicProject/OpenLogic-এর `2e19d0957dca5effe1e739efb13018573bbc41ce` সংস্করণ (২৯ নভেম্বর ২০২৬ থেকে; আগে `9620cc73f9c8e0ad003c514a5d3748f29611c4c0`)। ৭২২-একক উৎস-তালিকার SHA-256 `1f47d78c3d5aadcb9c900d5e0d3698735454c958a962c300bfb68bb09648a0cb`। `upstream/`-এর ইংরেজি মূল অপরিবর্তিত; `bn-Beng-IN/content/`-এ অনুবাদ।
 
 এই অনুবাদ ও সংশোধন এআই (OpenAI Codex মডেল) করেছে। পূর্ববর্তী অনুবাদ ও পর্যালোচনায় GPT-5.6 Sol ও GPT-6 Sol ব্যবহৃত হয়েছিল। বর্তমান সংশোধনে **GPT-6.1 Sol, Ultra effort**-এ ৩৩৬টি প্রভাবিত একক মূলের সঙ্গে সম্পূর্ণ তুলনা করা হয়েছে; OLP-0206 ও OLP-0357-এর সহায়ক পুনঃপর্যালোচনা পৃথকভাবে নথিভুক্ত। এটি বর্তমান মডেলে সব ৭২২টি একক নতুন করে অনুবাদ বা পুনর্পাঠের দাবি নয়। ঐতিহাসিক মডেল-পরিচয় ও বর্তমান পরিসর `evidence/SOURCE_MODEL_PROVENANCE_722.json`-এ পৃথক আছে। স্বাধীন মানব-পর্যালোচনা বা সম্পূর্ণ প্রমাণ-সহায়ক যাচাই দাবি করা হচ্ছে না।
 
@@ -18,8 +22,9 @@ HTML-এ ৪৪,১৬৮টি নেটিভ MathML প্রকাশ ও �
 
 ## পড়া ও সংগ্রহ
 
-- [সম্পূর্ণ বাংলা HTML অনলাইনে পড়ুন](https://kokunoyumeto.github.io/OpenLogic-bn-Beng-IN/)।
-- [৮৯১-পৃষ্ঠার সংশোধিত PDF পড়ুন](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/v1.0.1-corrected-edition/openlogic-bn-Beng-IN-complete.pdf)।
+- [সম্পূর্ণ বাংলা HTML অনলাইনে পড়ুন](https://kokunoyumeto.github.io/OpenLogic-bn-Beng-IN/) (১.০.১-এর পাঠ)।
+- [৮৯৭-পৃষ্ঠার সংশোধিত PDF পড়ুন (২৯ নভেম্বর ২০২৬)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/complete-revised-2026-11-29/openlogic-bn-Beng-IN-complete-revised.pdf)।
+- [২৯ নভেম্বরের PDF, LaTeX, উৎস-ZIP ও সংশোধনের নথি](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/complete-revised-2026-11-29)।
 - [v1.0.1-এর PDF, HTML, EPUB, LaTeX, উৎস-ZIP ও চেকসাম](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/v1.0.1-corrected-edition)।
 - [আগের সম্পূর্ণ v1.0.0 সংস্করণ](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/v1.0.0-complete-edition)।
 - [অনুবাদ-প্রকল্পগুলির আন্তর্জাতিক সূচি](https://github.com/KokunoYumeto/OpenLogic-translations)।

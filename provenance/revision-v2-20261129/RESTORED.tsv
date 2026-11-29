@@ -1,0 +1,19 @@
+unit	missing	english	restored_text
+OLP-0017	English singular/plural terminology aside.	vertices (plural of vertex)	ইংরেজি vertex-এর বহুবচন vertices
+OLP-0041	The command introducing the book title was missing its backslash.	Tim Button's Open Set Theory text.	\emph{Open Set Theory}
+OLP-0678	Classical N2c case of prop:normal-N2i-to-G2i; FalseCl is absent from the displayed intuitionistic induction.	The proposition asserts both N2c and N2i, but the proof cases list introduction, FalseInt, and elimination only.	"ধ্রুপদি ক্ষেত্রটি আগে নিষ্পত্তি করি।
+\olref[nat][tni]{prop:N2-to-G2} অনুযায়ী \Log{N2c}-এর
+নিষ্পাদনকে \Log{G2c}-এ \Cut{}-সহ অনুবাদ করা যায়।
+\Log{G2c} ও \Log{G3c}-এর পূর্বে প্রতিষ্ঠিত অনুবাদ এবং
+সিকোয়েন্ট গণনার কর্তন-বর্জন প্রয়োগ করে একই শেষ-সিকোয়েন্টের
+কর্তনহীন \Log{G2c}-নিষ্পাদন পাই। ধ্রুপদি ক্ষেত্রে এই যুক্তির
+জন্য স্বাভাবিকতার শর্তও লাগে না। নিচের সরাসরি আরোহটি
+স্বজ্ঞাবাদী ক্ষেত্রের জন্য।
+
+"
+OLP-0201	Use of Henkin witnesses/common names and interpretation of fresh constants in the final amalgam.	Since Gamma-star is maximally consistent … h(Assign(c,M1))=Assign(c,M2) … M for L1 union L2.	"$\Gamma^*$ সর্বাধিক সঙ্গত এবং এর প্রত্যেক অস্তিত্বসূচক বাক্যের জন্য
+সাক্ষীধ্রুবক রয়েছে বলে এর একটি মডেল; $\Assign{c}{M'_2}$ ব্যাখ্যা দিয়ে নির্ধারিত। উভয় মডেলের প্রতিটি উপাদানের
+নাম হিসেবে যোগ করা অভিন্ন ধ্রুবকগুলির কোনোটি নেওয়া যায়: যেকোনো বদ্ধ
+পদ~$t$-এর জন্য $\lexists[x][\eq[x][t]]$ সত্য, তাই তার সাক্ষী হিসেবে
+যোগ করা কোনো ধ্রুবক সেই পদটিরই মান নির্দেশ করে।; $h(\Assign{c}{M'_1}) = \Assign{c}{M'_2}$ এবং $c$ যোগ করা অভিন্ন
+ধ্রুবকগুলির মধ্যে বিচরণ করে, $\Lang{L}'_0$-তে; final construction over L-prime-1 union L-prime-2."

@@ -726,10 +726,111 @@
         "status": "historical-unavailable"
       }
     ],
-    "doi_availability_checked": "2026-11-14"
+    "doi_availability_checked": "2026-11-14",
+    "supplementary_downloads": [
+      {
+        "title": "আগের সংশোধিত সম্পূর্ণ সংস্করণ — ২৯ নভেম্বর ২০২৬ (৮৯৭ পৃষ্ঠা)",
+        "downloads": [
+          {
+            "name": "openlogic-bn-Beng-IN-complete-revised.pdf",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/complete-revised-2026-11-29/openlogic-bn-Beng-IN-complete-revised.pdf",
+            "bytes": 4632245,
+            "sha256": "6dba17cc9f6bc8ac83d1d58b75c225424a6636bbf04dc26b02d9dd50d5e285da",
+            "format": "PDF",
+            "download_label": "সম্পূর্ণ PDF — ৮৯৭ পৃষ্ঠা"
+          },
+          {
+            "name": "openlogic-bn-Beng-IN-complete-revised.tex",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/complete-revised-2026-11-29/openlogic-bn-Beng-IN-complete-revised.tex",
+            "bytes": 5499081,
+            "sha256": "96ef3457d3534f8e97654abc01dd3577e6db45af5ab3238aa6760b3f6fb006bc",
+            "format": "TEX",
+            "download_label": "সম্মিলিত সম্পাদনযোগ্য LaTeX"
+          },
+          {
+            "name": "openlogic-bn-Beng-IN-complete-revised-sources.zip",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/complete-revised-2026-11-29/openlogic-bn-Beng-IN-complete-revised-sources.zip",
+            "bytes": 23296015,
+            "sha256": "f7b59ff124afc0d457eebc124ca4352484822766f858e63ba8e8f524f1b16006",
+            "format": "ZIP",
+            "download_label": "সম্পূর্ণ উৎস ZIP"
+          }
+        ]
+      },
+      {
+        "title": "আগের সম্পূর্ণ সংস্করণ v1.0.1 — PDF, HTML, EPUB ও সম্মিলিত LaTeX",
+        "downloads": [
+          {
+            "name": "openlogic-bn-Beng-IN-complete.pdf",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/v1.0.1-corrected-edition/openlogic-bn-Beng-IN-complete.pdf",
+            "bytes": 4667234,
+            "sha256": "a1b51711257ec6d7a5a910944ece4a7d97901c220a3b7146aa13f8199172b96d",
+            "format": "PDF",
+            "download_label": "সম্পূর্ণ PDF — ৮৯১ পৃষ্ঠা"
+          },
+          {
+            "name": "openlogic-bn-Beng-IN-complete.tex",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/v1.0.1-corrected-edition/openlogic-bn-Beng-IN-complete.tex",
+            "bytes": 5460682,
+            "sha256": "6629d3430ce3fbc649f2e9e7d23f783d6d281b889bc663bb7ee37542b86b1140",
+            "format": "TEX",
+            "download_label": "সম্মিলিত সম্পাদনযোগ্য LaTeX"
+          },
+          {
+            "name": "openlogic-bn-Beng-IN-complete-sources.zip",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/v1.0.1-corrected-edition/openlogic-bn-Beng-IN-complete-sources.zip",
+            "bytes": 27363152,
+            "sha256": "3a3b52638121047ca51a452e08a08f6fea7e74073c1b9018830e8f0a93e71e2b",
+            "format": "ZIP",
+            "download_label": "সম্পূর্ণ উৎস ZIP"
+          },
+          {
+            "name": "openlogic-bn-Beng-IN-complete.epub",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/v1.0.1-corrected-edition/openlogic-bn-Beng-IN-complete.epub",
+            "bytes": 1757298,
+            "sha256": "dfa434d3cdbae5511834910150cd4ed3777ec592ee517d5fe1091173709daddd",
+            "format": "EPUB",
+            "download_label": "সম্পূর্ণ EPUB — ৭২২টি ইউনিট"
+          },
+          {
+            "name": "openlogic-bn-Beng-IN-complete.html",
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/v1.0.1-corrected-edition/openlogic-bn-Beng-IN-complete.html",
+            "bytes": 19243253,
+            "sha256": "e4683b284412226f056d711ad2351a7ffb424fadb692bdc98f0a094ec0711606",
+            "format": "HTML",
+            "download_label": "সম্পূর্ণ HTML ডাউনলোড"
+          }
+        ]
+      }
+    ]
   },
   "release_discovery": "latest",
-  "release_selection": null,
+  "release_selection": {
+    "tag": "complete-26.12-2026-12-06",
+    "assets": [
+      {
+        "name": "openlogic-bn-Beng-IN-complete-26.12.pdf",
+        "bytes": 8350101,
+        "sha256": "b74e9dfa344399948c66c280d0477d1cf464ec3e147d0feb27c95dfadf18b80b",
+        "format": "PDF",
+        "download_label": "সম্পূর্ণ PDF — ৭২২টি একক, ৮৭৬ পৃষ্ঠা",
+        "source_units": 722,
+        "pages": 876
+      },
+      {
+        "name": "openlogic-bn-Beng-IN-repository-26.12.zip",
+        "bytes": 23829055,
+        "sha256": "2706f817844da1621eba2dbfa8d00b0b40c32a85ea283ece3cbb25ef16f0b0e9",
+        "format": "ZIP",
+        "download_label": "এই সংস্করণের রিপোজিটরি (ZIP) — OpenLogic/locale/bn-এর LaTeX উৎস",
+        "source_units": 722
+      }
+    ],
+    "epub_coverage_note": "এই সংস্করণে EPUB ও HTML নেই; v1.0.1-এর সম্পূর্ণ HTML ও EPUB (৭২২টি একক) নিচে আছে।",
+    "readme_note": "**৭২২/৭২২ · ৮৭৬ পৃষ্ঠা।** Open Logic 26.12-এর স্থানীয়করণ বিন্যাসে সম্পূর্ণ PDF ও রিপোজিটরি ZIP; আগের HTML, EPUB ও সম্মিলিত LaTeX নিচে আছে। স্বাধীন মানব ভাষাগত পর্যালোচনা নেই।",
+    "readback": "evidence/OLP2612_LOCALE_BN_READBACK_20261206.json",
+    "coverage_basis": "স্থির ইংরেজি উৎসের ৭২২টি বিষয়বস্তু-একক, ২৯ নভেম্বরের সংশোধিত বাংলা পাঠে, Open Logic 26.12-এর স্থানীয়করণ বিন্যাসে ৮৭৬ পৃষ্ঠার সম্পূর্ণ PDF-এ আছে। আগের PDF, HTML, EPUB ও সম্মিলিত LaTeX নিচে আছে।"
+  },
   "textbook": {
     "id": "bn",
     "name": "বাংলা",

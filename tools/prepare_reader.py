@@ -3,7 +3,7 @@ repo=pathlib.Path(__file__).resolve().parents[1]
 build=repo/'build/reader'; build.mkdir(parents=True,exist_ok=True)
 for name,digest in [('NotoSerifBengali-Regular.ttf','04935aea18655c451d05b1d4bb5bdc835226a221663f89a2ecfbcfdc4483e399'),('NotoSerifBengali-Bold.ttf','f752131cd292f3e0fd7a25c8fc86f5424062bc06e29f6dfadcb3c09ff4881dd0')]:
     assert hashlib.sha256((repo/'fonts'/name).read_bytes()).hexdigest()==digest
-preamble=(repo/'tools/sets-preamble.tex').read_text(encoding='utf-8')
+preamble=(repo/'edition/previous-drivers/tools/sets-preamble.tex').read_text(encoding='utf-8')
 additions=(repo/'tools/reader-additions.tex').read_text(encoding='utf-8')
 preamble=preamble.replace('\\begin{document}',additions+'\n\\begin{document}')
 preamble=preamble.replace('pdftitle={ওপেন লজিক: সেট}','pdftitle={ওপেন লজিক: সেট, সম্পর্ক ও অপেক্ষক}')
@@ -23,7 +23,7 @@ for group,names in groups.items():
     if group=='relations': parts.append('\\chapter{সম্পর্ক}\n')
     if group=='functions': parts.append('\\chapter{অপেক্ষক}\n')
     for name in names:
-        text=(repo/'bn-Beng-IN/content/sets-functions-relations'/group/f'{name}.tex').read_text(encoding='utf-8')
+        text=(repo/'content/sets-functions-relations'/group/f'{name}.tex').read_text(encoding='utf-8')
         text=text.split('\\begin{document}',1)[1].rsplit('\\end{document}',1)[0]
         words={'element':'উপাদান','formula':'সূত্র','derivation':'নিষ্পাদন','injective':'একৈক','injection':'একৈক অপেক্ষক','surjective':'সমাপতিত','surjection':'সমাপতিত অপেক্ষক','bijective':'একৈক সমাপতিত','bijection':'একৈক সমাপতিত অপেক্ষক'}
         text=re.sub(r'!!(\^)?(a)?\{('+('|'.join(words))+r')\}(s)?',lambda m:('একটি ' if m[2] else '')+words[m[3]],text)

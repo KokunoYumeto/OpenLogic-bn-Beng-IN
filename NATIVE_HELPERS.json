@@ -1,0 +1,246 @@
+{
+  "language": "bn",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "পর্যায়গুলি মূলভিত্তি",
+      "macro_body": "\\emph{পর্যায়গুলি মূলভিত্তি}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "c9ecef9a2e92cb43cf70751b754d16607dec686238ee2e2f4e7465c0118f3e84",
+        "line": 17,
+        "excerpt": "\\item[] \\stageshier. প্রত্যেক সেট কোনো-না-কোনো পর্যায়ে গঠিত হয়।\n",
+        "origin": "bn-Beng-IN/content/set-theory/z/story.tex",
+        "origin_sha256": "feec117dd047eaad7f001e21d17123ce1469b25978e89d9edbed8aeaf0018d67"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "পর্যায়গুলি মূলভিত্তি"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "পর্যায়গুলি ক্রমবিন্যস্ত",
+      "macro_body": "\\emph{পর্যায়গুলি ক্রমবিন্যস্ত}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "c9ecef9a2e92cb43cf70751b754d16607dec686238ee2e2f4e7465c0118f3e84",
+        "line": 18,
+        "excerpt": "\\item[] \\stagesord. পর্যায়গুলি ক্রমবিন্যস্ত: কিছু পর্যায় অন্যগুলির\n\\emph{আগে} আসে।\\footnote{আমরা আসলে—অপ্রকাশিতভাবে—ধরব যে\nপর্যায়গুলি \\emph{সুক্রমবিন্যস্ত}। এর অর্থ কী, তা\n\\olref[ordinals][]{chap}-এ ব্যাখ্যা করা হয়েছে। এটি যথেষ্ট\nগুরুত্বপূর্ণ একটি অনুমান। বস্তুত, \\citet{Scott1974}-এর একটি\nঅত্যন্ত চতুর কৌশলে এই অনুমান \\emph{বাদ দিয়ে} পরে\n\\emph{নিষ্পন্ন} করা যায়। (এতে প্রথম পর্যায় আছে বলে\nকেন ভাবব, তা-ও বোঝা যায়।) এখানে সে আলোচনা সম্ভব নয়;\nআরও জানতে \\citet{ButtonLT1} দেখুন।}\n",
+        "origin": "bn-Beng-IN/content/set-theory/z/story.tex",
+        "origin_sha256": "feec117dd047eaad7f001e21d17123ce1469b25978e89d9edbed8aeaf0018d67"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "পর্যায়গুলি ক্রমবিন্যস্ত"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "পর্যায়গুলিতে সঞ্চয় হয়",
+      "macro_body": "\\emph{পর্যায়গুলিতে সঞ্চয় হয়}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "c9ecef9a2e92cb43cf70751b754d16607dec686238ee2e2f4e7465c0118f3e84",
+        "line": 27,
+        "excerpt": "\\item[] \\stagesacc. যেকোনো পর্যায়~$S$ এবং $S$-এর\n\\emph{আগে} গঠিত সেটগুলির যেকোনো সংগ্রহের জন্য, পর্যায়~$S$-এ\nএমন একটি সেট গঠিত হয়, যার উপাদান ঠিক সেই সেটগুলি।\nপর্যায়~$S$-এ অন্য কিছু গঠিত হয় না।\n",
+        "origin": "bn-Beng-IN/content/set-theory/z/story.tex",
+        "origin_sha256": "feec117dd047eaad7f001e21d17123ce1469b25978e89d9edbed8aeaf0018d67"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "পর্যায়গুলিতে সঞ্চয় হয়"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "পর্যায়গুলি চলতে থাকে",
+      "macro_body": "\\emph{পর্যায়গুলি চলতে থাকে}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "6d6519a0a46e865c3458e804ca85141d82e00a74149c1ac1adabea7dde2f7d88",
+        "line": 39,
+        "excerpt": "\\item[] \\stagessucc. কোনো শেষ পর্যায় নেই।\n",
+        "origin": "bn-Beng-IN/content/set-theory/z/pairs.tex",
+        "origin_sha256": "f3155fd5aacb692dd8f11f43cb31936743d52c9e4b37208dd6e2ca2c4b6510b1"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "পর্যায়গুলি চলতে থাকে"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "পর্যায়গুলি অসীমতায় পৌঁছয়",
+      "macro_body": "\\emph{পর্যায়গুলি অসীমতায় পৌঁছয়}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "68a9dd6acd5e95754958df103612e4c12836bc328e5f4400efcad6cd419281cb",
+        "line": 152,
+        "excerpt": "\\item[] \\stagesinf. একটি অসীম পর্যায় আছে। অর্থাৎ এমন একটি পর্যায় আছে যা (ক) প্রথম পর্যায় নয়, (খ) যার আগে কিছু পর্যায় আছে, কিন্তু (গ) যার ঠিক আগের কোনো পর্যায় নেই।\n",
+        "origin": "bn-Beng-IN/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "6af5012921bf5753e155ffd3ed5d8925cfac971d09e8d8062d9848831f7b52a1"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "পর্যায়গুলি অসীমতায় পৌঁছয়"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "আকার-সীমার নীতি",
+      "macro_body": "\\emph{আকার-সীমার নীতি}",
+      "status": "exact_native_section_title",
+      "source": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "66d3b87fcb6d240fe0e7036b24c3433b07be6407fec91027db442a1c55fba298",
+        "line": 6,
+        "excerpt": "\\olsection{আকার-সীমার নীতি}",
+        "origin": "bn-Beng-IN/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "9b423014429e5f64cc7ad2d1c34a0b7454c52c741bd9ecdfe72968484b5910e8"
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "66d3b87fcb6d240fe0e7036b24c3433b07be6407fec91027db442a1c55fba298",
+        "line": 6,
+        "excerpt": "\\olsection{আকার-সীমার নীতি}",
+        "origin": "bn-Beng-IN/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "9b423014429e5f64cc7ad2d1c34a0b7454c52c741bd9ecdfe72968484b5910e8"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "আকার-সীমার নীতি"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "পর্যায়গুলি নিঃশেষ করা যায় না",
+      "macro_body": "\\emph{পর্যায়গুলি নিঃশেষ করা যায় না}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "715f3d7d380bd338f900336785d9f689b2bcf2c623fca8f3cf8bd928a5439153",
+        "line": 26,
+        "excerpt": "\\item[] \\stagesinex. পর্যায় আছে পরমভাবে\n\tঅসীম সংখ্যক; স্তরক্রম যতটা উঁচু হওয়া\n\tসম্ভব, ততটাই উঁচু।\n",
+        "origin": "bn-Beng-IN/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "b1cfff6fdbfc88ad1397db9a3925d4a500afec193f057860aa6bdfe39d8c1aed"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "পর্যায়গুলি নিঃশেষ করা যায় না"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "সেট দ্বারা সূচিত প্রতিটি পর্যায়-পরিবারের পরে একটি পর্যায় আছে",
+      "macro_body": "\\emph{সেট দ্বারা সূচিত প্রতিটি পর্যায়-পরিবারের পরে একটি পর্যায় আছে}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "715f3d7d380bd338f900336785d9f689b2bcf2c623fca8f3cf8bd928a5439153",
+        "line": 98,
+        "excerpt": "\\item[] \\stagescofin. $A$ একটি সেট হলে\n\tএবং প্রত্যেক $x \\in A$-র জন্য\n\t$\\tau(x)$ একটি পর্যায় হলে, এমন একটি\n\tপর্যায় আছে যা প্রত্যেক $x \\in A$-র\n\t$\\tau(x)$-এর পরে আসে।\n",
+        "origin": "bn-Beng-IN/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "b1cfff6fdbfc88ad1397db9a3925d4a500afec193f057860aa6bdfe39d8c1aed"
+      },
+      "components": {
+        "stage_noun": "পর্যায়",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "সেট দ্বারা সূচিত প্রতিটি পর্যায়-পরিবারের পরে একটি পর্যায় আছে"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ পরমাণু: ",
+      "status": "exact_source_phrase_parameterized",
+      "source": {
+        "path": "content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex",
+        "sha256": "d88ca2b3a1218d9f9e99d689ef1c0b0d9b3baf4be8f5ad644438fa3e83ef68d0",
+        "line": 18,
+        "excerpt": "\\indcase*{!A}{$!A$ পরমাণু}",
+        "origin": "bn-Beng-IN/content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex",
+        "origin_sha256": "5ce8c2ef443f17021b2950dc22dcacb0b8e463d2c9e15de7013cf31120d04944"
+      },
+      "components": "The one exact !A occurrence in the supplied unused atomic-case argument maps to #3. All other phrase characters are retained; colon and space match the inherited interface."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "অনুশীলন।",
+      "status": "native_reference_name_with_punctuation",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "a04615aeb0528f95222a7d9a9a7d495ac4268ce3f66a8909f6c709cdad18e3bb",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact native lowercase prob reference name অনুশীলন plus punctuation ।. The original #2 boolean selects it and #5 remains the ordinary body."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "সমীকরণ",
+      "forms": {
+        "singular": "সমীকরণ",
+        "plural": "সমীকরণগুলি",
+        "capital_singular": "সমীকরণ",
+        "capital_plural": "সমীকরণগুলি"
+      },
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "a04615aeb0528f95222a7d9a9a7d495ac4268ce3f66a8909f6c709cdad18e3bb",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact existing native singular/plural declarations, both reference interfaces.",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": "s t{!} m m +m",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "1559c0497fc76dca1e5bdf385856e58d317c48f70fe4e7b4e6a3373a7156e48a",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

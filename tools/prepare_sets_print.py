@@ -1,3 +1,19 @@
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import hashlib,pathlib,re,shutil
 repo=pathlib.Path(__file__).resolve().parents[1]
 state=pathlib.Path(r'C:\interlanguage-task-state\openlogic-bn-Beng-IN')
@@ -11,7 +27,7 @@ for name,digest in [('NotoSerifBengali-Regular.ttf','04935aea18655c451d05b1d4bb5
         (fonts/name).write_bytes(data)
 parts=[(repo/'tools'/'sets-preamble.tex').read_text(encoding='utf-8')]
 for name in ['basics','subsets','important-sets','unions-and-intersections','pairs-and-products','russells-paradox','proofs-about-sets']:
-    text=(repo/'bn-Beng-IN'/'content'/'sets-functions-relations'/'sets'/f'{name}.tex').read_text(encoding='utf-8')
+    text=(_olp_live_path(repo, 'content', 'sets-functions-relations', 'sets', f'{name}.tex')).read_text(encoding='utf-8')
     text=text.split('\\begin{document}',1)[1].rsplit('\\end{document}',1)[0]
     text=re.sub(r'!!(\^)?(a)?\{element\}(s)?',lambda m:('একটি ' if m[2] else '')+'উপাদান',text)
     assert '!!' not in text

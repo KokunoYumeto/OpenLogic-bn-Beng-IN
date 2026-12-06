@@ -1,0 +1,69 @@
+{
+  "schema": "olp-bounded-page-repairs/1",
+  "language": "bn",
+  "source_witnesses": [
+    {
+      "path": "content/many-valued-logic/sequent-calculus/structural-rules.tex",
+      "sha256": "e4b1a92979ae065fea366b1ff17c5c99549abdca38fd9a7bf54b169812761316",
+      "content_bytes_unchanged": true,
+      "origin": "bn-Beng-IN/content/many-valued-logic/sequent-calculus/structural-rules.tex",
+      "proof_counts_per_frame": [
+        3,
+        1
+      ],
+      "frame_sha256": [
+        "bb90af4b894aad2dee2e1beadb588e457b13cf37f83777a8f8386cbfb42dadff",
+        "a96b11a3d9709c33568d78f3835216889ee3f4ecc24825ed7677258f9854bf2c"
+      ]
+    },
+    {
+      "path": "content/incompleteness/arithmetization-syntax/proofs-in-ax.tex",
+      "sha256": "c17dfc0974551bbd5a04b2791faad9f2aa9414055c5f1a04b04586f74862c2c7",
+      "content_bytes_unchanged": true,
+      "origin": "bn-Beng-IN/content/incompleteness/arithmetization-syntax/proofs-in-ax.tex",
+      "exact_occurrences": 1,
+      "source_line": 130,
+      "literal": "\\bexists{c\\le\\max((d)_j,\\fn{FreshConstBound}(a,b))}{(}"
+    }
+  ],
+  "repairs": [
+    {
+      "kind": "frame-space-reservation",
+      "path": "content/many-valued-logic/sequent-calculus/structural-rules.tex",
+      "namespace": [
+        "mvl",
+        "seq",
+        "str"
+      ],
+      "reserved_space": "16\\baselineskip",
+      "source_change": null,
+      "reason": "Measured split proof frame crosses the text-area bottom",
+      "observed_overflow_pt": 3.13727
+    },
+    {
+      "kind": "display-margin",
+      "path": "content/incompleteness/arithmetization-syntax/proofs-in-ax.tex",
+      "namespace": [
+        "inc",
+        "art",
+        "pax"
+      ],
+      "source_change": null,
+      "reason": "Admit the existing long QR quantifier row within the unchanged linewidth",
+      "old_multlinegap_pt": 10,
+      "new_multlinegap_pt": 0,
+      "observed_overflow_pt": 10.39508
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "open-logic-remaining-layout.sty",
+      "sha256": "6d715be8cd28c8eacecfabff8dc266dda28a16f140bb918c17d85a36a793df71"
+    },
+    {
+      "path": "open-logic-page-layout.sty",
+      "sha256": "8961d584b10e09e649c73435e852b5dfb9ebe267cf1a1e1d43d931ab5ede328c"
+    }
+  ],
+  "scope": "Generation and exact source invariants only. Native execution and rendered-page review have separate reports."
+}

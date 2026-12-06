@@ -8,6 +8,22 @@ and packages the resulting native MathML in a deterministic EPUB3.
 
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import argparse
 import base64
 import copy
@@ -34,7 +50,7 @@ EPUB_OUTPUT = BUILD / "openlogic-bn-Beng-IN-through-representability.epub"
 STATUS_PATH = REPO / "evidence" / "DRAFT_STATUS.json"
 MANIFEST_PATH = REPO / "evidence" / "FULL_SOURCE_MANIFEST.jsonl"
 CONFIG_PATH = REPO / "upstream" / "open-logic-config.sty"
-BIB_PATH = REPO / "bn-Beng-IN" / "bib" / "open-logic.bib"
+BIB_PATH = _olp_live_path(REPO, "bib", "open-logic.bib")
 FONT_REGULAR = REPO / "fonts" / "NotoSerifBengali-Regular.ttf"
 FONT_BOLD = REPO / "fonts" / "NotoSerifBengali-Bold.ttf"
 FONT_LICENSE = REPO / "fonts" / "Noto-fonts-LICENSE.txt"
@@ -1509,7 +1525,7 @@ def build_semantic_input() -> tuple[Path, dict, dict[str, dict]]:
     source_paths: dict[str, str] = {}
     for uid in EXPECTED_UNITS:
         row = manifest[uid]
-        target = REPO / "bn-Beng-IN" / row["source_path"]
+        target = _olp_live_path(REPO, row["source_path"])
         require(target.is_file(), f"translated target missing: {target}")
         raw = target.read_text(encoding="utf-8")
         raw_units.append((uid, raw))

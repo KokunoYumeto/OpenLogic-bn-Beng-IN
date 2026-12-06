@@ -6,6 +6,22 @@ namespace so alternate historical versions cannot overwrite one another.
 
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import collections
 import hashlib
 import json
@@ -189,7 +205,7 @@ def main():
     order = edition_order(rows)
     units = {}
     for row in order:
-        path = REPO / "bn-Beng-IN" / row["source_path"]
+        path = _olp_live_path(REPO, row["source_path"])
         pass  # V2: historical fixed-input assertion replaced by current build checks.
         units[row["unit_id"]] = path.read_text(encoding="utf-8")
     heading_options = []
@@ -688,7 +704,7 @@ GPT-6 Astra Pro: সম্পূর্ণ সংস্করণের পুন�
     parts.append(r"""
 \nocite{Frege1953,Peter1967}
 \bibliographystyle{plainnat}
-\bibliography{../../bn-Beng-IN/bib/open-logic}
+\bibliography{../../bib/open-logic}
 \end{document}
 """)
     tex = BUILD / "openlogic-bn-Beng-IN-complete.tex"

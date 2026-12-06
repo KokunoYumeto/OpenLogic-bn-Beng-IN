@@ -2,6 +2,22 @@
 
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import hashlib
 import json
 from pathlib import Path
@@ -86,7 +102,7 @@ def main() -> None:
         source_path = row["source_path"]
         assert source_path.startswith("content/") and ".." not in Path(source_path).parts
         original = REPO / "upstream" / source_path
-        target = REPO / "bn-Beng-IN" / source_path
+        target = _olp_live_path(REPO, source_path)
         assert original.stat().st_size == row["source_bytes"] and digest(original) == row["source_sha256"]
         assert digest(target) == checks[row["unit_id"]]["target_sha256"]
         add_exact(files, original.relative_to(REPO).as_posix())
@@ -96,7 +112,7 @@ def main() -> None:
         "upstream/open-logic-config.sty", "upstream/open-logic-complete-config.sty",
         "upstream/open-logic-locale.sty", "upstream/open-logic-envs.sty",
         "upstream/open-logic-complete.tex", "upstream/bib/open-logic.bib",
-        "upstream/bib/natbib-oup.bst", "bn-Beng-IN/bib/open-logic.bib",
+        "upstream/bib/natbib-oup.bst", "bib/open-logic.bib",
         "evidence/BIBLIOGRAPHY_CORRECTIONS.json",
         "evidence/BIBLIOGRAPHY_OPTIONAL_URL_DISPOSITION_2026-10-01.md",
         "evidence/SOURCE_NORMALIZATIONS.jsonl",

@@ -1,0 +1,198 @@
+{
+  "language": "bn",
+  "witnesses": [
+    {
+      "path": "open-logic-config.sty",
+      "sha256": "a9813499a1a9676bfdfc7a33092175e41c6fafc5f98830219a9afe9c6006f78c",
+      "name_bindings": 0,
+      "caption_keys": [],
+      "conjunction_keys": []
+    },
+    {
+      "path": "open-logic-locale.sty",
+      "sha256": "9aee4c071c63f939773a7a3b50ebaf24fbf28bc7dc6e15386a1cc46fb24fd6a0",
+      "name_bindings": 28,
+      "caption_keys": [
+        "theorem",
+        "example",
+        "definition",
+        "lemma",
+        "proposition",
+        "corollary",
+        "problem",
+        "problems",
+        "remark",
+        "axiom",
+        "note",
+        "case",
+        "convention",
+        "history",
+        "reading",
+        "photocredits",
+        "appendix",
+        "appendices",
+        "OLP",
+        "OLT",
+        "contents",
+        "chapter",
+        "part",
+        "figure",
+        "table",
+        "proof",
+        "bib",
+        "license",
+        "instigator",
+        "editorialboard",
+        "contributors",
+        "OLTlink"
+      ],
+      "conjunction_keys": []
+    },
+    {
+      "path": "bn/repo/tools/prepare_full_edition.py",
+      "sha256": "e14946c2009190278a28e3a38b669912349610f5f174f8e781d1294571817885",
+      "scoped_reference_bindings": [
+        {
+          "command": "crefname",
+          "type": "enumi",
+          "singular": "দফা",
+          "plural": "দফাগুলি",
+          "source_character_interval": [
+            34095,
+            34125
+          ]
+        },
+        {
+          "command": "Crefname",
+          "type": "enumi",
+          "singular": "দফা",
+          "plural": "দফাগুলি",
+          "source_character_interval": [
+            34125,
+            34155
+          ]
+        },
+        {
+          "command": "crefname",
+          "type": "enumii",
+          "singular": "দফা",
+          "plural": "দফাগুলি",
+          "source_character_interval": [
+            34156,
+            34187
+          ]
+        },
+        {
+          "command": "Crefname",
+          "type": "enumii",
+          "singular": "দফা",
+          "plural": "দফাগুলি",
+          "source_character_interval": [
+            34187,
+            34218
+          ]
+        },
+        {
+          "command": "crefname",
+          "type": "chapter",
+          "singular": "অধ্যায়",
+          "plural": "অধ্যায়গুলি",
+          "source_character_interval": [
+            34219,
+            34259
+          ]
+        },
+        {
+          "command": "Crefname",
+          "type": "chapter",
+          "singular": "অধ্যায়",
+          "plural": "অধ্যায়গুলি",
+          "source_character_interval": [
+            34259,
+            34299
+          ]
+        },
+        {
+          "command": "crefname",
+          "type": "section",
+          "singular": "অনুচ্ছেদ",
+          "plural": "অনুচ্ছেদগুলি",
+          "source_character_interval": [
+            34300,
+            34342
+          ]
+        },
+        {
+          "command": "Crefname",
+          "type": "section",
+          "singular": "অনুচ্ছেদ",
+          "plural": "অনুচ্ছেদগুলি",
+          "source_character_interval": [
+            34342,
+            34384
+          ]
+        },
+        {
+          "command": "crefname",
+          "type": "equation",
+          "singular": "সমীকরণ",
+          "plural": "সমীকরণগুলি",
+          "source_character_interval": [
+            34525,
+            34564
+          ]
+        },
+        {
+          "command": "Crefname",
+          "type": "equation",
+          "singular": "সমীকরণ",
+          "plural": "সমীকরণগুলি",
+          "source_character_interval": [
+            34564,
+            34603
+          ]
+        }
+      ],
+      "preserved_existing_bindings": true
+    }
+  ],
+  "exact_name_bindings": 44,
+  "caption_fallback_keys": [
+    "probd"
+  ],
+  "conjunctions": {
+    "crefpairconjunction": " ও ",
+    "crefmiddleconjunction": ", ",
+    "creflastconjunction": " ও ",
+    "crefpairgroupconjunction": " ও ",
+    "crefmiddlegroupconjunction": ", ",
+    "creflastgroupconjunction": " ও ",
+    "crefrangeconjunction": "--"
+  },
+  "new_pair_word": " ও ",
+  "derived_forms": {},
+  "structural_reference_decisions": [
+    {
+      "decision": "Use the supplied complete-reader part caption for the missing part reference interface; the generated caption table also contains ভাগ, and is not rewritten.",
+      "type": "part",
+      "source_path": "bn/repo/tools/prepare_full_edition.py",
+      "source_sha256": "e14946c2009190278a28e3a38b669912349610f5f174f8e781d1294571817885",
+      "source_caption": "অংশ",
+      "other_generated_caption": "ভাগ",
+      "singular": "অংশ",
+      "plural": "অংশ",
+      "plural_scope": "The same attested counter label precedes a numeral pair/range; no separate lexical plural is claimed."
+    },
+    {
+      "type": "page",
+      "decision": "Use the installed native Babel page caption in the previously English page-reference interface.",
+      "source_path": "babel/locale/bn/babel-bn.ini",
+      "source_sha256": "f84e0ee53b501a417dec45e930168de4fba97af6807b95376407a54b5f8848a5",
+      "exact_source_line": "page = পৃষ্ঠা",
+      "singular": "পৃষ্ঠা",
+      "plural": "পৃষ্ঠা",
+      "plural_scope": "The same supplied page caption precedes one number, a pair, or a range; no new lexical plural is asserted."
+    }
+  ],
+  "scope": "Names, finite source-derived structural formats and conjunction initialization only; labels, counters, target selection and translated source bytes are unchanged. Complete and standalone native fixtures test the emitted interface."
+}

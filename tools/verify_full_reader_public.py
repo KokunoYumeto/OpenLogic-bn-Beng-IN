@@ -14,12 +14,12 @@ REPO = Path(__file__).resolve().parents[1]
 OWNER_REPO = "KokunoYumeto/OpenLogic-bn-Beng-IN"
 PAGES_URL = "https://kokunoyumeto.github.io/OpenLogic-bn-Beng-IN/"
 RAW_PATHS = (
-    "bn-Beng-IN/content/first-order-logic/syntax-and-semantics/satisfaction.tex",
-    "bn-Beng-IN/content/model-theory/lindstrom/ls-property.tex",
-    "bn-Beng-IN/content/model-theory/lindstrom/lindstrom-proof.tex",
-    "bn-Beng-IN/content/proof-theory/sequent-calculus/rules-mG3i.tex",
-    "bn-Beng-IN/content/lambda-calculus/syntax/terms.tex",
-    "bn-Beng-IN/content/proof-theory/proof-search/search-algorithm.tex",
+    "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+    "content/model-theory/lindstrom/ls-property.tex",
+    "content/model-theory/lindstrom/lindstrom-proof.tex",
+    "content/proof-theory/sequent-calculus/rules-mG3i.tex",
+    "content/lambda-calculus/syntax/terms.tex",
+    "content/proof-theory/proof-search/search-algorithm.tex",
     "evidence/GPT6_SOL_REDO_UNIT_REVIEWS.jsonl",
     "evidence/GPT6_SOL_REDO_PRODUCTION_SCRIPT_CHECK.json",
     "evidence/SOURCE_MODEL_PROVENANCE_722.json",

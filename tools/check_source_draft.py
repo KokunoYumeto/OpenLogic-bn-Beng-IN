@@ -4,6 +4,22 @@ Math parity is a whole-unit multiset check. It does not certify formula position
 proof correctness, or translated prose; those require the separate review record.
 """
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import collections
 import hashlib
 import json
@@ -191,7 +207,7 @@ def hline_tokenization(text):
 
 checked_ids = []
 for row in rows:
-    target_path = repo / "bn-Beng-IN" / row["source_path"]
+    target_path = _olp_live_path(repo, row["source_path"])
     if not target_path.exists():
         continue
     source_path = repo / "upstream" / row["source_path"]

@@ -1,0 +1,53 @@
+{
+  "schema": "olp-live-paths/1",
+  "language": "bn",
+  "inventory_rows": 5,
+  "audit_rows": 18,
+  "dispositions": {
+    "archived-modified-documentation": 1,
+    "live-configuration": 1,
+    "not-supplied": 1,
+    "live-script": 10,
+    "archived-driver": 1,
+    "live-manifest": 1,
+    "archived-original-documentation": 1,
+    "live-documentation": 2
+  },
+  "changed_live_files": [
+    "README.en.md",
+    "README.md",
+    "olp-edition.toml",
+    "tools/build_cumulative_semantic_reader.py",
+    "tools/check_source_draft.py",
+    "tools/package_full_edition.py",
+    "tools/package_reader.py",
+    "tools/package_sets.py",
+    "tools/prepare_full_edition.py",
+    "tools/prepare_reader.py",
+    "tools/prepare_sets_print.py",
+    "tools/verify_full_reader_public.py",
+    "tools/verify_segment_canon.py",
+    "units.jsonl"
+  ],
+  "archived_drivers": [
+    {
+      "old_path": "tools/sets-preamble.tex",
+      "new_path": "edition/previous-drivers/tools/sets-preamble.tex",
+      "sha256": "6850e585f7241d36462ef88d3983585eb74fc71057f3f2f21fb6a56a8947cc62"
+    }
+  ],
+  "historical_evidence_changed": [],
+  "unresolved_live_content_references": [],
+  "release_urls_policy": "All HTTP(S) URL bytes retained; local active paths are mapped independently",
+  "execution_scope": "Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool",
+  "archived_documentation": [
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "3cea497079585186d587273a655c200445fa5396a6fb4e20127981e2db1c1c5d",
+      "bytes": 15778,
+      "exact_original_move": true
+    }
+  ],
+  "readme_migration": "README_MIGRATION.json"
+}

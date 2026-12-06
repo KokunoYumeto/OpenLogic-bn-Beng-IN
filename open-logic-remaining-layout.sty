@@ -1,0 +1,15 @@
+% Bounded reader page remedies; new code MIT.
+
+% Reserve room only in the measured many-valued rule unit.
+\AtBeginEnvironment{defish}{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{mvl}} and test {\ifdefstring{\theolchapter}{seq}} and test {\ifdefstring{\theolsection}{str}}}{%
+  \typeout{OLP-REMAINING-FRAME bn mvl/seq/str; reserve=\the\dimexpr16\baselineskip\relax}%
+  \Needspace{16\baselineskip}}{}%
+}
+
+% The measured first multline row needs the display margin glue.
+\AtBeginEnvironment{multline*}{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{inc}} and test {\ifdefstring{\theolchapter}{art}} and test {\ifdefstring{\theolsection}{pax}}}{%
+  \setlength\multlinegap{0pt}%
+  \typeout{OLP-REMAINING-MULTLINE bn inc/art/pax; gap=0pt}}{}%
+}

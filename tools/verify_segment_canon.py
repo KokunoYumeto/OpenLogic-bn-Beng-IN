@@ -60,7 +60,7 @@ def main() -> None:
         source_path = item["source_path"]
         assert source_path.startswith("content/") and ".." not in Path(source_path).parts
         source = checked_file("upstream/" + source_path)
-        target = checked_file("bn-Beng-IN/" + source_path)
+        target = checked_file('' + source_path)
         assert len(source) == item["source_bytes"] and sha256(source) == item["source_sha256"]
         assert sha256(target) == unit_checks[uid]["target_sha256"]
         assert len(unit_rows) == unit_checks[uid]["source_blocks"] == unit_checks[uid]["target_blocks"]
@@ -68,7 +68,7 @@ def main() -> None:
         for number, row in enumerate(unit_rows, 1):
             assert row["segment_id"] == f"{uid}-B{number:03d}"
             assert row["source_path"] == source_path
-            assert row["translation_path"] == "bn-Beng-IN/" + source_path
+            assert row["translation_path"] == '' + source_path
             assert row["source_file_sha256"] == sha256(source)
             assert row["translation_file_sha256"] == sha256(target)
             check_span(source, row["source_span"])

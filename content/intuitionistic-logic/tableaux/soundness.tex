@@ -1,0 +1,256 @@
+% Part: intuitionistic-logic
+% Chapter: tableaux
+% Section: soundness
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[bn]{int}{tab}{sou}
+
+\olsection{স্বজ্ঞাবাদী \usetoken{P}{tableau}-র বিশুদ্ধতা}
+
+\begin{explain}
+  স্বজ্ঞাবাদী !!{tableau}s বিশুদ্ধ দেখাতে হলে প্রমাণ করতে হবে:
+  \[
+  \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1], \sFmla{\False}{!A}[1]
+  \]
+  দিয়ে বদ্ধ !!{tableau} থাকলে $!B_1, \dots, !B_n \Entails !A$।
+  এর প্রতিবিপরীত রূপ প্রমাণ করা সহজ: কোনো মডেল~$\mModel{M}$
+  ও জগৎ~$w$-তে সব $i=1$, \dots,~$n$-এর জন্য
+  $\mSat{M}{!B_i}[w]$ হলে কিন্তু
+  % BN-SRC-413: প্রতিবাদী মডেলে সিদ্ধান্ত অসত্য হওয়া চাই।
+  $\mSat/{M}{!A}[w]$ হলে, কোনো !!{tableau} বদ্ধ হতে পারে না।
+  এমন প্রতিমডেল দেখায় যে !!{tableau}-র প্রাথমিক
+  অনুমিতিগুলি পরিতৃপ্তিযোগ্য। প্রমাণের কৌশল: !!a{tableau}-র
+  কোনো শাখার সব পূর্বসূচিযুক্ত !!{formula}s পরিতৃপ্তিযোগ্য হলে
+  যেকোনো বিধি প্রয়োগে অন্তত একটি প্রসারিত শাখা পরিতৃপ্তিযোগ্য
+  থাকে। বদ্ধ শাখা অপরিতৃপ্তিযোগ্য; তাই পরিতৃপ্তিযোগ্য পূর্বসূচিযুক্ত
+  !!{formula}s-এর সেট দিয়ে শুরু করা যেকোনো !!{tableau}-তে
+  অন্তত একটি উন্মুক্ত শাখা থাকবে।
+
+  % BN-SRC-414: এই বিশুদ্ধতার যুক্তি স্বজ্ঞাবাদী ক্ষেত্রের।
+  স্বজ্ঞাবাদী ক্ষেত্রে এই কৌশল প্রয়োগ করতে
+  ``পরিতৃপ্তিযোগ্য''-র সংজ্ঞা সম্পর্ক ও পূর্বসূচির জন্য প্রসারিত
+  করতে হবে। তা করলে বাকি প্রমাণ সরল।
+\end{explain}
+
+\begin{defn}
+  % BN-SRC-762: মধ্যবর্তী উপসর্গ বাদ থাকলে শুধু এক-ধাপের শর্ত থেকে সব প্রসারণের সম্পর্ক অনুসৃত হয় না।
+  ধরি, $P$ এমন পূর্বসূচির সেট, যার প্রত্যেক উপাদানের সমস্ত
+  অশূন্য প্রারম্ভিক খণ্ডও সেটটির উপাদান; অর্থাৎ
+  $P \subseteq (\PosInt)^* \setminus \{\emptyseq\}$;
+  আর $\mModel{M}$ একটি মডেল। অপেক্ষক~$f\colon P \to W$-কে
+  $\mModel{M}$-এ~$P$-র \emph{ব্যাখ্যা} বলি, যদি
+  $\sigma$ ও $\sigma.n$ উভয়ই~$P$-তে থাকলে
+  $Rf(\sigma)f(\sigma.n)$ হয়।
+
+  পূর্বসূচি~$P$-র একটি ব্যাখ্যার সাপেক্ষে সংজ্ঞায়িত করি:
+  \begin{enumerate}
+  \item $\mModel{M}$, $\sFmla{\True}{!A}[\sigma]$
+    পরিতৃপ্ত করে তখন এবং কেবল তখনই, যখন $\mSat{M}{!A}[f(\sigma)]$।
+  \item $\mModel{M}$, $\sFmla{\False}{!A}[\sigma]$
+    পরিতৃপ্ত করে তখন এবং কেবল তখনই, যখন $\mSat/{M}{!A}[f(\sigma)]$।
+  \end{enumerate}
+\end{defn}
+
+লক্ষ করুন, $R$ প্রতিবিম্বী ও পরিযায়ী, আর $\sigma.{*}$
+বোঝায় $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots।
+তাই $Rf(\sigma)f(\sigma.{*})$-ও হয়।
+
+\begin{defn}
+  $\Gamma$ পূর্বসূচিযুক্ত !!{formula}s-এর সেট এবং
+  $P(\Gamma)$ এতে উপস্থিত পূর্বসূচিগুলি এবং তাদের সমস্ত
+  অশূন্য প্রারম্ভিক খণ্ডের সেট ধরি। $f$ যদি
+  $\mModel{M}$-এ~$P(\Gamma)$-র ব্যাখ্যা হয়, তবে
+  $\mModel{M}$, $\Gamma$-র প্রতিটি পূর্বসূচিযুক্ত !!{formula}
+  $f$-এর সাপেক্ষে পরিতৃপ্ত করলে বলি $\mModel{M}$,
+  $\Gamma$-কে $f$-এর সাপেক্ষে পরিতৃপ্ত করে;
+  লিখি $\mSat{M}{\Gamma}[f]$। $\Gamma$ \emph{পরিতৃপ্তিযোগ্য}
+  তখন এবং কেবল তখনই, যখন এমন মডেল~$\mModel{M}$ ও $P(\Gamma)$-র
+  ব্যাখ্যা~$f$ আছে, যাতে $\mSat{M}{\Gamma}[f]$।
+\end{defn}
+
+\begin{prop}
+  $\Gamma$-তে কোনো !!{formula}~$!A$ ও পূর্বসূচি~$\sigma$-র
+  জন্য $\sFmla{\True}{!A}[\sigma]$ এবং
+  $\sFmla{\False}{!A}[\sigma.{*}]$ উভয়ই থাকলে, অথবা
+  $\sFmla{\True}{\lfalse}[\sigma]$ থাকলে, $\Gamma$
+  অপরিতৃপ্তিযোগ্য।
+\end{prop}
+
+\begin{proof}
+  সব সময় $\mSat/{M}{\lfalse}[f(\sigma)]$; তাই
+  % BN-SRC-415: অসত্যতার উপসর্গ ফিরিয়ে অভিগম্য জগতে সত্যতার সংরক্ষণ ব্যবহার।
+  $\sFmla{\True}{\lfalse}[\sigma]$-যুক্ত $\Gamma$
+  অপরিতৃপ্তিযোগ্য।
+
+  অন্য ক্ষেত্রেও কোনো মডেল~$\mModel{M}$ এবং
+  $P(\Gamma)$-র ব্যাখ্যা~$f$ একসঙ্গে উভয় চিহ্নিত সূত্র
+  পরিতৃপ্ত করতে পারে না। $\mSat{M}{!A}[f(\sigma)]$ হলে,
+  $Rf(\sigma)f(\sigma.{*})$ এবং
+  \olref[sem][rel]{prop:true-monotonic} অনুযায়ী
+  $\mSat{M}{!A}[f(\sigma.{*})]$। ফলে
+  $\mSat{M}{!A}[f(\sigma)]$ এবং
+  $\mSat/{M}{!A}[f(\sigma.{*})]$ একসঙ্গে সম্ভব নয়।
+\end{proof}
+
+\begin{thm}[বিশুদ্ধতা]
+  \ollabel{thm:tableau-soundness}
+  $\Gamma$-র একটি বদ্ধ !!{tableau} থাকলে $\Gamma$
+  অপরিতৃপ্তিযোগ্য।
+\end{thm}
+
+\begin{proof}
+!!a{tableau}-র কোনো শাখায় থাকা !!{signed formula}s-এর
+সেট পরিতৃপ্তিযোগ্য হলে শাখাটিকে পরিতৃপ্তিযোগ্য বলি। অন্তত একটি
+পরিতৃপ্তিযোগ্য শাখা থাকলে !!a{tableau}-টিকে পরিতৃপ্তিযোগ্য বলি।
+
+দেখাব: অনুমানবিধির একটি প্রয়োগে পরিতৃপ্তিযোগ্য
+!!{tableau} প্রসারিত করলেও পরিতৃপ্তিযোগ্য !!{tableau} পাওয়া যায়।
+তাতেই উপপাদ্যটি প্রতিষ্ঠিত হবে। $\Gamma$-র অনুমিতিগুলি
+দিয়ে গঠিত !!{tableau}-তে বিধিগুলি প্রয়োগ করে যেকোনো বদ্ধ
+!!{tableau} পাওয়া যায়। $\Gamma$ পরিতৃপ্তিযোগ্য হলে তার
+প্রতিটি !!{tableau} পরিতৃপ্তিযোগ্য হতো। কিন্তু বদ্ধ
+!!{tableau} স্পষ্টতই পরিতৃপ্তিযোগ্য নয়: তার সব শাখা বদ্ধ,
+আর বদ্ধ শাখা অপরিতৃপ্তিযোগ্য।
+
+ধরি, আমাদের একটি পরিতৃপ্তিযোগ্য !!{tableau} আছে; অর্থাৎ
+!!a{tableau}-তে অন্তত একটি পরিতৃপ্তিযোগ্য শাখা আছে।
+অনুমানবিধি প্রয়োগে কোনো শাখায় !!{signed formula}s
+যোগ হয় অথবা শাখাটি দুটি শাখায় বিভক্ত হয়। বিধি-প্রয়োগে
+প্রসারিত না-হওয়া কোনো পরিতৃপ্তিযোগ্য শাখা থাকলে সেটি
+প্রসারিত !!{tableau}-তেও পরিতৃপ্তিযোগ্য থাকে। এভাবে
+!!{tableau}-র পরিতৃপ্তিযোগ্যতা রক্ষা হয়; তাই কেবল
+পরিতৃপ্তিযোগ্য শাখায় বিধি প্রয়োগের ক্ষেত্র বিবেচনা করব।
+
+সেই শাখার !!{signed formula}s-এর সেট $\Gamma$ ধরি এবং
+যার ওপর বিধিটি প্রয়োগ করা হয় সেই !!{signed formula}-কে
+$\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
+বিভক্ত না হলে, নতুন সিদ্ধান্তগুলি-সহ $\Gamma$ যে পরিতৃপ্তিযোগ্য
+থাকে, তা দেখাতে হবে। শাখা বিভক্ত হলে দেখাতে হবে, ফলে
+পাওয়া দুটি শাখার অন্তত একটি পরিতৃপ্তিযোগ্য।
+\begin{enumerate}
+\item $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$-তে
+  $\TRule{\True}{\lnot}$ প্রয়োগে শাখা প্রসারিত হয়। প্রসারিত
+  শাখায় !!{signed formula}s-এর সেট
+  $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.{*}]\}$। ধরি
+  $\mSat{M}{\Gamma}[f]$। বিশেষত
+  $\mSat{M}{\lnot !B}[f(\sigma)]$। তাই $Rf(\sigma)w$-যুক্ত
+  যেকোনো $w$-র জন্য $\mSat/{M}{!B}[w]$; এর মধ্যে
+  $f(\sigma.{*})$-ও আছে। অতএব $\mModel{M}$,
+  $\sFmla{\False}{!B}[\sigma.{*}]$-কে $f$-এর সাপেক্ষে
+  পরিতৃপ্ত করে।
+\item $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$-তে
+  $\TRule{\False}{\lnot}$ প্রয়োগে শাখা প্রসারিত হলে:
+  অনুশীলন।
+\item $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$-তে
+  $\TRule{\True}{\land}$ প্রয়োগে শাখায় দুটি নতুন
+  !!{signed formula}s যোগ হয়:
+  $\sFmla{\True}{!B}[\sigma]$ এবং
+  $\sFmla{\True}{!C}[\sigma]$। ধরি
+  $\mSat{M}{\Gamma}[f]$; বিশেষত
+  $\mSat{M}{!B \land !C}[f(\sigma)]$। তবে
+  $\mSat{M}{!B}[f(\sigma)]$ এবং
+  $\mSat{M}{!C}[f(\sigma)]$। অর্থাৎ $\mModel{M}$,
+  $\sFmla{\True}{!B}[\sigma]$ ও
+  $\sFmla{\True}{!C}[\sigma]$ উভয়কে $f$-এর সাপেক্ষে
+  পরিতৃপ্ত করে।
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$-তে
+  % BN-SRC-417: বিধির পূর্বপক্ষে জগতের উপসর্গ ফিরিয়ে দেওয়া।
+  $\TRule{\False}{\lor}$ প্রয়োগে শাখা প্রসারিত হলে:
+  অনুশীলন।
+\item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$-তে
+  $\TRule{\False}{\lif}$ প্রয়োগে শাখায় দুটি নতুন
+  !!{signed formula}s যোগ হয়:
+  $\sFmla{\True}{!B}[\sigma.n]$ এবং
+  $\sFmla{\False}{!C}[\sigma.n]$। এখানে $\sigma.n$
+  শাখায় নতুন পূর্বসূচি, অর্থাৎ $\sigma.n \notin P(\Gamma)$।
+  এখানে প্রারম্ভিক খণ্ডগুলিও ব্যবহৃত ধরে নেওয়ায় নতুন পূর্বসূচির
+  কোনো প্রসারণ আগের শাখায় নেই।
+
+  $\Gamma$ পরিতৃপ্তিযোগ্য বলে এমন মডেল~$\mModel{M}$ ও
+  $P(\Gamma)$-র ব্যাখ্যা~$f$ আছে, যাতে
+  $\mSat{M}{\Gamma}[f]$; বিশেষত
+  $\mSat/{M}{!B \lif !C}[f(\sigma)]$। দেখাতে হবে,
+  % BN-SRC-416: নতুন উপসর্গে বিধির প্রকৃত দুই সিদ্ধান্ত যোগ।
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$ পরিতৃপ্তিযোগ্য। এজন্য
+  $P(\Gamma) \cup \{\sigma.n\}$-র একটি ব্যাখ্যা সংজ্ঞায়িত করি।
+
+  $\mSat/{M}{!B \lif !C}[f(\sigma)]$ বলে এমন
+  $w \in W$ আছে যাতে $Rf(\sigma)w$,
+  $\mSat{M}{!B}[w]$ এবং $\mSat/{M}{!C}[w]$।
+  $f'$ অপেক্ষকটি $f$-এর মতোই নিই, শুধু
+  $f'(\sigma.n) = w$। যেহেতু
+  $f'(\sigma) = f(\sigma)$ এবং $Rf(\sigma)w$, তাই
+  $Rf'(\sigma)f'(\sigma.n)$; সুতরাং $f'$ হলো
+  $P(\Gamma) \cup \{\sigma.n\}$-র একটি ব্যাখ্যা। নতুন পূর্বসূচির
+  কোনো পূর্বস্থিত সন্তান নেই বলে পুরোনো অন্য সম্পর্ক-শর্তও
+  অক্ষত; নতুন সেটটিও প্রারম্ভিক খণ্ড নেওয়ার অধীনে বদ্ধ। স্পষ্টতই
+  $\mSat{M}{!B}[f'(\sigma.n)]$ ও
+  $\mSat/{M}{!C}[f'(\sigma.n)]$। সব
+  $\sigma' \in P(\Gamma)$-র জন্য
+  $f(\sigma') = f'(\sigma')$ বলে $\mSat{M}{\Gamma}[f']$।
+  অতএব $\mModel{M}, f'$ নিচের সেট পরিতৃপ্ত করে:
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$।
+\end{enumerate}
+এবার দুটি শাখায় বিভক্ত হওয়ার বিধিগুলি দেখি।
+\begin{enumerate}
+\item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$-তে
+  $\TRule{\False}{\land}$ প্রয়োগ করলে দুটি শাখা হয়:
+  বাম শাখায় $\sFmla{\False}{!B}[\sigma]$ এবং ডান শাখায়
+  $\sFmla{\False}{!C}[\sigma]$। ধরি
+  $\mSat{M}{\Gamma}[f]$; বিশেষত
+  $\mSat/{M}{!B \land !C}[f(\sigma)]$। তখন
+  $\mSat/{M}{!B}[f(\sigma)]$ অথবা
+  $\mSat/{M}{!C}[f(\sigma)]$। প্রথম ক্ষেত্রে
+  $\mModel{M}, f$ চিহ্নিত সূত্র
+  $\sFmla{\False}{!B}[\sigma]$ পরিতৃপ্ত করে, অর্থাৎ
+  বাম শাখা পরিতৃপ্তিযোগ্য। দ্বিতীয় ক্ষেত্রে
+  $\mModel{M}, f$ চিহ্নিত সূত্র
+  $\sFmla{\False}{!C}[\sigma]$ পরিতৃপ্ত করে, অর্থাৎ
+  ডান শাখা পরিতৃপ্তিযোগ্য।
+\item $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$-তে
+  $\TRule{\True}{\lor}$ প্রয়োগে শাখা প্রসারিত হলে:
+  অনুশীলন।
+\item $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$-তে
+  $\TRule{\True}{\lif}$ প্রয়োগে শাখা প্রসারিত হলে:
+  অনুশীলন।
+\end{enumerate}
+\end{proof}
+
+\begin{prob}
+\olref[int][tab][sou]{thm:tableau-soundness}-এর প্রমাণ
+সম্পূর্ণ করুন।
+\end{prob}
+
+\begin{cor}
+\ollabel{cor:entailment-soundness}
+$\Gamma \Proves !A$ হলে $\Gamma \Entails !A$।
+\end{cor}
+
+\begin{proof}
+  $\Gamma \Proves !A$ হলে কোনো
+  $!B_1$, \dots, $!B_n \in \Gamma$-র জন্য
+  $\Delta = \{\sFmla{\False}{!A}[1], \sFmla{\True}{!B_1}[1],
+  \dots, \sFmla{\True}{!B_n}[1]\}$-র বদ্ধ !!{tableau}
+  আছে। দেখাতে হবে $\Gamma \Entails !A$। অন্যথায় কোনো
+  মডেল~$\mModel{M}$ ও $w$-তে সব $i=1$, \dots,~$n$-এর
+  জন্য $\mSat{M}{!B_i}[w]$, অথচ
+  $\mSat/{M}{!A}[w]$। $f(1) = w$ ধরি। তাহলে $f$,
+  $\mModel{M}$-এ~$P(\Delta)$-র একটি ব্যাখ্যা, এবং
+  $\mModel{M}$, $\Delta$-কে $f$-এর সাপেক্ষে পরিতৃপ্ত করে।
+  কিন্তু \olref{thm:tableau-soundness} অনুযায়ী
+  বদ্ধ !!{tableau} থাকায় $\Delta$ অপরিতৃপ্তিযোগ্য—বিরোধ।
+  % BN-SRC-418: অনুসিদ্ধান্তের সিদ্ধান্ত অর্থগত ফলন; নিষ্পাদনযোগ্যতা নয়।
+  তাই $\Gamma \Entails !A$।
+\end{proof}
+
+\begin{cor}
+\ollabel{cor:weak-soundness}
+$\Proves !A$ হলে $!A$ সব মডেলে সত্য।
+\end{cor}
+
+\end{document}

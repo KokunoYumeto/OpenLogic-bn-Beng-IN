@@ -1,0 +1,12 @@
+english	translation	forms	token	set_in	uses	decision
+Stages-are-key	পর্যায়গুলি মূলভিত্তি	"{""macro_body"": ""\\emph{পর্যায়গুলি মূলভিত্তি}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	পর্যায়গুলি ক্রমবিন্যস্ত	"{""macro_body"": ""\\emph{পর্যায়গুলি ক্রমবিন্যস্ত}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	পর্যায়গুলিতে সঞ্চয় হয়	"{""macro_body"": ""\\emph{পর্যায়গুলিতে সঞ্চয় হয়}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	পর্যায়গুলি চলতে থাকে	"{""macro_body"": ""\\emph{পর্যায়গুলি চলতে থাকে}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	পর্যায়গুলি অসীমতায় পৌঁছয়	"{""macro_body"": ""\\emph{পর্যায়গুলি অসীমতায় পৌঁছয়}""}"	\stagesinf	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	আকার-সীমার নীতি	"{""macro_body"": ""\\emph{আকার-সীমার নীতি}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	পর্যায়গুলি নিঃশেষ করা যায় না	"{""macro_body"": ""\\emph{পর্যায়গুলি নিঃশেষ করা যায় না}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	সেট দ্বারা সূচিত প্রতিটি পর্যায়-পরিবারের পরে একটি পর্যায় আছে	"{""macro_body"": ""\\emph{সেট দ্বারা সূচিত প্রতিটি পর্যায়-পরিবারের পরে একটি পর্যায় আছে}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ পরমাণু: 	"{""macro_body"": ""$#3$ পরমাণু: ""}"	\indcase*	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:indcase*; exact_source_phrase_parameterized
+exercise.	অনুশীলন।	"{""macro_body"": ""অনুশীলন।""}"	\indcase!	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:indcase!; native_reference_name_with_punctuation
+equation	সমীকরণ	"{""singular"": ""সমীকরণ"", ""plural"": ""সমীকরণগুলি"", ""capital_singular"": ""সমীকরণ"", ""capital_plural"": ""সমীকরণগুলি""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

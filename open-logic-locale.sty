@@ -1,0 +1,57 @@
+% Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
+\setlocalecaption{bengali}{theorem}{উপপাদ্য}
+\setlocalecaption{bengali}{example}{উদাহরণ}
+\setlocalecaption{bengali}{definition}{সংজ্ঞা}
+\setlocalecaption{bengali}{lemma}{সহায়ক উপপাদ্য}
+\setlocalecaption{bengali}{proposition}{প্রস্তাব}
+\setlocalecaption{bengali}{corollary}{অনুসিদ্ধান্ত}
+\setlocalecaption{bengali}{problem}{অনুশীলন}
+\setlocalecaption{bengali}{problems}{অনুশীলন}
+\setlocalecaption{bengali}{remark}{মন্তব্য}
+\setlocalecaption{bengali}{axiom}{স্বতঃসিদ্ধ}
+\setlocalecaption{bengali}{note}{টীকা}
+\setlocalecaption{bengali}{case}{ক্ষেত্র}
+\setlocalecaption{bengali}{convention}{রীতি}
+\setlocalecaption{bengali}{history}{ঐতিহাসিক টীকা}
+\setlocalecaption{bengali}{reading}{অতিরিক্ত পাঠ}
+\setlocalecaption{bengali}{photocredits}{ছবির স্বীকৃতি}
+\setlocalecaption{bengali}{appendix}{পরিশিষ্ট}
+\setlocalecaption{bengali}{appendices}{পরিশিষ্ট}
+\setlocalecaption{bengali}{OLP}{ওপেন লজিক প্রকল্প}
+\setlocalecaption{bengali}{OLT}{ওপেন লজিক পাঠ}
+\setlocalecaption{bengali}{contents}{সূচিপত্র}
+\setlocalecaption{bengali}{chapter}{অধ্যায়}
+\setlocalecaption{bengali}{part}{ভাগ}
+\setlocalecaption{bengali}{figure}{চিত্র}
+\setlocalecaption{bengali}{table}{সারণি}
+\setlocalecaption{bengali}{proof}{প্রমাণ}
+\setlocalecaption{bengali}{bib}{গ্রন্থপঞ্জি}
+\AddToHook{begindocument/end}{
+\crefname{thm}{উপপাদ্য}{উপপাদ্য}\Crefname{thm}{উপপাদ্য}{উপপাদ্য}
+\crefname{ex}{উদাহরণ}{উদাহরণ}\Crefname{ex}{উদাহরণ}{উদাহরণ}
+\crefname{defn}{সংজ্ঞা}{সংজ্ঞা}\Crefname{defn}{সংজ্ঞা}{সংজ্ঞা}
+\crefname{lem}{সহায়ক উপপাদ্য}{সহায়ক উপপাদ্য}\Crefname{lem}{সহায়ক উপপাদ্য}{সহায়ক উপপাদ্য}
+\crefname{prop}{প্রস্তাব}{প্রস্তাব}\Crefname{prop}{প্রস্তাব}{প্রস্তাব}
+\crefname{cor}{অনুসিদ্ধান্ত}{অনুসিদ্ধান্ত}\Crefname{cor}{অনুসিদ্ধান্ত}{অনুসিদ্ধান্ত}
+\crefname{prob}{অনুশীলন}{অনুশীলন}\Crefname{prob}{অনুশীলন}{অনুশীলন}
+\crefname{rem}{মন্তব্য}{মন্তব্য}\Crefname{rem}{মন্তব্য}{মন্তব্য}
+\crefname{axiom}{স্বতঃসিদ্ধ}{স্বতঃসিদ্ধ}\Crefname{axiom}{স্বতঃসিদ্ধ}{স্বতঃসিদ্ধ}
+\crefname{note}{টীকা}{টীকা}\Crefname{note}{টীকা}{টীকা}
+\crefname{case}{ক্ষেত্র}{ক্ষেত্র}\Crefname{case}{ক্ষেত্র}{ক্ষেত্র}
+\crefname{conv}{রীতি}{রীতি}\Crefname{conv}{রীতি}{রীতি}
+\crefname{figure}{চিত্র}{চিত্র}\Crefname{figure}{চিত্র}{চিত্র}
+\crefname{table}{সারণি}{সারণি}\Crefname{table}{সারণি}{সারণি}
+}
+
+\setlocalecaption{bengali}{OLP}{ওপেন লজিক প্রকল্প}
+\setlocalecaption{bengali}{OLT}{ওপেন লজিক পাঠ}
+\setlocalecaption{bengali}{license}{ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক লাইসেন্স}
+\setlocalecaption{bengali}{instigator}{উদ্যোক্তা}
+\setlocalecaption{bengali}{editorialboard}{সম্পাদনা পর্ষদ}
+\setlocalecaption{bengali}{contributors}{অবদানকারীরা}
+\setlocalecaption{bengali}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
+
+% Keep the repository URL directly expandable in footer hyperlinks.
+\usetikzlibrary{babel}
+\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+\expandafter\addto\csname extrasbengali\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}

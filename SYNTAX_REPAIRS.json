@@ -1,0 +1,50 @@
+{
+  "schema": "olp-bounded-syntax-repairs/1",
+  "language": "bn",
+  "repairs": [
+    {
+      "path": "content/lambda-calculus/introduction/lambda-computable.tex",
+      "origin": "bn-Beng-IN/content/lambda-calculus/introduction/lambda-computable.tex",
+      "attached_sha256": "83d3b7d4288c4604bbb832d0ceae5abcbe54787b4677d18f8f73b46071c32241",
+      "sha256_before": "9d853c89494ead65b1e69da5836b89e540e050c163e719db9651e3301e6ccb7b",
+      "sha256_after": "c7e70a192e1603036d2c6dcd778f33dec929b6b58a11cc5e5c5979778eb3d209",
+      "old": "$\\num$",
+      "new": "\\texttt{\\string\\num}",
+      "occurrences": 1,
+      "source_lines": [
+        27
+      ],
+      "reason": "Print the literal command name in the BN-SRC-270 annotation; keep every Bengali word and the control-sequence spelling",
+      "evidence": {
+        "source_marker": "BN-SRC-270 TARGET-CORRECTION-BEGIN",
+        "defect": "Argument-taking num consumed the closing math delimiter",
+        "printed_literal": "\\num"
+      }
+    },
+    {
+      "path": "content/first-order-logic/natural-deduction/provability-consistency.tex",
+      "origin": "bn-Beng-IN/content/first-order-logic/natural-deduction/provability-consistency.tex",
+      "attached_sha256": "b10d6471d232f9eedeee793a522fde6c08430f7226a2a74132410918dcb51698",
+      "sha256_before": "5ec6c1bf358d81ab2d49de2f6b036d01cb57fe3c88c61bcd35f2e4bfeaff2206",
+      "sha256_after": "179d23ce373a01a8fc4ef262d10520a71a6628e561ce573b7e7d94f3dcf8b47b",
+      "old": "\\par\\smallskip\\noindent\\textnormal{\\small\\textbf{উৎস-সম্পাদনা (BN-SRC-038):} হিমায়িত ইংরেজি বৃক্ষে একই $\\FalseCl$ অনুমানের আগে $\\RightLabel{\\FalseCl}$ এবং পরে $\\DischargeRule{\\FalseCl}{1}$—দুটি লেবেল-নির্দেশ আছে। দ্বিতীয় নির্দেশটি একই ডান লেবেল আবার বসায় এবং বাঁদিকে অবমুক্তির চিহ্ন দেয়; প্রথম ডান লেবেলটি প্রতিস্থাপিত হয়, দ্বিগুণ ছাপা হয় না। বাংলা বৃক্ষে অতিরিক্ত প্রথম নির্দেশটি বাদ দেওয়া হয়েছে।} % BN-SRC-038 TARGET-CORRECTION-END",
+      "new": "\\par\\smallskip\\noindent\\textnormal{\\small\\textbf{উৎস-সম্পাদনা (BN-SRC-038):} হিমায়িত ইংরেজি বৃক্ষে একই $\\FalseCl$ অনুমানের আগে \\texttt{\\string\\RightLabel\\{\\string\\FalseCl\\}} এবং পরে \\texttt{\\string\\DischargeRule\\{\\string\\FalseCl\\}\\{1\\}}—দুটি লেবেল-নির্দেশ আছে। দ্বিতীয় নির্দেশটি একই ডান লেবেল আবার বসায় এবং বাঁদিকে অবমুক্তির চিহ্ন দেয়; প্রথম ডান লেবেলটি প্রতিস্থাপিত হয়, দ্বিগুণ ছাপা হয় না। বাংলা বৃক্ষে অতিরিক্ত প্রথম নির্দেশটি বাদ দেওয়া হয়েছে।} % BN-SRC-038 TARGET-CORRECTION-END",
+      "occurrences": 1,
+      "source_lines": [
+        75
+      ],
+      "reason": "Print the two proof-command specimens literally in BN-SRC-038, preserving every Bengali word and preventing their global label assignments from altering the next proof",
+      "evidence": {
+        "source_marker": "BN-SRC-038 TARGET-CORRECTION-END",
+        "literal_specimens": [
+          "$\\RightLabel{\\FalseCl}$",
+          "$\\DischargeRule{\\FalseCl}{1}$"
+        ],
+        "native_witness": "records/BN_SRC_038_FINDING.json; layout/bn/pages/bn-src-038-before.png",
+        "command_behavior": "Bussproofs RightLabel and LeftLabel globally assign the next inference label boxes; DischargeRule invokes those setters. The note printed no command name and set a stray left 1 in the following proof."
+      }
+    }
+  ],
+  "source_punctuation_codepoints_preserved": true,
+  "scope": "Finite source/native macro repairs. Actual TeX execution and PDF extraction are separately recorded."
+}

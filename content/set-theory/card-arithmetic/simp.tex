@@ -128,7 +128,7 @@ $\alpha$। কিন্তু সেই যথার্থ খণ্ডের �
 শেষ পর্যন্ত সরলীকরণের ফলটি পাই:
 
 \begin{thm}\ollabel{cardplustimesmax}
-$\cardfont{a},\cardfont{b}$ অসীম অঙ্কবাচক সংখ্যা হলে:
+$\cardfont{a}, \cardfont{b}$ যদি~$0$ ছাড়া অন্য অঙ্কবাচক সংখ্যা হয় এবং তাদের অন্তত একটি অসীম হয়, তবে:
 \[
 	\cardfont{a}
 \cardtimes \cardfont{b} = \cardfont{a} \cardplus \cardfont{b} =
@@ -137,23 +137,18 @@ $\cardfont{a},\cardfont{b}$ অসীম অঙ্কবাচক সংখ্�
 \end{thm}
 
 \begin{proof}
-সাধারণত্ব না হারিয়ে
-$\cardfont{a}=\max(\cardfont{a},\cardfont{b})$
-ধরি। \olref{alphatimesalpha} প্রয়োগ করলে
-$\cardfont{a}\cardtimes\cardfont{a}=\cardfont{a}\leq
-\cardfont{a}\cardplus\cardfont{b}\leq
-\cardfont{a}\cardplus\cardfont{a}\leq
-\cardfont{a}\cardtimes\cardfont{a}$।
-% BN-SRC-811 TARGET-CORRECTION-BEGIN
-\emph{উৎস-সংশোধন-নোট।} প্রদর্শিত চেইনে যোগের
-সমতাই সরাসরি প্রতিষ্ঠিত। গুণের অংশের জন্য
-$1\leq\cardfont{b}\leq\cardfont{a}$ ব্যবহার করি:
-দ্বিতীয় গুণনীয়কের একটি নির্দিষ্ট উপাদানে প্রথম গুণনীয়কটি
-বসিয়ে এবং বড় বর্গে অন্তর্ভুক্ত করে
-$\cardfont{a}\leq\cardfont{a}\cardtimes\cardfont{b}
-\leq\cardfont{a}\cardtimes\cardfont{a}=\cardfont{a}$।
-অতএব গুণফলও একই বৃহত্তম অঙ্কবাচক সংখ্যা।
-% BN-SRC-811 TARGET-CORRECTION-END
+সাধারণত্ব না হারিয়ে ধরি,
+$\cardfont{a} = \max(\cardfont{a}, \cardfont{b})$।
+তাহলে $\cardfont{a}$ অসীম এবং $1 \leq \cardfont{b}
+\leq \cardfont{a}$। সুতরাং \olref[opps]{cardopsmonotone} এবং
+\olref{alphatimesalpha} প্রয়োগ করে পাই:
+\begin{align*}
+	\cardfont{a} &\leq \cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardplus \cardfont{a} \leq \cardfont{a} \cardtimes
+	\cardfont{a} = \cardfont{a}\\
+	\cardfont{a} &= \cardfont{a} \cardtimes 1 \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}
+\end{align*}
 \end{proof}\noindent একইভাবে $\cardfont{a}$ অসীম হলে,
 প্রতিটি সেটের আকার $\leq\cardfont{a}$ এমন
 $\cardfont{a}$-সংখ্যক সেটের সংযোগের আকারও

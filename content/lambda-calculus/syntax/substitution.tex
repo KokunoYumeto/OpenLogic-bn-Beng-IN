@@ -79,7 +79,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
     $\lambd[y][\Subst{P}{N}{x}]$। অতএব $\Subst{P}{N}{x}$-ও
     সংজ্ঞায়িত; আরও, $x \neq y$ এবং $x \notin \FV{P}$। তখন:
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{\olref{defn:substitution-4} অনুসারে}\\
@@ -119,7 +119,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
     সংজ্ঞায়িত, $x \neq y$ এবং $y \notin \FV{N}$। আরও, যেহেতু
     $x \in \FV{\lambd[y][P]}$, তাই $x \in \FV{P}$-ও। এখন:
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\

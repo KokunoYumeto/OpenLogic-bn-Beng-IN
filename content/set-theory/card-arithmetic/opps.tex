@@ -79,6 +79,42 @@ $\cardplus$ ও $\cardtimes$ বিনিময়ী ও সংযোগী; �
 $\cardplus$ ও $\cardtimes$ বন্ধনী বদলেও একই ফল দেয়—প্রমাণ করুন।
 \end{prob}
 
+\begin{prop}\ollabel{cardopsmonotone}
+ধরা যাক $\cardfont{a}, \cardfont{b}, \cardfont{c}$ অঙ্কবাচক সংখ্যা।
+\begin{enumerate}
+  \item\ollabel{cardopsmonotone1} যদি $\cardfont{b} \leq \cardfont{c}$ হয়,
+  তবে $\cardfont{a} \cardplus \cardfont{b} \leq \cardfont{a}
+	\cardplus \cardfont{c}$ এবং $\cardfont{a} \cardtimes \cardfont{b}
+	\leq \cardfont{a} \cardtimes \cardfont{c}$।
+  \item\ollabel{cardopsmonotone2} যদি $2 \leq \cardfont{b} \leq
+	\cardfont{a}$ হয়,
+  তবে $\cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{b}$।
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+\olref{cardopsmonotone1} প্রমাণের জন্য ধরি, $\cardfont{b} \leq
+\cardfont{c}$।
+অঙ্কবাচক সংখ্যাগুলি ক্রমসংখ্যা হওয়ায় $\cardfont{b} \subseteq
+\cardfont{c}$,
+তাই $\cardfont{a} \disjointsum \cardfont{b}
+\subseteq \cardfont{a} \disjointsum \cardfont{c}$ এবং $\cardfont{a}
+\times \cardfont{b} \subseteq \cardfont{a} \times \cardfont{c}$।
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} থেকে দাবিটি পাওয়া যায়।
+
+\olref{cardopsmonotone2} প্রমাণের জন্য ধরি, $2 \leq \cardfont{b} \leq
+\cardfont{a}$।
+\olref{cardopsmonotone1} অনুযায়ী $\cardfont{a} \cardplus
+\cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a}$।
+যেহেতু $2 = \{0, 1\}$, তাই $\cardfont{a} \disjointsum \cardfont{a} =
+\cardfont{a} \times 2$,
+ফলে $\cardfont{a} \cardplus \cardfont{a} =
+\cardfont{a} \cardtimes 2$। সবশেষে, $\cardfont{a} \cardtimes 2 \leq \cardfont{a} \cardtimes
+\cardfont{b}$,
+আবার \olref{cardopsmonotone1} অনুযায়ী।
+\end{proof}
+
 \begin{prop}
 $A$ অসীম তখনই, যখন $\card{A} \cardplus 1 = 1 \cardplus \card{A} = \card{A}$।
 \end{prop}

@@ -22,8 +22,7 @@
 
 টুরিং যন্ত্র $M = \tuple{Q, \Sigma, q_0, \delta}$ এবং
 ~$M' = \tuple{Q', \Sigma', q_0', \delta'}$-কে কীভাবে সংযোজন করব? এখন
-$M$ থামার পর ফিতার কনফিগারেশনটিকে যন্ত্র~$M'$-এর একটি চালনের ইনপুট-
-কনফিগারেশন হিসেবে ব্যবহার করি। এই কাজ করে এমন একটিমাত্র টুরিং যন্ত্র
+$M$ থামার পর ফিতার কনফিগারেশনটিকে যন্ত্র~$M'$-এর একটি চালনের ইনপুট-কনফিগারেশন হিসেবে ব্যবহার করি। এই কাজ করে এমন একটিমাত্র টুরিং যন্ত্র
 $M \frown M'$ পেতে নিচের পদক্ষেপগুলি নাও:
 \begin{enumerate}
     \item $M'$-এর সব দশা~$Q'$-কে নতুন সংখ্যা (বা নতুন নাম) দাও, যাতে
@@ -34,14 +33,12 @@ $M \frown M'$ পেতে নিচের পদক্ষেপগুলি ন
     \item অবস্থান্তর অপেক্ষক হলো নিচে দেওয়া অপেক্ষক~$\delta''$:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{যদি $q \in Q$ এবং $\delta(q,\sigma)$ সংজ্ঞায়িত হয়}\\
+      \delta(q,\sigma) & \text{যদি $q \in Q$}\\
       \delta'(q,\sigma) & \text{যদি $q \in Q'$}\\
       \tuple{q_0', \sigma, \TMstay} & \text{যদি $q \in Q$ এবং
       $\delta(q,\sigma)$ অসংজ্ঞায়িত হয়}
     \end{cases}\]
 \end{enumerate}
-% BN-SRC-171 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-171):} হিমায়িত ইংরেজি খণ্ডিত সংজ্ঞার প্রথম শর্তটি শুধু $q\in Q$ বলে, অথচ তৃতীয় শর্তটি $q\in Q$ এবং $\delta(q,\sigma)$ অসংজ্ঞায়িত বলে; ফলে তৃতীয় ক্ষেত্রে দুটি শর্ত একসঙ্গে প্রযোজ্য হয় এবং $\delta''$ অপেক্ষক হিসেবে সুসংজ্ঞায়িত থাকে না। বর্ণিত যন্ত্র-সংযোজন অনুযায়ী বাংলা পাঠে প্রথম শর্তে $\delta(q,\sigma)$ সংজ্ঞায়িত হওয়ার শর্ত যোগ করা হয়েছে।} % BN-SRC-171 TARGET-CORRECTION-END
 ফলে পাওয়া যন্ত্রটি দশা $q \in Q$-তে থাকলে~$M$-এর নির্দেশ এবং দশা
 $q \in Q'$-তে থাকলে~$M'$-এর নির্দেশ ব্যবহার করে। যন্ত্রটি যদি দশা
 $q \in Q$-তে থেকে এমন প্রতীক~$\sigma$ পড়ে যার জন্য~$M$-এর কোনো
@@ -54,8 +51,7 @@ $q \in Q$-তে থেকে এমন প্রতীক~$\sigma$ পড়ে
 \end{explain}
 
 \begin{ex}
-\emph{যন্ত্রের সংযোজন:} এমন একটি যন্ত্রের নকশা করব, যা দৈর্ঘ্য $n$ ও~$m$-
-এর দুটি $\TMstroke$-খণ্ড ইনপুট হিসেবে নিয়ে শুরু করে এবং ফিতায়
+\emph{যন্ত্রের সংযোজন:} এমন একটি যন্ত্রের নকশা করব, যা দৈর্ঘ্য $n$ ও~$m$-এর দুটি $\TMstroke$-খণ্ড ইনপুট হিসেবে নিয়ে শুরু করে এবং ফিতায়
 $2(m+n)$টি $\TMstroke$-এর একটিমাত্র খণ্ড রেখে থামে। যন্ত্রটি তৈরি করতে
 আমাদের পরিচিত দুটি যন্ত্র—যোগ-যন্ত্র ও দ্বিগুণকারী—সংযোজন করা যায়। প্রথমে
 যোগ-যন্ত্রের দশা-চিত্র আঁকি।
@@ -69,7 +65,7 @@ $2(m+n)$টি $\TMstroke$-এর একটিমাত্র খণ্ড র�
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -91,7 +87,7 @@ $2(m+n)$টি $\TMstroke$-এর একটিমাত্র খণ্ড র�
   \node[state]         (E) [below left of=D] {$q_4$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -120,7 +116,7 @@ $2(m+n)$টি $\TMstroke$-এর একটিমাত্র খণ্ড র�
   \node[state]         (6) [left of=5]  {$q_9$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -142,8 +138,6 @@ $2(m+n)$টি $\TMstroke$-এর একটিমাত্র খণ্ড র�
 \caption{যোগ-যন্ত্র ও দ্বিগুণকারী যন্ত্রের সংযোজন}
 \ollabel{fig:combined}
 \end{figure}
-% BN-NORM-172 TARGET-NORMALIZATION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-স্বাভাবিকীকরণ (BN-NORM-172):} এই উদাহরণের হিমায়িত ইংরেজি TikZ কোডে যোগ-যন্ত্রের তিনটি পুনরাবৃত্ত $q_0$-তীরের গন্তব্য হিসেবে $(B)$ লেখা থাকলেও প্রতিটি \texttt{loop above} শৈলী গন্তব্যকে আরম্ভবিন্দুতে পুনর্নির্ধারণ করে; তাই মূল তিনটি চিত্রই $q_0$-র স্ব-আবর্তন আঁকে। বাংলা উৎসে পাঠযোগ্যতার জন্য সমতুল্য গন্তব্য $(A)$ লেখা হয়েছে; এগুলি রেন্ডার করা যন্ত্রের কোনো গাণিতিক সংশোধন নয়।} % BN-NORM-172 TARGET-NORMALIZATION-END
 \end{ex}
 
 \begin{prop}

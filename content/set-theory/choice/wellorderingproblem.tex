@@ -54,9 +54,7 @@ $x \in A$ থেকে একটি নির্দিষ্ট উপাদা�
 নিই। এটি $A$-র নির্বাচন অপেক্ষক।
 
 \emph{ডান দিক থেকে বাঁ দিকে।} $A$ স্থির করি।
-% BN-SRC-467: the source initial value f(A) is undefined when A is empty.
-$A=\emptyset$ হলে সুক্রমবিন্যাস স্পষ্ট। তাই
-$A$ অশূন্য ধরি। নির্বাচন অনুযায়ী
+নির্বাচন অনুযায়ী
 $\Pow{A} \setminus \{\emptyset\}$-র একটি
 নির্বাচন অপেক্ষক $f$ আছে। ট্রান্সফাইনাইট পুনরাবৃত্তি
 দিয়ে সংজ্ঞায়িত করি:
@@ -64,66 +62,40 @@ $\Pow{A} \setminus \{\emptyset\}$-র একটি
 	g(0) &= f(A)\\
 	g(\alpha) &=
 		\begin{cases}
-			\text{থামো!{}} &\text{যদি }A \subseteq \funimage{g}{\alpha}\\
+			\text{থামো!{}} &\text{যদি }A = \funimage{g}{\alpha}\\
 			f(A \setminus \funimage{g}{\alpha}) & \text{অন্যথায়}\\	
 		\end{cases}
 \end{align*}
 ``থামো!'' প্রকৃত সংজ্ঞার সংক্ষিপ্ত রূপ।
-% BN-SRC-468: the sentinel is assigned from the first stop onward,
-% not retroactively at all earlier stages; injectivity concerns the pre-stop segment.
-প্রথমবার $A=\funimage{g}{\alpha}$ হলে সেই
-পর্যায় থেকে পরের সব $\delta\geq\alpha$-তে
-$g(\delta)=A$
-ধরি; আগের মানগুলি অক্ষত থাকে। প্রথমে এতে
-শুধু একটি \emph{পদ} সংজ্ঞায়িত হয়েছে বলা যায়
-(দেখুন \olref[sth][spine][recursion]{transrecursionschema}-এর
-পরের মন্তব্য); কিন্তু থামার আগের অংশটি যে
-অপেক্ষক, তা দেখাব।
+অর্থাৎ প্রথমবার $A=\funimage{g}{\alpha}$ হলে সব
+$\delta\leq\alpha$-র জন্য $g(\delta)=A$ ধরি।
+প্রথমে এতে শুধু একটি \emph{পদ} সংজ্ঞায়িত হয়েছে
+বলা যায় (দেখুন \olref[sth][spine][recursion]{transrecursionschema}-এর
+পরের মন্তব্য); কিন্তু আমরা দেখাব যে প্রকৃতপক্ষে
+আমাদের একটি অপেক্ষকই আছে।
 
-$f$ নির্বাচন অপেক্ষক বলে, থামার আগের প্রত্যেক
-$\alpha$-র জন্য
+$f$ নির্বাচন অপেক্ষক বলে, প্রত্যেক $\alpha$-র জন্য
+(যখন সংজ্ঞায়িত)
 $g(\alpha) = f(A \setminus \funimage{g}{\alpha})
 \in A \setminus \funimage{g}{\alpha}$;
 অতএব $g(\alpha) \notin \funimage{g}{\alpha}$।
-এই অংশে $g(\alpha)=g(\beta)$ হলে
+তাই $g(\alpha)=g(\beta)$ হলে
 $g(\beta)\notin\funimage{g}{\alpha}$,
-তাই $\beta\notin\alpha$; একইভাবে
+অর্থাৎ $\beta\notin\alpha$; একইভাবে
 $\alpha\notin\beta$। ক্রমসংখ্যার ত্রিবিভাজনে
-$\alpha=\beta$। অতএব থামার আগের অংশে
-$g$ !!{injective}।
+$\alpha=\beta$। অতএব $g$ !!{injective}।
 
-এবার দেখাই, কোনো ক্ষুদ্রতম ক্রমসংখ্যা $\alpha$-তে
-সত্যিই থামতে হয়, অর্থাৎ
-$A=g[\alpha]$। নইলে $g$ সর্বত্র
-!!{injective} হতো; আগের
-যুক্তিতে প্রত্যেক ক্রমসংখ্যা $\alpha$-র জন্য
-% BN-SRC-469: an injection is into A, not Pow(A) minus the empty set;
-% Hartogs contradicts non-strict embeddability for every ordinal.
-$\cardle{\alpha}{A}$ হতো, যা
-\olref[hartogs]{HartogsLemma}-এর বিরোধ।
-থামার আগের অংশের বিস্তার ঠিক $A$।
+এবার দেখাই, আমরা সত্যিই থামব!{}, অর্থাৎ কোনো
+(ক্ষুদ্রতম) ক্রমসংখ্যা $\alpha$ আছে যাতে
+$A=g[\alpha]$। নইলে $g$ !!{injective} বলে
+প্রত্যেক ক্রমসংখ্যা $\alpha$-র জন্য
+$\cardless{\alpha}{\Pow{A} \setminus \{\emptyset\}}$
+হতো, যা \olref[hartogs]{HartogsLemma}-এর বিরোধ।
+সুতরাং $\ran{g} = A$-ও হয়।
 
-সব মিলিয়ে, $g$-র সেই প্রারম্ভিক অংশটি
-কোনো ক্রমসংখ্যা থেকে $A$-তে একটি
-!!a{bijection}। $g$-র এই অংশ দিয়ে $A$
-সুক্রমবিন্যস্ত করা যায়।
-% BN-SRC-822 TARGET-CORRECTION-BEGIN
-\par\noindent\textbf{পাঠ-সংশোধন।} আগের থামার নির্দেশে প্রথম থামা থেকে পরের মানগুলি $A$ রাখা
-ঠিক ছিল। কিন্তু প্রদর্শিত পুনরাবৃত্তিতে শুধু
-$A=\funimage{g}{\alpha}$ পরীক্ষা করলে পরের ধাপে বিস্তারে
-অতিরিক্ত $A$ ঢোকে, সমতা ব্যর্থ হয়, এবং $f(\emptyset)$
-অনির্দিষ্ট হয়। তাই এখানে শর্তটি
-$A\subseteq\funimage{g}{\alpha}$ করা হয়েছে। থামার আগে
-সব মান $A$-তেই, তাই সেই অংশে অন্তর্ভুক্তি ও সমতা একই।
-থামার পরে অন্তর্ভুক্তি অক্ষত থাকে, ফলে থামার নির্দেশক মানের সংজ্ঞাটি সর্বত্র প্রযোজ্য
-হয়। কোনও অ-অপেক্ষক ইতিহাসের জন্যও পূর্বনির্ধারিত মান $A$ রাখা
-যায়, যাতে পুনরাবৃত্তির পদটি সব ইতিহাসে সংজ্ঞায়িত হয়।
-প্রতিটি নির্দিষ্ট ক্রমসংখ্যা পর্যন্ত ইতিহাসের লেখচিত্র প্রতিস্থাপনে
-একটি সেট; হার্টগসের ক্রমসংখ্যা পর্যন্ত না থামলে সেই ক্রমসংখ্যা
-থেকে $A$-তে একৈক অপেক্ষক হয়। ক্ষুদ্রতম থামার সূচকের
-আগের লেখচিত্রটিই ঘোষিত একৈক সমাপতিত চিত্রণ; থামার নির্দেশক মানসহ গোটা
-অনুক্রমকে একৈক বলা হয়নি।
-% BN-SRC-822 TARGET-CORRECTION-END
+এই তথ্যগুলি একত্র করলে, $g$ হলো কোনো ক্রমসংখ্যা
+থেকে $A$-তে একটি !!a{bijection}। এখন $g$-কে
+$A$ সুক্রমবিন্যস্ত করতে ব্যবহার করা যায়।
 \end{proof}
 
 অতএব সুক্রমবিন্যাস ও নির্বাচন একসঙ্গে প্রতিষ্ঠিত হয়,

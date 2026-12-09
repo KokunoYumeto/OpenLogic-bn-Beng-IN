@@ -14,8 +14,7 @@
 নির্দিষ্ট থামা-দশা~$h$ আছে—এমন যন্ত্র থামলে দশা~$h$-তেই থামবে, তা
 নিশ্চিত। এই অর্থে একটিমাত্র থামা-দশাযুক্ত যন্ত্র সাধারণ টুরিং যন্ত্রের
 জন্য আমাদের অনুমোদিত আচরণের চেয়ে বেশি ``শৃঙ্খলাবদ্ধ''। টুরিং যন্ত্রের
-আচরণের উপর আরও কিছু বিধিনিষেধ আরোপ করা যায়। যেমন, টুরিং যন্ত্রকে ঘর~$0$-
-এর ফিতার শেষ-চিহ্নটি কখনও মুছতে অথবা ঘর~$0$ থেকে বাঁ দিকে যাওয়ার চেষ্টা
+আচরণের উপর আরও কিছু বিধিনিষেধ আরোপ করা যায়। যেমন, টুরিং যন্ত্রকে ঘর~$0$-এর ফিতার শেষ-চিহ্নটি কখনও মুছতে অথবা ঘর~$0$ থেকে বাঁ দিকে যাওয়ার চেষ্টা
 করতে আমরা নিষেধ করিনি। (আমাদের সংজ্ঞায় এমন ক্ষেত্রে হেডটি ঘর~$0$-তেই
 থাকে; অন্য সংজ্ঞায় যন্ত্রটি থেমে যায়।) একইভাবে, টুরিং যন্ত্র থামলে
 ঘর~$1$ পড়ার সময়ই থামে—এটি ধরে নিতে পারাও কখনও কাম্য।
@@ -60,7 +59,7 @@ $\delta(q, \sigma) = \tuple{h, \sigma, N}$ যোগ করতে হয়। �
   \node[state]         (H) [left of=D] {$h$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-           edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+           edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -70,8 +69,6 @@ $\delta(q, \sigma) = \tuple{h, \sigma, N}$ যোগ করতে হয়। �
 \]\caption{একটি শৃঙ্খলাবদ্ধ যোগ-যন্ত্র}
 \ollabel{fig:adder-disc}
 \end{figure}
-% BN-NORM-170 TARGET-NORMALIZATION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-স্বাভাবিকীকরণ (BN-NORM-170):} হিমায়িত ইংরেজি TikZ কোডে $q_0$-র $\TMstroke$-তীরটির গন্তব্য হিসেবে $(B)$ লেখা থাকলেও \texttt{loop below} শৈলী গন্তব্যকে আরম্ভবিন্দুতে পুনর্নির্ধারণ করে; তাই মূল চিত্রটিও $q_0$-র স্ব-আবর্তন হিসেবেই আঁকা হয়। বাংলা উৎসে পাঠযোগ্যতার জন্য সমতুল্য গন্তব্য $(A)$ লেখা হয়েছে; এটি রেন্ডার করা যন্ত্রের কোনো গাণিতিক সংশোধন নয়।} % BN-NORM-170 TARGET-NORMALIZATION-END
 \end{ex}
 
 \begin{prop}\ollabel{prop:disciplined} প্রতিটি টুরিং যন্ত্র~$M$-এর জন্য

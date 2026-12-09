@@ -33,13 +33,12 @@
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন
     $\mSat{M}{!B}[w]$ ও $\mSat{M}{!C}[w]$ উভয়ই সত্য,
     অথবা $\mSat{M}{!B}[w]$ ও $\mSat{M}{!C}[w]$ কোনোটিই সত্য নয়।}}{}
-  % BN-SRC-342: modal clauses follow their primitive-language tags.
-  \tagitem{prvBox}{\ollabel{defn:sub:mmodels-box}
+  \item\ollabel{defn:sub:mmodels-box}
     \indcase{!A}{\Box !B}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন
-    $Rww'$-যুক্ত প্রত্যেক $w' \in W$-তে $\mSat{M}{!B}[w']$।}}{}
-  \tagitem{prvDiamond}{\ollabel{defn:sub:mmodels-diamond}
+    $Rww'$-যুক্ত প্রত্যেক $w' \in W$-তে $\mSat{M}{!B}[w']$।}
+  \item\ollabel{defn:sub:mmodels-diamond}
     \indcase{!A}{\Diamond !B}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন
-    $Rww'$-যুক্ত অন্তত একটি $w' \in W$-তে $\mSat{M}{!B}[w']$।}}{}
+    $Rww'$-যুক্ত অন্তত একটি $w' \in W$-তে $\mSat{M}{!B}[w']$।}
   \end{enumerate}
 \end{defn}
 
@@ -88,7 +87,7 @@ $\Diamond !B$ সত্য হবে, এমন নিশ্চয়তা ন�
     $\mSat{M}{}[w]$-এর সংজ্ঞা অনুসারে, এটি তখনই ঘটে, যখন
     $\mSat{M}{\Box !A}[w]$।
     \item \iftag{probDiamond}{অনুশীলন।}{$\mSat{M}{\lnot\Box\lnot !A}[w]$ তখনই এবং কেবল
-      তখনই, যখন $\mSat/{M}{\Box\lnot !A}[w]$। % BN-SRC-335
+      তখনই, যখন $\mSat/{M}{\Box\lnot !A}$।
       $\mSat{M}{\Box\lnot !A}[w]$ তখনই এবং কেবল তখনই, যখন
       $Rww'$-যুক্ত সব $w'$-এ $\mSat{M}{\lnot !A}[w']$। অতএব,
       $\mSat/{M}{\Box\lnot !A}[w]$ তখনই এবং কেবল তখনই, যখন $Rww'$-যুক্ত

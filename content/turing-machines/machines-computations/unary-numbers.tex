@@ -26,7 +26,7 @@ $n \in \Nat$ হয়, তবে $n = 0$ হলে $\TMstroke^n$ হলো শ�
 \[
 \TMstroke^{n_1} \TMblank \TMstroke^{n_2} \TMblank \dots \TMblank \TMstroke^{n_k}
 \]
--এ থেমে আউটপুট $\TMstroke^{f(n_1, \dots, n_k)}$ দেয়।
+নিয়ে থেমে আউটপুট $\TMstroke^{f(n_1, \dots, n_k)}$ দেয়।
 \end{defn}
 
 \begin{prob}
@@ -51,7 +51,7 @@ $\TMblank$-যুক্ত ঘরটিতে একটি দাগ লেখ�
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -59,8 +59,6 @@ $\TMblank$-যুক্ত ঘরটিতে একটি দাগ লেখ�
 \]\caption{$f(x,y) = x+y$ গণনাকারী একটি যন্ত্র}
 \ollabel{fig:adder}
 \end{figure}
-% BN-NORM-169 TARGET-NORMALIZATION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-স্বাভাবিকীকরণ (BN-NORM-169):} হিমায়িত ইংরেজি TikZ কোডে $q_0$-র $\TMstroke$-তীরটির গন্তব্য হিসেবে $(B)$ লেখা থাকলেও \texttt{loop above} শৈলী গন্তব্যকে আরম্ভবিন্দুতে পুনর্নির্ধারণ করে; তাই মূল চিত্রটিও $q_0$-র স্ব-আবর্তন হিসেবেই আঁকা হয়। বাংলা উৎসে পাঠযোগ্যতার জন্য সমতুল্য গন্তব্য $(A)$ লেখা হয়েছে; এটি রেন্ডার করা যন্ত্রের কোনো গাণিতিক সংশোধন নয়।} % BN-NORM-169 TARGET-NORMALIZATION-END
 \end{ex}
 
 \begin{prob}
@@ -137,8 +135,7 @@ $f(x) = 2x$ গণনার দ্বিতীয় উপায় হলো �
 $\TMendtape$ প্রতীক দিয়ে চিহ্ন রাখে; শেষে সেই প্রতীকটি মুছে যায়। আমরা
 দশাগুলির সংখ্যা~$q_6$ থেকে শুরু করেছি, যাতে সেগুলিকে দ্বিগুণকারী যন্ত্রে
 যোগ করা যায়। আরও শুধু একটি নির্দেশ $\delta(q_0,
-\TMblank) = \tuple{q_6,\TMblank,\TMstay}$ লাগবে, অর্থাৎ~$q_0$ থেকে~$q_6$-
-এ $\TMtrans{\TMblank}{\TMblank}{\TMstay}$ চিহ্নিত একটি তীর। (একটি সূক্ষ্ম
+\TMblank) = \tuple{q_6,\TMblank,\TMstay}$ লাগবে, অর্থাৎ~$q_0$ থেকে~$q_6$-এ $\TMtrans{\TMblank}{\TMblank}{\TMstay}$ চিহ্নিত একটি তীর। (একটি সূক্ষ্ম
 সমস্যা আছে: ফলে পাওয়া যন্ত্রটি ইনপুট~$x=0$-এ কাজ করে না। এটি অনুশীলন
 হিসেবে থাকল।)
 \begin{figure}
@@ -227,11 +224,8 @@ $\min$ অপেক্ষকটি তার আর্গুমেন্টগ�
     \dots \concat\TMblank\concat\TMstroke^{n_k}$-এ থেমে আউটপুট
     $\TMstroke^{m}$ দেয়।
     \item $f(n_1, \dots, n_k)$ অসংজ্ঞায়িত হলে $M$ আদৌ থামে না, অথবা
-    থামলেও তার কোনো আউটপুট নির্ধারিত হয় না, অথবা এমন আউটপুট নিয়ে থামে
-    যা $\TMstroke$-এর একটিমাত্র খণ্ড নয়।
+    এমন আউটপুট নিয়ে থামে যা $\TMstroke$-এর একটিমাত্র খণ্ড নয়।
   \end{enumerate}
-% BN-SRC-173: absent-output convention made explicit; no source-falsehood allegation.
-\par\smallskip\noindent\textnormal{\small\textbf{সংজ্ঞার স্পষ্টীকরণ (BN-SRC-173):} আগের আউটপুট-সংজ্ঞা অনুসারে শেষ-চিহ্নটি নষ্ট করা কোনো থামা চালনের আউটপুট নির্ধারিত নাও হতে পারে। এখানে সেই ক্ষেত্রটিকেও কোনো সংখ্যামান উৎপন্ন না-হওয়ার সম্ভাবনা হিসেবে স্পষ্ট করা হয়েছে।}
 \end{defn}
 
 \end{document}

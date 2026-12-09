@@ -54,14 +54,11 @@ $\eq[(a' + \num{n}')][(a + \num{n}')']$ প্রমাণ করে। আম�
 \begin{align}
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad
   \text{স্বতঃসিদ্ধ $!Q_5$ থেকে} \ollabel{step5}\\
-  \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
-  \text{আরোহের অনুমান, পঞ্চম স্বতঃসিদ্ধ ও অভিন্নতার বিধি থেকে} \ollabel{step6}\\
   \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
+  \text{আরোহের অনুমান} \ollabel{step6}\\
+  \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
   \text{\olref{step5} ও \olref{step6} থেকে।} \notag
 \end{align}
-% BN-SRC-224 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{প্রমাণধাপের স্পষ্টীকরণ (BN-SRC-224):} উৎসের দ্বিতীয় পংক্তিটি সরাসরি আরোহের অনুমান নয়; সেটি পেতে স্বতঃসিদ্ধ $!Q_5$ ও অভিন্নতার বিধিও লাগে। বাংলা পাঠে একই তিনটি সত্য সমতা এমন ক্রমে রাখা হয়েছে, যাতে মধ্যবর্তী সমতা আগে আসে এবং শেষ পংক্তি চাওয়া সিদ্ধান্ত দেয়।}
-% BN-SRC-224 TARGET-CORRECTION-END
 \end{proof}
 
 আবার উল্লেখ করা ভালো, এটি $\Th{Q}$ সূত্র
@@ -177,7 +174,7 @@ $\lexists[z][\eq[(z' + b)][\num{m}]]$-এর সমতুল্য। ধরি 
 $\eq[(c' + b)][\num{m}]$ হলে
 $\eq[(c' + b)'][\num{m}']$-ও হয়। $!Q_5$ অনুসারে
 $\eq[(c' + b)'][(c' + b')]$। তাই $\eq[(c' + b')][\num{m}']$ পাই।
-$c$-এর উপর অস্তিত্বমূলক সাধারণীকরণ করে এবং
+$c'$-এর উপর অস্তিত্বমূলক সাধারণীকরণ করে এবং
 $\num{m}' \ident \num{m+1}$ মনে রেখে
 $\lexists[u][\eq[(u' + b')][\num{m+1}]]$ পাই। অতএব
 $b < \num{m}$ হলে $b' < \num{m+1}$, এবং তাই $a < \num{m+1}$।

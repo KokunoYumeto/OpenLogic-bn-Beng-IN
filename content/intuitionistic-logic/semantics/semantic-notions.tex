@@ -31,15 +31,12 @@
 \end{prop}
 
 \begin{proof}
-  % BN-SRC-397: প্রথম প্রমাণে w-র স্থানীয় পূর্বপক্ষ; সব জগতের যুক্তি দ্বিতীয় অংশের জন্য।
   \begin{enumerate}
-  \item ধরি $\mSat{M}{\Gamma}[w]$। যেহেতু
-    $\Gamma \Entails !A$, অর্থগত অনুসিদ্ধান্তের সংজ্ঞা থেকে সরাসরি
-    $\mSat{M}{!A}[w]$ পাই।
-  \item ধরি $\mSat{M}{\Gamma}$। তবে প্রত্যেক $u \in W$-এর
-    জন্য $\mSat{M}{\Gamma}[u]$; তাই
-    \olref{prop:sat-entails1} অনুসারে প্রত্যেক এমন জগতের জন্য
-    $\mSat{M}{!A}[u]$। অতএব $\mSat{M}{!A}$।
+  \item ধরি $\mSat{M}{\Gamma}$। যেহেতু $\Gamma \Entails !A$, আমরা
+    জানি যে $\mSat{M}{\Gamma}[w]$ হলে $\mSat{M}{!A}[w]$। যেহেতু
+    প্রত্যেক $u \in W$-এর জন্য $\mSat{M}{\Gamma}[u]$, তাই
+    $\mSat{M}{\Gamma}[w]$। অতএব $\mSat{M}{!A}[w]$।
+  \item \olref{prop:sat-entails1} থেকে তৎক্ষণাৎ অনুসৃত হয়।
   \end{enumerate}
 \end{proof}
 

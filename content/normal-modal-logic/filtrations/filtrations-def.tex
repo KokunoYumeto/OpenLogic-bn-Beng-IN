@@ -62,14 +62,14 @@ $V^*(p)$-র অর্থটি লক্ষ করা দরকার: $\mModel
 
     \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{\iftag{probIff}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M}{!B}[w]$ ও $\mSat{M}{!C}[w]$ উভয়ই, অথবা $\mSat/{M}{!B}[w]$ ও $\mSat/{M}{!C}[w]$ উভয়ই। আরোহের অনুমানে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$ ও $\mSat{M^*}{!C}[{[w]}]$ উভয়ই, অথবা $\mSat/{M^*}{!B}[{[w]}]$ ও $\mSat/{M^*}{!C}[{[w]}]$ উভয়ই।}}}{}
 
-    \tagitem{prvBox}{\indcase{!A}{\Box !B}{\iftag{probBox}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। $\mSat{M^*}{\indfrm}[{[w]}]$ দেখাতে এমন যেকোনো $v$ নিই যার জন্য $R^*[w][v]$। \olref{defn:filtration}\olref{defn:filtration-R2} থেকে $\mSat{M}{!B}[v]$ এবং আরোহের অনুমান থেকে $\mSat{M^*}{!B}[{[v]}]$। $v$ নির্বিচার, তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
+    \tagitem{prvBox}{\indcase{!A}{\Box !B}{\iftag{probBox}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। $\mSat{M^*}{\indfrm}[{[w]}]$ দেখাতে এমন যেকোনো $v$ নিই যার জন্য $R^*[w][v]$। \olref{defn:filtration} \olref{defn:filtration-R2} থেকে $\mSat{M}{!B}[v]$ এবং আরোহের অনুমান থেকে $\mSat{M^*}{!B}[{[v]}]$। $v$ নির্বিচার, তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
 
-          বিপরীত দিকে ধরি $\mSat{M^*}{\indfrm}[{[w]}]$ এবং এমন যেকোনো $v$ নিই যার জন্য $Rwv$। \olref{defn:filtration}\olref{defn:filtration-R1} থেকে $R^*[w][v]$, ফলে $\mSat{M^*}{!B}[{[v]}]$। আরোহের অনুমান থেকে $\mSat{M}{!B}[v]$; $v$ নির্বিচার বলে $\mSat{M}{\indfrm}[w]$।}}}{}
+          বিপরীত দিকে ধরি $\mSat{M^*}{\indfrm}[{[w]}]$ এবং এমন যেকোনো $v$ নিই যার জন্য $Rwv$। \olref{defn:filtration} \olref{defn:filtration-R1} থেকে $R^*[w][v]$, ফলে $\mSat{M^*}{!B}[{[v]}]$। আরোহের অনুমান থেকে $\mSat{M}{!B}[v]$; $v$ নির্বিচার বলে $\mSat{M}{\indfrm}[w]$।}}}{}
 
-    \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{\iftag{probDiamond}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। তবে কোনো $v \in W$-র জন্য $Rwv$ এবং $\mSat{M}{!B}[v]$। আরোহের অনুমানে $\mSat{M^*}{!B}[{[v]}]$; আর \olref{defn:filtration}\olref{defn:filtration-R1} থেকে $R^*[w][v]$। তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
+    \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{\iftag{probDiamond}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। তবে কোনো $v \in W$-র জন্য $Rwv$ এবং $\mSat{M}{!B}[v]$। আরোহের অনুমানে $\mSat{M^*}{!B}[{[v]}]$; আর \olref{defn:filtration} \olref{defn:filtration-R1} থেকে $R^*[w][v]$। তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
 
           এবার ধরি $\mSat{M^*}{\indfrm}[{[w]}]$। তবে কোনো $[v]
-          \in W^*$-র জন্য $R^*[w][v]$ এবং $\mSat{M^*}{!B}[{[v]}]$। আরোহের অনুমানে $\mSat{M}{!B}[v]$। \olref{defn:filtration}\olref{defn:filtration-R3} থেকে $\mSat{M}{\indfrm}[w]$।}}}{}
+          \in W^*$-র জন্য $R^*[w][v]$ এবং $\mSat{M^*}{!B}[{[v]}]$। আরোহের অনুমানে $\mSat{M}{!B}[v]$। \olref{defn:filtration} \olref{defn:filtration-R3} থেকে $\mSat{M}{\indfrm}[w]$।}}}{}
   \end{enumerate}
 \end{proof}
 

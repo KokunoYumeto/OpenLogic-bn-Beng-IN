@@ -283,7 +283,6 @@ $\RightR{\lor}$ প্রয়োগে পাই
     \Lang L(!C_1) \cup \Lang L(!C_2) & \subseteq
     \Lang L(\Gamma_1, \Delta_1, !A \lif !B) \cap \Lang L(\Gamma_2, \Delta_2),
     \end{align*}
-% BN-SRC-868: Bengali equation transition repaired; the displayed equality continues on the next line.
     এটাই প্রয়োজনীয় শর্ত।
 
     $!A \lif !B$ দ্বিতীয় ভাগে থাকলে পরিস্থিতি আলাদা,
@@ -398,7 +397,6 @@ $\RightR{\lor}$ প্রয়োগে পাই
     \subseteq \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)], !A(t))
     \cap \Lang L(\Gamma_2, \Delta_2)$ দেয়। ধরা হয়েছে,
     কোনো !!{function}s নেই।
-% BN-SRC-524: source-error claim retracted; schematic t is already closed in the governing sequent rules-proofs convention.
     তাই পদ~$t$ একটি !!a{constant}; অর্থাৎ $t \ident b$।
     যদি $b \notin \Lang L(!C_1)$ হয়, অথবা
     $b \in \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)]) \cap
@@ -529,11 +527,8 @@ R'(x_1, \dots, x_n))]],
 \begin{proof}
   ধরি, $\Gamma$~$R$-কে অন্তর্নিহিতভাবে সংজ্ঞায়িত করে। আগের
   $R'$ ও $\Gamma'$ নিই, এবং
-  $\Lang L' = \Lang L(\Gamma') \subseteq
-  (\Lang L(\Gamma) \setminus \{R\}) \cup \{R'\}$।
-  % BN-SRC-525 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-525):} উৎসে তত্ত্বে ব্যবহৃত চিহ্নের ভাষাকে সম্পূর্ণ ঘোষিত ভাষার সঙ্গে সমান ধরা হয়েছে; সংজ্ঞামতে ব্যবহৃত চিহ্নগুলির জন্য এখানে অন্তর্ভুক্তিই নিশ্চিত, কারণ তত্ত্বে $R$ না-ও থাকতে পারে।}
-  % BN-SRC-525 TARGET-CORRECTION-END
+  $\Lang L' = \Lang L(\Gamma') = \Lang L \setminus \{R\}
+  \cup \{R'\}$।
   অনুমান থেকে পাই
   \begin{align*}
     \Gamma, \Gamma' &
@@ -547,21 +542,16 @@ R'(x_1, \dots, x_n))]],
   \intertext{তাহলে এমন~$!A \ident !A(x_1, \dots, x_n)$ পাই যাতে}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{দুটিরই !!{proof}s আছে। মায়েহারার সহায়ক উপপাদ্যে ইন্টারপোল্যান্টের
-  ভাষা দুটি ভাগের ভাষার ছেদের উপসেট; নতুন ধ্রুবকগুলিকে চলরাশি দিয়ে
-  প্রতিস্থাপন করলে $\Lang L(!A) \subseteq \Lang L(\Gamma) \setminus \{R\}$।
-  তাই $!A$-তে~$R$ থাকে না। দ্বিতীয় সিকোয়েন্টের
+  \intertext{দুটিরই !!{proof}s আছে। যেহেতু $\Lang L(!A) = \Lang L_1 \cap
+  \Lang L_2 = \Lang L(\Gamma) \setminus \{R\}$, তাই $!A$-তে~$R$ থাকে না।
+  দ্বিতীয় সিকোয়েন্টের
   !!{proof}-এ সব জায়গায় $R'$-এর বদলে~$R$ বসিয়ে এর !!a{proof} পাই:}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
   \end{align*}
-  % BN-SRC-526 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-526):} মায়েহারার সহায়ক উপপাদ্য ভাষার সমতা নয়, অন্তর্ভুক্তি দেয়; নতুন ধ্রুবকগুলি চলরাশিতে বদলানোর পরে তবেই সূত্রের ভাষা থেকে সেগুলি বাদ যায়।}
-  % BN-SRC-526 TARGET-CORRECTION-END
   \RightR{\lif} ও \RightR{\lforall} প্রয়োগ করে এর !!a{proof} পাই:
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
   \]
-% BN-SRC-527: routine conjunction/iff proof detail is an unimplemented improvement, not a broken-proof finding.
   তাই $!A(x_1, \dots, x_n)$ তত্ত্ব~$\Gamma$-তে $R$-কে
   প্রকাশ্যভাবে সংজ্ঞায়িত করে।
 \end{proof}
@@ -569,12 +559,9 @@ R'(x_1, \dots, x_n))]],
 ইন্টারপোলেশনের সমতুল্য তৃতীয় একটি ফল (এটিও মায়েহারার
 সহায়ক উপপাদ্য দিয়ে প্রমাণ করা যায়) হলো: দুটি সঙ্গত তত্ত্ব~$\Gamma_1$,
 $\Gamma_2$ যদি এমন পূর্ণ তত্ত্ব~$\Gamma$ ধারণ করে যার
-ভাষা~$\Lang L(\Gamma) = \Lang L(\Gamma_1)
+ভাষা~$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1)
 \cap \Lang L(\Gamma_2)$, তবে $\Gamma_1 \cup \Gamma_2$
 সঙ্গত।
-% BN-SRC-528 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-528):} পরের পূর্ণতা-যুক্তিতে যৌথ ভাষার যেকোনো বাক্যের জন্য $\Gamma$-র পূর্ণতা প্রয়োগ করা হয়েছে। তাই এখানে শুধু ভাষার অন্তর্ভুক্তি নয়, যৌথ ভাষার সঙ্গে সমতা দরকার; নইলে দুই সম্প্রসারণ নতুন অভিন্ন সংকেত নিয়ে বিপরীত দাবি করতে পারে।}
-% BN-SRC-528 TARGET-CORRECTION-END
 
 মনে রাখি, পূর্ণ তত্ত্বে তার ভাষার প্রতিটি
 !!{sentence}~$!A$-র জন্য হয় $\Gamma \Proves !A$, নয়তো

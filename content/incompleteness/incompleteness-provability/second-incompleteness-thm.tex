@@ -22,13 +22,6 @@ $\Th{PA}$ সঙ্গত ধরে নিলে $\Th{PA}$ সূত্র $\OCo
 !!{derive} করে না।
 \end{thm}
 
-পরের প্রমাণে সঙ্গতি-বাক্যের একটি প্রমাণযোগ্য সমতুল্য রূপ ব্যবহার করব।
-$\Th{Q}$-তেই $\lfalse\liff\eq[0][1]$ প্রমাণযোগ্য। তাই P1 ও P2
-ব্যবহার করে $\Th{PA}$-তে তাদের প্রমাণযোগ্যতা-বিধেয়ের সমতুল্যতা,
-এবং সেই থেকে
-$\OCon[\Th{PA}]\liff\lnot\OProv[\Th{PA}](\gn{\lfalse})$
-প্রমাণ করা যায়। দুই ভিন্ন বাক্যের সংকেত অভিন্ন বলা হচ্ছে না।
-
 খেয়াল রাখা জরুরি যে উপপাদ্যটি $\OCon[\Th{PA}]$-এর বিশেষ উপস্থাপনের
 (অর্থাৎ $\OProv[\Th{PA}](y)$-এর বিশেষ উপস্থাপনের) উপর নির্ভর করে। আমরা
 শুধু এইটুকুই ব্যবহার করব যে $\OProv[\Th{PA}](y)$-এর উপস্থাপনটি তিনটি
@@ -45,15 +38,9 @@ $\Th{PA}$-র \emph{ভিতরে} বিধিবদ্ধ করলে প�
 \OCon[\Th{PA}] \lif \lnot \OProv[\Th{PA}](\gn{!G_\Th{PA}}).
 \]
 এবার ধরি $\Th{PA}$ সূত্র $\OCon[\Th{PA}]$-কে !!{derive}s করে। তখন সেটি
-$\lnot \OProv[\Th{PA}](\gn{!G_\Th{PA}})$-কে !!{derive}s করে। কিন্তু
+$\lnot \Prov[\Th{PA}](\gn{!G_\Th{PA}})$-কে !!{derive}s করে। কিন্তু
 $!G_\Th{PA}$ যেহেতু একটি গ্যোডেল বাক্য, এটি $!G_\Th{PA}$-এর সমতুল্য।
 তাই $\Th{PA}$ সূত্র $!G_\Th{PA}$-কে !!{derive}s করে।
-% BN-SRC-245 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-245):}
-হিমায়িত ইংরেজি এই অনুচ্ছেদে আগে সংজ্ঞায়িত বস্তু-ভাষার প্রমাণযোগ্যতা
-বিধেয় $\OProv[\Th{PA}]$-এর বদলে অধিভাষার $\Prov[\Th{PA}]$ লিখেছে।
-বাংলা পাঠে উপপাদ্যের ব্যবহৃত $\OProv$ পুনরুদ্ধার করা হয়েছে।}
-% BN-SRC-245 TARGET-CORRECTION-END
 
 কিন্তু আমরা জানি, $\Th{PA}$ সঙ্গত হলে সেটি $!G_\Th{PA}$-কে
 !!{derive} করে না!{} অতএব $\Th{PA}$ সঙ্গত হলে সেটি
@@ -91,7 +78,7 @@ $\Th{PA}$ অধোলিপিগুলি বাদ দিই।)
 & \OProv(\gn{!G}) \lif \OProv(\gn{\lfalse}) \ollabel{G2-8}\\
   & \qquad \text{যুক্তিবিদ্যার সাহায্যে \olref{G2-6} ও \olref{G2-7} থেকে}\notag\\
 & \OCon \lif \lnot \OProv(\gn{!G}) \ollabel{G2-9}\\
-  & \qquad\text{\olref{G2-8}-এর প্রতিবিপরীতকরণ এবং প্রমাণযোগ্য $\OCon \liff \lnot \OProv(\gn{\lfalse})$}\notag \\
+  & \qquad\text{\olref{G2-8}-এর প্রতিবিপরীতকরণ এবং $\OCon \ident \lnot \OProv(\gn{\lfalse})$}\notag \\
 & \OCon \lif !G \notag\\
   & \qquad\text{যুক্তিবিদ্যার সাহায্যে \olref{G2-1} ও \olref{G2-9} থেকে}\notag
 \end{align}
@@ -104,12 +91,6 @@ $\OProv(\gn{!A \lif !B}) \lif
 (\OProv(\gn{!A}) \lif \OProv(\gn{!B}))$-এর উপর নির্ভর করে। প্রথমটিতে
 $!A \ident !G$ এবং $!B \ident \OProv(\gn{!G}) \lif \lfalse$; দ্বিতীয়টিতে
 $!A \ident \OProv(\gn{!G})$ এবং $!B \ident \lfalse$।
-% BN-SRC-246 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-246):}
-হিমায়িত ইংরেজি শেষ বাক্যে দ্বিতীয় P2-দৃষ্টান্তে $\gn{G}$ লিখে গ্যোডেল
-বাক্যের চিহ্ন~$!G$ থেকে বিস্ময়চিহ্নটি বাদ দিয়েছে। বাংলা পাঠে আগের সব
-সমীকরণের সঙ্গে সঙ্গত $\gn{!G}$ রাখা হয়েছে।}
-% BN-SRC-246 TARGET-CORRECTION-END
 
 দ্বিতীয় অসম্পূর্ণতা উপপাদ্যের আরও বিমূর্ত রূপটি নিচে দেওয়া হলো:
 
@@ -117,15 +98,8 @@ $!A \ident \OProv(\gn{!G})$ এবং $!B \ident \lfalse$।
 \ollabel{thm:second-incompleteness-gen} ধরি $\Th{T}$ হলো $\Th{Q}$-কে
 প্রসারিত করে এমন যেকোনো সঙ্গত, !!{axiomatized} তত্ত্ব এবং
 $\OProv[\Th{T}](y)$ হলো $\Th{T}$-এর জন্য !!{derivability} শর্ত P1--P3
-পূরণকারী যেকোনো সূত্র। তবে $\Th{T}$ সূত্র~$\OCon[\Th{T}]$-কে !!{derive}
+পূরণকারী যেকোনো সূত্র। তবে $\Th{T}$ সূত্র~$\OCon[T]$-কে !!{derive}
 করে না।
-
-% BN-SRC-248 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-248):}
-একই সিদ্ধান্তে হিমায়িত ইংরেজি তত্ত্বের নির্ধারিত টাইপসেট রূপ
-$\Th{T}$-এর বদলে কাঁচা $T$ ব্যবহার করে $\OCon[T]$ লিখেছে। বাংলা পাঠে
-অধ্যায়জুড়ে ব্যবহৃত $\OCon[\Th{T}]$ রাখা হয়েছে।}
-% BN-SRC-248 TARGET-CORRECTION-END
 \end{thm}
 
 \begin{prob}

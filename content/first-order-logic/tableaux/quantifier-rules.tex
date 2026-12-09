@@ -14,7 +14,7 @@
 
 \begin{defish}
 \AxiomC{\sFmla{\True}{\lforall[x][!A(x)]}}
-\RightLabel{\TRule{\True}{\lforall}}
+\RightLabel{\TRule{\True}{\forall}}
 \UnaryInfC{\sFmla{\True}{!A(t)}}
 \DisplayProof
 \hfill
@@ -27,11 +27,9 @@
 \TRule{\True}{\lforall}-এ $t$ একটি বদ্ধ পদ (অর্থাৎ চলরাশিবিহীন
 পদ)। \TRule{\False}{\lforall}-এ $a$ এমন একটি !!a{constant}, যা
 \TRule{\False}{\lforall} বিধির ওপরের শাখার কোথাও থাকতে পারবে না।
-$a$-কে \TRule{\False}{\lforall} অনুমানের \emph{আইগেনচল} বলি।%
+$a$-কে \TRule{\False}{\forall} অনুমানের \emph{আইগেনচল} বলি।%
 \footnote{ওপরের বিধিতে $a$ আসলে একটি !!a{constant} হলেও ঐতিহাসিক
 কারণে “আইগেনচল” শব্দটি ব্যবহার করি।}
-% BN-SRC-044 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-044):} হিমায়িত ইংরেজি বিধি ও পরের উল্লেখে সার্বিক পরিমাণসূচকের কনফিগারযোগ্য ম্যাক্রো \texttt{\string\lforall}-এর বদলে দুবার কাঁচা \texttt{\string\forall} দেওয়া হয়েছে। অধ্যায়ের অন্য সব বিধি-লেবেলের সঙ্গে মিলিয়ে বাংলা লক্ষ্যে \texttt{\string\lforall} পুনরুদ্ধার করা হয়েছে।} % BN-SRC-044 TARGET-CORRECTION-END
 
 \subsection{$\lexists$-এর বিধি}
 
@@ -53,8 +51,6 @@ $a$-কে \TRule{\False}{\lforall} অনুমানের \emph{আইগে�
 
 \TRule{\False}{\lforall} বা \TRule{\True}{\lexists} অনুমানের ওপরের
 শাখায় আইগেনচল না থাকার শর্তটিকে \emph{আইগেনচল-শর্ত} বলা হয়।
-
-ট্যাবলোর ভিতরে প্রয়োজনে ভাষায় সসীমসংখ্যক নতুন সহায়ক ধ্রুবক যোগ করা যায়; মূল অনুমিতিগুলি মূল ভাষায় থাকে। অন্য ট্যাবলোয় কোনো অংশ জুড়ে দেওয়ার আগে সহায়ক ধ্রুবকগুলির নাম বদলে নিতে হয়, যাতে সংশ্লিষ্ট শাখায় নতুনত্ব বজায় থাকে।
 
 \begin{explain}
 মনে করো, $!A$ যদি এমন একটি !!a{formula} হয় যাতে !!{variable}~$x$
@@ -79,8 +75,8 @@ $\sFmla{\False}{\Atom{\Obj P}{a,a}}$
 \end{explain}
 
 \begin{explain}
-\TRule{\True}{\lforall} ও \TRule{\False}{\lexists}-এ $t$-কে বদ্ধ
-পদ হতে হয়, তবে তার ওপর আর কোনো নতুনত্ব-শর্ত নেই। অন্যদিকে
+\TRule{\True}{\lforall} ও \TRule{\False}{\lexists}-এ পদ~$t$-এর
+ওপর কোনো বিধিনিষেধ নেই। অন্যদিকে
 \TRule{\True}{\lexists} ও \TRule{\False}{\lforall} বিধিতে
 আইগেনচল-শর্ত অনুসারে !!{constant}~$a$ সংশ্লিষ্ট অনুমানের ওপরের কোনো
 শাখায় থাকতে পারে না। পদ্ধতির বিশুদ্ধতা নিশ্চিত করতে এই শর্ত জরুরি।
@@ -106,8 +102,6 @@ $\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$-এর
 \end{center}
 কিন্তু $\lexists[x][\formula{A}(x)] \lif
 \lforall[x][\formula{A}(x)]$ বৈধ নয়।
-% BN-SRC-045 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-স্পষ্টীকরণ (BN-SRC-045):} হিমায়িত ইংরেজি গদ্যের শেষ ব্যাখ্যায় $t$-র ওপর “কোনো বিধিনিষেধ নেই” বলা হলেও আগেই $t$-কে বদ্ধ পদ বলা হয়েছে। বাংলা গদ্যে তাই সঙ্গত অর্থটি—বদ্ধতার শর্ত ছাড়া কোনো অতিরিক্ত নতুনত্ব-শর্ত নেই—স্পষ্ট করা হয়েছে।} % BN-SRC-045 TARGET-CORRECTION-END
 \end{explain}
 
 \end{document}

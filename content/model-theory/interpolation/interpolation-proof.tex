@@ -38,9 +38,9 @@ $\Lang{L}_0$-তে $\{!A\}$ ও $\{\lnot !B\}$ অপৃথকযোগ্য�
 
 আমাদের লক্ষ্য হলো জোড়া $(\{ !A \}, \{\lnot!B\})$-কে একটি
 সর্বাধিক অপৃথকযোগ্য জোড়া $(\Gamma^*, \Delta^*)$-তে প্রসারিত করা।
-$\Lang{L}'_1$-এর !!{sentence}s-গুলিকে $!A_0$, $!A_1$, $!A_2$, \,\dots
-এবং $\Lang{L}'_2$-এর !!{sentence}s-গুলিকে $!B_0$, $!B_1$, $!B_2$,
-\,\dots হিসেবে তালিকায়ন করি। $n \ge 0$-এর জন্য !!{sentence}s-এর
+$\Lang{L}_1$-এর !!{sentence}s-গুলিকে $!A_0$, $!A_1$, $!A_2$, \,\dots{}
+এবং $\Lang{L}_2$-এর !!{sentence}s-গুলিকে $!B_0$, $!B_1$, $!B_2$,
+\,\dots{} হিসেবে তালিকায়ন করি। $n \ge 0$-এর জন্য !!{sentence}s-এর
 সেটের দুটি বর্ধনশীল অনুক্রম $(\Gamma_n, \Delta_n)$ এভাবে সংজ্ঞায়িত
 করি। $\Gamma_0 = \{ !A\}$ এবং $\Delta_0 = \{\lnot !B \}$ রাখি।
 $(\Gamma_n, \Delta_n)$ ইতিমধ্যে সংজ্ঞায়িত হলে নিম্নরূপে
@@ -142,25 +142,20 @@ $\Gamma^*$ ও $\Delta^*$-কে পৃথক করত; আর যদি $\lnot
 $\Gamma^*$ ও $\Delta^*$-কে পৃথক করত। অতএব $!S \in \Gamma^* \cap \Delta^*$ অথবা
 $\lnot !S \in \Gamma^* \cap \Delta^*$, এবং $\Gamma^* \cap \Delta^*$ সর্বাধিক।
 
-$\Gamma^*$ সর্বাধিক সঙ্গত এবং এর প্রত্যেক অস্তিত্বসূচক বাক্যের জন্য
-সাক্ষীধ্রুবক রয়েছে বলে এর একটি মডেল
+$\Gamma^*$ সর্বাধিক সঙ্গত বলে এর একটি মডেল
 $\Struct{M}'_1$ আছে, যার !!{domain} $\Domain{M'_1}$-এ কেবল
 !!{constant}s-এর ব্যাখ্যা $\Assign{c}{M'_1}$-গুলি রয়েছে—যেমন
 পূর্ণতা উপপাদ্যের প্রমাণে (\olref[fol][com][cth]{thm:completeness})।
 একইভাবে $\Delta^*$-এর একটি মডেল $\Struct{M}'_2$ আছে, যার
 !!{domain} $\Domain{M'_2}$ !!{constant}s-এর
-$\Assign{c}{M'_2}$ ব্যাখ্যা দিয়ে নির্ধারিত। উভয় মডেলের প্রতিটি উপাদানের
-নাম হিসেবে যোগ করা অভিন্ন ধ্রুবকগুলির কোনোটি নেওয়া যায়: যেকোনো বদ্ধ
-পদ~$t$-এর জন্য $\lexists[x][\eq[x][t]]$ সত্য, তাই তার সাক্ষী হিসেবে
-যোগ করা কোনো ধ্রুবক সেই পদটিরই মান নির্দেশ করে।
+$\Assign{c}{M'_2}$ ব্যাখ্যা দিয়ে নির্ধারিত।
 
 $\Struct{M_1}$ পাওয়ার জন্য $\Struct{M'_1}$ থেকে
 $\Lang{L'_1} \setminus \Lang{L'_0}$-এর
 !!{constant}s, !!{function}s ও !!{predicate}s-এর ব্যাখ্যা বাদ দিয়ে
 $\Struct{M_2}$-ও একইভাবে সংজ্ঞায়িত করি। তখন
 $h \colon M_1 \to M_2$, যেখানে
-$h(\Assign{c}{M'_1}) = \Assign{c}{M'_2}$ এবং $c$ যোগ করা অভিন্ন
-ধ্রুবকগুলির মধ্যে বিচরণ করে, $\Lang{L}'_0$-তে
+$h(\Assign{c}{M'_1}) = \Assign{c}{M'_2}$, $\Lang{L}'_0$-তে
 একটি সমরূপতা; কারণ উপরে দেখানো হয়েছে যে
 $\Gamma^* \cap \Delta^*$ $\Lang{L}'_0$-তে সর্বাধিক সঙ্গত। এটি
 এই কারণে যে $\Lang{L}'_0$-এর যেকোনো !!{sentence} উভয়
@@ -171,23 +166,21 @@ $\Atom{P}{c} \in \Delta^*$, তখনই যখন
 $\Assign{c}{M'_2} \in \Assign{P}{M'_2}$। সমরূপতার অন্যান্য
 শর্তও একইভাবে প্রতিষ্ঠিত হয়।
 
-এখন $\Lang{L}'_1 \cup \Lang{L}'_2$ !!{language}-এর একটি মডেল
+এখন $\Lang{L_1} \cup \Lang{L_2}$ !!{language}-এর একটি মডেল
 $\Struct{M}$ এভাবে সংজ্ঞায়িত করি:
 \begin{enumerate}
 \item !!{domain} $\Domain{M}$ হলো $\Domain{M_2}$, অর্থাৎ সব
   $\Assign{c}{M'_2}$-এর সেট;
-\item !!a{predicate}~$P$ যদি $\Lang{L}'_2 \setminus
-  \Lang{L}'_1$-এ থাকে, তবে $\Assign{P}{M} = \Assign{P}{M'_2}$;
-\item বিধেয় $P$ যদি $\Lang{L}'_1\setminus \Lang{L}'_2$-এ থাকে, তবে
-  $\Assign{P}{M} = h(\Assign{P}{M'_1})$, অর্থাৎ
+\item !!a{predicate}~$P$ যদি $\Lang{L_2} \setminus
+  \Lang{L_1}$-এ থাকে, তবে $\Assign{P}{M} = \Assign{P}{M'_2}$;
+\item বিধেয় $P$ যদি $\Lang{L}_1\setminus \Lang{L}_2$-এ থাকে, তবে
+  $\Assign{P}{M} = h(\Assign{P}{M'_2})$, অর্থাৎ
   $\tuple{\Assign{c_1}{M'_2}, \dots, \Assign{c_n}{M'_2}} \in
   \Assign{P}{M}$ তখনই যখন $\tuple{\Assign{c_1}{M'_1}, \dots,
   \Assign{c_n}{M'_1}} \in \Assign{P}{M'_1}$।
-% BN-SRC-136 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-136):} হিমায়িত সংজ্ঞায় $P$-এর $\Lang{L}_1\setminus\Lang{L}_2$ ব্যাখ্যা স্থানান্তরের সময় ভুল করে $h(\Assign{P}{M'_2})$ লেখা হয়েছে; পরের সমতুল্যতায় $M'_1$-এর সম্পর্ক স্থানান্তর করাই যুক্তিসঙ্গত। বাংলা পাঠে $h(\Assign{P}{M'_1})$ করা হয়েছে।} % BN-SRC-136 TARGET-CORRECTION-END
-\item !!a{predicate} $P$ যদি $\Lang{L}'_0$-তে থাকে, তবে
+\item !!a{predicate} $P$ যদি $\Lang{L}_0$-তে থাকে, তবে
   $\Assign{P}{M} = \Assign{P}{M'_2} = h(\Assign{P}{M'_1})$।
-\item $\Lang{L}'_1 \cup \Lang{L}'_2$-এর !!^{function}s, !!{constant}s
+\item $\Lang{L}_1 \cup \Lang{L}_2$-এর !!^{function}s, !!{constant}s
   সহ, একইভাবে সামলানো হয়।
 \end{enumerate}
 

@@ -134,9 +134,9 @@ $\pi$ যদি অন্তিম সিকোয়েন্ট~$S$-বিশ�
 অনেক সময় !!{proof}s-এর জটিলতা স্বাভাবিক
 সংখ্যায় মাপতে হয়। !!a{proof}-এ সিকোয়েন্টের
 সংখ্যা গুনতে পারি; কিন্তু প্রায়ই আরও উপযোগী মাপ
-হলো !!a{proof}-এর !!{height}: অন্তিম সিকোয়েন্ট
-থেকে প্রারম্ভিক সিকোয়েন্ট পর্যন্ত কোনো শাখায়
-অনুমানবিধি প্রয়োগের সর্বাধিক সংখ্যা।
+হলো !!a{proof}-এর !!{height}: এটি অন্তিম সিকোয়েন্ট
+ও কোনো প্রারম্ভিক সিকোয়েন্টের মাঝখানে থাকা
+সিকোয়েন্টের সর্বাধিক সংখ্যা।
 এটি আরোহীভাবেও সংজ্ঞায়িত করা যায়।
 
 \begin{defn}
@@ -172,13 +172,13 @@ $!C, \Gamma \Sequent \Delta, !C$ স্বতঃসিদ্ধে
 $!D, !E \Sequent !E$ সিকোয়েন্টটি পাই।
 (মনে রাখতে হবে, এখানে বহুসেট নিয়ে কাজ করছি;
 তাই $!D, !E \Sequent !E$ ও
-$!E, !D \Sequent !E$ একই সিকোয়েন্ট।)
+$!E, !D \Sequent !D$ একই সিকোয়েন্ট।)
 
 $!D, !E \Sequent !D$ হলো \Log{G3c}-র
 একটি স্বতঃসিদ্ধের দৃষ্টান্ত; তাই এটি নিজেই
 \Log{G3c}-তে !!a{proof}। একইভাবে
 $!D, !E \Sequent !E$-ও
-\olref{defn:proof}\olref{defn:prf:axiom}
+\olref{defn:proof} \olref{defn:prf:axiom}
 অনুযায়ী আরেকটি প্রমাণ। এদের যথাক্রমে
 $\pi_1$ ও $\pi_2$ বলি।
 \olref{defn:prf:two-prem} অনুযায়ী এই দুটি
@@ -194,7 +194,7 @@ $\RightR{\land}$ বিধি থেকে নতুন
 \]
 $\pi_3$ থেকে এক-পূর্বধারণার
 $\LeftR{\land}$ বিধি প্রয়োগ করে
-(\olref{defn:proof}\olref{defn:prf:one-prem})
+(\olref{defn:proof} \olref{defn:prf:one-prem})
 !!{proof}~$\pi_4$ পাই:
 \[
 \Axiom$!D, !E \fCenter !D$
@@ -222,10 +222,5 @@ $\pheight{\pi_4} = 2$।
 $\Log{G3c} \Proves[4] !D \land !E  \fCenter !D
 \land !E$।
 \end{ex}
-% BN-SRC-667 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-667):} বহুসেটের একই সিকোয়েন্ট বোঝাতে দ্বিতীয় উদাহরণের উত্তরপক্ষে উৎসের \(!D\)-এর বদলে \(!E\) রাখা হয়েছে; কেবল পূর্বপক্ষের ক্রম বদলেছে।}
-% BN-SRC-667 TARGET-CORRECTION-END
-% BN-SRC-668: Bengali height prose follows controlling inductive definition; no visible source-error claim.
-% BN-SRC-669: height-two proof already certifies height-at-most-four; false erratum retracted.
 
 \end{document}

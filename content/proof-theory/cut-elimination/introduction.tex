@@ -10,12 +10,6 @@
 
 \olsection{ভূমিকা}
 
-এই প্রমাণতাত্ত্বিক আলোচনায় $\ltrue$ হলো $\lfalse\lif\lfalse$-এর
-সংক্ষিপ্তরূপ, আর $!A\liff!B$ হলো
-$(!A\lif!B)\land(!B\lif!A)$-এর সংক্ষিপ্তরূপ। নিয়মসারণি, সূত্রের গঠনের
-উপর আরোহ, পূর্ণতা, কর্তন-বর্জন ও স্বাভাবিকীকরণের বক্তব্যগুলি এই
-সংক্ষিপ্তরূপ প্রসারিত করার পরে পাওয়া সূত্রের জন্য বোঝা হবে।
-
 \Cut{} বিধিটি হলো
 \[
 \Axiom$\Gamma \fCenter \Delta, !A$
@@ -82,9 +76,6 @@ Herbrand-এর উপপাদ্য।
 ব্যবহারকারী প্রমাণতাত্ত্বিক যুক্তি $!A \lif !B$-র !!a{proof}
 থেকে ইন্টারপোল্যান্ট গণনার অ্যালগরিদম দেয়। এই অর্থে
 প্রমাণতাত্ত্বিক যুক্তিটি \emph{নির্মাণমূলক}।
-% BN-SRC-530 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-530):} উৎসে একটি প্রমাণ-বিশেষক টোকেন দুই লাইনে ভেঙে গিয়েছিল; লক্ষ্যপাঠে সেটি অখণ্ড করা হয়েছে।}
-% BN-SRC-530 TARGET-CORRECTION-END
 
 কর্তন-বর্জন উপপাদ্য প্রমাণের দুটি প্রচলিত পথ আছে। একটি
 (জেন্টজেন থেকে আসা) প্রমাণের সর্বোচ্চে-থাকা কর্তন
@@ -100,13 +91,10 @@ Herbrand-এর উপপাদ্য।
 \[
 \Axiom$\Gamma \fCenter \Delta, !A$
 \Axiom$!A, \Gamma \fCenter \Delta$
-\RightLabel{\CutCS}
+\RightLabel{\Cut}
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-% BN-SRC-529 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-529):} অভিন্ন-প্রসঙ্গ কর্তনের প্রদর্শিত বিধিতে ভুল সাধারণ কর্তন-লেবেলের বদলে অভিন্ন-প্রসঙ্গ কর্তনের লেবেল বসানো হয়েছে।}
-% BN-SRC-529 TARGET-CORRECTION-END
 কোনো সিকোয়েন্ট কলনে দুর্বলীকরণ ও সংকোচন থাকলে
 (\Log{G1c}-র মতো প্রকৃত বিধি হিসেবে অথবা \Log{G3c}-র মতো
 অনুমোদনযোগ্য বিধি হিসেবে), \Cut{} দিয়ে \CutCS{}-কে, আবার

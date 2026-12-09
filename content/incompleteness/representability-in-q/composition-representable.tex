@@ -77,9 +77,9 @@ $f(y_0, \dots, y_{k-1})$-কে এবং
 $!A_{g_i}(x_0, \dots, x_{l-1}, y)$ যদি $\Th{Q}$-তে
 $g_i(x_0, \dots, x_{l-1})$-কে উপস্থাপন করে, তাহলে
 \begin{multline*}
-  \lexists[y_0][\dots \lexists[y_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},y_0) \land
-      \dots \land {}\\
-  !A_{g_{k-1}}(x_0,\dots,x_{l-1},y_{k-1}) \land !A_f(y_0,\dots,y_{k-1},z))]]
+  \lexists[y_0\dots][\lexists[y_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},y_0) \land
+      \dots \land {}]]\\
+  !A_{g_{k-1}}(x_0,\dots,x_{l-1},y_{k-1}) \land !A_f(y_0,\dots,y_{k-1},z))
 \end{multline*}
 উপস্থাপন করে
 \[
@@ -97,8 +97,6 @@ h(x_0, \dots, x_{l-1}) = f(g_0(x_0, \dots, x_{l-1}), \dots, g_{k-1}(x_0,
 \olref[inc][req][cmp]{prop:rep1} ও
 \olref[inc][req][cmp]{prop:rep2}-এর প্রমাণকে নির্দেশক হিসেবে ব্যবহার করে
 \olref[inc][req][cmp]{prop:rep-composition}-এর প্রমাণ বিশদে সম্পন্ন করো।
-% BN-SRC-223 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-223):} হিমায়িত সমস্যায় নির্দেশক হিসেবে $\mathrm{prop{:}rep2}$-কে দুবার উল্লেখ করা হয়েছিল। বাংলা পাঠে আগের দুটি পৃথক প্রস্তাবের সঠিক জোড়া $\mathrm{prop{:}rep1}$ ও $\mathrm{prop{:}rep2}$ রাখা হয়েছে।} % BN-SRC-223 TARGET-CORRECTION-END
 \end{prob}
 
 \end{document}

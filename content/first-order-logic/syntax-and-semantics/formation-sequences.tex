@@ -41,12 +41,10 @@ $\Lang L$-প্রতীকক্রমের একটি সসীম অন�
 $\tuple{t_0,\dotsc,t_n}$, পদ~$t$-এর একটি \emph{গঠন-অনুক্রম}, যদি
 $t \ident t_n$ হয় এবং প্রতিটি $i \leq n$-এর জন্য হয় $t_i$ একটি
 !!a{variable} বা !!a{constant}, নয়তো $\Lang L$-এ এমন একটি $k$-স্থানীয়
-!!{function}~$f$ এবং এমন $m_0,\dotsc,m_{k-1} < i$ আছে যাতে
-$t_i \ident f(t_{m_0},\dotsc,t_{m_{k-1}})$। পার্থক্যটি স্পষ্ট করা
+!!{function}~$f$ এবং এমন $m_0,\dotsc,m_k < i$ আছে যাতে
+$t_i \ident f(t_{m_0},\dotsc,t_{m_k})$। পার্থক্যটি স্পষ্ট করা
 দরকার হলে পদের গঠন-অনুক্রমকে \emph{পদ-গঠন-অনুক্রম} বলব।
 \end{defn}
-% BN-SRC-090 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-090):} হিমায়িত ইংরেজি উৎসে $k$-স্থানীয় অপেক্ষকের আর্গুমেন্টের সূচক $m_0,\dotsc,m_k$ দেওয়া হয়েছে এবং ফলে $f(t_{m_0},\dotsc,t_{m_k})$-তে $k+1$টি আর্গুমেন্ট হয়েছে। বাংলা পাঠে শূন্য-ভিত্তিক সূচক $m_0,\dotsc,m_{k-1}$ ব্যবহার করে ঠিক $k$টি আর্গুমেন্ট রাখা হয়েছে।} % BN-SRC-090 TARGET-CORRECTION-END
 
 \begin{ex}
 অনুক্রমটি
@@ -178,32 +176,28 @@ $\Frm[L] \subseteq F$; এবার বিপরীত অন্তর্ভু�
 
 ধরি $!A$-এর গঠন-অনুক্রম $\tuple{!A_0,\dotsc,!A_n}$।
 ~$n$-এর উপর প্রবল আরোহ ব্যবহার করে আমরা প্রমাণ করি যে
-$!A \in \Frm[L]$। আমাদের আরোহের অনুমান হলো: শেষ সূচক $m < n$ এমন
+$!A \in \Frm[L]$। আমাদের আরোহের অনুমান হলো: $m < n$ দৈর্ঘ্যের
 গঠন-অনুক্রমবিশিষ্ট প্রত্যেক প্রতীকক্রম~$\Frm[L]$-এর অন্তর্গত।
-গঠন-অনুক্রমের সংজ্ঞা অনুসারে, হয় $!A_n$ পরমাণু, নয়তো এমন $j,k < n$
+গঠন-অনুক্রমের সংজ্ঞা অনুসারে, হয় $!A \ident !A_n$ পরমাণু, নয়তো এমন $j,k < n$
 অবশ্যই আছে যাতে নিচের কোনো একটি সত্য:
 \begin{enumerate}
-    \tagitem{prvNot}{$!A_n \ident \lnot !A_j$।}{}%
-    \tagitem{prvAnd}{$!A_n \ident (!A_j \land !A_k)$।}{}%
-    \tagitem{prvOr}{$!A_n \ident (!A_j \lor !A_k)$।}{}%
-    \tagitem{prvIf}{$!A_n \ident (!A_j \lif !A_k)$।}{}%
-    \tagitem{prvIff}{$!A_n \ident (!A_j \liff !A_k)$।}{}%
-    \tagitem{prvAll}{$!A_n \ident \lforall[x][!A_j]$।}{}%
-    \tagitem{prvEx}{$!A_n \ident \lexists[x][!A_j]$।}{}%
+    \tagitem{prvNot}{$!A \ident \lnot !A_j$।}{}%
+    \tagitem{prvAnd}{$!A \ident (!A_j \land !A_k)$।}{}%
+    \tagitem{prvOr}{$!A \ident (!A_j \lor !A_k)$।}{}%
+    \tagitem{prvIf}{$!A \ident (!A_j \lif !A_k)$।}{}%
+    \tagitem{prvIff}{$!A \ident (!A_j \liff !A_k)$।}{}%
+    \tagitem{prvAll}{$!A \ident \lforall[x][!A_j]$।}{}%
+    \tagitem{prvEx}{$!A \ident \lexists[x][!A_j]$।}{}%
 \end{enumerate}
-এখন ক্ষেত্রভেদে যুক্তি দিই। $!A_n$ পরমাণু হলে
-$!A_n \in \Frm[L]$। অন্য দিকে, ধরি $!A_n \ident
+এখন ক্ষেত্রভেদে যুক্তি দিই। $!A$ পরমাণু হলে
+$!A_n \in \Frm[L_0]$। অন্য দিকে, ধরি $!A \equiv
 (!A_j \land !A_k)$। \olref[fol][syn][fseq]{lem:fseq-init} অনুসারে
 $\tuple{!A_0,\dotsc,!A_j}$ ও $\tuple{!A_0,\dotsc,!A_k}$ যথাক্রমে
 $!A_j$ ও~$!A_k$-এর গঠন-অনুক্রম। এগুলি~$!A$-এর গঠন-অনুক্রমের প্রকৃত
-প্রারম্ভিক উপ-অনুক্রম বলে উভয়ের শেষ সূচক~$n$-এর চেয়ে ছোট। তাই
-আরোহের অনুমান থেকে $!A_j$ ও~$!A_k$ উভয়ই~$\Frm[L]$-এর অন্তর্গত;
+প্রারম্ভিক উপ-অনুক্রম বলে উভয়ের দৈর্ঘ্য~$n$-এর চেয়ে কম। তাই
+আরোহের অনুমান থেকে $!A_j$ ও~$!A_k$ উভয়ই~$\Frm[L_0]$-এর অন্তর্গত;
 সুতরাং !!a{formula}-এর সংজ্ঞা অনুসারে
 $(!A_j \land !A_k)$-ও তাই। অন্য ক্ষেত্রগুলিও একই ধরনের যুক্তি থেকে আসে।
-% BN-SRC-091 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-091):} এই উপপাদ্যে ভাষা সর্বত্র নির্বিচার $\Lang L$, কিন্তু হিমায়িত ইংরেজি প্রমাণের পরের অংশে দুবার $\Frm[L_0]$ এসেছে। বাংলা পাঠে প্রতিটি ক্ষেত্রেই উপপাদ্যের নির্দিষ্ট সেট $\Frm[L]$ রাখা হয়েছে।} % BN-SRC-091 TARGET-CORRECTION-END
-% BN-SRC-092 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন ও ব্যাখ্যা (BN-SRC-092):} গঠন-অনুক্রমের সংজ্ঞা অনুসারে $!A \ident !A_n$, তাই $!A$ ও শেষ উপাদান $!A_n$ দিয়ে একই সূত্র বোঝানো যায়। বাংলা পাঠে স্পষ্টতার জন্য শেষ উপাদানটির নাম ধারাবাহিকভাবে রাখা হয়েছে; এটি নিজে ইংরেজির গাণিতিক ভুল নয়। তবে সংযোজনের ক্ষেত্রে সংকেতবিন্যাসগত অভিন্নতার চিহ্ন $\ident$ দরকার, এবং আরোহের অনুমানে অনুক্রমের দৈর্ঘ্যের বদলে তার শেষ সূচক~$m<n$ নিতে হয়।} % BN-SRC-092 TARGET-CORRECTION-END
 \end{proof}
 
 পদের গঠন-অনুক্রমেরও !!{formula}s-এর গঠন-অনুক্রমের মতো ধর্ম আছে।

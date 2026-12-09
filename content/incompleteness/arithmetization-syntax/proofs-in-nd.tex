@@ -53,9 +53,6 @@
       \text{বিধি:} & \Intro{\lexists} & \Elim{\lexists} & \Intro{\eq} & \Elim{\eq} \\
       $k$: & 13 & 14 & 15 & 16
     \end{tabular}
-    \iftag{prvTrue}{মৌলিক সত্যতার বিধি $\Intro{\ltrue}$-এর সংকেত $17$।}{}
-    \iftag{prvIff}{মৌলিক দ্বিশর্তবচনের বিধি $\Intro{\liff}$ ও
-    $\Elim{\liff}$-এর সংকেত যথাক্রমে $18$ ও $19$।}{}
   \end{enumerate}
 \end{defn}
 
@@ -100,8 +97,8 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
   \begin{enumerate}
   \item $!A$ চিহ্ন~$n$-সহ~$\delta$-তে একটি অনুমিতি হিসেবে ঘটে।
   \item $\delta$-তে চিহ্ন~$n$-সহ সব অনুমিতি~$!A$ রূপের
-    ($n>0$ হলে অর্থাৎ $\delta$-তে চিহ্ন~$n$ ব্যবহার করে অনুমিতি~$!A$-কে
-    !!{discharge} করা যায়; $0$ কোনো অবমুক্তি নির্দেশ করে না)।
+    (অর্থাৎ $\delta$-তে চিহ্ন~$n$ ব্যবহার করে অনুমিতি~$!A$-কে
+    অবমুক্ত করা যায়)।
   \end{enumerate}
 \end{prop}
 
@@ -116,10 +113,9 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
     !!{derivation}s-কে আমাদের সংকেতায়ন
     \olref[cmp][rec][tre]{sec}-এ দেওয়া বৃক্ষ-সংকেতায়নের একটি বিশেষ ঘটনা।
     তাই আদিম পুনরাবৃত্ত অপেক্ষক $\fn{SubtreeSeq}(d)$ এমন একটি অনুক্রম দেয়,
-    যাতে~$d$-এর সব উপ-!!{derivation}s-এর গ্যোডেল সংখ্যা আছে। একই উপবৃক্ষ
-    একাধিকবার থাকতে পারে; তাই অনুক্রমটির দৈর্ঘ্যকে~$d$ দিয়ে সীমিত করি না। অতএব সংজ্ঞায়িত করা যায়:
+    যাতে~$d$-এর সব উপ-!!{derivation}s-এর গ্যোডেল সংখ্যা আছে (দৈর্ঘ্য সর্বাধিক $d$)। অতএব সংজ্ঞায়িত করা যায়:
     \[
-    \fn{Assum}(x, d, n) \defiff \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
+    \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
     \]
   \item $d$ গ্যোডেল সংখ্যাবিশিষ্ট !!{derivation}-টিতে চিহ্ন~$n$-সহ সব অনুমিতি
@@ -136,23 +132,6 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
 \end{prop}
 
 \begin{proof}
-  এখানে $\fn{Seq}$ হলো \olref[inc][art][cod]{sec}-এ সংজ্ঞায়িত
-  অনুক্রমের সংকেত হওয়ার পরীক্ষা। প্রথমে শীর্ষের সঠিক গঠনের পরীক্ষাটি নিই:
-  \[
-  \fn{NDNode}(d)\defiff\fn{Seq}(d)\land
-  [((d)_0=0\land\len{d}=3)\lor((d)_0\le3\land\len{d}=(d)_0+4)].
-  \]
-  প্রথম বিকল্পটি অনুমিতির শীর্ষ, দ্বিতীয়টি বিধির প্রয়োগ। নিচের প্রত্যেক
-  $\fn{FollowsBy}_R(d)$-এর শর্তের সঙ্গে সাধারণ শর্তটি থাকবে:
-  \begin{multline*}
-  \fn{NDLocal}(d)\defiff\fn{NDNode}(d)\land
-  \fn{Sent}(\fn{EndFmla}(d))\land{}\\
-  \bforall{j<(d)_0}{\fn{Sent}(\fn{EndFmla}((d)_{j+1}))}.
-  \end{multline*}
-  কোনো অনুমিতি অবমুক্ত না হলে চিহ্ন অবশ্যই $0$। অবমুক্তির শর্ত পরীক্ষা
-  করতে হবে শুধু ধনাত্মক চিহ্নের জন্য; এই রীতি নিচের অনুশীলনীর বিধিগুলিতেও
-  প্রযোজ্য।
-
   এখানে প্রত্যেক অনুমানবিধি~$R$-এর জন্য সম্পর্ক $\fn{FollowsBy}_R(d)$ আদিম
   পুনরাবৃত্ত দেখাতে হবে। $\fn{FollowsBy}_R(d)$ সত্য যদি এবং কেবল যদি $d$
   হলো !!{derivation}~$\delta$-র গ্যোডেল সংখ্যা এবং~$\delta$-র অন্তিম
@@ -189,7 +168,7 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
   পদ~$t$-এর জন্য $!A$-কে $\eq[t][t]$ রূপের হতে হবে। এখানে একটি আদিম
   পুনরাবৃত্ত সংজ্ঞা হলো
   \begin{multline*}
-    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=15 \land {}\\
+    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
     \bexists{t<d}{(\fn{ClTerm}(t) \land
       \fn{EndFmla}(d) = {}\\
       \Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)})}.
@@ -197,13 +176,11 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
 
   আরও জটিল উদাহরণে, $\fn{FollowsBy}_{\Intro{\lif}}(d)$ সত্য যদি এবং কেবল যদি
   $\delta$-র অন্তিম !!{formula}~$(!A \lif !B)$ রূপের, $\delta_1$-এর অন্তিম
-  !!{formula}~$!B$, এবং হয় $n=0$ ও কোনো অনুমিতি অবমুক্ত হয় না, নয়তো
-  $n>0$ ও $\delta_1$-তে চিহ্ন~$n$-যুক্ত প্রতিটি অনুমিতি~$!A$ রূপের।
+  !!{formula}~$!B$, এবং $\delta$-তে চিহ্ন~$n$-যুক্ত যেকোনো অনুমিতি~$!A$ রূপের।
   এটি আদিম পুনরাবৃত্তভাবে এভাবে প্রকাশ করা যায়:
   \begin{multline*}
-    (d)_0 = 1 \land \fn{LastRule}(d)=5 \land {}\\
-    \bexists{a<d}{((\fn{DischargeLabel}(d)=0\lor
-    \fn{Discharge}(a,(d)_1,\fn{DischargeLabel}(d)))\land{}}\\
+    (d)_0 = 1 \land {}\\
+    \bexists{a<d}{(\fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d)) \land {}}\\
       \fn{EndFmla}(d) = (\Gn{(} \concat a \concat \Gn{\lif}
       \concat \fn{EndFmla}((d)_1) \concat \Gn{)}))
   \end{multline*}
@@ -216,28 +193,22 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
   অনুমানের সিদ্ধান্ত। তাই $\fn{FollowsBy}_{\Intro{\lexists}}(d)$ সত্য যদি এবং
   কেবল যদি
   \begin{multline*}
-    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=13 \land {} \\
+    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land {} \\
     \bexists{a < d}{\bexists{x<d}{\bexists{t<d}{
-          (\fn{Frm}(a)\land\fn{ClTerm}(t) \land \fn{Var}(x)  \land {}}}}\\
+          (\fn{ClTerm}(t) \land \fn{Var}(x)  \land {}}}}\\
     \fn{Subst}(a,t,x) = \fn{EndFmla}((d)_1) \land
     \fn{EndFmla}(d) = (\Gn{\lexists} \concat x \concat a)).
   \end{multline*}
 
   এখন $\fn{Correct}(d)$-কে সংজ্ঞায়িত করি:
   \begin{multline*}
-    \fn{NDLocal}(d) \land {}\\
-    [(\fn{LastRule}(d) = 1 \land
+    \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
+    (\fn{LastRule}(d) = 1 \land
     \fn{FollowsBy}_{\Intro\land}(d)) \lor \dots \lor {}\\
     (\fn{LastRule}(d) = 16 \land \fn{FollowsBy}_{\Elim\eq}(d)) \lor {}\\
-    \iftag{prvTrue}{(\fn{LastRule}(d)=17\land\fn{FollowsBy}_{\Intro{\ltrue}}(d))\lor{}\\
-  }{}
-    \iftag{prvIff}{(\fn{LastRule}(d)=18\land\fn{FollowsBy}_{\Intro{\liff}}(d))\lor{}\\
-    (\fn{LastRule}(d)=19\land\fn{FollowsBy}_{\Elim{\liff}}(d))\lor{}\\
-  }{}
-    \bexists{n<d}{\bexists{x<d}{(d = \tuple{0, x, n})}}].
+    \bexists{n<d}{\bexists{x<d}{(d = \tuple{0, x, n})}}.
   \end{multline*}
-  প্রথম পংক্তি শীর্ষের সঠিক গঠন এবং সিদ্ধান্ত ও পূর্বধারণাগুলি বাক্য হওয়া
-  নিশ্চিত করে। শেষ
+  প্রথম পংক্তি নিশ্চিত করে যে $d$-এর অন্তিম !!{formula} একটি বাক্য। শেষ
   পংক্তি সেই ঘটনাটি ধরে যেখানে~$d$ শুধু একটি অনুমিতি।
 \end{proof}
 
@@ -271,10 +242,6 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}.
   \]
-  $\fn{SubtreeSeq}$-এর প্রাথমিক তালিকায় মূল সংকেতটি থাকে এবং প্রতিটি
-  পুনরাবৃত্ত ধাপে আগের তালিকা বজায় থাকে। তাই বিকৃত সংকেতের ক্ষেত্রেও
-  এই পরীক্ষা শূন্য তালিকার ওপর পরিমাণায়ন হয়ে সত্য হয় না; মূল শীর্ষের
-  $\fn{Correct}$ পরীক্ষাও অবশ্যই পাস করতে হয়।
 \end{proof}
 
 \begin{prop}
@@ -284,7 +251,7 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
 \end{prop}
 
 \begin{proof}
-  কোনো অনুমিতির একটি সংঘটন !!{discharged} হয়, যদি তা কোনো ধনাত্মক
+  কোনো অনুমিতির একটি সংঘটন !!{discharged} হয়, যদি তা
   চিহ্ন~$n$-সহ~$\delta$-র এমন একটি
   উপ-!!{derivation}-এ ঘটে, যা অবমুক্তি-চিহ্ন~$n$-যুক্ত বিধিতে
   শেষ হয়। অতএব~$\delta$-তে ওই অনুমিতির অন্তত একটি সংঘটন !!{discharged} না হলে
@@ -295,41 +262,25 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
   $\delta_0$, \dots, $\delta_k$ অনুক্রমটি বিবেচনা করো, যেখানে
   $\delta_0 = \delta$, $\delta_k$ হলো অনুমিতি $\Discharge{!A}{n}$
   (কোনো~$n$-এর জন্য), এবং $\delta_{i+1}$ হলো $\delta_i$-এর একটি অব্যবহিত
-  উপ-!!{derivation}। যদি এমন একটি অনুক্রম থাকে, যার জন্য হয় $n=0$,
-  নয়তো $n>0$ এবং কোনো $\delta_i$-ই অবমুক্তি-চিহ্ন~$n$-যুক্ত অনুমানে
-  শেষ হয় না, তবে $!A$ হলো~$\delta$-র
+  উপ-!!{derivation}। যদি এমন একটি অনুক্রম থাকে, যাতে কোনো $\delta_i$-ই
+  অবমুক্তি-চিহ্ন~$n$-যুক্ত অনুমানে শেষ হয় না, তবে $!A$ হলো~$\delta$-র
   একটি !!a{undischarged} অনুমিতি।
 
   আদিম পুনরাবৃত্ত অপেক্ষক $\fn{SubtreeSeq}(d)$ আমাদের~$\delta$-র সব
-  উপ-!!{derivation}s-এর গ্যোডেল সংখ্যার একটি অনুক্রম দেয়। এখানে
-  $\fn{Subseq}(s,s')$ নামে শুধু এই উপাদান-সদস্যতা পরীক্ষাটি বোঝাব:
-  \[
-  \bforall{i<\len{s}}{\bexists{j<\len{s'}}{(s)_i=(s')_j}}.
-  \]
-  এটি ক্রমরক্ষাকারী উপ-অনুক্রম হওয়ার দাবি নয়; পথের ক্রম পরের শর্তে
-  আলাদাভাবে পরীক্ষা হবে। অব্যবহিত উপ-!!{derivation} হওয়ার সম্পর্কটি হলো
-  $\fn{Subderiv}(d,d')$ যদি এবং কেবল যদি
-  $\bexists{j<(d')_0}{d=(d')_{j+1}}$। প্রতিটি সন্তানের সংকেত তার পিতার
-  সংকেতের চেয়ে ছোট। তাই মূল থেকে পাতার পথের দৈর্ঘ্য সর্বাধিক~$d$ এবং
-  পথের প্রতিটি শীর্ষের সংকেত সর্বাধিক~$d$। অতএব পথের সংকেতের আদিম
-  পুনরাবৃত্ত সীমা নেওয়া যায়
-  \[
-  \fn{PathBound}(d)=p_{d\tsub1}^{d(d+1)}.
-  \]
-  $\fn{SubtreeSeq}(d)$-এর আউটপুট অনুক্রমের দৈর্ঘ্য এই সীমা-যুক্তিতে
-  ব্যবহৃত হয় না। এখন $\fn{OpenAssum}(z,d)$ সংজ্ঞায়িত করি:
+  উপ-!!{derivation}s-এর গ্যোডেল সংখ্যার একটি অনুক্রম দেয়। $\delta$-র
+  উপ-!!{derivation}s-এর গ্যোডেল সংখ্যার যেকোনো অনুক্রমই এর একটি উপ-অনুক্রম।
+  উপ-অনুক্রম হওয়া একটি আদিম পুনরাবৃত্ত সম্পর্ক: $\fn{Subseq}(s, s')$ সত্য
+  যদি এবং কেবল যদি $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$।
+  অব্যবহিত উপ-!!{derivation} হওয়াও তাই: $\fn{Subderiv}(d, d')$ যদি এবং কেবল যদি
+  $\bexists{j<(d')_0}{d = (d')_j}$। তাই আমরা $\fn{OpenAssum}(z, d)$-কে
+  সংজ্ঞায়িত করতে পারি:
   \begin{multline*}
-  \bexists{s\le\fn{PathBound}(d)}{(\fn{Seq}(s)\land0<\len{s}\le d\land{}}\\
-  \fn{Subseq}(s,\fn{SubtreeSeq}(d))\land(s)_0=d\land{}\\
-  \bexists{n<d}{((s)_{\len{s}\tsub1}=\tuple{0,z,n}\land{}}\\
-  \bforall{i<\len{s}\tsub1}{(\fn{Subderiv}((s)_{i+1},(s)_i)\land{}}\\
-  (n=0\lor\fn{DischargeLabel}((s)_i)\ne n)))).
+    \bexists{s<\fn{SubtreeSeq}(d)}{(\fn{Subseq}(s, \fn{SubtreeSeq}(d))
+      \land (s)_0 = d \land {}} \\
+    \bexists{n<d}{((s)_{\len{s} \tsub 1} = \tuple{0, z, n} \land {}}\\
+      \bforall{i<(\len{s} \tsub 1)}{(\fn{Subderiv}((s)_{i+1}, (s)_i) \land {}}\\
+      \fn{DischargeLabel}((s)_i) \neq n))).
   \end{multline*}
-  একটিমাত্র অনুমিতির ক্ষেত্রে এক-উপাদানের পথটি এই সীমার মধ্যে পড়ে।
-  $n=0$ হলে কোনো বিধি সেই অনুমিতিকে অবমুক্ত করে না।
-% BN-SRC-213 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-213):} হিমায়িত $\fn{Subderiv}$ সংজ্ঞায় $j<(d')_0$ রেখে $d=(d')_j$ লেখা হয়েছিল। কিন্তু টিউপলের $0$-তম ঘরে উপনিষ্পাদনের সংখ্যা থাকে; উপনিষ্পাদনগুলি শুরু হয় $1$-তম ঘর থেকে। বাংলা পাঠে তাই $d=(d')_{j+1}$ রাখা হয়েছে, যাতে প্রথম ঘর ধরা ও শেষ ঘর বাদ না পড়ে।} % BN-SRC-213 TARGET-CORRECTION-END
-
 \end{proof}
 
 \begin{prop}
@@ -347,7 +298,7 @@ $\delta$ ও~$!A$-এর গ্যোডেল সংখ্যার একট�
   সংখ্যা এবং $x$ হলো অন্তিম !!{formula}~$!A$-বিশিষ্ট স্বাভাবিক নিষ্পাদনের
   একটি !!{derivation}-এর সংকেত, যার সব !!{undischarged} অনুমিতি~$\Gamma$-তে আছে।
 
-  \olref{prop:deriv} অনুসারে, $x$ কোনো সঠিক স্বাভাবিক নিষ্পাদন
+  \olref{prop:deriv} অনুসারে, $x$ কোনো সঠিক স্বাভাবিক
   !!{derivation}~$\delta$-র গ্যোডেল সংখ্যা হলে সত্য ধর্ম $\fn{Deriv}(x)$ আদিম
   পুনরাবৃত্ত। তাই $\Prf[\Gamma](x, y)$-কে এভাবে সংজ্ঞায়িত করা যায়:
   \begin{align*}

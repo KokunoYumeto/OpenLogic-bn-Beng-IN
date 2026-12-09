@@ -8,10 +8,7 @@
 
 \olfileid[bn]{nml}{tab}{rul}
 
-\olsection{\Log{K}-এর বিধি}
-% BN-SRC-728 TARGET-CORRECTION-BEGIN
-\emph{উৎস-সংশোধন:} এখানে K পদ্ধতির ট্যাবলো-বিধি দেওয়া হচ্ছে; শুধু K নামের স্বতঃসিদ্ধ-স্কিমার বিধি নয়। শিরোনাম ও মোডাল বিধির সারণির পরিচয়ে তাই পদ্ধতির চিহ্ন ব্যবহার করা হয়েছে।
-% BN-SRC-728 TARGET-CORRECTION-END
+\olsection{\Ax{K}-এর বিধি}
 
 সাধারণ বচনসংযোজকগুলির বিধি, পূর্বসূচি যোগ করা ছাড়া, সাধারণ চিহ্নিত
 বচনমূলক !!{tableau}s-এর বিধিরই অনুরূপ। প্রতিটি ক্ষেত্রে চিহ্নিত
@@ -90,31 +87,6 @@ $!A$ ও $!B$ সত্য (অন্য কোনো জগৎ সম্পর�
 উভয়ই থাকলে, কোনো পূর্বসূচি $\sigma$ ও !!{formula}~$!A$-এর জন্য,
 শাখাটি বদ্ধ।
 
-
-% BN-V2-NML-081: Complete the rules for every permitted primitive connective.
-\iftag{prvFalse}{
-\begin{defish}
-কোনো শাখায় $\sFmla{\True}{\lfalse}[\sigma]$ থাকলেই শাখাটি বদ্ধ।
-$\sFmla{\False}{\lfalse}[\sigma]$ থেকে নতুন সূত্র যোগ করতে হয় না।
-\end{defish}
-}{}
-\iftag{prvTrue}{
-\begin{defish}
-কোনো শাখায় $\sFmla{\False}{\ltrue}[\sigma]$ থাকলেই শাখাটি বদ্ধ।
-$\sFmla{\True}{\ltrue}[\sigma]$ থেকে নতুন সূত্র যোগ করতে হয় না।
-\end{defish}
-}{}
-\iftag{prvIff}{
-\begin{defish}
-$\sFmla{\True}{!A\liff!B}[\sigma]$-এর বিধিতে দুটি শাখা হয়:
-একটিতে $\sFmla{\True}{!A}[\sigma]$ ও $\sFmla{\True}{!B}[\sigma]$,
-অন্যটিতে $\sFmla{\False}{!A}[\sigma]$ ও $\sFmla{\False}{!B}[\sigma]$ যোগ হয়।
-$\sFmla{\False}{!A\liff!B}[\sigma]$-এর বিধিতেও দুটি শাখা হয়:
-একটিতে $\sFmla{\True}{!A}[\sigma]$ ও $\sFmla{\False}{!B}[\sigma]$,
-অন্যটিতে $\sFmla{\False}{!A}[\sigma]$ ও $\sFmla{\True}{!B}[\sigma]$ যোগ হয়।
-\end{defish}
-}{}
-
 অনুমিতি স্থাপনের বিধিও সাধারণ !!{tableau}s-এর মতোই, শুধু অনুমিতির
 পূর্বসূচি হিসেবে আমরা সর্বদা~$1$ ব্যবহার করি। (সব অনুমিতিতে একই
 পূর্বসূচি ব্যবহার করলেই চলে; সেটি কোন পূর্বসূচি, তা গুরুত্বপূর্ণ নয়।)
@@ -191,7 +163,7 @@ $\True$ না~$\False$, তার উপর নির্ভর করে।
       \hline}{}
     \end{tabular}
   \end{center}
-  \caption{\Log{K}-এর মোডাল বিধি।}
+  \caption{\Ax{K}-এর মোডাল বিধি।}
   \ollabel{tab:rules-K}
 \end{table}
 
@@ -226,10 +198,7 @@ $\True$ না~$\False$, তার উপর নির্ভর করে।
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  % BN-SRC-727 TARGET-CORRECTION-BEGIN
-                  % নঞর্থক সূত্রের False চিহ্ন থেকে মূল সূত্রের True চিহ্ন আসে।
-                  % BN-SRC-727 TARGET-CORRECTION-END
-                  just ={\TRule{\False}{\lnot}[5]}, close]
+                  just ={\TRule{\True}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -258,8 +227,7 @@ $\Diamond \formula{A} \Entails/ \Box \formula{A}$; কিন্তু
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        % BN-SRC-371: দ্বিতীয় পংক্তির False Box-বিধি এই সিদ্ধান্ত দেয়।
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

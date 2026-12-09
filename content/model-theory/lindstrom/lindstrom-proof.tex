@@ -12,7 +12,7 @@
 
 \begin{lem}
 \ollabel{lem:lindstrom}
-এখানে যুক্তিতন্ত্রটি স্বাভাবিক বলে ধরা হচ্ছে। ধরা যাক $!E \in L(\Lang{L})$, যেখানে $\Lang{L}$ সসীম, এবং আরও
+ধরা যাক $!E \in L(\Lang{L})$, যেখানে $\Lang{L}$ সসীম, এবং আরও
 ধরা যাক এমন একটি $n \in \Nat$ আছে যাতে যেকোনো দুটি !!{structure}s
 $\Struct{M}$ ও~$\Struct{N}$-এর জন্য, $\Struct{M} \equiv_n
 \Struct{N}$ এবং $\Struct{M} \models_L !E$ হলে
@@ -29,8 +29,7 @@ $\Struct{M}$ ও $\Struct{N}$-এ $!E$-র সত্য-মিথ্যার �
 !!{sentence}s, যৌক্তিক সমতুল্যতা পর্যন্ত, সসীম সংখ্যক। অতএব প্রতিটি
 স্থির !!{structure}~$\Struct{M}$-এর জন্য $!D_{\Struct{M}}$-কে
 $\Struct{M}$-এ সত্য এমন প্রথম-ক্রমের !!{sentence}s~$!E$-এর মধ্যে
-যাদের $\QuantRank{!E} \le n$, তাদের যৌক্তিক তুল্যতা শ্রেণিগুলির
-প্রত্যেকটি থেকে একটি প্রতিনিধি নিয়ে সেই প্রতিনিধিদের সসীম সংযোজন ধরি, যাতে
+যাদের $\QuantRank{!E} \le n$, তাদের সংযোজন ধরি (এই সংযোজন সসীম), যাতে
 $\Struct{N} \models !D_{\Struct{M}}$ ঠিক তখনই যখন
 $\Struct{N} \equiv_n \Struct{M}$। এরপর
 $!D = \textstyle\bigvee
@@ -47,7 +46,7 @@ $\Struct{N} \models_L !D$।
 \end{proof}
 
 \begin{thm}[লিন্ডস্ট্রমের উপপাদ্য]
-  \ollabel{thm:lindstrom} ধরা যাক স্বাভাবিক যুক্তিতন্ত্র $\tuple{L, \models_L}$-এর
+  \ollabel{thm:lindstrom} ধরা যাক $\tuple{L, \models_L}$-এর
   সংহতি ও লোয়েনহাইম--স্কোলেম ধর্ম আছে। তাহলে
   $\tuple{L, \models_L} \le \tuple{F, \models}$ (অতএব
   $\tuple{L, \models_L}$ প্রথম-ক্রমের যুক্তিবিদ্যার সমতুল্য)।
@@ -60,7 +59,7 @@ $n \in \Nat$ আছে যাতে যেকোনো দুটি !!{structure
 $\Struct{N}$: $\Struct{M} \equiv_n \Struct{N}$ হলে $!E$-র ব্যাপারে
 $\Struct{N}$ প্রথমটির সঙ্গে একমত হয়। তাহলেই $!E$ একটি প্রথম-ক্রমের !!{sentence}-এর সমতুল্য,
 যেখান থেকে $\tuple{L, \models_L} \le \tuple{F, \models}$ অনুসরণ করে।
-আমরা যেহেতু একটি সসীম, সম্পর্কমূলক !!{language}-এ কাজ করছি,
+আমরা যেহেতু একটি সসীম, বিশুদ্ধ সম্পর্কমূলক !!{language}-এ কাজ করছি,
 তাই \olref[bas][pis]{thm:b-n-f} অনুসারে
 $\Struct{M} \equiv_n \Struct{N}$ বলার বদলে সংশ্লিষ্ট বীজগাণিতিক
 বক্তব্য $I_n(\emptyset,\emptyset)$ ব্যবহার করতে পারি।
@@ -69,20 +68,19 @@ $!E$ দেওয়া থাক, বিরোধাভাসের জন্�
 !!{structure}s $\Struct{M}_n$ ও $\Struct{N}_n$ আছে যাতে
 $I_n(\emptyset, \emptyset)$ সত্য, কিন্তু (ধরা যাক)
 $\Struct{M}_n \models_L !E$, আর $\Struct{N}_n \not\models_L !E$।
-ভাষায় পরমাণু !!{sentence}s-এর সংখ্যা সসীম বলে প্রয়োজনে একটি অসীম
-উপানুক্রম নিয়ে ধরে নিতে পারি যে সব $\Struct{M}_n$ একই পরমাণু
-!!{sentence}s সত্য করে। তারপর সমরূপতা ধর্ম ব্যবহার করে তাদের এমন
-অনুলিপি নিই যাতে ভাষার ধ্রুবকগুলির ব্যাখ্যা একই বস্তু হয় এবং এই
-বস্তুগুলি ছাড়া অনুলিপিগুলির আধার পরস্পর বিচ্ছিন্ন হয়। সব
-$\Struct{M}_n$-এর সংযোগ $\Struct{M}$ ধরি, অর্থাৎ প্রতিটি
-$\Struct{M}_n$-কে উপগঠন হিসেবে ধারণ করে এমন একমাত্র ক্ষুদ্রতম
-!!{structure}~$\Struct{M}$। \olref[lsp]{thm:abstract-p-isom}-এর প্রমাণের মতোই,
+সমরূপতা ধর্ম অনুসারে ধরে নিতে পারি যে সব $\Struct{M}_n$ ভাষার
+ধ্রুবকগুলির ব্যাখ্যা একই বস্তু দিয়ে করে; আরও, ভাষায় পরমাণু
+!!{sentence}s-এর সংখ্যা কেবল সসীম বলে ধরে নিতে পারি যে তারা
+একই পরমাণু !!{sentence}s পরিতৃপ্ত করে (নইলে আমরা $\Struct{M}_n$-গুলির
+একটি উপানুক্রম নিতে পারি)। সব $\Struct{M}_n$-এর সংযোগ $\Struct{M}$
+ধরি, অর্থাৎ প্রতিটি $\Struct{M}_n$-কে উপগঠন হিসেবে ধারণ করে এমন
+একমাত্র ক্ষুদ্রতম !!{structure}। \olref[lsp]{thm:abstract-p-isom}-এর প্রমাণের মতোই,
 $\Struct{M}$-এর !!{domain}-কে $\Domain{M} \cup \Domain{M}^{<\omega}$-এ প্রসারিত
 করে $\Struct{M}^*$ নিই, যেখানে প্রসারিত !!{language}-এ সংযুক্তির
 বিধেয় $P$ ও~$Q$ আছে।
 
 একইভাবে $\Struct{N}_n$, $\Struct{N}$ ও $\Struct{N}^*$ সংজ্ঞায়িত করি।
-এখন $\Struct{A}$ নামে এমন একটি !!{structure} নিই যার !!{domain}-এ
+এখন $\Struct{M}$ নামে এমন একটি !!{structure} নিই যার !!{domain}-এ
 $\Struct{M}^*$ ও $\Struct{N}^*$-এর !!{domain}s, এবং স্বাভাবিক
 সংখ্যা~$\Nat$ ও তাদের স্বাভাবিক ক্রম~$\le$ আছে; !!{language}-এ অতিরিক্ত
 বিধেয় হিসেবে $\Domain{M}$ ও $\Domain{N}$,
@@ -95,29 +93,25 @@ $\Struct{N}_n$-এর কোড করা প্রতীকও আছে:
   \Domain{M}^{<\omega}_n & = \Setabs{a \in \Domain{M}^{<\omega}}{R(a,n)}; &
   \Domain{N}^{<\omega}_n & = \Setabs{a \in \Domain{N}^{<\omega}}{S(a,n)}. 
 \end{align*}
-!!{structure}~$\Struct{A}$-এ আরও একটি চার-স্থানীয় সম্পর্ক $J$ আছে,
-যাতে $J(m, n, \mathbf{a}, \mathbf{b})$ সত্য ঠিক তখনই যখন
-$\mathbf{a}$ ও $\mathbf{b}$ যথাক্রমে $\Domain{M_m}$ ও
-$\Domain{N_m}$-এর উপাদানের অনুক্রম এবং $\Struct{M}_m$ ও
-$\Struct{N}_m$-এর জন্য $I_n(\mathbf{a}, \mathbf{b})$ সত্য।
+!!{structure}~$\Struct{M}$-এ আরও একটি ত্রিস্থানীয় সম্পর্ক $J$ আছে,
+যাতে $J(n, \mathbf{a}, \mathbf{b})$ সত্য ঠিক তখনই যখন
+$I_n(\mathbf{a}, \mathbf{b})$ সত্য।
 
 এখন !!{language}~$\Lang{L}$-কে $R$, $S$, $J$ ইত্যাদি দিয়ে প্রসারিত
 করে এমন একটি !!a{sentence}~$!D$ আছে যাতে $\le$ একটি প্রথম উপাদানযুক্ত
-কিন্তু শেষ উপাদানহীন বিচ্ছিন্ন রৈখিক ক্রম, এবং সেই ক্রমে প্রতিটি $n$-এর
-জন্য $\Struct{M}_n \models_L !E$, $\Struct{N}_n \not\models_L !E$;
-আর প্রত্যেক $m$ ও $n$-এর জন্য $J(m, n, \mathbf{a}, \mathbf{b})$
-ঠিক তখনই যখন $\Struct{M}_m$ ও $\Struct{N}_m$-এর জন্য
-$I_n(\mathbf{a}, \mathbf{b})$। এতে প্রত্যেক $m$-এর জন্য
-$J(m,m,\emptyset,\emptyset)$-ও অন্তর্ভুক্ত থাকে, যেমন মূল নির্মাণে ছিল।
+কিন্তু শেষ উপাদানহীন বিচ্ছিন্ন রৈখিক ক্রম, এবং যাতে
+$\Struct{M}_n \models !E$, $\Struct{N}_n \not\models !E$,
+আর ক্রমের প্রত্যেক $n$-এর জন্য $J(n, \mathbf{a}, \mathbf{b})$
+সত্য ঠিক তখনই যখন $I_n(\mathbf{a}, \mathbf{b})$।
 
 সংহতি ধর্ম ব্যবহার করে $!D$-এর এমন একটি মডেল
-$\Struct{A}^*$ পাই যাতে ক্রমে একটি অমানক উপাদান~$n^*$ আছে। বিশেষত,
-$\Struct{A^*}$-এ এমন উপ!!{structure}s $\Struct{M_{n^*}}$ ও
+$\Struct{M}^*$ পাই যাতে ক্রমে একটি অমানক উপাদান~$n^*$ আছে। বিশেষত,
+$\Struct{M^*}$-এ এমন উপ!!{structure}s $\Struct{M_{n^*}}$ ও
 $\Struct{N_{n^*}}$ থাকবে যাতে $\Struct{M_{n^*}}
 \models_L !E$ এবং $\Struct{N_{n^*}} \not\models_L !E$। এখন
 $\Domain{M_{n^*}}$ ও $\Domain{N_{n^*}}$ থেকে $k$-টুপলের জোড়ার একটি
 সেট $\mathcal{I}$ সংজ্ঞায়িত করি: $\tuple{\mathbf{a}, \mathbf{b}}
-\in \mathcal{I}$ ঠিক তখনই যখন $J(n^*, n^*-k, \mathbf{a}, \mathbf{b})$,
+\in \mathcal{I}$ ঠিক তখনই যখন $J(n^*-k, \mathbf{a}, \mathbf{b})$,
 যেখানে $k$ হলো $\mathbf{a}$ ও $\mathbf{b}$-এর দৈর্ঘ্য। $n^*$ অমানক
 হওয়ায় প্রতিটি মানক $k$-এর জন্য $n^* - k >0$, এবং
 $\mathcal{I}$ সাক্ষ্য দেয় যে $\Struct{M_{n^*}} \simeq_p
@@ -125,7 +119,5 @@ $\mathcal{I}$ সাক্ষ্য দেয় যে $\Struct{M_{n^*}} \simeq
 $\Struct{M_{n^*}}$, $\Struct{N_{n^*}}$-এর সঙ্গে $L$-সমতুল্য; এটি
 বিরোধাভাস।
 \end{proof}
-এই প্রমাণে স্বাভাবিক যুক্তিতন্ত্রের সমরূপতা, সীমিত শব্দভাণ্ডার,
-পরিমাণসূচক ও আপেক্ষিকীকরণের ধর্ম ব্যবহৃত হয়।
 
 \end{document}

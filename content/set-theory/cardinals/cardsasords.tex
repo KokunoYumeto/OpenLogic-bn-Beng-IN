@@ -55,12 +55,9 @@ $\ZF$-এ এই নিশ্চয়তা পাওয়া যায় ন
 $A$ স্থির করি। সুক্রমবিন্যাসের স্বতঃসিদ্ধে $\tuple{A,R}$
 একটি সুক্রমবিন্যাস আছে। \olref[ordinals][ordtype]{thmOrdinalRepresentation}
 অনুযায়ী $\tuple{A,R}$ একটি অদ্বিতীয় ক্রমসংখ্যা $\beta$-র
-সমরূপ। তাই $\cardeq{A}{\beta}$। সেই ক্রমসংখ্যা পর্যন্ত
-% BN-SRC-452: একটি অশূন্য সীমাবদ্ধ ক্রমসংখ্যা-সেটের ক্ষুদ্রতম সদস্য নিই।
-যে ক্রমসংখ্যাগুলি $A$-র সমসংখ্যক, তাদের সেটটি অশূন্য;
-ক্রমসংখ্যার সুক্রমবিন্যাসে তার একটি অদ্বিতীয় ক্ষুদ্রতম
-উপাদান $\gamma$ আছে, যার জন্য $\cardeq{A}{\gamma}$।
-তাই $\card{A}=\gamma$; এতে
+সমরূপ। তাই $\cardeq{A}{\beta}$। ট্রান্সফাইনাইট আরোহ থেকে
+একটি অদ্বিতীয় ক্ষুদ্রতম ক্রমসংখ্যা $\gamma$ আছে, যার জন্য
+$\cardeq{A}{\gamma}$। তাই $\card{A}=\gamma$; এতে
 \olref{cardaexists} এবং \olref{cardaapprox} প্রতিষ্ঠিত হয়।
 \olref{cardaidem}-এর জন্য লক্ষ করুন, $\delta\in\gamma$ হলে
 $\gamma$-র নির্বাচন অনুযায়ী $\cardless{\delta}{A}$;
@@ -110,20 +107,6 @@ $\gamma=\card{\gamma}$।
 $\card{A}$ থেকে $A$, তারপর $B$, তারপর $\card{B}$-তে
 গেলে একটি !!a{injection} $\card{A}\to\card{B}$ পাই
 (ভাঙা রেখার তিরটি)।
-% BN-SRC-806 TARGET-CORRECTION-BEGIN
-\emph{উৎস-সংশোধন-নোট।} তিরগুলি থেকে একৈক অপেক্ষক
-পাওয়ার পরে আরও একটি ধাপ চাই; নির্বিশেষ ক্রমসংখ্যায়
-এমন চিত্রণ থেকে ক্রমসংখ্যার সাধারণ অসমতা আসে না।
-$\kappa=\card A$, $\lambda=\card B$ ও $j:\kappa\to\lambda$
-একৈক হলে $E=\ran j\subseteq\lambda$-র সদস্যতা-ক্রমের
-ক্রমপ্রকার $\rho\leq\lambda$। কারণ ক্রম-সমরূপতা
-$e:\rho\to E$-তে আরোহে $\xi\leq e(\xi)$; তাই
-$\rho>\lambda$ হলে $e(\lambda)\in\lambda$ অসম্ভব।
-এদিকে $\kappa$ ও $\rho$ সমসংখ্যক, তাই $\kappa$-র
-ক্ষুদ্রতমতার সংজ্ঞায় $\kappa\leq\rho\leq\lambda$।
-এই যুক্তিতে শ্র্যোডার--বার্নস্টাইন আগে ব্যবহার হয়নি,
-ফলে পরের পুনঃপ্রমাণে বৃত্ত নেই।
-% BN-SRC-806 TARGET-CORRECTION-END
 \end{proof}\noindent \olref{lem:CardinalsBehaveRight} ব্যবহার করে
 শ্র্যোডার--বার্নস্টাইন উপপাদ্য আবারও প্রমাণ করা যায়।
 দাবিটি হলো, $\cardle{A}{B}$ এবং $\cardle{B}{A}$ হলে

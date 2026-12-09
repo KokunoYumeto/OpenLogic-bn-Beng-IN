@@ -102,61 +102,45 @@ $\delta$ যদি !!{formula}s $!A_1$, \dots,~$!A_n$ নিয়ে গঠি�
   একটি আদিম পুনরাবৃত্ত সম্পর্ক দেয়।
 \item $\delta$-র কোনো পংক্তি \QR{} দ্বারা সমর্থিত হয় যদি সেটি
   $!B \lif \lforall[x][!A(x)]$ রূপের হয়, কোনো পূর্ববর্তী পংক্তি কোনো
-  !!{constant}~$c$-এর জন্য $!B \lif !A(c)$ হয়, এবং $c$ যেন~$!B$ বা $!A(x)$-তে না
+  !!{constant}~$c$-এর জন্য $!B \lif !A(c)$ হয়, এবং $c$ যেন~$!B$-তে না
   ঘটে। এটি সত্য যদি এবং কেবল যদি
   \begin{enumerate}
   \item কোনো !!a{sentence}~$!B$ থাকে এবং
-  \item এমন কোনো !!a{formula}~$!A(x)$ থাকে, যাতে $x$ ছাড়া অন্য মুক্ত চলরাশি নেই,
-        যাতে
+  \item একটিমাত্র মুক্ত চলরাশি~$x$-যুক্ত কোনো !!a{formula}~$!A(x)$ থাকে, যাতে
   \item $i$-তম পংক্তিতে $!B \lif \lforall[x][!A(x)]$ থাকে,
   \item কোনো ধ্রুবক~$c$-এর জন্য $j<i$ এমন কোনো পংক্তিতে
         $!B \lif \Subst{!A}{c}{x}$ থাকে,
-  \item এবং ওই ধ্রুবকটি যেন~$!B$ বা $!A(x)$-তে না ঘটে।
+  \item যা~$!B$-তে ঘটে না।
   \end{enumerate}
   এই সবকিছুই আদিম পুনরাবৃত্তভাবে পরীক্ষা করা যায়, কারণ $!B$, $!A(x)$ ও
   $x$-এর গ্যোডেল সংখ্যা $i$-তম পংক্তির সূত্রের গ্যোডেল সংখ্যার চেয়ে
-  ছোট। $x$ মুক্তভাবে ঘটলে $c$-এর গ্যোডেল সংখ্যাও $j$-তম পংক্তির
-  সূত্রের গ্যোডেল সংখ্যার চেয়ে ছোট। $x$ না ঘটলে নতুন ধ্রুবক বাছার জন্য
-  আরেকটি সীমা নিই:
-  \[
-  \fn{FreshConstBound}(a,b)=2^{8\cdot3^{\len{a}+\len{b}+1}+1}.
-  \]
-  $a$ ও $b$-তে মোট সর্বাধিক $\len{a}+\len{b}$টি পৃথক ধ্রুবক থাকতে পারে।
-  তাই $\Obj c_0$ থেকে $\Obj c_{\len{a}+\len{b}}$-এর মধ্যে অন্তত একটি
-  অনুপস্থিত, এবং পদ হিসেবে তার গ্যোডেল সংখ্যা এই আদিম পুনরাবৃত্ত সীমার
-  বেশি নয়। অতএব উভয় ক্ষেত্রকে নিচের একই সীমার মধ্যে ধরা যায়:
+  ছোট, এবং $a$-এর গ্যোডেল সংখ্যা $j$-তম পংক্তির সূত্রের গ্যোডেল সংখ্যার চেয়ে
+  ছোট:
   \begin{multline*}
-    \fn{QR}_1(d, i) \defiff \bexists{j<i}{\bexists{b < (d)_i}{\bexists{x <
-        (d)_i}{\bexists{a < (d)_i}{\bexists{c\le\max((d)_j,\fn{FreshConstBound}(a,b))}{(}}}}}
-    \\ \fn{Var}(x) \land \fn{Const}(c) \land \fn{Frm}(a) \land {} \\
+    \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{\bexists{x <
+        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}
+    \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
     (d)_i = \Gn{(} \concat
     b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
     \concat \Gn{)} \land {}\\
     (d)_j = \Gn{(} \concat b \concat
     \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\ \fn{Sent}(b)
     \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {} \bforall{k <
-      \len{b}}{(b)_k \neq (c)_0}\land{}\\
-    \bforall{k<\len{a}}{(a)_k\ne(c)_0})
+      \len{b}}{(b)_k \neq (c)_0})
   \end{multline*}
-% BN-SRC-215 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-215):} হিমায়িত $\fn{QR}_1$ সূত্রে $(d)_j$ ও $c<(d)_j$ ব্যবহৃত হলেও পূর্ববর্তী পংক্তির সূচক~$j$ আবদ্ধ ছিল না। বাংলা পাঠে উল্লিখিত শর্ত অনুযায়ী $\bexists{j<i}$ যোগ করা হয়েছে।} % BN-SRC-215 TARGET-CORRECTION-END
-% BN-SRC-216 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-216):} হিমায়িত গদ্যে ``$c$ does on occur'' লেখা এবং পরের অনুচ্ছেদে ধ্রুবক~$c$-এর বদলে $a$-এর সংকেতকে $j$-তম পংক্তির সূত্রের চেয়ে ছোট বলা হয়েছিল। বাংলা পাঠে যথাক্রমে ``$c$ ঘটে না'' এবং $c$-এর গ্যোডেল সংখ্যা বলা হয়েছে।} % BN-SRC-216 TARGET-CORRECTION-END
   এখানে ধরে নেওয়া হয়েছে, $c$ ও $x$ হলো পদ হিসেবে বিবেচিত ধ্রুবক ও
   চলরাশিটির গ্যোডেল সংখ্যা (অর্থাৎ তাদের প্রতীক-সংকেত নয়)।
   $\Subst{!A(x)}{c}{x}$ কোনো !!a{sentence} কি না পরীক্ষা করে দেখা হয় যে
-  $x$ ছাড়া~$!A(x)$-এ অন্য মুক্ত চলরাশি নেই। আর~$!B$ ও $!A(x)$-এর
-  প্রতিটি প্রতীককে ধ্রুবকটির প্রতীক-সংকেত $(c)_0$ থেকে আলাদা চেয়ে নিশ্চিত
-  করা হয় যে ওই ধ্রুবকটি সিদ্ধান্তে থাকে না।
+  $x$-ই~$!A(x)$-এর একমাত্র মুক্ত চলরাশি, এবং~$!B$-র প্রতিটি প্রতীক~$c$-এর
+  থেকে আলাদা চেয়ে নিশ্চিত করা হয় যে $c$,~$!B$-তে ঘটে না।
 
   \QR{}-এর অন্য সংস্করণটি অনুশীলনী হিসেবে রইল।
 \item $d$ কোনো সঠিক !!{derivation}-এর গ্যোডেল সংখ্যা যদি এবং কেবল যদি তার
   প্রতিটি পংক্তি স্বতঃসিদ্ধ হয়, অথবা মোডাস পোনেন্স কিংবা~\QR{} দ্বারা
   সমর্থিত হয়। অতএব:
   \[
-  \fn{Deriv}(d) \defiff \fn{Seq}(d)\land
-  \bforall{i<\len{d}}{(\fn{Sent}((d)_i)\land
-  (\fn{IsAx}((d)_i)\lor\fn{MP}(d,i)\lor\fn{QR}(d,i)))}
+  \fn{Deriv}(d) \defiff \bforall{i < \len{d}}{(\fn{IsAx}((d)_i) \lor
+    \fn{MP}(d,i) \lor \fn{QR}(d, i))}
   \]
 \end{enumerate}
 \end{proof}
@@ -208,17 +192,14 @@ $\Proves (!B_1 \lif (!B_2 \lif \cdots (!B_n \lif !A)\cdots))$ হলে এট�
 \begin{align*}
   \fn{hCond}(s, y, 0) & = y \\
   \fn{hCond}(s, y, n+1) & = \Gn{(} \concat (s)_{n} \concat \Gn{\lif}
-  \concat \fn{hCond}(s, y, n) \concat \Gn{)}\\
+  \concat \fn{Cond}(s, y, n) \concat \Gn{)}\\
   \fn{Cond}(s, y) & = \fn{hCond}(s, y, \len{s})\\
   \intertext{অতএব $\Prf[\Gamma](x, y)$-কে সংজ্ঞায়িত করা যায় এভাবে:}
-  \Prf[\Gamma](x,y)&\defiff\len{x}>0\land\fn{Sent}(y)\land{}\\
-  &\quad\bexists{s<\fn{sequenceBound}(x,x)}{(\fn{Seq}(s)\land{}}\\
+  \Prf[\Gamma](x, y) & \defiff \bexists{s < \fn{sequenceBound}(x,x)}{(} \\
   &\qquad (x)_{\len{x}-1} = \fn{Cond}(s,y) \land {} \\
   &\qquad\bforall{i<\len{s}}{(s)_i \in \Gamma} \land {} \\
   &\qquad\fn{Deriv}(x)).
 \end{align*}
-% BN-SRC-217 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-217):} হিমায়িত আদিম পুনরাবৃত্ত সংজ্ঞার পুনরাবৃত্ত ধাপে তখনও-অসংজ্ঞায়িত $\fn{Cond}(s,y,n)$ ডাকা হয়েছিল। বাংলা পাঠে সংজ্ঞায়িত সহায়ক অপেক্ষকটির স্ব-আহ্বান $\fn{hCond}(s,y,n)$ রাখা হয়েছে।} % BN-SRC-217 TARGET-CORRECTION-END
 $s$-এর সীমাটি পাওয়া যায় এই দেখে যে প্রতিটি $(s)_i$ হলো
 !!{derivation}-টির শেষ পংক্তির কোনো উপ-!!{formula}-র গ্যোডেল সংখ্যা; অর্থাৎ
 এটি $(x)_{\len{x}-1}$-এর চেয়ে ছোট। পূর্বপক্ষ $!B \in \Gamma$-গুলির সংখ্যা,

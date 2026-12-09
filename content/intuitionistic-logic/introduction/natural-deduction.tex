@@ -54,8 +54,7 @@ $\FalseCl$-এর নিয়মগুলি ছাড়া স্বাভা
 $!A_1 \land !A_2$-এরও একটি নির্মাণ আছে, অর্থাৎ জোড়াটি
 $\tuple{N_1, N_2}$।
 
-% BN-SRC-395: জোড়া থেকে A_1 ও A_2 মেলে; সংযোজনে দুটি অংশই থাকবে।
-BHK ব্যাখ্যায় $!A_1 \land !A_2$-এর একটি নির্মাণ হলো জোড়া
+BHK ব্যাখ্যায় $!A_1 \land !A_1$-এর একটি নির্মাণ হলো জোড়া
 $\tuple{N_1, N_2}$। তাই এমন একটি জোড়া আছে ধরে নিলে প্রতিটি
 সংযোজিত অংশের নির্মাণ পাই: $N_1$ হলো~$!A_1$-এর এবং $N_2$ হলো
 $!A_2$-এর নির্মাণ।
@@ -173,8 +172,7 @@ $!B_1$, \dots, $!B_n$-এর নির্মাণ \emph{হলে}, $f(M_1, \do
     \DischargeRule{\Intro\lif}{1}
     \UnaryInfC{$(!A \lif \lfalse)\lif \lfalse$}
     \DischargeRule{\Intro\lif}{2}
-% BN-SRC-396: ঘোষিত সূত্র ও প্রমাণবৃক্ষের সঙ্গে উত্তরপক্ষের বন্ধনী মিলেছে।
-    \UnaryInfC{$!A \lif ((!A \lif \lfalse) \lif \lfalse)$}
+    \UnaryInfC{$!A \lif (!A \lif \lfalse) \lif \lfalse$}
   \end{prooftree}
 
 \item $\Proves ((!A \land !B) \lif !C) \lif (!A \lif (!B \lif !C))$

@@ -56,18 +56,12 @@ $\Gamma \Proves !A$ হলে $\Gamma \Entails !A$।
 \end{thm}
 
 \begin{proof}
-$\Gamma$ থেকে~$!A$-এর !!{derivation}-এ অনুমানবিধি দিয়ে সমর্থিত
-ধাপের সংখ্যার ওপর আরোহ প্রয়োগ করি।
-\iftag{FOL}{নিষ্পাদনে নতুন সহায়ক ধ্রুবক থাকলে মূল গঠনকে
-সেগুলির যেকোনো ব্যাখ্যা দিয়ে বর্ধিত করে নিই। পূর্বধারণা ও চূড়ান্ত
-সিদ্ধান্ত মূল ভাষায় থাকার ফলে শেষে এই অতিরিক্ত ব্যাখ্যার উপর
-ফল নির্ভর করে না।}{} অনুমানবিধি দিয়ে কোনো ধাপ সমর্থিত না
+$\Gamma$ থেকে~$!A$-এর !!{derivation}-এর দৈর্ঘ্যের ওপর আরোহ প্রয়োগ করি।
+অনুমানবিধি দিয়ে কোনো ধাপ সমর্থিত না
 হলে !!{derivation}-এর সব !!{formula}s হয় স্বতঃসিদ্ধের দৃষ্টান্ত, নয়তো
 $\Gamma$-তে আছে। আগের প্রতিজ্ঞা অনুযায়ী সব স্বতঃসিদ্ধ
 \iftag{FOL}{বৈধ}{সর্বতঃসত্য}; তাই $!A$ স্বতঃসিদ্ধ হলে $\Gamma
 \Entails !A$। আর $!A \in \Gamma$ হলে তুচ্ছভাবেই $\Gamma \Entails !A$।
-% BN-SRC-067 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{প্রমাণের ব্যাখ্যা (BN-SRC-067):} মূল প্রমাণে !!{derivation}-এর দৈর্ঘ্যের উপরও আরোহ করা যায়: ব্যবহৃত প্রত্যেক আগের অংশের দৈর্ঘ্য কম। এখানে সমতুল্যভাবে অনুমানবিধি দিয়ে সমর্থিত ধাপের সংখ্যা নেওয়া হয়েছে; এতে অনুমান-সমর্থিত শূন্য ধাপের ভিত্তি ও পরবর্তী হ্রাস একই মাপকাঠিতে স্পষ্ট হয়।} % BN-SRC-067 TARGET-CORRECTION-END
 
 ~$!A$-এর !!{derivation}-এর শেষ ধাপটি মোডাস পোনেন্স দিয়ে সমর্থিত
 হলে !!{derivation}-এ !!{formula}s $!B$ ও~$!B \lif !A$ আছে এবং ওই
@@ -80,14 +74,12 @@ $\Gamma$-তে আছে। আগের প্রতিজ্ঞা অনু�
       {\olref[pl][syn][sem]{thm:sem-deduction}}
 অনুসারে $\Gamma \Entails !A$।
 
-\iftag{FOL}{এবার ধরা যাক, শেষ ধাপটি~\QR দিয়ে সমর্থিত। তাহলে ধাপটির
+\iftag{FOL}{এবার ধরা যাক, শেষ ধাপটি~\QR{} দিয়ে সমর্থিত। তাহলে ধাপটির
 রূপ $!C \lif \lforall[x][!B(x)]$ এবং তার আগে $!C \lif !B(c)$ ধাপটি
 আছে, যেখানে $c$, $\Gamma$, $!C$ বা~$\lforall[x][!B(x)]$-এ নেই।
 আরোহের অনুমান অনুসারে $\Gamma \Entails !C \lif !B(c)$।
 \olref[syn][sem]{thm:sem-deduction} থেকে $\Gamma \cup \{!C\}
 \Entails !B(c)$।
-% BN-SRC-068 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-068):} হিমায়িত ইংরেজি \QR-ক্ষেত্রের প্রথম বাক্যে সার্বিক সূত্রের দুটি লেখায় সূত্র-অধিচলরাশিটির উপসর্গচিহ্ন বাদ দিয়ে $\lforall[x][B(x)]$ লেখা হয়েছে, যদিও পূর্ববর্তী ধাপ ও বাকি প্রমাণে সূত্রটি $!B(x)$। বাংলা পাঠে দুই জায়গাতেই $\lforall[x][!B(x)]$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-068 TARGET-CORRECTION-END
 
 এমন কোনো গঠন~$\Struct{M}$ বিবেচনা করো যেন $\Sat{M}{\Gamma \cup
   \{!C\}}$। দেখাতে হবে, $\Sat{M}{\lforall[x][!B(x)]}$। যেহেতু
@@ -111,10 +103,8 @@ $\Sat{M}{!B(x)}[s]$। কিন্তু~$s$ ছিল যেকোনো চ�
 $\Sat{M}{\lforall[x][!B(x)]}$। তাই $\Gamma \cup \{!C\} \Entails
 \lforall[x][!B(x)]$। \olref[syn][sem]{thm:sem-deduction} অনুসারে
 $\Gamma \Entails !C \lif \lforall[x][!B(x)]$।
-% BN-SRC-069 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-069):} হিমায়িত ইংরেজি প্রমাণে $\Gamma \cup \{!C\} \Entails !B(c)$ থেকে পরের পরিতৃপ্তি-বিবৃতিতে উপসর্গচিহ্ন বাদ দিয়ে $\Sat{M'}{B(c)}$ লেখা হয়েছে। পরের বাক্য ও প্রতিস্থাপন-সমতা উভয়েই $!B(c)$ ব্যবহৃত; বাংলা পাঠে $\Sat{M'}{!B(c)}$ রাখা হয়েছে।} % BN-SRC-069 TARGET-CORRECTION-END
 
-$!A$ যদি~\QR দিয়ে সমর্থিত হয়, কিন্তু তার রূপ $\lexists[x][!B(x)]
+$!A$ যদি~\QR{} দিয়ে সমর্থিত হয়, কিন্তু তার রূপ $\lexists[x][!B(x)]
 \lif !C$ হয়, সেই ক্ষেত্রটি অনুশীলনী হিসেবে থাকল।}{}
 \end{proof}
 

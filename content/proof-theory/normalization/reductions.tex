@@ -65,19 +65,16 @@ $\Subst{\delta_2}{\delta_3}{!B^x}$
 বলতে সেই !!{proof} বোঝাই,
 যা~$\delta_2$-তে
 $x$-চিহ্নযুক্ত প্রতিটি
-খোলা অনুমিতি~$!B$-র জায়গায়
+অনুমিতি~$!B$-র জায়গায়
 পুরো !!{proof}~$\delta_3$
-বসিয়ে পাওয়া যায়; কলম-স্থাপনের আগের
-অবমুক্তি-চিহ্ন পরিবর্তনের রীতিও মেনে নিই।
-এই !!{proof}-এ মূল প্রমাণের প্রতিস্থাপিত
-$x$-চিহ্নযুক্ত $!B$-রূপের অনুমিতিগুলি আর থাকে না;
-তবে বসানো প্রমাণের নিজস্ব খোলা অনুমিতি থাকতে পারে।
-সেই অনুমিতিও~$x$-চিহ্নযুক্ত হতে পারে, কারণ একই চিহ্নে
-দুটি ভিন্ন !!{formula}s
-অনুমিতি হিসেবে আসে না।
+বসিয়ে পাওয়া যায়।
+এই !!{proof}-এ আর $x$-চিহ্নযুক্ত
+$!B$-রূপের কোনো খোলা অনুমিতি থাকে না।
+$x$-চিহ্নযুক্ত অন্য কোনো অনুমিতিও এতে নেই,
+কারণ যথারীতি আমরা ধরে নিই যে দুটি !!{formula}s
+একই চিহ্নে অনুমিতি হিসেবে আসে না।
 তাই নতুন !!{proof}-এর খোলা
-অনুমিতিগুলি~$\delta_1$-র খোলা অনুমিতিগুলির উপসেট;
-প্রতিস্থাপনযোগ্য খোলা অনুমিতি না থাকলে অপ্রয়োজনীয় শাখা বাদ যায়;
+অনুমিতিগুলি~$\delta_1$-র খোলা অনুমিতিগুলির সঙ্গে একই;
 $\delta_2$-র যে বিধিগুলি
 অনুমিতি অবমুক্ত করে, তারা
 $\Subst{\delta_2}{\delta_3}{!B^x}$-এও
@@ -87,19 +84,8 @@ $\Subst{\delta_2}{\delta_3}{!B^x}$-এও
 হতে পারে, যেগুলি
 $\Subst{\delta_2}{\delta_3}{!B^x}$-এ
 সংশ্লিষ্ট অনুমিতি অবমুক্ত করে।
-% BN-SRC-880 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-880–882):}
-কলম-স্থাপন মূল উপপ্রমাণের খোলা অনুমিতিগুলিতেই হয়। বসানো
-প্রমাণের নিজস্ব খোলা অনুমিতি থাকতে পারে; তাই একই চিহ্নের কোনো
-খোলা অনুমিতিই আর নেই বলা যায় না। শূন্য অবমুক্তির ক্ষেত্রে
-অপ্রয়োজনীয় শাখা বাদ যায়, ফলে খোলা অনুমিতির সমতা নয়,
-উপসেট হওয়াই সাধারণভাবে নিশ্চিত।}
-% BN-SRC-880 TARGET-CORRECTION-END
-% BN-SRC-881: inserted proof may still have its own open assumption with the substituted label.
-% BN-SRC-882: vacuous discharge can discard the entire unused premise; open assumptions form a subset.
 
-
-$\delta_2$ বা $\delta_3$-র সম্পূর্ণ
+$\delta_2$, $\delta_3$ বা $\delta_4$-র সম্পূর্ণ
 ভিতরে, অথবা $\delta$-তে
 $\delta_1$-র সম্পূর্ণ বাইরে থাকা
 কর্তন অপরিবর্তিত: তাতে একই
@@ -113,9 +99,6 @@ $\delta_1$-র সম্পূর্ণ বাইরে থাকা
 $\delta$-র কর্তনদৈর্ঘ্য~$1$
 ছিল এবং এটিই একমাত্র
 সর্বাধিক কর্তন ছিল)।
-% BN-SRC-578 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-578):} এই $\lif$-হ্রাস উদাহরণে উপপ্রমাণ কেবল $\delta_2$ ও $\delta_3$; উৎসের অপরিবর্তিত-কর্তনের তালিকায় অনির্ধারিত $\delta_4$ বাদ দেওয়া হয়েছে।}
-% BN-SRC-578 TARGET-CORRECTION-END
 
 তবে দুটি ঘটনা ঘটতে পারে:
 \begin{enumerate}
@@ -185,9 +168,6 @@ $\delta$-র কর্তনদৈর্ঘ্য~$1$
   ফলে হয় কর্তনমাত্রা কমেছে,
   নয় একই মাত্রার কর্তন
   থেকে গেলে কর্তনদৈর্ঘ্য কমেছে।
-  % BN-SRC-579 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-579):} এই একই অনুমিতি আগে $!B^x$ হলেও গৌণ-পূর্বধারণার বাক্যে উৎসে ভুলে $B^x$ লেখা; সূত্রচিহ্নসহ $!B^x$ রাখা হয়েছে।}
-  % BN-SRC-579 TARGET-CORRECTION-END
 \end{enumerate}
 
 দৈর্ঘ্য~$1$-এর কর্তন হ্রাসের
@@ -381,7 +361,6 @@ $!A$ যখন !!a{introduction}
 \UnaryInfC{$!C$}
 \DisplayProof
 \]
-% BN-SRC-580: optional explicit FalseInt labels withdrawn; unlabelled displayed steps already determine the rule.
 $!A \ident (!B \lor !C)$
 অথবা $!A \ident \lexists[x][!B(x)]$
 হলে একটু সতর্ক থাকতে হয়।
@@ -396,10 +375,10 @@ $!A \ident (!B \lor !C)$
 \AxiomC{$\Discharge{!B}{x}$}
 \RightLabel{$\delta_3$}
 \DeduceC{$!D$}
-\AxiomC{$\Discharge{!C}{y}$}
+\AxiomC{$\Discharge{!C}{x}$}
 \RightLabel{$\delta_4$}
 \DeduceC{$!D$}
-\DischargeRule{\Elim{\lor}}{x\,y}
+\RightLabel{\Elim{\lor}}
 \TrinaryInfC{$!D$}
 \DisplayProof
 \quad\text{এর বদলে}\quad
@@ -411,9 +390,6 @@ $!A \ident (!B \lor !C)$
 \UnaryInfC{$!D$}
 \DisplayProof
 \]
-% BN-SRC-581 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-581):} $\lor$-নিষ্কাশনের দুই ভিন্ন অনুমিতি উৎসে একই $x$ চিহ্ন পেয়েছে; N1i-তে ভিন্ন সূত্রে একই অনুমিতি-চিহ্ন না-থাকার শর্ত অনুযায়ী $!C$-শাখায় $y$ এবং নিষ্কাশনবিধিতে $x,y$ অবমুক্তি স্পষ্ট করা হয়েছে।}
-% BN-SRC-581 TARGET-CORRECTION-END
 তাহলে কর্তন-!!{formula}~$!D$-যুক্ত
 নতুন কর্তন তৈরি হতে পারে;
 কিন্তু $\depth{!D} < \depth{!B \lor !C}$
@@ -442,6 +418,5 @@ $!A \ident (!B \lor !C)$
 \DeduceC{$!D$}
 \DisplayProof
 \]
-% BN-NORM-173: display connectors remain localized; explanatory reader annotation withdrawn.
 
 \end{document}

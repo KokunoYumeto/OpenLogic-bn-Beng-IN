@@ -8,7 +8,6 @@
 
 \olfileid[bn]{mth}{prf}{pat}
 
-% BN-SRC-833: inference steps are distinct from temporary assumptions.
 \olsection{অনুমানের রীতি}
 
 একটি প্রমাণ অনেকগুলি স্বতন্ত্র অনুমানধাপ দিয়ে গঠিত।
@@ -197,7 +196,6 @@ $B \cup C \subseteq D \cup E$।
 \begin{proof}
   (a) $B \subseteq D$ এবং (b) $C \subseteq E$
   ধরি। সংজ্ঞা অনুযায়ী প্রত্যেক $x \in B$-র জন্য
-  % BN-SRC-477: restore omitted membership subjects throughout this section.
   $x \in D$ (c), আর প্রত্যেক $x \in C$-র জন্য
   $x \in E$ (d)। $B \cup C \subseteq D \cup E$
   দেখাতে $\subseteq$-র সংজ্ঞা অনুযায়ী দেখাতে হবে:
@@ -322,14 +320,12 @@ $A \neq \emptyset$ হলে $A \cup B \neq \emptyset$।
     করলে পাই: $A \neq \emptyset$ তখনই, যখন
     হয় কোনো $x \in A$-র জন্য $x \notin \emptyset$,
     নয়তো কোনো $x \in \emptyset$-র জন্য
-    $x \notin A$। $x \in \emptyset$ কখনো সত্য নয় বলে
+    $x \notin A$। কোনো কিছুই $\in \emptyset$ নয় বলে
     দ্বিতীয় বিকল্পটি অসম্ভব; আর ``$x \in A$ এবং
     $x \notin \emptyset$'' নেমে আসে শুধু
     $x \in A$-তে। তাই
-    % BN-SRC-478: the nonempty set here is A, not the bound x.
-    $A \neq \emptyset$ তখনই, যখন কোনো $x$-এর
+    $x \neq \emptyset$ তখনই, যখন কোনো $x$-এর
     জন্য $x \in A$। এটিই অস্তিত্ব-দাবি। এবার
-    % BN-SRC-834: introduce one witness from the plural collection.
     $A$-র !!{element}s-এর একটির নাম চালু করে
     দাবিটি ব্যবহার করি:
   \end{quote}

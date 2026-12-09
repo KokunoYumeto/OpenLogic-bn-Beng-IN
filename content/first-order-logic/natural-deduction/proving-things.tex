@@ -58,13 +58,11 @@
 \end{prooftree}
 এই সিদ্ধান্তটি দিতে পারে এমন যৌক্তিক বিধি খুঁজতে সিদ্ধান্তের যৌক্তিক
 সংযোজকগুলি দেখি: $\lnot$, $\lor$ ও~$\lif$। এই মুহূর্তে~$\lif$-এর
-প্রথম সংঘটনটিই গুরুত্বপূর্ণ, কারণ সেটিই অন্তিম সিদ্ধান্তের
+প্রথম সংঘটনটিই গুরুত্বপূর্ণ, কারণ সেটিই অন্তিম সিকোয়েন্টের
 !!{sentence}-টির !!{main operator}; $\lnot$, $\lor$ এবং~$\lif$-এর
 দ্বিতীয় সংঘটন অন্য সংযোজকের পরিধির মধ্যে আছে, তাই সেগুলি পরে
 সামলাব। অতএব \Intro{\lif} বিধি দিয়ে শুরু করি। সঠিক প্রয়োগটি এমন
 হতে হবে:
-% BN-SRC-035 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-035):} হিমায়িত ইংরেজি গদ্যে অন্তিম বাক্যটিকে “sentence in the end-sequent” বলা হয়েছে। স্বাভাবিক নিষ্পাদনের এই বৃক্ষে কোনো অন্তিম সিকোয়েন্ট নেই; নিচের শীর্ষটি সিদ্ধান্ত। বাংলা গদ্যে তাই “অন্তিম সিদ্ধান্তের বাক্য” বলা হয়েছে।} % BN-SRC-035 TARGET-CORRECTION-END
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \DeduceC{$!A \lif !B$}
@@ -111,7 +109,7 @@ $\lnot !A \lor !B$ ব্যবহার করব। \Elim{\lor}-এর বৈ�
 \end{prooftree}
 
 !!{derivation}-টির ফাঁকা দুটি অংশে মাঝের~$\lnot !A$ ও~$!A$ থেকে
-$!B$-এর এবং ডানের~$!A$ ও~$!B$ থেকে সেই সিদ্ধান্তের !!{derivation}s দরকার।
+$!B$-এর এবং বাঁয়ের~$!A$ ও~$!B$ থেকে সেই সিদ্ধান্তের !!{derivation}s দরকার।
 আগে প্রথমটি নিই। $\lnot !A$ ও~$!A$ হলো \Elim{\lnot}-এর দুই
 পূর্বধারণা:
 \begin{prooftree}
@@ -121,7 +119,7 @@ $!B$-এর এবং ডানের~$!A$ ও~$!B$ থেকে সেই স�
 \BinaryInfC{$\lfalse$}
 \DeduceC{$!B$}
 \end{prooftree}
-\FalseInt ব্যবহার করে সিদ্ধান্ত হিসেবে~$!B$ পাই এবং শাখাটি সম্পূর্ণ
+\FalseInt{} ব্যবহার করে সিদ্ধান্ত হিসেবে~$!B$ পাই এবং শাখাটি সম্পূর্ণ
 করি।
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
@@ -142,8 +140,6 @@ $!B$-এর এবং ডানের~$!A$ ও~$!B$ থেকে সেই স�
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-% BN-SRC-042 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-042):} পূর্ববর্তী ইংরেজি পূর্ণ বৃক্ষটিতে নঞর্থক বাক্য ও তার সদর্থক জোড়া থেকে মিথ্যা নিষ্পন্ন করার ধাপটিকে ভুল করে মিথ্যা-প্রবর্তন হিসেবে চিহ্নিত করা হয়েছে। ঠিক আগের গদ্য ও আংশিক বৃক্ষ এবং বিধির সংজ্ঞা অনুযায়ী বর্তমান ইংরেজি ও বাংলা উভয় বৃক্ষেই নঞর্থক অপসারণের লেবেল আছে।} % BN-SRC-042 TARGET-CORRECTION-END
 
 এবার সবচেয়ে ডানের শাখাটি দেখি। এখানে বুঝতে হবে,
 !!{derivation}-এর সংজ্ঞা অনুমিতি \emph{অবমুক্ত করার অনুমতি দেয়}, কিন্তু
@@ -236,7 +232,7 @@ $\Elim{\lnot}$ প্রয়োগ করে সহজেই~$\lfalse$ পা�
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-ডানদিকে একই কৌশল ব্যবহার করি, শুধু~$!A$ পাই~\FalseCl থেকে:
+ডানদিকে একই কৌশল ব্যবহার করি, শুধু~$!A$ পাই~\FalseCl{} থেকে:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
   \AxiomC{$\Discharge{!A}{2}$}

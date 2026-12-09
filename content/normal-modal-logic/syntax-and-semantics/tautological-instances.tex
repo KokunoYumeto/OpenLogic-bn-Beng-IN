@@ -62,7 +62,6 @@
       &\qquad \text{কারণ $\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}} \ident !D_i$}.
       \end{align*}}
-  % BN-SRC-336; BN-SRC-337
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
       \begin{align*}
         \pSat{v}{\lnot !B} \Leftrightarrow {} & \pSat/{v}{!B}\\
@@ -73,7 +72,7 @@
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\mSat{M}{}[w]$-এর সংজ্ঞা অনুসারে}.
+        &\qquad \text{$\pSat{v}{}$-এর সংজ্ঞা অনুসারে}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -122,10 +121,9 @@
           \subst{!D_n}{p_n}}}[w]\\
         &\qquad \text{$\mSat{M}{}[w]$-এর সংজ্ঞা অনুসারে}.
       \end{align*}}}{}
-  % BN-SRC-338
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
+        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
         \text{হয় } \pSat{v}{!B} \text{ এবং } \pSat{v}{!C}\\
         & \text{নয়তো } \pSat/{v}{!B} \text{ এবং } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$-এর সংজ্ঞা অনুসারে}\\

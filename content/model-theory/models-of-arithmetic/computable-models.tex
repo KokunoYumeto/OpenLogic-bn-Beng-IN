@@ -23,7 +23,7 @@ $\Assign{\times}{N}$ হিসেবে কাজ করা উত্তরস�
 
 $\Th{Q}$ ও~$\Th{PA}$-র মতো পাটিগাণিতিক তত্ত্বের অমানক মডেলে অমানক
 উপাদান থাকতেই হয়। তাই তাদের আধারে সাধারণত~$\Nat$-এর সঙ্গে
-অতিরিক্ত !!{element}s থাকে। কিন্তু যেকোনো গণনীয় অসীম !!{structure} যেকোনো
+অতিরিক্ত !!{element}s থাকে। কিন্তু যেকোনো গণনীয় !!{structure} যেকোনো
 !!{denumerable} সেটের উপর নির্মাণ করা যায়, বিশেষত~$\Nat$-এর উপরও।
 তাই $\Nat$ আধারবিশিষ্ট অমানক মডেলও আছে। অবশ্য এমন মডেল
 $\Struct{M}$-এ অন্তত কয়েকটি সংখ্যা তাদের স্বাভাবিক ভূমিকা পালন করতে
@@ -61,13 +61,11 @@ $\Assign{<}{M}$ একটি নির্ণেয় সম্পর্ক।
   \end{cases}\\
   \Assign{<}{K} & =
   \Setabs{\tuple{x,y}}{x, y \in \Nat \text{ এবং } x<y} \cup
-  \Setabs{\tuple{x,a}}{x \in \Domain{K}}
+  \Setabs{\tuple{x,a}}{n \in \Domain{K}}
 \end{align*}
-% BN-SRC-132 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-132):} হিমায়িত ইংরেজি উৎসে শেষ সেট-নির্মাণের সাজানো জোড়ে প্রথম স্থানটি~$x$, কিন্তু শর্তে অসংজ্ঞায়িত~$n\in\Domain{K}$ লেখা হয়েছে। বাংলা সূত্রে বাঁধা চলরাশির সঙ্গে মিলিয়ে শর্তটি $x\in\Domain{K}$ করা হয়েছে।} % BN-SRC-132 TARGET-CORRECTION-END
 কিন্তু $\Domain{K}$ !!{denumerable}, তাই সেটি~$\Nat$-এর সঙ্গে সমসংখ্যক।
 যেমন, $g\colon \Nat \to \Domain{K}$, যেখানে $g(0)=a$ এবং $n>0$ হলে
-$g(n)=n-1$, একটি !!a{bijection}। একে $\Th{Q}$-এর নতুন
+$g(n)=n+1$, একটি !!a{bijection}। একে $\Th{Q}$-এর নতুন
 মডেল~$\Struct{K'}$ ও~$\Struct{K}$-এর মধ্যকার সমরূপতায় বদলাতে পারি।
 $\Struct{K'}$-এ $\Lang{L_A}$-এর সংকেতগুলিকে ভিন্ন
 অপেক্ষক ও সম্পর্ক দিতে হবে, কারণ~$\Nat$-এর ভিন্ন !!{element}s-গুলি
@@ -113,8 +111,7 @@ $\Domain{L'}=\Nat$ এমন একটি !!a{structure}~$\Struct{L'}$ দাও
 \end{explain}
 
 \begin{thm}[টেনেনবাউমের উপপাদ্য]
-$\Struct{N}$ সমরূপতা পর্যন্ত $\Th{PA}$-র একমাত্র গণনাযোগ্য মডেল।
+$\Struct{N}$ হলো $\Th{PA}$-র একমাত্র গণনাযোগ্য মডেল।
 \end{thm}
-% BN-SRC-133: conventional uniqueness is up to isomorphism; explicit Bengali qualification retained, source-error allegation withdrawn (EFR-187 class c).
   
 \end{document}

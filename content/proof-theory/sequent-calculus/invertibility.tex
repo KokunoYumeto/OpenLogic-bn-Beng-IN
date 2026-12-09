@@ -30,7 +30,6 @@ $\Proves[n] S_i$ হয়,
 $i = 1$, \dots,~$n$-এর প্রত্যেকটির
 জন্য।
 \end{defn}
-% BN-SRC-629: earlier erratum/optional clarification withdrawn after context review.
 
 \begin{lem}\ollabel{lem:G3c-invert}
 \Log{G3c}-তে $\lnot$, $\land$, $\lor$
@@ -68,8 +67,7 @@ $i = 1$, \dots,~$n$-এর প্রত্যেকটির
 \end{lem}
 
 \begin{proof}
-\Log{G3c}-র উপরে তালিকাভুক্ত বচনীয় বিধি~$R$-এর
-% BN-SRC-907: proof opening interpreted under the preceding propositional lemma.
+\Log{G3c}-র যেকোনো বিধি~$R$-এর
 জন্য দেখাতে হবে: $R$-এর সিদ্ধান্ত~$S$-এর
 !!a{proof}~$\pi$ থাকলে বিধি~$R$-এর পূর্বধারণা
 $S_i$-গুলিরও !!{proof}s~$\pi_i$
@@ -89,28 +87,22 @@ $n = \pheight{\pi}$-এর ওপর
 
 $n = 0$ হলে $\pi$ কেবল একটি
 স্বতঃসিদ্ধ: $!A \land !B, \Gamma
-\Sequent \Delta$। \Log{G3c}-র
-স্বতঃসিদ্ধ হয় পরমাণু $!C$-সহ
+\Sequent \Delta$। \Log{G3c}-তে
+স্বতঃসিদ্ধগুলি পরমাণু $!C$-সহ
 $!C, \Gamma
-\Sequent \Delta, !C$ রূপের,
-নয়তো বাঁ দিকে অসংগতি-সূত্রসহ
-সিকোয়েন্ট। $!A \land !B$
-পরমাণু নয়, তাই পরিচয়-স্বতঃসিদ্ধে
-এটি $!C$ হতে পারে না।
+\Sequent \Delta, !C$ রূপের।
+অন্য কথায়, $!C$ কখনো
+$!A \land !B$ হতে পারে না।
 $!A \land !B, \Gamma \Sequent
-\Delta$ পরিচয়-স্বতঃসিদ্ধ হলে
+\Delta$ স্বতঃসিদ্ধ হলে
 কোনো পরমাণু $!C$ অবশ্যই
 $\Gamma$ ও~$\Delta$ উভয়ের
-!!a{element}। আর মিথ্যা-স্বতঃসিদ্ধ
-হলে অসংগতি-সূত্রটি প্রসঙ্গে থাকে।
-দুই ক্ষেত্রেই $!A, !B, \Gamma
-\Sequent \Delta$ স্বতঃসিদ্ধ;
+!!a{element}। কিন্তু তাহলে
+$!A, !B, \Gamma \Sequent \Delta$-ও
+স্বতঃসিদ্ধ;
 তাই চাওয়া !!{proof}~$\pi'$
 পাওয়া যায় (এর
 !!{height}ও~$0$)।
-% BN-SRC-630 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-630):} G3c-র প্রদর্শিত বিধি-সারণিতে পরমাণু পরিচয়-স্বতঃসিদ্ধের পাশাপাশি বাঁদিকে \(\lfalse\)-সহ স্বতঃসিদ্ধও আছে। শূন্য-উচ্চতার আরোহী ক্ষেত্রে এই দ্বিতীয় স্বতঃসিদ্ধও পরীক্ষা করা হয়েছে; ফল একই থাকে।}
-% BN-SRC-630 TARGET-CORRECTION-END
 
 $n>0$ হলে প্রমাণটির শেষে
 কোনো অনুমান-ধাপ আছে।
@@ -182,9 +174,9 @@ $!A \land !B, \Gamma'$
 (অর্থাৎ $\Gamma = \Gamma',
 !C \lif !D$)। আরোহের
 অনুমানে যথাক্রমে
-$!A, !B, \Gamma' \Sequent
+$!A \land !B, \Gamma' \Sequent
 \Delta, !C$ এবং
-$!A, !B, \Gamma', !D
+$!A \land !B, \Gamma', !D
 \Sequent \Delta$-র
 !!{proof}s $\pi_1'$ ও
 $\pi_2'$ পাওয়া যায়।
@@ -213,10 +205,6 @@ $\pi_2'$ পাওয়া যায়।
 \pheight{\pi'} & \le \pheight{\pi}.
 \end{align*}
 \end{proof}
-% BN-SRC-631 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-631):} \(\LeftR{\lif}\) উদাহরণে আরোহের অনুমান থেকে পাওয়া \(\pi'_1,\pi'_2\)-র অন্তিম সিকোয়েন্টে \(A\land B\)-এর বদলে \(A,B\) থাকা চাই। উৎসের গদ্যে পুরোনো প্রসঙ্গই পুনরাবৃত্ত, অথচ পরের প্রদর্শিত বৃক্ষে সঠিক \(A,B\) আছে; গদ্যটি বৃক্ষের সঙ্গে মেলানো হয়েছে।}
-% BN-SRC-631 TARGET-CORRECTION-END
-% BN-NORM-181: localized display prose retained; optional reader annotation withdrawn.
 
 \begin{prob}
 \RightR{\lif}-এর ক্ষেত্রে
@@ -246,10 +234,7 @@ $\lforall[x][!A(x)]$
 
 \begin{proof}
   (১) প্রমাণ করি; (২)
-  অনুশীলন হিসেবে থাক। শুরুতেই মূল প্রমাণের
-  সব আইগেনচলকে উক্ত নতুন ধ্রুবক থেকে আলাদা নামে
-  লিখি; উচ্চতা বদলায় না। এই নামগুলিই আরোহী
-  পুনর্নির্মাণে রাখি।
+  অনুশীলন হিসেবে থাক।
   যুক্তিটি \olref{lem:G3c-invert}-এর
   প্রমাণের মতো। আরোহী ধাপে
   আবার দুটি ক্ষেত্র আছে।
@@ -265,9 +250,8 @@ $\lforall[x][!A(x)]$
   আইগেনচলের শর্তে $a$,
   $\Gamma$, $\Delta$ কিংবা
   $\lforall[x][!A(x)]$-এ
-  উপস্থিত নয়। $\pi_1$
-  নিয়মিত করে তার সব আইগেনচলও নির্ধারিত প্রতিস্থাপক
-  ধ্রুবক থেকে আলাদা নামে নিই; উচ্চতা অপরিবর্তিত। তাই
+  উপস্থিত নয়। যেহেতু $\pi_1$-কে
+  নিয়মিত ধরতে পারি, তাই
   \olref[qua]{lem:subst-regular}
   অনুসারে $\Subst{\pi_1}{c}{a}$
   একই !!{height}-এর
@@ -328,10 +312,6 @@ $\Gamma \Sequent
 \]
 এখানে $\pheight{\pi'} = \max(\pheight{\pi_1'}, \pheight{\pi_2'})+1 \le \pheight{\pi}$।
 \end{proof}
-% BN-SRC-908 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-908):} ধ্রুবক প্রতিস্থাপনের সহায়ক উপপাদ্য ব্যবহারে প্রতিস্থাপক ধ্রুবকও উপপ্রমাণের আইগেনচল হতে পারে না। শুধু নিয়মিত হওয়া এই শর্ত দেয় না; প্রয়োজনীয় নতুন নাম নিয়ে নেওয়া হয়েছে।}
-% BN-SRC-908 TARGET-CORRECTION-END
-% BN-SRC-632: earlier erratum/optional clarification withdrawn after context review.
 
 \Olref{lem:G3c-invert}
 কর্তন-বর্জন উপপাদ্যের
@@ -381,16 +361,9 @@ $\Gamma \Sequent \Delta, !A$-ও
 !!a{element}; নয়তো
 $!A$ পরমাণু এবং
 $\Gamma$-র !!a{element}।
-এছাড়া বাঁ প্রসঙ্গে
-অসংগতি-সূত্র থাকলেও
-দুটি সিকোয়েন্টই
-স্বতঃসিদ্ধ। অন্তিম
-সিকোয়েন্ট $!A, !A,
+অন্তিম সিকোয়েন্ট $!A, !A,
 \Gamma \Sequent \Delta$
 হলেও একই যুক্তি চলে।
-% BN-SRC-633 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-633):} সংকোচনের \(n=0\) ক্ষেত্রে G3c-র পরমাণু পরিচয়-স্বতঃসিদ্ধ ছাড়াও বাঁদিকে \(\lfalse\)-সহ স্বতঃসিদ্ধ আছে। সংকুচিত সিকোয়েন্টে সেই কারণও অক্ষত থাকে; উৎসে অনুলিখিত ক্ষেত্রটি যোগ করা হয়েছে।}
-% BN-SRC-633 TARGET-CORRECTION-END
 
 $n>0$ হলে $\pi$-র
 শেষে কোনো বিধি~$R$
@@ -401,7 +374,7 @@ $!A$ প্রধান না হলে
 অব্যবহিত উপ-!!{proof}s-এ
 আরোহের অনুমান প্রয়োগ
 করে, তার ফলের
-!!{proof}(s)-এ একই
+!!{proof}-এ একই
 বিধি~$R$ প্রয়োগ করি।
 এতে !!a{proof}~$\pi'$
 পাই। আরোহের অনুমান
@@ -571,10 +544,9 @@ $\pi$-র শেষ অংশ:
 জন্য, যা $\Gamma
 \fCenter \Delta,
 \lforall[x][!B(x)], !B(a)$-তে
-উপস্থিত নয়। $\pi_1'$
-নিয়মিত করে তার আইগেনচলগুলিকে প্রতিস্থাপক ধ্রুবক
-থেকে আলাদা নামে নিই; উচ্চতা অপরিবর্তিত।
-তাই \olref[qua]{lem:subst-regular}
+উপস্থিত নয়। আমরা ধরতে পারি $\pi_1'$
+নিয়মিত; তাই
+\olref[qua]{lem:subst-regular}
 অনুসারে !!{proof}
 $\Subst{\pi_1'}{a}{c}$
 হলো $\Gamma \fCenter
@@ -598,9 +570,6 @@ $\Subst{\pi_1'}{a}{c}$
 \]
 এখানে $\pheight{\pi'}
 \le \pheight{\pi}$।
-% BN-SRC-634 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-634):} \(\lforall\)-ডান প্রধান সংকোচনের প্রথম বৃক্ষে পুরোনো ইংরেজিতে ভুল করে \(\RightR{\lexists}\) লেবেল আছে। পূর্বধারণা, সিদ্ধান্ত এবং পরের প্রয়োগ অনুযায়ী লেবেল \(\RightR{\lforall}\) করা হয়েছে।}
-% BN-SRC-634 TARGET-CORRECTION-END
 
 এবার ধরি, $!A \ident
 \lexists[x][!B(x)]$
@@ -633,9 +602,6 @@ $\pi_1$-এ আরোহের অনুমান
 এতে $\pheight{\pi'} \le
 \pheight{\pi}$।
 \end{proof}
-% BN-SRC-635 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-635):} \(\lexists\)-ডান প্রধান সংকোচনে পুরোনো ইংরেজির শেষ গদ্য ও প্রমাণবৃক্ষে সাক্ষী-পদ \(t\) বাদ পড়ে \(B\) লেখা। আগের পূর্বধারণার সঙ্গে মিলিয়ে \(B(t)\) রাখা হয়েছে। একবচন \(\pi'_1\)-এর জন্য উৎসের ভুল বহুবচন proof-token-ও একবচন করা হয়েছে।}
-% BN-SRC-635 TARGET-CORRECTION-END
 
 \begin{prob}
 \LeftR{\Contraction}-এর

@@ -18,11 +18,7 @@
 \end{defn}
 
 \begin{thm}[নির্ধারণ]\ollabel{thm:determination}
-   পদ্ধতিটি সঙ্গত স্বাভাবিক মোডাল যুক্তি হলে,
    $\mSat{M^\Sigma}{!A}$ তখনই এবং কেবল তখনই, যখন $\Sigma \Proves !A$।
-   % BN-SRC-710 TARGET-CORRECTION-BEGIN
-   \emph{উৎস-সংশোধন:} এখানে প্রামাণিক মডেলের সংজ্ঞার সঙ্গতি-শর্ত প্রযোজ্য। অসঙ্গত পদ্ধতির জগৎসেট খালি বলে ওই গঠন মূল সংজ্ঞার মডেল নয়।
-   % BN-SRC-710 TARGET-CORRECTION-END
 \end{thm}
 
 \begin{proof}
@@ -31,7 +27,7 @@
   \emptyset$ রেখে) $\Sigma \Proves !A$।
 
   বিপরীত দিকে, $\Sigma \Proves !A$ হলে
-  \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-closed} অনুযায়ী প্রতিটি পূর্ণ $\Sigma$-সঙ্গত $\Delta$-তে~$!A$ আছে। তাই সত্যতা-সহায়ক উপপাদ্য থেকে প্রত্যেক~$\Delta \in
+  \olref[ccs]{prop:ccs-properties} \olref[ccs]{prop:ccs-closed} অনুযায়ী প্রতিটি পূর্ণ $\Sigma$-সঙ্গত $\Delta$-তে~$!A$ আছে। তাই সত্যতা-সহায়ক উপপাদ্য থেকে প্রত্যেক~$\Delta \in
   W^\Sigma$-র জন্য $\mSat{M^\Sigma}{!A}[\Delta]$; অর্থাৎ $\mSat{M^\Sigma}{!A}$।
 \end{proof}
 

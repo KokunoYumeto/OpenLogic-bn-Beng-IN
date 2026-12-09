@@ -108,9 +108,8 @@ $\Sat{N}{!A_\le(\num n, \num m)}$ যদি এবং কেবল যদি $n 
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-কোনো সেট $Y \subseteq \Nat$,~$!B(\num n, Y)$-কে পরিতৃপ্ত
-করলে অবশ্যই $\Setabs{m}{n \le m} \subseteq Y$। আবার এই শেষের
-সেটটি নিজেই সূত্রটিকে পরিতৃপ্ত করে। তাই নিতে পারি $!A_\le(x, y) \ident
+স্পষ্টতই, কোনো সেট $Y \subseteq \Nat$-এর দ্বারা $!B(\num n, Y)$ পরিতৃপ্ত হয়
+যদি এবং কেবল যদি $\Setabs{m}{n \le m} \subseteq Y$। তাই নিতে পারি $!A_\le(x, y) \ident
 \lforall[Y][(!B(x, Y) \lif Y(y))]$।
 
 যোগ সংজ্ঞেয় দেখতে লক্ষ করো, $k+l=m$ যদি এবং কেবল যদি এমন একটি
@@ -118,11 +117,9 @@ $\Sat{N}{!A_\le(\num n, \num m)}$ যদি এবং কেবল যদি $n 
 u(l)$। এই তুল্যতা ব্যবহার করে নিচের সূত্রের সাহায্যে
 $\Th{PA^{2\dagger}}$-তে যোগ সংজ্ঞায়িত করা যায়:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
- (w)'] \land u(y)=z)]
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
+ (x)'] \land u(y)=z)]
 \]
-% BN-SRC-255 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-255):} হিমায়িত ইংরেজি সূত্রটি $w$-এর উপর পরিমাণায়ন করেও পুনরাবৃত্তির দফায় মুক্ত চলরাশি~$x$ ব্যবহার করেছে। ঠিক আগের গদ্যে সব~$n$-এর জন্য $u(n')=u(n)'$ বলা হয়েছে; সেই দফা অনুসারে বাংলা সূত্রে $u(w')=u(w)'$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-255 TARGET-CORRECTION-END
 স্পষ্টতই, $\Sat{N}{!A_+(\num k, \num l, \num m)}$ যদি এবং কেবল যদি
 $k+l=m$।
 \end{proof}

@@ -33,8 +33,7 @@ V_{\setrank{A}+4}$। তাই পৃথকীকরণ দিয়ে নি�
 অনুযায়ী $\alpha$ একটি ক্রমসংখ্যা, কারণ এটি
 ক্রমসংখ্যার পরিযায়ী সেট। সত্যিই,
 $\gamma \in \beta \in \alpha$ হলে কোনো
-% BN-SRC-463: B is a subset of A, not of the relation R.
-$B \subseteq A$-র জন্য
+$B \subseteq R$-র জন্য
 $\beta = \ordtype{B, R}$। তখন
 \olref[ordinals][iso]{wellordinitialsegment}
 অনুযায়ী কোনো $b\in B$-র জন্য
@@ -44,10 +43,9 @@ $\gamma \in \alpha$।
 বিরোধের জন্য ধরি,
 $f \colon \alpha \to A$ একটি !!a{injection}।
 তাহলে নিই:
-% BN-SRC-464: bind two elements of the ordinal domain, not the ordinal itself.
 \begin{align*}
 	B &= \ran{f}\\
-	R &= \Setabs{\tuple{f(\xi), f(\eta)} \in A \times A}{\xi,\eta\in\alpha\text{ এবং }\xi\in\eta}.
+	R &= \Setabs{\tuple{f(\alpha), f(\beta)} \in A \times A}{\alpha \in \beta}.
 \end{align*}
 স্পষ্টত $\alpha = \ordtype{B, R}$ এবং
 $\tuple{B, R} \in C$। ফলে $\alpha\in\alpha$,
@@ -73,9 +71,8 @@ $\tuple{B, R} \in C$। ফলে $\alpha\in\alpha$,
 $\tuple{B, S}$-র সুক্রমবিন্যাস আছে।
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}
 থেকে ক্রমসমরূপতা নিই
-% BN-SRC-465: isomorphisms map ordinals to the carrier sets A and B.
-$f \colon \alpha \to A$ এবং
-$g \colon \beta \to B$।
+$f \colon \alpha \to \tuple{A, R}$ এবং
+$g \colon \beta \to \tuple{B, S}$।
 \olref[sth][ordinals][basic]{ordinalsaresubsets}
 অনুযায়ী হয় $\alpha \subseteq \beta$,
 নয় $\beta \subseteq \alpha$।
@@ -100,17 +97,12 @@ $\Setabs{\tuple{a, b} \in A \times A}{f(a)
 অতএব সুক্রমবিন্যাস ব্যর্থ হলে কিছু সেটের
 আকার \emph{আক্ষরিক অর্থেই অতুলনীয়}। তখন
 ট্রান্সফাইনাইট অঙ্কবাচক পাটিগণিতও জটিল হবে।
-যেমন, অসীম $A$ ও $B$-র জন্য বিযুক্ত যোগফল
-ও কার্তেসীয় গুণফল উভয়ই তাদের মধ্যে বৃহত্তর
-$M$-এর সমসংখ্যক—আগের এই ধারণা
-(দেখুন \olref[card-arithmetic][simp]{cardplustimesmax})
-সার্বিকভাবে বলা যাবে না।
-% BN-SRC-466 reconsidered: nested cardeq renders valid chained notation (EFR-259 class c).
-% The two separate, equivalent comparisons are retained for clarity.
-$\cardeq{A \disjointsum B}{M}$ এবং
-$\cardeq{A \times B}{M}$ বলতেই আগে
-$A$ ও $B$-র আকার তুলনা করে কোনটি বৃহত্তর,
-তা স্থির করা চাই। তুলনাই অসম্ভব হলে
-``কোনটি বড়'' প্রশ্নটির অর্থ নেই।
+যেমন, $A$ ও $B$ অসীম হলে
+$\cardeq{\cardeq{A \disjointsum B}{A \times B}}{M}$, যেখানে
+$M$ হলো $A$ ও $B$-র মধ্যে বৃহত্তরটি
+(দেখুন \olref[card-arithmetic][simp]{cardplustimesmax})—এই
+ধারণাটি আমাদের ত্যাগ করতে হবে। সমস্যাটি সহজ: আমরা যদি
+$A$ ও $B$-র আকার \emph{তুলনা} করতে না পারি, তবে কোনটি
+বৃহত্তর তা জিজ্ঞাসা করা অর্থহীন।
 
 \end{document}

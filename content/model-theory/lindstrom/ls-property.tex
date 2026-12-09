@@ -22,8 +22,8 @@
 
 \begin{defn}
 $\tuple{L, \models_L}$-এর \emph{নিম্নগামী লোয়েনহাইম--স্কোলেম
-ধর্ম} আছে যদি কোনো তালিকায়নযোগ্য ভাষার বাক্যের যেকোনো
-পরিতৃপ্তিযোগ্য সেট~$\Gamma$-র একটি !!a{enumerable} মডেল থাকে।
+ধর্ম} আছে যদি যেকোনো পরিতৃপ্তিযোগ্য $\Gamma$-র একটি !!a{enumerable}
+মডেল থাকে।
 \end{defn}
 
 \olref[bas][pis]{defn:partialisom}-এ সংজ্ঞায়িত আংশিক সমরূপতার ধারণাটি
@@ -48,10 +48,7 @@ $\tuple{L, \models_L}$-এর \emph{নিম্নগামী লোয়ে�
 ধরি $\Struct{M} \simeq_p \Struct{N}$, কিন্তু কোনো একটি $!E$-এর জন্য
 $\Struct{M} \models_L !E$ এবং $\Struct{N} \not\models_L !E$।
 সমরূপতা ধর্ম অনুসারে ধরে নিতে পারি যে $\Domain{M}$ ও $\Domain{N}$
-পরস্পর বিচ্ছিন্ন। একত্রে গঠনের সময় নামান্তর ধর্ম অনুসারে চিহ্নগুলির,
-বিশেষত ধ্রুবকগুলির, দুটি পৃথক নামান্তরিত অনুলিপি ব্যবহার করি;
-নিচের দুটি উপগঠন বলতে তাদের নিজ নিজ ভাষায় নেওয়া হ্রাসিত গঠন বোঝায়।
-সম্প্রসারণ ধর্ম অনুসারে ধরে নিতে পারি যে সসীম
+পরস্পর বিচ্ছিন্ন, এবং সম্প্রসারণ ধর্ম অনুসারে ধরে নিতে পারি যে সসীম
 !!{language}~$\Lang{L}$-এর জন্য $!E \in L(\Lang{L})$।
 $\Struct{M}$ ও $\Struct{N}$-এর মধ্যকার আংশিক সমরূপগুলির একটি সেট
 $\mathcal{I}$ নিই; সাধারণতা না হারিয়ে আরও ধরে নিই, $p \in \mathcal{I}$
@@ -79,11 +76,11 @@ $\Struct{M} \simeq_p \Struct{N}$, তাই $\Domain{M}^{<\omega}$ ও
 $\Domain{N}^{<\omega}$-এর মধ্যে এমন একটি সম্পর্ক $I$ আছে যাতে
 $I(\mathbf{a}, \mathbf{b})$ সত্য ঠিক তখনই যখন $\mathbf{a}$ ও
 $\mathbf{b}$ সমরূপ এবং \olref[bas][pis]{defn:partialisom}-এর
-আগ-পিছু শর্ত পূরণ করে। এখন $\Struct{A}$ নামে এমন একটি গঠন নিই যার
+আগ-পিছু শর্ত পূরণ করে। এখন $\Struct{M}$ নামে এমন একটি গঠন নিই যার
 !!{domain} হলো $\Struct{M}^*$ ও $\Struct{N}^*$-এর !!{domain}s-এর
 সংযোগ, যাতে $\Struct{M}^*$ ও $\Struct{N}^*$ উপ!!{structure}s, এবং
 !!{language}-এ অতিরিক্ত একটি দ্বিস্থানিক !!{predicate}~$R$ আছে যার
-ব্যাখ্যা $I$; পাশাপাশি $\Domain{M}^*$ ও $\Domain{N}^*$
+ব্যাখ্যা $I$; পাশাপাশি $\Domain{M}^*$ ও $\Domain{N}*$
 !!{domain}s নির্দেশকারী !!{predicate}s-ও আছে।
 
 \begin{figure}[h]
@@ -94,7 +91,7 @@ $\mathbf{b}$ সমরূপ এবং \olref[bas][pis]{defn:partialisom}-এর
     \draw (2,2) circle (1.25cm);
     \draw (6,2) circle (0.5cm);
     \draw (6,2) circle (1.25cm);
-    \path node at (0.75,3.5) {\large $\Struct{A}$};
+    \path node at (0.75,3.5) {\large $\Struct{M}$};
     \path node at (2,2) {\large $\Struct{M}$};
     \path node at (6,2) {\large $\Struct{N}$};
     \path node at (3.5,1) {\large $\Struct{M}^*$};
@@ -103,32 +100,23 @@ $\mathbf{b}$ সমরূপ এবং \olref[bas][pis]{defn:partialisom}-এর
     \node (Irng) at (5.2,2) {};
     \draw[<->, bend left] (Idom) to node {\large $I$} (Irng) ;
   \end{tikzpicture}
-  \caption{অভ্যন্তরীণ আংশিক সমরূপতা-সহ !!{structure}~$\Struct{A}$।}
+  \caption{অভ্যন্তরীণ আংশিক সমরূপতা-সহ !!{structure}~$\Struct{M}$।}
 \end{figure}
 
-গুরুত্বপূর্ণ পর্যবেক্ষণটি হলো, !!{structure}~$\Struct{A}$-এর
-!!{language}-এ স্বাভাবিক যুক্তিতন্ত্রের একটি !!{sentence} $!D_1$ আছে, যা
-$\Struct{A}$-এ সত্য এবং বলে যে $\Struct{M} \models_L !E$ ও
+গুরুত্বপূর্ণ পর্যবেক্ষণটি হলো, !!{structure}~$\Struct{M}$-এর
+!!{language}-এ একটি \emph{প্রথম-ক্রমের} !!{sentence} $!D_1$ আছে, যা
+$\Struct{M}$-এ সত্য এবং বলে যে $\Struct{M} \models_L !E$ ও
 $\Struct{N} \not\models_L !E$ (এর জন্য আপেক্ষিকীকরণ ধর্ম দরকার),
 এবং এমন আরেকটি \emph{প্রথম-ক্রমের} !!{sentence} $!D_2$ আছে, যা
-$\Struct{A}$-এ সত্য এবং বলে যে আংশিক সমরূপতা~$I$-এর মাধ্যমে
+$\Struct{M}$-এ সত্য এবং বলে যে আংশিক সমরূপতা~$I$-এর মাধ্যমে
 $\Struct{M} \simeq_p \Struct{N}$। লোয়েনহাইম--স্কোলেম ধর্ম অনুসারে,
 $!D_1$ ও $!D_2$ যৌথভাবে সত্য এমন একটি !!a{enumerable} মডেল
-$\Struct{A}_0$ পাওয়া যায়, যাতে আংশিকভাবে সমরূপ উপ!!{structure}s
+$\Struct{M}_0$ পাওয়া যায়, যাতে আংশিকভাবে সমরূপ উপ!!{structure}s
 $\Struct{M}_0$ ও $\Struct{N}_0$ আছে এবং
 $\Struct{M}_0 \models_L !E$, কিন্তু $\Struct{N}_0
 \not\models_L !E$। অথচ !!{enumerable} আংশিকভাবে সমরূপ !!{structure}s
 আসলে সমরূপ, \olref[bas][pis]{thm:p-isom1} অনুসারে; এটি স্বাভাবিক
 বিমূর্ত যুক্তিবিদ্যার সমরূপতা ধর্মের বিরোধী।
 \end{proof}
-% BN-SRC-915 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-915):} বিমূর্ত বাক্যের আপেক্ষিকীকরণে স্বাভাবিক যুক্তিতন্ত্রের বাক্য পাওয়া যায়; তা প্রথম-ক্রমের হবেই এমন দাবি করা যায় না। লোয়েনহাইম--স্কোলেম ধর্ম প্রয়োগের জন্য বিমূর্ত বাক্যই যথেষ্ট।}
-% BN-SRC-915 TARGET-CORRECTION-END
-% BN-SRC-916 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-916):} বিচ্ছিন্ন আধারের দুটি গঠনে একই ধ্রুবকচিহ্ন থাকলে তাদের একই ভাষায় এক গঠনের উপগঠন করা যায় না। স্বাভাবিক যুক্তিতন্ত্রের নামান্তর ধর্ম ব্যবহার করে দুটি পৃথক ভাষার অনুলিপি নেওয়া হয়েছে।}
-% BN-SRC-916 TARGET-CORRECTION-END
-% BN-SRC-917 TARGET-CORRECTION-BEGIN
-% Bengali duplicate structure phrase and untranslated arity/universe/property words repaired; induction uses aroh.
-% BN-SRC-917 TARGET-CORRECTION-END
 
 \end{document}

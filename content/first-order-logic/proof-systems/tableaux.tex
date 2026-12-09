@@ -28,17 +28,15 @@
 এবং যোগ করা দুটি !!{signed
   formula}s নতুন শাখা দুটির প্রান্ত গঠন করে।
 
-কোনো বচনসংযোজকযুক্ত জটিল !!{signed formula}-এ তার বিধি প্রয়োগ করলে যেসব
-!!{signed formula}s যোগ হয়, সেগুলি তার অব্যবহিত উপ-!!{formula}s। প্রথম-ক্রমের যুক্তিবিদ্যার পরিমাণসূচকের বিধিতে সংশ্লিষ্ট উপসূত্রের প্রতিস্থাপন-দৃষ্টান্ত যোগ হয়।
+কোনো জটিল !!{signed formula}-এ বিধি প্রয়োগ করলে যেসব
+!!{signed formula}s যোগ হয়, সেগুলি তার অব্যবহিত উপ-!!{formula}s।
 প্রতিটি সত্যমান-চিহ্নের জন্য একটি করে, অর্থাৎ বিধিগুলি জোড়ায় আসে।
 যেমন, $\TRule{\True}{\land}$ বিধি $\sFmla{\True}{!A \land !B}$-তে
 প্রযোজ্য এবং $\sFmla{\True}{!A \land !B}$-যুক্ত যেকোনো শাখার শেষে
 $\sFmla{\True}{!A}$ ও~$\sFmla{\True}{!B}$—এই দুটি
 !!{signed formula}s-ই যোগ করতে দেয়। আর
-$\TRule{\False}{\land}$ বিধি $\sFmla{\False}{!A}$ ও
+$\TRule{\False}{!A \land !B}$ বিধি $\sFmla{\False}{!A}$ ও
 $\sFmla{\False}{!B}$ পাশাপাশি যোগ করে কোনো শাখাকে দুভাগে ভাগ করতে দেয়।
-% BN-SRC-022 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-022):} হিমায়িত ইংরেজি উৎসে দ্বিতীয় বিধিটির নাম $\TRule{\False}{!A \land !B}$ লেখা হয়েছে, যদিও একই বাক্যের প্রথম বিধি এবং উৎসের বিধিবদ্ধ ট্যাবলো-বিধিগুলি দ্বিতীয় আর্গুমেন্টে কেবল সংযোজকটি নেয়। বাংলা পাঠে তাই $\TRule{\False}{\land}$ ব্যবহার করা হয়েছে।} % BN-SRC-022 TARGET-CORRECTION-END
 কোনো !!^a{tableau} বদ্ধ, যদি তার প্রতিটি শাখায়
 $\sFmla{\True}{!A}$ ও $\sFmla{\False}{!A}$ রূপের পরস্পর-মেলা
 !!{signed formula}s-এর একটি যুগল থাকে।
@@ -56,24 +54,20 @@ $\Gamma \Proves !A$ তখনই এবং কেবল তখনই, যখন 
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
         ]
       ]
     ]
   ]
 \end{oltableau}
-% BN-SRC-023 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-023):} হিমায়িত ইংরেজি উৎসে সত্য-চিহ্নিত সংযোজন~$\sFmla{\True}{\formula{A} \land \formula{B}}$ থেকে দুই অঙ্গ নামানোর ধাপদুটিকে $\TRule{\True}{\lif}[2]$ বলা হয়েছে। সূত্রটি সংযোজন এবং বিধিবদ্ধ বিধি অনুসারে এখানে $\TRule{\True}{\land}[2]$ প্রযোজ্য; বাংলা প্রমাণ-বৃক্ষে সেই বিধি-লেবেল ব্যবহার করা হয়েছে।} % BN-SRC-023 TARGET-CORRECTION-END
 
-!!{tableau} কলনে কোনো সেট $\Gamma$ অসঙ্গত, যদি নিচের অনুমিতিগুলির
-একটি বদ্ধ !!{tableau} থাকে এবং সেখানে প্রত্যেক সূচকের জন্য
-$!B_i \in \Gamma$ হয়:
+!!{tableau} কলনে কোনো সেট $\Gamma$ অসঙ্গত, যদি নিচের অনুমিতিগুলির জন্য
+একটি বদ্ধ !!{tableau} থাকে:
 \[
 \{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
 \]
-% BN-SRC-024 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-ব্যাখ্যা (BN-SRC-024):} ইংরেজি উৎসের সূচকযুক্ত “কিছু $!B_i \in \Gamma$” কথাটির অভিপ্রেত অর্থ হলো এমন একটি সসীম পরিবার, যার প্রত্যেকটি বাক্যই~$\Gamma$-র উপাদান। একই হিমায়িত সংগ্রহের পূর্ণ ট্যাবলো-সংজ্ঞায়~$\{!B_1, \dots, !B_n\} \subseteq \Gamma$ আবশ্যক। বাংলা পাঠে তাই প্রতিটি প্রদর্শিত অনুমিতির সদস্যতা বলা হয়েছে।} % BN-SRC-024 TARGET-CORRECTION-END
+কিছু $!B_i \in \Gamma$-এর জন্য।
 
 ইভার্ট বেথ ও ইয়াক্কো হিন্টিক্কা ১৯৫০-এর দশকে পরস্পরের স্বাধীনভাবে
 !!^{tableau}s উদ্ভাবন করেন; রেমন্ড স্মালিয়ান পরে সেগুলিকে সরল ও

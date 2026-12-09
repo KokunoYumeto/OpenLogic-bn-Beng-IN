@@ -60,7 +60,7 @@ $\Lang{L}'_0$-তেও তারা অপৃথকযোগ্য।
 পৃথকযোগ্য। তাহলে $!C \in \Lang{L}_0$-এর জন্য
 $\Gamma \Entails \Subst{!C}{c}{x}$ এবং
 $\Delta \Entails \lnot \Subst{!C}{c}{x}$, যেখানে $c$ একটি নতুন
-!!{constant} (এখানে পৃথককারী বাক্যে একাধিক এমন নতুন !!{constant} থাকলে একই
+!!{constant} (এখানে $!C$-তে একাধিক এমন নতুন !!{constant} থাকলে একই
 যুক্তি প্রযোজ্য)। সংহতি থেকে $\Gamma$-এর একটি \emph{সসীম}
 উপসেট $\Gamma_0$ এবং $\Delta$-এর একটি সসীম উপসেট $\Delta_0$ আছে,
 যাতে $\Gamma_0 \Entails \Subst{!C}{c}{x}$ এবং
@@ -73,7 +73,7 @@ $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$। $\Gamma_0$-এর
 প্রথমটি থেকে সাধারণীকরণের সাহায্যে $!G \Entails \lforall[x][!C]$
 পাই, আর দ্বিতীয়টি থেকে প্রতিবিপরীতকরণের সাহায্যে
 $\Subst{!C}{c}{x} \Entails \lnot !H$; অতএব
-$\lforall[x][!C] \Entails \lnot !H$। আবার প্রতিবিপরীতকরণে
+$\lforall[x][!C] \Entails \lnot \delta$। আবার প্রতিবিপরীতকরণে
 $!H \Entails \lnot \lforall[x][!C]$। একঘেয়েতা সূত্রে,
 \begin{align*}
   \Gamma & \Entails \lforall[x][!C], &
@@ -81,8 +81,6 @@ $!H \Entails \lnot \lforall[x][!C]$। একঘেয়েতা সূত্�
 \end{align*}
 ফলে $\lforall[x][!C]$ $\Lang{L}_0$-তে $\Gamma$ ও $\Delta$-কে
 পৃথক করে। এটি বিরোধ।
-% BN-SRC-134 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-134):} হিমায়িত প্রমাণে উপরোক্ত সর্বজনীকৃত সূত্রের পরিণতি হিসেবে ভুলভাবে $\lnot \delta$ লেখা আছে। সেখানে একই লাইনে সংজ্ঞায়িত $!H$-ই উদ্দেশ্য; বাংলা সূত্রে $\lnot !H$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-134 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{lem}\ollabel{lem:sep2}
@@ -118,8 +116,6 @@ $!H \Entails \lnot \lforall[x][!C]$। একঘেয়েতা সূত্�
   $\Delta \Entails \lnot \lexists[x][!C]$। ফলে
   $\Gamma \cup \{\lexists[x][!S] \}$ ও $\Delta$ পৃথকযোগ্য—বিরোধ।
 \end{enumerate}
-% BN-SRC-135 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-135):} হিমায়িত পাঠে এই অনুমানের এক জায়গায় $\lexists[x]{!S}$-এ দ্বিতীয় জোড়া বন্ধনী অনুপস্থিত। বাংলা সূত্রে একই সংজ্ঞার সঠিক $\lexists[x][!S]$ রূপ সর্বত্র রাখা হয়েছে।} % BN-SRC-135 TARGET-CORRECTION-END
 \end{proof}
 
 \end{document}

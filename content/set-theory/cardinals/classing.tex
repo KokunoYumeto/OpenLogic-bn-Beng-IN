@@ -40,9 +40,8 @@ $n\in\omega$ হলে $n$ একটি অঙ্কবাচক সংখ্য
 বলার কয়েকটি স্বাভাবিক অর্থ যে একই, তাও পাওয়া যায়:
 \begin{thm}\ollabel{generalinfinitycharacter}যেকোনো সেট $A$-র জন্য নিচের দাবিগুলি তুল্য:
 \begin{enumerate}
-	% BN-SRC-453: স্বাভাবিক সংখ্যা নয় অঙ্কবাচকতা; A নিজে নয়।
 	\item\ollabel{card:notinomega} $\card{A}\notin\omega$,
-	অর্থাৎ $A$-র অঙ্কবাচকতা স্বাভাবিক সংখ্যা নয়;
+	অর্থাৎ $A$ স্বাভাবিক সংখ্যা নয়;
 	\item\ollabel{card:omegaplus} $\omega\leq\card{A}$;
 	\item\ollabel{card:infinite} $A$ ডেডেকিন্ড-অসীম।
 \end{enumerate}
@@ -94,10 +93,8 @@ $\cardeq{\omega}{n}$ হলে $n$-ও ডেডেকিন্ড-অসীম 
 \begin{proof}
 $\alpha$ একটি অসীম উত্তরসূরি ক্রমসংখ্যা হোক, অর্থাৎ
 কোনো $\beta$-র জন্য $\alpha=\beta\ordplus 1$।
-% BN-SRC-454: সসীম পূর্বসূরির উত্তরসূরি সসীম; পুরোনো reference এই implication দেয় না।
-\olref[z][infinity-again]{defnomega} অনুযায়ী এই পূর্বসূরি সসীম হলে তার উত্তরসূরিও সসীম হতো;
-অতএব $\beta$ অসীম। তাই
-\olref[ord-arithmetic][using-addition]{ordinfinitycharacter}
+\olref[z][infinity-again]{defnomega} অনুযায়ী $\beta$-ও অসীম,
+তাই \olref[ord-arithmetic][using-addition]{ordinfinitycharacter}
 অনুযায়ী $\cardeq{\beta}{\beta\ordplus 1}$। এখন
 \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} থেকে
 $\card{\beta}=\card{\beta\ordplus 1}=\card{\alpha}$;

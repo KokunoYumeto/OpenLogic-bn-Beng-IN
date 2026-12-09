@@ -31,8 +31,6 @@ $\Gamma_0 \Entails !A$। এই রূপে এটি পূর্ণতা �
 
 \begin{thm}
 \ollabel{thm:sol-undecidable}
-% BN-SRC-257 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-257):} আগের সংস্করণে লেবেল-সংঘর্ষের আশঙ্কায় করা পরিবর্তনটি প্রত্যাহার করা হয়েছে। \texttt{\string\olfileid} প্রত্যেক এককের জন্য পৃথক পরিসর নির্ধারণ করে বলে মূল \texttt{thm:sol-undecidable} লেবেলটি এখানে দ্ব্যর্থক নয়।} % BN-SRC-257 TARGET-CORRECTION-END
 দ্বিতীয়-ক্রমের যুক্তিবিদ্যা সংহত নয়।
 \end{thm}
 
@@ -54,11 +52,8 @@ $n$-টি !!{element}s আছে; যেমন,
 \Gamma = \{\lnot \fn{Inf}, !A^{\ge 1}, !A^{\ge 2}, !A^{\ge 3}, \dots\}.
 \]
 এটি সসীমভাবে পরিতৃপ্তিযোগ্য। কারণ, যেকোনো সসীম উপসেট~$\Gamma_0
-\subseteq \Gamma$-র ক্ষেত্রে $\Gamma_0$-তে কোনো $!A^{\ge n}$ না থাকলে
-$k=1$ নিই; নইলে এমন কোনো $k$ আছে যাতে $!A^{\ge k} \in \Gamma_0$ কিন্তু
-$n>k$ হলে কোনো $!A^{\ge n} \in \Gamma_0$ নেই।
-% BN-SRC-258 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-258):} হিমায়িত ইংরেজি প্রমাণে সসীম খণ্ড~$\Gamma_0$-র বদলে দুবার গোটা~$\Gamma$ লেখা হয়েছে; অথচ গোটা সেটে প্রতিটি বড় সূচকের বাক্যই আছে। খণ্ডটিতে কোনো নিম্নসীমার বাক্য না-থাকার ক্ষেত্রও সেখানে বাদ গেছে। বাংলা পাঠে দুই সংঘটনেই~$\Gamma_0$ পুনরুদ্ধার করা হয়েছে এবং ফাঁকা সূচকক্ষেত্রে $k=1$ নেওয়া হয়েছে।} % BN-SRC-258 TARGET-CORRECTION-END
+\subseteq \Gamma$-র ক্ষেত্রে এমন কোনো $k$ আছে যাতে $!A^{\ge k} \in \Gamma$
+কিন্তু $n>k$ হলে কোনো $!A^{\ge n} \in \Gamma$ নেই।
 $\Domain{M}$-এ $k$-টি !!{element}s থাকলে $\Sat{M}{\Gamma_0}$। কিন্তু
 $\Gamma$ পরিতৃপ্তিযোগ্য নয়: $\Sat{M}{\lnot \fn{Inf}}$ হলে
 $\Domain{M}$ অবশ্যই সসীম, ধরা যাক তার আকার~$k$। তখন

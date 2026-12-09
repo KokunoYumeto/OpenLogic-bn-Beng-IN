@@ -36,8 +36,7 @@
       !!{derivation}s দেখায় যে $\Gamma \Proves !B$ এবং
       $\Delta \Proves !C$। আরোহ-অনুমানে তাই
       $\Gamma \Entails !B$ এবং $\Delta \Entails !C$।
-      % BN-SRC-401: দুই পূর্বপক্ষ B ও C; সংযোজনের সিদ্ধান্তে সেই দুই অংশই থাকবে।
-      দেখাতে হবে $\Gamma \cup \Delta \Entails !B \land !C$,
+      দেখাতে হবে $\Gamma \cup \Delta \Entails !A \land !B$,
       কারণ সম্পূর্ণ !!{derivation}-এর !!{undischarged} অনুমিতিগুলি
       $\Gamma$ ও $\Delta$ একত্রে। ধরি
       $\mSat{M}{\Gamma \cup \Delta}[w]$। তবে
@@ -64,7 +63,7 @@
       $\Gamma \Entails !B \lor !C$। ধরি
       $\mSat{M}{\Gamma}[w]$। $\Gamma \Entails !B$ বলে
       $\mSat{M}{!B}[w]$। তাই $\mSat{M}{!B \lor !C}[w]$-ও।
-      একইভাবে পূর্বপক্ষ~$!C$ হলে $\Gamma \Entails !C$; সেখান থেকেও একই বিয়োজন-সিদ্ধান্ত পাই।}
+      একইভাবে পূর্বপক্ষ~$!C$ হলে $\Gamma \Entails !C$।}
 
   \item !!{derivation}-এর শেষ নিয়ম~$\Elim{\lor}$:
     \iftag{probOr}{অনুশীলন।}{তিনটি পূর্বপক্ষে শেষ হওয়া
@@ -84,15 +83,12 @@
     তবে $\mSat{M}{\Gamma}[w]$; $\Gamma \Entails !B \lor !C$
     বলে $\mSat{M}{!B \lor !C}[w]$। $\mSat{M}{}$-এর সংজ্ঞায়
     $\mSat{M}{!B}[w]$ অথবা $\mSat{M}{!C}[w]$। তাই দুই ক্ষেত্র:
-    % BN-SRC-402: সত্যতা-প্রতীকের সঙ্গে একই গণিত-অংশে জগতের সূচক থাকে।
     (a)~$\mSat{M}{!B}[w]$। তবে
     $\mSat{M}{\Delta_1 \cup \{!B\}}[w]$।
-    % BN-SRC-403: অনুমিতি B-র এক-সদস্য সমষ্টি যোগ হয়।
     $\Delta_1 \cup \{!B\} \Entails !D$ বলে
     $\mSat{M}{!D}[w]$। (b)~$\mSat{M}{!C}[w]$। তবে
     $\mSat{M}{\Delta_2 \cup \{!C\}}[w]$।
-    % BN-SRC-404: দ্বিতীয় ক্ষেত্রেও অনুমিতি C-র এক-সদস্য সমষ্টি যোগ হয়।
-    $\Delta_2 \cup \{!C\} \Entails !D$ বলে
+    $\Delta_2 \cup !C \Entails !D$ বলে
     $\mSat{M}{!D}[w]$। উভয় ক্ষেত্রেই
     $\mSat{M}{!D}[w]$, যা দেখাতে চেয়েছিলাম।}
 

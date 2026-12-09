@@ -27,8 +27,8 @@
     তবে সেটি একটি চার্চ সংখ্যাপদে হ্রাস পায়। দেখো:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{ভিতরের পদ $\num{n}fx$-এ রিডেক্স রয়েছে, কারণ $\num{n}$ হলো
-     $\lambd[fx][f^nx]$। দুটি সংকোচনে $\num{n}fx \red f^nx$ এবং সম্পূর্ণ
+   \intertext{ভিতরের পদ $\num{n}fx$ একটি রিডেক্স, কারণ $\num{n}$ হলো
+     $\lambd[fx][f^nx]$। তাই $\num{n}fx \redone f^nx$ এবং সম্পূর্ণ
      পদটির ক্ষেত্রে পাই}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
@@ -70,14 +70,14 @@
   গ্রহণ করে এবং $af(bfx)$ ফেরত দেয়। $a$ ও~$b$ যদি চার্চ সংখ্যাপদ
   $\num{n}$ ও~$\num{m}$ হয়, তবে এটি $f^{n+m}(x)$-এ হ্রাস পায়, যা
   $f^{n}(f^{m}(x))$-এর অভিন্ন। অথবা, ধীরে ধীরে:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{যোগের দ্বিতীয় উপস্থাপন $\fn{Add'}$ অন্যভাবে কাজ করে। দুটি
   চার্চ সংখ্যাপদ $\num{n}$ ও~$\num{m}$-এর উপর প্রয়োগ করলে,}
 \fn{Add}' \num n \,\num m
-& \red \num{n}\, \fn{Succ}\, \num{m}.
+& \redone \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{কিন্তু $\num{n} f x$ সবসময় $f^n(x)$-এ হ্রাস পায়। তাই,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
@@ -111,7 +111,7 @@
   \fn{Mult} \ident \lambd[ab][\lambd[f][a (b f)]].
 \]
 
-এই সরলীকরণে আগের সংকেতবিন্যাস অধ্যায়ে আলোচিত $\eta$-হ্রাস ব্যবহৃত হয়।
+কিন্তু তার আগে আমাদের $\eta$-হ্রাস ব্যাখ্যা করতে হবে।
 \end{editorial}
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
@@ -137,10 +137,8 @@
   \fn{Exp} \ident \lambd[be][e b].
 \]
 প্রথম নিবেশ~$b$ হলো ভিত্তি এবং দ্বিতীয়~$e$ হলো সূচক। সংখ্যার এই
-সাংকেতিকরণ অনুসারে স্বজ্ঞামূলকভাবে $e b$ হলো $b^e$। তবে শুধু
-বিটা-হ্রাস দিয়ে চার্চ সংখ্যাপদে পৌঁছানোর শর্তে সূচক~$0$-এর জন্য এটি
-কাজ করে না: ফলটি চার্চ একের $\eta$-সমতুল্য হলেও তার বিটা-স্বাভাবিক
-রূপ চার্চ এক নয়। উপরের পুনরাবৃত্ত গুণের সংজ্ঞাটি এই ক্ষেত্রেও কাজ করে।
+সাংকেতিকরণ অনুসারে স্বজ্ঞামূলকভাবে $e b$ হলো $b^e$। তবে $\eta$-হ্রাস
+ছাড়া সূচক~$0$-এর জন্য এটি কাজ করে না।
 \end{editorial}
 
 চার্চ সংখ্যাপদের পূর্বসূরি ও বিয়োগ আমাদের ধারণার মতো সরল নয়: এর জন্য

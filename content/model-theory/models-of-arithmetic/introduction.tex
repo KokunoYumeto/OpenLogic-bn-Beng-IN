@@ -27,14 +27,9 @@ $<$ প্রত্যাশিত উপায়ে ব্যাখ্যা�
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
-  \Assign{\times}{M}(a^n, a^m) & = a^{nm}\\
-  \Assign{<}{M} & = \Setabs{\tuple{a^n,a^m}}{n<m}
+  \Assign{+}{M}(n, m) & = a^{n + m}\\
+  \Assign{\times}{M}(n, m) & = a^{nm}
 \end{align*}
-% BN-SRC-118 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-118):} হিমায়িত ইংরেজি উৎসে $\Assign{+}{M}(n,m)$ ও $\Assign{\times}{M}(n,m)$ লেখা হয়েছে, অথচ $\Domain{M}=\{a\}^*$-এর উপাদানগুলি সংখ্যা $n,m$ নয়, অনুক্রম $a^n,a^m$। বাংলা সূত্রে অপেক্ষক দুটির আর্গুমেন্ট সেই আধারের উপাদান করে লেখা হয়েছে।} % BN-SRC-118 TARGET-CORRECTION-END
-% BN-SRC-119 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-119):} হিমায়িত উৎসটি $\Lang{L_A}$-এর এই কথিত গঠনে $<$-এর কোনো ব্যাখ্যা দেয় না, যদিও পরের বাক্যে $\Struct{M}$-কে $\Struct{N}$-এর সমরূপ বলা হয়েছে। বাংলা পাঠে অনুক্রমের দৈর্ঘ্য-ক্রমের প্রয়োজনীয় ব্যাখ্যাটি যোগ করা হয়েছে।} % BN-SRC-119 TARGET-CORRECTION-END
 এই দুটি গঠন এই অর্থে ``মূলত একই'' যে, তাদের একমাত্র পার্থক্য হলো
 !!{domain}s-এর !!{element}s; কিন্তু ব্যাখ্যা-অপেক্ষকগুলির দ্বারা ওই
 !!{domain}s-এর !!{element}s পরস্পরের সঙ্গে যেভাবে সম্পর্কিত, তাতে কোনো
@@ -48,7 +43,7 @@ $<$ প্রত্যাশিত উপায়ে ব্যাখ্যা�
 \[
 \Domain{N} = \Setabs{\Value{\num{n}}{N}}{n \in \Nat}
 \]
-কিন্তু $\Th{Q}$-এর অমানক মডেলে তা হয় না: $\Struct{M}$ যদি $\Th{Q}$-এর অমানক মডেল হয়, তবে অন্তত একটি
+কিন্তু অমানক মডেলে তা হয় না: $\Struct{M}$ অমানক হলে অন্তত একটি
 $x \in \Domain{M}$ আছে, যাতে সব~$n$-এর জন্য
 $x \neq \Value{\num{n}}{M}$।
 
@@ -63,10 +58,8 @@ $\Sat/{N}{\lnot \OCon[\Th{PA}]}$। অতএব $\Struct{N}$, $\Th{PA} \cup
 \{\lnot \OCon[\Th{PA}]\}$-এর কোনো মডেল \emph{নয়}, এবং তার সব মডেলই
 অমানক হতে বাধ্য। $\Th{PA} \cup \{\lnot \OCon[\Th{PA}]\}$-এর মডেলে
 এমন কোনো !!{element} থাকতে হবে, যা
-$\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]$-কে সত্য করার সাক্ষী;
+$\lexists[x][\OPrf[\Th{PA}](\gn{\lfalse})]$-কে সত্য করার সাক্ষী;
 অর্থাৎ $\Th{PA}$ থেকে স্ববিরোধের কোনো !!a{derivation}-এর গ্যোডেল সংখ্যা।
-% BN-SRC-120 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-120):} হিমায়িত ইংরেজি উৎসের সাক্ষী-বিবৃতিতে $\OPrf[\Th{PA}](\gn{\lfalse})$ লেখা হয়েছে; ফলে বাঁধা চলরাশি~$x$ প্রমাণ-সংখ্যার যুক্তি হিসেবে অনুপস্থিত। বাংলা সূত্রে আগের সঙ্গতি-বাক্যর মতো $\OPrf[\Th{PA}](x,\gn{\lfalse})$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-120 TARGET-CORRECTION-END
 এমন !!a{element} মানক হতে পারে না---কারণ প্রত্যেক~$n$-এর জন্য
 $\Th{PA} \Proves \lnot \OPrf[\Th{PA}](\num{n}, \gn{\lfalse})$।
 

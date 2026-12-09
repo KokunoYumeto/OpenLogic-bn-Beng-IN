@@ -36,7 +36,7 @@ $\Struct M$ ও~$\Struct M'$-কে একমত হতে হবে।
 \end{prop}
 
 \begin{proof}
-  প্রথমে $t$-এর উপর আরোহ করে প্রমাণ করুন যে সূত্রটিতে সংঘটিত প্রত্যেক পদের জন্য
+  প্রথমে $t$-এর উপর আরোহ করে প্রমাণ করুন যে প্রত্যেক পদের জন্য
   $\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$। তারপর এইমাত্র প্রমাণিত
   দাবিটি আরোহের ভিত্তিতে (যেখানে $!A$ পরমাণু) ব্যবহার করে $!A$-এর উপর
   আরোহের সাহায্যে প্রতিজ্ঞাটি প্রমাণ করুন।
@@ -87,7 +87,7 @@ $t$-এর উপর আরোহ করে।
 
 \item $t \ident \Atom{f}{t_1,\dots,t_n}$ হলে পাই:
 \begin{multline*}
-  \Value{\Subst{t}{t'}{x}}{M}[s]  \\
+  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
   \begin{aligned}[b]
 & = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
 & \qquad    \text{$\Subst{t}{t'}{x}$-এর সংজ্ঞা থেকে}\\
@@ -98,20 +98,17 @@ $t$-এর উপর আরোহ করে।
    \Value{t_n}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}])\\
 & \qquad    \text{আরোহের অনুমান থেকে}\\
 & = \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]
-    \text{$\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$-এর সংজ্ঞা থেকে}
+    \text{ $\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$-এর সংজ্ঞা থেকে}
   \end{aligned}
 \end{multline*}
 \end{enumerate}
 \end{proof}
 
 \begin{prop}\ollabel{prop:ext-formulas} ধরি $\Struct M$ একটি
-!!a{structure}, $!A$ একটি !!a{formula}, $t'$ এমন একটি পদ যা~$!A$-তে
-$x$-এর জন্য মুক্তভাবে প্রতিস্থাপনযোগ্য, এবং $s$ একটি চলরাশি-আরোপ। তাহলে
-$\Sat{M}{\Subst{!A}{t'}{x}}[s]$ তখনই, যখন
+!!a{structure}, $!A$ একটি !!a{formula}, $t'$ একটি পদ এবং $s$ একটি
+চলরাশি-আরোপ। তাহলে $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ তখনই, যখন
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$।
 \end{prop}
-% BN-SRC-102 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-102):} হিমায়িত ইংরেজি উৎসে সূত্র-প্রতিস্থাপন প্রতিজ্ঞায় $t'$-কে শুধু পদ বলা হয়েছে। কিন্তু এই অধ্যায়ের সূত্রে প্রতিস্থাপনের সংজ্ঞা $\Subst{!A}{t'}{x}$ কেবল তখনই দেয়, যখন $t'$,~$!A$-তে $x$-এর জন্য মুক্তভাবে প্রতিস্থাপনযোগ্য; চলরাশি-আবদ্ধতা এড়াতে এই অনুমান অপরিহার্য। বাংলা প্রতিজ্ঞায় তাই অনুমানটি স্পষ্টভাবে রাখা হয়েছে।} % BN-SRC-102 TARGET-CORRECTION-END
 
 \begin{proof}
 অনুশীলনী।

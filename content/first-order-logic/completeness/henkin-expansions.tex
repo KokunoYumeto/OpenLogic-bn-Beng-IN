@@ -135,13 +135,12 @@ $\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$}
 \iftag{prvAll}
 {$\lforall[x_n][\lnot !A_n(x_n)] \Proves
   \lnot\lexists[x_n][!A_n(x_n)]$}
-{$\lforall[x_n][\lnot !A_n(x_n)]$-কে
+{$\lforall[x_n][\lnot !A_n]$-কে
   $\lnot\lexists[x_n][\lnot\lnot !A_n(x_n)]$ হিসেবে সংজ্ঞায়িত করা হয়েছে এবং
   $\lnot\lexists[x_n][\lnot\lnot !A_n(x_n)] \Proves
   \lnot\lexists[x_n][!A_n(x_n)]$}।)}{}
 স্ববিরোধ: $\Gamma_n$-কে সঙ্গত ধরা হয়েছিল। অতএব $\Gamma_n \cup \{
-!D_n\}$ সঙ্গত।% BN-SRC-073 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{সংকেতের স্পষ্টীকরণ (BN-SRC-073):} সূত্রের নামের পাশে মুক্ত চলরাশির উল্লেখ বাদ গেলেও একই সূত্র বোঝানো যায়। বাংলা পাঠে প্রাসঙ্গিক চলরাশিটি স্পষ্ট রেখে আশপাশের লেখার সঙ্গে সংকেতের মিল রাখা হয়েছে।} % BN-SRC-073 TARGET-CORRECTION-END
+!D_n\}$ সঙ্গত।
 \end{proof}
 
 \begin{explain}
@@ -151,8 +150,7 @@ $\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$}
   }\iftag{prvEx}{সেটটিতে কোনো অস্তিত্বমূলকভাবে পরিমাণিত !!{sentence} থাকে
   যদি এবং কেবল যদি তার অন্তত একটি নিদর্শন থাকে}{}। এর সাহায্যে দেখাব,
 একটি পূর্ণ, সঙ্গত ও সম্পৃক্ত সেট থেকে আমরা যে !!{structure} তৈরি করব,
-সেটি তার সব পরিমাণিত বাক্যকে সত্য করে।% BN-SRC-074 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-074):} হিমায়িত ইংরেজি ব্যাখ্যায় অস্তিত্বমূলক দাবিটিকেও ভুল করে \texttt{prvAll} ট্যাগ দেওয়া হয়েছে। বাংলা লক্ষ্যে দাবিটির নিজস্ব \texttt{prvEx} ট্যাগ পুনঃস্থাপন করা হয়েছে, যাতে সার্বিক ও অস্তিত্বমূলক কনফিগারেশন প্রত্যেকটি তার প্রাসঙ্গিক দাবিই পায়।} % BN-SRC-074 TARGET-CORRECTION-END
+সেটি তার সব পরিমাণিত বাক্যকে সত্য করে।
 \end{explain}
 
 \begin{prop}\ollabel{prop:saturated-instances}
@@ -172,14 +170,14 @@ $\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$}
       \in \Gamma$। $\Gamma$ সম্পৃক্ত বলে কোনো !!{constant}~$c$-এর জন্য
       $(\lexists[x][!A(x)] \lif !A(c)) \in \Gamma$।
       \tagrefs{prfAX/{fol:axd:ppr:prop:provability-lif},prfSC/{fol:seq:ppr:prop:provability-lif},prfND/{fol:ntd:ppr:prop:provability-lif},prfTab/{fol:tab:ppr:prop:provability-lif}}-এর দফা~(1),
-      এবং \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in} অনুসারে
+      এবং \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-prov-in} অনুসারে
       $!A(c) \in \Gamma$।
 
     অন্য অভিমুখের জন্য সম্পৃক্ততার দরকার নেই: ধরা যাক $!A(t) \in
     \Gamma$। তাহলে
       \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}}-এর দফা~(1) অনুসারে
     $\Gamma \Proves \lexists[x][!A(x)]$।
-    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in} অনুসারে
+    \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-prov-in} অনুসারে
     $\lexists[x][!A(x)] \in \Gamma$।}}{}
   \tagitem{prvAll}{%
     \iftag{probAll}{অনুশীলনী।}{ধরা যাক সব বদ্ধ পদ~$t$-এর জন্য

@@ -76,8 +76,8 @@ $(1) \Rightarrow (2)$: $f$ দেওয়া থাকলে $g(x,y) \simeq
 \fn{Un}(f(x),y)$ দিয়ে~$g$-কে সংজ্ঞায়িত করো। (1) ব্যবহার করে এমন একটি
 সূচক~$e$ নাও, যাতে প্রত্যেক~$y$-এর জন্য
 \begin{align*}
-\cfind{e}(y) & \simeq \fn{Un}(f(e),y) \\
-& \simeq \cfind{f(e)}(y).
+\cfind{e}(y) & = \fn{Un}(f(e),y) \\
+& = \cfind{f(e)}(y).
 \end{align*}
 
 $(2) \Rightarrow (1)$: $g$ দেওয়া থাকলে $s$-$m$-$n$ উপপাদ্য ব্যবহার
@@ -85,12 +85,10 @@ $(2) \Rightarrow (1)$: $g$ দেওয়া থাকলে $s$-$m$-$n$ উপ
 $\cfind{f(x)}(y) \simeq g(x,y)$। (2) ব্যবহার করে এমন একটি সূচক~$e$ নাও,
 যাতে
 \begin{align*}
-\cfind{e}(y) & \simeq \cfind{f(e)}(y) \\
-& \simeq g(e,y).
+\cfind{e}(y) & = \cfind{f(e)}(y) \\
+& = g(e,y).
 \end{align*}
 এতে প্রমাণ শেষ হলো।
-% BN-SRC-158 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-158):} হিমায়িত ইংরেজি সমতুল্যতা-প্রমাণের দুটি align ব্লকে আংশিক অপেক্ষকের চারটি সমতার জন্য সাধারণ “$=$” ব্যবহার করেছে। বিবৃতিতেই থাকা যুগপৎ সংজ্ঞায়িততার সমতা অনুসারে বাংলা পাঠে চারটিতেই “$\simeq$” রাখা হয়েছে।} % BN-SRC-158 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{explain}
@@ -163,13 +161,13 @@ $e = \fn{diag}(\gn{l})$ ধরি। তাহলে প্রত্যেক~$y
 hello x world
 \end{verbatim}
 \end{quote}
-দিলে অপেক্ষকটি আউটপুট হিসেবে ফেরত দেয়
+দিলে অপেক্ষকটি আউটপুট হিসেবে নিচেরটি ফেরত দেয়:
 \begin{quote}
 \begin{verbatim}
 hello 'hello x world' world
 \end{verbatim}
 \end{quote}
-। সে ক্ষেত্রে কাঙ্ক্ষিত প্রোগ্রামটি লেখা সহজ; যাচাই করা যায়,
+সে ক্ষেত্রে কাঙ্ক্ষিত প্রোগ্রামটি লেখা সহজ; যাচাই করা যায়,
 \begin{quote}
 \begin{verbatim}
 print(diag('print(diag(x))'))

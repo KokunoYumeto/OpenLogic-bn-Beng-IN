@@ -16,8 +16,7 @@
   \emph{মানক অনুবাদ}~$\ST_x(!A)$ আরোহীভাবে এভাবে সংজ্ঞায়িত:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
-  % BN-SRC-346: সত্য ধ্রুবকের দফায় উৎসের ভুল নির্মাণ-উপপাদ সংশোধিত।
+  \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
   \item \indcase{!A}{\Obj p_i}{$\ST_x(\indfrm) = \Atom{P_i}{x}$.}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\ST_x(\indfrm) = \lnot \ST_x(!B)$.}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
@@ -28,15 +27,11 @@
       \lif \ST_x(!C))$.}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
       \liff \ST_x(!C))$.}}{}
-  % BN-SRC-347: দ্বিমুখী নিহিতার্থের দফার অতিরিক্ত বন্ধনী সরানো হয়েছে।
   \tagitem{prvBox}{\indcase{!A}{\Box !B}{$\ST_x(\indfrm) =
       \lforall[y][(\Atom{Q}{x,y} \lif \ST_y(!B))]$.}}{}
   \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{$\ST_x(\indfrm) =
       \lexists[y][(\Atom{Q}{x,y} \land \ST_y(!B))]$.}}{}
   \end{enumerate}
-  মোডাল দফায় প্রতিবার বাঁধা চলরাশিটি নতুন করে বেছে নিতে হবে: সেটি বর্তমান মুক্ত চলরাশির থেকে পৃথক এবং আগের কোনো পরিমাণসূচকের চলের সঙ্গে সংঘাতহীন হবে। একই অক্ষরের পুনর্ব্যবহারে চলরাশি আবদ্ধ হয়ে অর্থ বদলে যেতে পারে।
-% BN-SRC-691 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-স্পষ্টীকরণ (BN-SRC-691):} মানক অনুবাদে নতুন বাঁধা চলরাশি বাছার প্রচলিত শর্তটি এখানে স্পষ্ট করা হয়েছে। একাধিক বক্স বা ডায়মন্ডে একই বাঁধা চলরাশি বারবার ব্যবহার করলে বাইরের জগতের চলরাশি আবদ্ধ হয়ে যায়। এখানে প্রতিটি পুনরাবৃত্ত মোডাল ধাপে নতুন চলরাশি ব্যবহারের নিয়ম স্পষ্ট।} % BN-SRC-691 TARGET-CORRECTION-END
 \end{defn}
 
 যেমন, $\ST_x(\Box p \lif p)$ হলো $\lforall[y][(\Atom{Q}{x,y}
@@ -67,13 +62,11 @@
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ তখনই এবং কেবল তখনই, যখন আধার ও দ্বিপদী সম্পর্ক আগের মতো রেখে শুধু একস্থানীয় বিধেয়ের মান পরিবর্তন করা হয়: $i = 1$, \dots,~$n$-এর জন্য $\Assign{P_i}{M'} \subseteq W$ এমন প্রত্যেক !!{structure}~$\Struct{M'}$-তে এবং $s(x) \in W$ এমন প্রত্যেক $s$-এর জন্য $\Sat{M'}{\ST_x(!A)}[s]$। \olref{prop:st} অনুযায়ী, এটি তখনই এবং কেবল তখনই ঘটে, যখন~$\mModel{F}$-এর উপর প্রতিষ্ঠিত সব মডেল~$\mModel{M}$ এবং সব জগৎ~$w \in W$-এর জন্য $\mSat{M}{!A}[w]$; অর্থাৎ $\mModel{F} \Entails !A$।
+  $\Sat{F'}{!A'}$ তখনই এবং কেবল তখনই, যখন $i = 1$, \dots,~$n$-এর জন্য $\Assign{P_i}{M'} \subseteq W$ এমন প্রত্যেক !!{structure}~$\mModel{M'}$-তে এবং $s(x) \in W$ এমন প্রত্যেক $s$-এর জন্য $\Sat{M'}{\ST_x(!A)}[s]$। \olref{prop:st} অনুযায়ী, এটি তখনই এবং কেবল তখনই ঘটে, যখন~$\mModel{F}$-এর উপর প্রতিষ্ঠিত সব মডেল~$\mModel{M}$ এবং সব জগৎ~$w \in W$-এর জন্য $\mSat{M}{!A}[w]$; অর্থাৎ $\mModel{F} \Entails !A$।
 \end{proof}
 
 \begin{defn}
-  কাঠামোর শ্রেণি~$\mClass{F}$ \emph{দ্বিতীয়-ক্রমে সংজ্ঞেয়}, যদি একটিমাত্র দ্বিস্থানের !!{predicate}~$P$-বিশিষ্ট দ্বিতীয়-ক্রমের ভাষায় এমন একটি !!a{sentence}~$!A$ থাকে, যার দ্বিতীয়-ক্রমের পরিমাণসূচকগুলি কেবল একপদী সেটচলরাশিকে প্রযোজ্য, এবং যার জন্য $\mModel{F} = \tuple{W, R} \in \mClass{F}$ তখনই এবং কেবল তখনই, যখন $\Domain{M} = W$ ও $\Assign{P}{M} = R$-বিশিষ্ট !!{structure}~$\Struct{M}$-এ $\Sat{M}{!A}$। প্রথম-ক্রমের ব্যক্তিচলরাশির উপর পরিমাণায়নও অনুমোদিত। এখানে পূর্ণ দ্বিতীয়-ক্রমের অর্থতত্ত্ব ব্যবহার করা হচ্ছে: সেটচলরাশিগুলি আধারের সমস্ত উপসেটে মান গ্রহণ করে।
-% BN-SRC-692 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-স্পষ্টীকরণ (BN-SRC-692):} একপদী হওয়ার বিধিনিষেধ দ্বিতীয়-ক্রমের পরিমাণসূচকের জন্য; ব্যক্তিচলরাশির পরিমাণসূচক নিষিদ্ধ নয়। আগের প্রমাণে আধার ও অভিগম্যতা সম্পর্ক স্থির থাকে, এবং পূর্ণ অর্থতত্ত্বে সব উপসেট বিবেচিত হয়। এই তিন সীমা এখানে স্পষ্ট করা হয়েছে।} % BN-SRC-692 TARGET-CORRECTION-END
+  কাঠামোর শ্রেণি~$\mClass{F}$ \emph{দ্বিতীয়-ক্রমে সংজ্ঞেয়}, যদি একটিমাত্র দ্বিস্থানের !!{predicate}~$P$-বিশিষ্ট দ্বিতীয়-ক্রমের ভাষায় এমন একটি !!a{sentence}~$!A$ থাকে, যাতে কেবল একপদী সেটচলরাশির উপর পরিমাণসূচক আছে, এবং যার জন্য $\mModel{F} = \tuple{W, R} \in \mClass{F}$ তখনই এবং কেবল তখনই, যখন $\Domain{M} = W$ ও $\Assign{P}{M} = R$-বিশিষ্ট !!{structure}~$\Struct{M}$-এ $\Sat{M}{!A}$।
 \end{defn}
 
 \begin{cor}
@@ -92,9 +85,8 @@
 অর্থাৎ, বাক্য দুটি সমতুল্য। সরাসরি তা বোঝার একটি উপায় হলো: প্রথমে ধরা যাক, দ্বিতীয়-ক্রমের বাক্যটি কোনো !!a{structure}~$\Struct{M}$-এ সত্য। $x$ ও $X$ সার্বিকভাবে পরিমাণায়িত বলে, অবশিষ্ট অংশটি প্রত্যেক $x \in W$ ও প্রত্যেক সেট~$X \subseteq W$-এর জন্য সত্য হতে হবে; বিশেষত $R =
 \Assign{Q}{M}$ হলে সেট $\Setabs{z}{Rxz}$-এর জন্যও। তাই $s(x) \in W$ এবং $s(X) =
 \Setabs{z}{Rxz}$ এমন প্রত্যেক~$s$-এর জন্য $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
-    \Atom{X}{y})] \lif \Atom{X}{x}}[s]$। কিন্তু $s(X)$ যেভাবে বেছে নিয়েছি, তাতে এর অর্থ $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
+    \Atom{X}{y})] \lif \Atom{X}{x}}$। কিন্তু $s(X)$ যেভাবে বেছে নিয়েছি, তাতে এর অর্থ $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$; পূর্বপক্ষ বৈধ বলে এটি $\Atom{Q}{x,x}$-এর সমতুল্য। $s(x)$ নির্বিচার ছিল; তাই $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$।
-% BN-SRC-348: খোলা সূত্রের সত্যতা-দাবিতে বাদ-পড়া মানায়ন পুনরুদ্ধার করা হয়েছে।
 
 এবার ধরা যাক, $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$। দেখাতে হবে $\Sat{M}{\lforall[X][\lforall[x][(\lforall[y][(\Atom{Q}{x,y} \lif
         \Atom{X}{y})] \lif \Atom{X}{x})]]}$। যেকোনো চলরাশি-আরোপ~$s$ নিই এবং ধরি $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif

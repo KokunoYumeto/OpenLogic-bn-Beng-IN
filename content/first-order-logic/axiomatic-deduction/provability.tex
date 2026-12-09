@@ -14,8 +14,6 @@
 
 \olsection{\usetoken{S}{derivability}-র ধর্ম}
 
-এই পুরোনো অংশে উন্মুক্ত সূত্রও নিষ্পাদনে ব্যবহার করা যায়। এখানে \textbf{Ax0} হলো বচনমূলক সর্বতোসত্যগুলির সব প্রতিস্থাপন-দৃষ্টান্ত; \textbf{Ax1} হলো $\lforall[x][!A(x)]\lif !A(t)$, যেখানে $t$, $!A(x)$-এ $x$-এর জন্য মুক্তভাবে প্রতিস্থাপনযোগ্য; \textbf{Ax2} হলো $\lforall[x][(!A\lif !B)]\lif(\lforall[x][!A]\lif\lforall[x][!B])$; আর \textbf{Ax3} হলো $!A\lif\lforall[x][!A]$, যেখানে $!A$-তে $x$ মুক্ত নয়। এই স্বতঃসিদ্ধগুলির সব সার্বিক আবরণও স্বতঃসিদ্ধ, এবং অনুমানবিধি হলো মোডাস পোনেন্স। এই অংশে অস্তিত্বসূচক পরিমাণসূচককে $\lexists[x][!A]\equiv\lnot\lforall[x][\lnot !A]$ দ্বারা সংজ্ঞায়িত ধরা হয়। ফলে এখানকার \textbf{Ax1}-এ মুক্তভাবে প্রতিস্থাপনযোগ্য উন্মুক্ত পদও চলবে; আধুনিক বদ্ধ-পদ স্বতঃসিদ্ধের সীমা এখানে প্রযোজ্য নয়। ধ্রুবকের জায়গায় চলরাশি বসানোর প্রতিস্থাপনও আবদ্ধ হয়ে যাওয়া এড়িয়ে করা হয়।
-
 \begin{prop}[একঘেয়েতা] $\Gamma \subseteq \Delta$ এবং $\Gamma \Proves !A$
 হলে $\Delta \Proves !A$-ও হয়। \end{prop}
 
@@ -62,7 +60,6 @@ $\Gamma \Proves !B$।}{}
 !A \lif !B$।}{} \end{enumerate} \end{prop}
 
 \begin{proof}
-নিচে ব্যবহৃত সসীম প্রসঙ্গগুলি মূল পূর্বধারণা-সেটের উপসেট হিসেবে বেছে নেওয়া হয়; দুটি নিষ্পাদনের জন্য প্রয়োজনে তাদের সসীম সংযোগ নিই।
 \begin{enumerate}
 \item ধরি, $\Gamma_0 \cup \{!A\} \Proves \lfalse$।
 
@@ -75,17 +72,14 @@ $\Gamma \Proves !B$।}{}
 যেহেতু $\Gamma_0 \subseteq \Gamma$ এবং $\Gamma_1 \subseteq \Gamma$,
 তাই $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; ফলে $\Gamma \Proves \lfalse$।
 
-\item ধরি, $\Gamma_0 \cup\{!A\} \Proves \lfalse$।
+\item ধরি, $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$।
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & অনুমান \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & নিঃসরণ উপপাদ্য \\
-3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
-4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & অনুমান \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & নিঃসরণ উপপাদ্য \\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0 \\
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
-% BN-SRC-494 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-494):} মূল দ্বিতীয় প্রমাণে অনুমানটি ভুল করে $\lnot !A$ থেকে অসঙ্গতি ধরে, তারপর $!A$ সিদ্ধান্ত করে; সেটি এখানে উল্লিখিত $\lnot !A$-প্রমাণ নয়। বাংলা সারণিতে বক্তব্যের সঙ্গে মেলে এমন $!A$-অনুমান ও নিঃসরণ-ধাপ পুনরুদ্ধার করা হয়েছে।}
-% BN-SRC-494 TARGET-CORRECTION-END
 
 \item ধরি, $\Gamma \cup \{ !A \} \Proves \lfalse$ এবং
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
@@ -126,11 +120,8 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A \land !B$ & অনুমান \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0 \\
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
-% BN-SRC-495 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-495):} মূল সারণির তৃতীয় পংক্তিতে $!A \lor !B$ লেখা, অথচ প্রথম দুই পংক্তি থেকে মোডাস পোনেন্সে $!A$ মেলে। বাংলা পংক্তিতে সেই সিদ্ধান্ত লেখা হয়েছে।}
-% BN-SRC-495 TARGET-CORRECTION-END
 
 অতএব $\Gamma \Proves !A$। অনুরূপ !!{derivation} থেকে
 $\Gamma \Proves !B$ পাওয়া যায়।}}
@@ -148,11 +139,8 @@ $\Gamma_0 \Proves !A$ এবং $\Gamma_0 \Proves !A \lif !B $—উভয়ই
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2 \\
 \end{derivation}
 
-যেহেতু $\Gamma_0 \subseteq \Gamma$, তাই $\Gamma
+যেহেতু $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, তাই $\Gamma
 \Proves !B$।}}
-% BN-SRC-496 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-496):} মূল মোডাস-পোনেন্স প্রমাণের শেষে অনির্ধারিত $\Gamma_1$-সহ অন্তর্ভুক্তি লেখা হয়। একই সসীম $\Gamma_0$-এ উভয় পূর্বধারণা নেওয়ার পরে প্রয়োজন কেবল $\Gamma_0\subseteq\Gamma$।}
-% BN-SRC-496 TARGET-CORRECTION-END
 
 % prop:provability-lif
 \tagitem{defIf}{}{\iftag{probIf}{অনুশীলনী।}{প্রথমে
@@ -207,7 +195,7 @@ $\Gamma \Proves !A$ এবং $\Gamma$-তে আসে না এমন !!a{con
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$
 এটি $\Gamma$ থেকে $\Subst{!A}{x}{c}$-এর একটি প্রমাণ। বস্তুত,
 প্রত্যেক $i=1,\ldots,n$-এর জন্য:
-\begin{itemize} \item $!A_i$ স্বতঃসিদ্ধ হলে $\Subst{!A_i}{x}{c}$-ও
+\begin{itemize} \item $!A$ স্বতঃসিদ্ধ হলে $\Subst{!A_i}{x}{c}$-ও
 স্বতঃসিদ্ধ; \item $!A_i \in \Gamma$ হলে $c$, $\Gamma$-তে আসে না বলে
 $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item $!A_i$, $!A_j$
 ও $!A_j \lif !A_i$ থেকে পাওয়া গেলে $\Subst{!A_i}{x}{c}$
@@ -221,9 +209,6 @@ $\Gamma' \Proves \Subst{!A}{x}{c}$। সাধারণীকরণ
 (\olref{thm:Generalization}) থেকে $\Gamma'
 \Proves \lforall[x][\Subst{!A}{x}{c}]$; একঘেয়েতা থেকে অতএব কাঙ্ক্ষিত
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।
-% BN-SRC-497 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-497):} মূল প্রমাণে প্রতিটি $i$-এর ক্ষেত্রে প্রথম শর্তে শেষ সূত্র $!A$ স্বতঃসিদ্ধ কিনা দেখা হয়; দরকার সংশ্লিষ্ট $!A_i$ স্বতঃসিদ্ধ কিনা। বাংলা তালিকায় স্থানীয় সূচকটি পুনরুদ্ধার করা হয়েছে।}
-% BN-SRC-497 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{explain}
@@ -235,19 +220,16 @@ $!A$-তে $c$-র জন্য তা !!{free for}। আবদ্ধ !!{varia
 
 \begin{lem}
 \ollabel{lem:free-for}
-$!A$-তে $c$-র জন্য $x$ ও $y$ উভয়ই মুক্তভাবে প্রতিস্থাপনযোগ্য এবং $!A$-তে $y$ মুক্ত
+$!A$-তে $c$-র জন্য $x$ মুক্তভাবে প্রতিস্থাপনযোগ্য এবং $!A$-তে $y$ মুক্ত
 না হলে $\Subst{!A}{y}{c}$-এ $y$-র জন্য $x$ !!{free for}।
 \end{lem}
 
-\begin{proof} ধরি, $\Subst{!A}{y}{c}$-এ $y$-র জন্য $x$
+\begin{proof} ধরি, $\Subst{!A}{y}{x}$-এ $y$-র জন্য $x$
 !!{free for} নয়। তাহলে $\Subst{!A}{y}{c}$-এ $y$-এর কোনো মুক্ত
 সংঘটন $\lforall[x]$-এর আওতায় পড়ে। কিন্তু অনুমান অনুসারে $!A$-তে
 $y$ মুক্ত নয়; তাই এমন সব সংঘটন এসেছে $\Subst{}{y}{c}$ প্রতিস্থাপন
 থেকে। অর্থাৎ $c$-র কোনো সংঘটন $\lforall[x]$-এর আওতায় পড়ে,
 তাই $!A$-তে $c$-র জন্য $x$ !!{free for} নয়।
-% BN-SRC-498 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-498):} মূল প্রমাণের প্রথম বাক্যে পরীক্ষাধীন সূত্র $\Subst{!A}{y}{x}$ লেখা, কিন্তু উপপাদ্যের বক্তব্য ও পরের বাক্যে সেটি $\Subst{!A}{y}{c}$। বাংলা প্রমাণে একই সূত্র রাখা হয়েছে।}
-% BN-SRC-498 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{lem}[বদ্ধ চলরাশির পরিবর্তন]
@@ -263,9 +245,6 @@ $!A$-তে $x$ মুক্ত নয়। তাই আগের \olref{lem:f
 $\Subst{!A}{x}{c}$-এ $x$-এর জন্য $y$ !!{free for}।
 ফলে নিচেরটি স্বতঃসিদ্ধের একটি দৃষ্টান্ত (\textbf{Ax1}):
 $\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$।
-% BN-SRC-499 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পূর্ববর্তী উৎস-সংশোধন (BN-SRC-499):} আগের সংস্করণের অস্পষ্ট ম্যাক্রো-সীমানা বদলে বর্তমান ইংরেজিতেও সার্বিক পরিমাণসূচকের আর্গুমেন্ট শুধু পূর্বপক্ষ পর্যন্ত রাখা হয়েছে। বাংলা পাঠের সঠিক স্বতঃসিদ্ধ-দৃষ্টান্ত অপরিবর্তিত আছে।}
-% BN-SRC-499 TARGET-CORRECTION-END
 $!A$-তে $x$ মুক্ত নয় বলে
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$; অতএব
 \[
@@ -309,7 +288,6 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।
 \tagitem{prvAll}{$\Gamma \Proves \lforall[x][!A(x)]$ হলে $\Gamma
   \Proves !A(t)$।}{}
 \end{tagenumerate}
-% BN-SRC-500: closed-term restriction withdrawn; modern q1/q2 do not govern this legacy Ax1 proof. Scope unresolved.
 \end{thm}
 
 \begin{proof}

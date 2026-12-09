@@ -49,7 +49,7 @@
 কিন্তু অন্য সংযোজ্যটি মিথ্যা হলে সংযোজনটি শেষ পর্যন্ত সত্য হতে পারে না;
 তাই
 \[\tf{\land}(\False, \Undef) =
-\tf{\land}(\Undef, \False) = \False.\]
+\tf{\land}(\False, \Undef) = \False.\]
 অন্য মানগুলি—অর্থাৎ আর্গুমেন্টগুলি যখন নির্ধারিত সত্যমান $\True$ অথবা
 $\False$—ধ্রুপদি যুক্তিবিদ্যার মতোই।
 
@@ -72,8 +72,7 @@ $\tf{\lif}(\Undef, \Undef) = \True$ স্থির করেন।
 \begin{defn}\ollabel{def:lukasiewicz}
 ত্রিমানী \L ukasiewicz যুক্তিবিদ্যা নিচের ম্যাট্রিক্স দিয়ে সংজ্ঞায়িত:
 \begin{enumerate}
-  \item মানক বচনমূলক ভাষা $\Lang L_0$-এর শুধু $\lnot$, $\land$,
-  $\lor$, $\lif$ নিয়ে গঠিত খণ্ড; এখানে বচনধ্রুবক নেই।
+  \item $\lnot$, $\land$, $\lor$, $\lif$-সহ প্রমিত বচনগত ভাষা $\Lang L_0$।
   \item সত্যমানের সেট $V = \{\True, \Undef, \False\}$।
   \item $\True$ একমাত্র মনোনীত মান; অর্থাৎ $V^+ = \{\True\}$।
   \item সত্যমান-অপেক্ষকগুলি নিচের সারণিগুলি দিয়ে দেওয়া হয়:
@@ -120,8 +119,7 @@ $p \lor \lnot p$ ও~$\lnot(p \land \lnot p)$, $\LogLuk[3]$-এ সর্বত�
 নয়; কারণ $\pAssign v(p) = \Undef$ হলে উভয় ক্ষেত্রেই
 $\pValue{v}(!A) = \Undef$।
 
-যেসব !!{valuation}s-এ সূত্রে থাকা প্রতিটি বচনচল~$p$-এর জন্য
-$\pAssign v(p) = \True$ অথবা~$\False$, সেখানে
+যেসব !!{valuation}s-এ $\pAssign v(p) = \True$ অথবা~$\False$, সেখানে
 $\pValue v(!A)$ তার ধ্রুপদি সত্যমানের সঙ্গে মিলে যাবে।
 
 \begin{prop}
@@ -229,15 +227,9 @@ $\Undef$ হবে। তা নয়। একটি প্রতিদৃষ�
 এটি স্থির না হলেও (এবং সেই কারণে অনির্ধারিত হলেও) একে অসম্ভব গণ্য করা
 উচিত; অর্থাৎ $\lnot \Diamond(p \land \lnot p)$ সর্বতঃসত্য হওয়া উচিত।
 কিন্তু $\pAssign v(p) = \Undef$ হলে
-$\pValue v(\lnot \Diamond(p \land \lnot p)) = \False$। সম্ভাব্যতা ও
+$\pValue v(\lnot \Diamond(p \land \lnot p)) = \Undef$। সম্ভাব্যতা ও
 আবশ্যিকতার মতো মোডাল পার্থক্য ধারণ করার জন্য দুটি সত্যমান যথেষ্ট নয়—এই
 বিষয়ে \L ukasiewicz ঠিক ছিলেন; কিন্তু তৃতীয় একটি সত্যমান যোগ করাও
 যথেষ্ট নয়।
-% BN-SRC-318 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-318):} হিমায়িত উৎসে মিথ্যা ও অনির্ধারিত সংযোজ্যের সমমিত ক্ষেত্র দেখাতে $\tf{\land}(\False,\Undef)$ একই আর্গুমেন্ট-ক্রমে দুবার লেখা হয়েছে। সত্যসারণি ও বাক্যের অভিপ্রায় অনুযায়ী দ্বিতীয়টিকে $\tf{\land}(\Undef,\False)$ হিসেবে বাংলা লক্ষ্যে পুনরুদ্ধার করা হয়েছে।} % BN-SRC-318 TARGET-CORRECTION-END
-% BN-SRC-319 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-319):} হিমায়িত অনুশীলনে সূত্র $\bigl((\lnot p\land p)\lif q\bigr)$-এর শেষে উদ্বোধনী জোড়াবিহীন একটি অতিরিক্ত ডান বন্ধনী ছিল। বাংলা লক্ষ্যে অতিরিক্ত বন্ধনীটি বাদ দিয়ে সুষম সূত্রটি পুনরুদ্ধার করা হয়েছে।} % BN-SRC-319 TARGET-CORRECTION-END
-% BN-SRC-323 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-323):} হিমায়িত উৎসে $\pAssign v(p)=\Undef$ হলে $\pValue v(\lnot\Diamond(p\land\lnot p))=\Undef$ বলা হয়েছে। প্রদত্ত সারণি অনুসারে $\lnot p=\Undef$, $p\land\lnot p=\Undef$, $\Diamond\Undef=\True$, এবং $\lnot\True=\False$; তাই বাংলা লক্ষ্যে শেষ মানটি~$\False$ করা হয়েছে। এতে সূত্রটি সর্বতঃসত্য নয়—এই অভীষ্ট সিদ্ধান্তই বজায় থাকে।} % BN-SRC-323 TARGET-CORRECTION-END
 
 \end{document}

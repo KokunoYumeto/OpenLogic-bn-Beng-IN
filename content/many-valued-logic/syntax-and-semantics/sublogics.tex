@@ -33,9 +33,8 @@ $\lnot$, $\land$, $\lor$, $\lif$-এর সত্যমান-অপেক্ষ
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$,
     যদি $x, y \in \{\True, \False\}$।
   \end{enumerate}
-  তাহলে উল্লিখিত চারটি সংযোজক ব্যবহার করে বচনচল থেকে গঠিত যেকোনো
-  সূত্র এবং $V$-তে মান নেওয়া এমন যেকোনো সত্যমান-আরোপ
-  $\pAssign v$-এর জন্য, যার ক্ষেত্রে প্রতিটি বচনচল~$p$-এর জন্য
+  তাহলে $V$-তে মান নেওয়া এমন যেকোনো সত্যমান-আরোপ
+  $\pAssign v$-এর জন্য, যার ক্ষেত্রে
   $\pAssign v(p) \in \{\True,\False\}$, $\pValue v[\Log L](!A) = \pValue
   v[\LogCL](!A)$।
 \end{prop}
@@ -71,10 +70,10 @@ $!A \ident (!B \lor !C)$ এবং $!A \ident (!B \lif !C)$ ক্ষেত্�
 
 \begin{cor}
   কোনো বহুমানী যুক্তিবিদ্যা যদি \olref{prop:mvl-cl}-এর শর্তগুলি পূরণ করে,
-  $\True \in V^+$ ও $\False \notin V^+$ হয়, তবে সাধারণ চার-সংযোজক ভাষার সূত্রের সেট ও সূত্রের জন্য
+  $\True \in V^+$ ও $\False \notin V^+$ হয়, তবে
   ${\Entails[\Log L]} \subseteq {\Entails[\LogCL]}$; অর্থাৎ $\Gamma
   \Entails[\Log L] !B$ হলে $\Gamma \Entails[\LogCL] !B$। বিশেষত,
-  $\Log L$-এর উল্লিখিত চার-সংযোজক খণ্ডের প্রতিটি সর্বতঃসত্য ধ্রুপদি
+  $\Log L$-এর প্রতিটি সর্বতঃসত্য ধ্রুপদি
   সর্বতঃসত্যও বটে।
 \end{cor}
 
@@ -89,11 +88,7 @@ $!A \ident (!B \lor !C)$ এবং $!A \ident (!B \lif !C)$ ক্ষেত্�
   !!a{valuation}। \olref{prop:mvl-cl} অনুসারে, প্রতিটি
   $!A \in \Gamma$-এর জন্য $\pValue v[\Log L](!A) =
   \True$ এবং $\pValue v[\Log L](!B) = \False$। যেহেতু $\True \in V^+$
-  এবং $\False \notin V^+$, তার মানে $\pSat{v}{\Gamma}[\Log L]$ এবং
-  $\pSat/{v}{!B}[\Log L]$; অর্থাৎ $\Gamma \Entails/[\Log L] !B$।
-% BN-SRC-315 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-315):} হিমায়িত প্রমাণের শেষ ধাপে সত্যমান-আরোপ~$v$-এর সামনে ভুল করে অনুসিদ্ধান্ত-চিহ্ন বসিয়ে $\pAssign v\Entails[\Log L]\Gamma$ ও $\pAssign v\Entails/[\Log L]!B$ লেখা হয়েছে। অনুসিদ্ধান্ত সূত্রের সেট ও সূত্রের মধ্যে সম্পর্ক; এখানে সংজ্ঞা অনুযায়ী দরকার $\pSat{v}{\Gamma}[\Log L]$ এবং $\pSat/{v}{!B}[\Log L]$, যা বাংলা প্রমাণে পুনরুদ্ধার করা হয়েছে।} % BN-SRC-315 TARGET-CORRECTION-END
-% BN-SRC-316 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-316):} হিমায়িত প্রস্তাবটি~$\Log L$-এর শুধু $\lnot,\land,\lor,\lif$ সত্যমান-অপেক্ষকের সঙ্গে ধ্রুপদি মিল ধরে, কিন্তু সিদ্ধান্তটি ভাষার “যেকোনো” সূত্রের জন্য বলে। অতিরিক্ত সংযোজকযুক্ত সূত্রে $\LogCL$-এর মূল্যায়ন সংজ্ঞায়িত নাও হতে পারে এবং আরোহ-প্রমাণও কেবল এই চার সংযোজকের ক্ষেত্রগুলি দেয়। তাই বাংলা প্রস্তাব ও অনুবর্তী সিদ্ধান্তে সূত্রগুলিকে বচনচল থেকে এই সাধারণ চার সংযোজকে গঠিত খণ্ডে সীমিত করা হয়েছে।} % BN-SRC-316 TARGET-CORRECTION-END
+  এবং $\False \notin V^+$, তার মানে $\pAssign v \Entails[\Log L] \Gamma$ এবং
+  $\pAssign v \Entails/[\Log L] !B$; অর্থাৎ $\Gamma \Entails/[\Log L] !B$।
 \end{proof}
 \end{document}

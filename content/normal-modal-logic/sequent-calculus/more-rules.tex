@@ -163,8 +163,6 @@
 \end{table}
 }
 
-5-বিধির প্রদর্শিত রূপে পরিযায়িতা ও ইউক্লিডীয়তা উভয়ই ব্যবহার করা হয়। পরের সারণির $\Log{S5}$-এর কাঠামোতে এই দুই ধর্মই আছে: প্রতিবিম্বধর্ম ও ইউক্লিডীয়তা থেকে পরিযায়িতা অনুসৃত হয়।
-
 এই বিধিগুলি যোগ করলে \olref{tab:logics-rules}-এ
 উল্লিখিত যুক্তিগুলির জন্য বিশুদ্ধ ও পূর্ণ
 পদ্ধতি পাওয়া যায়।
@@ -175,21 +173,21 @@
       \hline
       যুক্তি & $R$-এর ধর্ম \dots & বিধি\\
       \hline
-      $\Log{T} = \Log{KT}$ & প্রতিবিম্বী & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
+      $\Log{T} = \Log{KT}$ & প্রতিবিম্বী & $\Box$,
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}
       \\ \hline
-      $\Log{D} = \Log{KD}$ & সিরিয়াল & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
+      $\Log{D} = \Log{KD}$ & সিরিয়াল & $\Box$,
       \iftag{prvBox}{%
         \iftag{prvDiamond}{D}{D$\Box$}}{D$\Diamond$}
       \\ \hline
-      $\Log{K4}$ & পরিযায়ী & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
+      $\Log{K4}$ & পরিযায়ী & $\Box$,
       \iftag{prvBox}{4$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{B} = \Log{KTB}$ & প্রতিবিম্বী, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
+      $\Log{B} = \Log{KTB}$ & প্রতিবিম্বী, & $\Box$,
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -198,7 +196,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{B$\Diamond$}{}
       \\ \hline
-      $\Log{S4} = \Log{KT4}$ & প্রতিবিম্বী, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
+      $\Log{S4} = \Log{KT4}$ & প্রতিবিম্বী, & $\Box$,
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -207,7 +205,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{S5} = \Log{KT5}$ & প্রতিবিম্বী, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
+      $\Log{S5} = \Log{KT5}$ & প্রতিবিম্বী, & $\Box$,
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -222,9 +220,6 @@
   \caption{বিভিন্ন মোডাল যুক্তির সিকোয়েন্ট-বিধি।}
   \ollabel{tab:logics-rules}
 \end{table}
-% BN-SRC-740 TARGET-CORRECTION-BEGIN
-\emph{উৎস-সংশোধন:} সারণির প্রতিটি পদ্ধতিতে নির্বাচিত ভাষার সব মৌলিক মোডাল বিধিও থাকবে। Box ও Diamond উভয়ই মূল অপারেটর হলে উভয়ের মৌলিক বিধি প্রয়োজন; শুধু Diamond মূল হলে Box-বিধি লেখা যথার্থ নয়। অতিরিক্ত বিধির আগে মূল বিধিগুলি সেই নির্বাচন অনুযায়ী দেখানো হয়েছে।
-% BN-SRC-740 TARGET-CORRECTION-END
 
 \iftag{prvBox}{
 \begin{ex}
@@ -303,11 +298,11 @@
 \end{ex}
 }
 \begin{ex}
-এখানে দেওয়া \Log{S5}-এর সিকোয়েন্ট কলন \Cut{}
-বিধি ছাড়া পূর্ণ নয়। উদাহরণস্বরূপ, এখানে $!A$ একটি বচনচল ধরি। তাহলে
+\Log{S5}-এর সিকোয়েন্ট কলন \Cut{}
+বিধি ছাড়া পূর্ণ নয়; যেমন
 \iftag{prvBox}{$\Diamond\Box !A \lif !A$}{$!A \lif
-\Box\Diamond !A$} $\Log{S5}$-এ বৈধ হলেও
-\Cut ছাড়া এর প্রমাণ নেই। \Cut ব্যবহার করে
+\Box\Diamond !A$}, যা~$\Log{S5}$-এ বৈধ,
+\Cut{} ছাড়া এর প্রমাণ নেই। \Cut{} ব্যবহার করে
 একটি !!a{derivation} নিচে দেওয়া হলো:
 \begin{prooftree}
 \iftag{prvBox}{\iftag{prvDiamond}{% both [] and <> primitive
@@ -350,8 +345,7 @@
 \UnaryInf$\lnot\Diamond!A , \Diamond!A \fCenter$
 \RightLabel{5$\Diamond$}
 \UnaryInf$\Diamond\lnot\Diamond!A , \Diamond!A\fCenter$
-% BN-SRC-739: দুটি বাম সূত্র বিনিময় হয়; ডান সূত্র নয়।
-\RightLabel{\LeftR{\Exchange}}
+\RightLabel{\RightR{\Exchange}}
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCenter $
 
 \RightLabel{\Cut}

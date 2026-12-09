@@ -117,16 +117,13 @@ $\tuple{x,y},\tuple{x,y'} \in f$, তখন $y=y'$ (কারণ অপেক্
 অনন্য হতে হয়)। তাই “$f$,~$X$ থেকে~$Y$-তে একটি অপেক্ষক” এভাবে লেখা
 যায়:
 \begin{align*}
- & \lforall[u][(u \in f \lif
-      \lexists[x][\lexists[y][(x \in X \land y \in
-      Y \land \tuple{x, y} = u)]])] \land {}\\
- & \lforall[x][(x \in X \lif
-      (\lexists[y][(y \in Y \land \mathrm{maps}(f, x, y))] \land
-      \lforall[y][\lforall[y'][((\mathrm{maps}(f, x, y) \land
-      \mathrm{maps}(f, x, y')) \lif y = y')]]))]
+ \lforall[u][(u \in f \lif {}] & \lexists[x][\lexists[y][(x \in X \land y \in
+      Y \land \tuple{x, y} = u)]]) \land {}\\
+ \lforall[x][(x \in X \lif {}] &
+      (\lexists[y][(y \in Y \land \mathrm{maps}(f, x, y))] \land {}\\
+& (\lforall[y][\lforall[y'][((\mathrm{maps}(f, x, y) \land
+    \mathrm{maps}(f, x, y')) \lif y = y')]])))
 \end{align*}
-% BN-SRC-105 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন ও সংকেতরীতির ব্যাখ্যা (BN-SRC-105):} ইংরেজি প্রদর্শনের দ্বিতীয় সারিতে একটি সমাপ্তি-গোলবন্ধনী কম ছিল। বাংলা পাঠে ঘোষিত তিনটি শর্ত—যুগলগুলির যথাযথ সংজ্ঞাক্ষেত্র ও সহক্ষেত্র, সর্বত্র সংজ্ঞায়িততা, এবং মানের অনন্যতা—অনুযায়ী বন্ধনীগুলি মেলানো হয়েছে। পরিমাণসূচকের ঐচ্ছিক আর্গুমেন্ট কোথায় শেষ হয়েছে, তা নিজে মুদ্রিত সূত্রের পরিমাণসূচকের পরিসর বদলায় না।} % BN-SRC-105 TARGET-CORRECTION-END
 যেখানে $\mathrm{maps}(f,x,y)$ হলো
 $\lexists[v][(v \in f \land \tuple{x,y}=v)]$-এর সংক্ষিপ্ত রূপ
 (এই !!{formula} “$f(x)=y$” প্রকাশ করে)।
@@ -134,12 +131,10 @@ $\lexists[v][(v \in f \land \tuple{x,y}=v)]$-এর সংক্ষিপ্ত 
 এখন, যেমন $f\colon X\to Y$ !!{injective}—এ কথাও প্রকাশ করা কঠিন নয়:
 \begin{multline*}
  f \colon X \to Y \land \lforall[x][\lforall[x'][((x \in X \land x' \in
-     X \land {} \\
+     X \land {}]] \\
  \lexists[y][(\mathrm{maps}(f, x, y) \land \mathrm{maps}(f,
-        x', y))]) \lif x = x')]]
+        x', y))]) \lif x = x')
 \end{multline*}
-% BN-SRC-106 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{সংকেতরীতির ব্যাখ্যা (BN-SRC-106):} ইংরেজি ও বাংলা একৈকতার সূত্র একই পরিমাণসূচক ও গোলবন্ধনী মুদ্রণ করে। বাংলা পাঠে পরিমাণসূচকের ঐচ্ছিক ম্যাট্রিক্স-আর্গুমেন্টে পুরো সূত্রটি রাখা হয়েছে; আর্গুমেন্টের এই সীমানা পরিবর্তন নিজে গাণিতিক পরিসরের সংশোধন নয়।} % BN-SRC-106 TARGET-CORRECTION-END
 কোনো অপেক্ষক~$f\colon X\to Y$ !!{injective} যদি এবং কেবল যদি
 $f$,~$x,x'\in X$-কে একই~$y$-তে পাঠালেই $x=x'$ হয়। এই সূত্রটিকে
 $\mathrm{inj}(f,X,Y)$ দিয়ে সংক্ষেপ করলে সেটতত্ত্বের ভাষায় কান্টরের
@@ -171,8 +166,6 @@ $\mathrm{inj}(f,X,Y)$ দিয়ে সংক্ষেপ করলে সে�
 \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land
       !A(x)))]]].
 \]
-% BN-SRC-107 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-107):} হিমায়িত ইংরেজি পৃথকীকরণ-নীতির সূত্রে অন্তঃস্থ সংযোজনী বন্ধ করার পরে দ্বিশর্তবচন-এর উদ্বোধনী গোলবন্ধনীটি বন্ধ করা হয়নি। বাংলা পাঠে তিনটি সমাপ্তি-বর্গবন্ধনীর আগে সেই সমাপ্তি-গোলবন্ধনী পুনরুদ্ধার করা হয়েছে।} % BN-SRC-107 TARGET-CORRECTION-END
 
 \begin{prob}
 !!a{derivation} দিয়ে

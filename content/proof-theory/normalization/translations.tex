@@ -12,12 +12,9 @@
 
 \Log{N2i}-র !!^{proof}s-কে \Log{G2i}-র
 !!{proof}s-এ অনুবাদ করা যায়, এবং উল্টোটিও যায়।
-প্রথমে লক্ষ করি, কর্তনহীন \Log{G2i}
+প্রথমে লক্ষ করি, কর্তনহীন \Log{2i}
 !!{proof}s-এর অনুবাদে স্বাভাবিক
 \Log{N2i}-!!{proof}s পাওয়া যায়।
-% BN-SRC-584 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-584):} প্রথম অনুচ্ছেদে উৎসের \Log{2i} কোনো নির্দিষ্ট প্রমাণপদ্ধতি নয়; শিরোনাম ও পরের প্রস্তাবনা অনুযায়ী কর্তনহীন \Log{G2i} বোঝানো হয়েছে।}
-% BN-SRC-584 TARGET-CORRECTION-END
 
 ফলটি বলতে \Log{N2i} ও \Log{G2i}-এর
 সিকোয়েন্টের বাঁ অংশের সম্পর্ক বোঝাতে
@@ -34,10 +31,8 @@ $\Gamma$-তে~$!A$-এর পুনরাবৃত্তি-সংখ্যা
 \begin{cor}
 যদি $\Log{G2i} \Proves \Gamma \Sequent \Delta$,
 তাহলে $\Gamma' \Sequent !C$-এর
-একটি স্বাভাবিক \Log{N2i}-!!{proof}~$\delta$
-আছে। এখানে $\Delta$ ফাঁকা হলে
-$!C \ident \lfalse$, অন্যথায়
-$\Delta=\{!C\}$; আর চিহ্নযুক্ত
+একটি স্বাভাবিক \Log{N2c}-!!{proof}~$\delta$
+আছে, যেখানে চিহ্নযুক্ত
 !!{formula}s-এর সেট~$\Gamma'$
 বহুসেট~$\Gamma$-র সঙ্গত।
 অর্থাৎ প্রত্যেক !!{formula}~$!A$-এর
@@ -46,9 +41,6 @@ $\Delta=\{!C\}$; আর চিহ্নযুক্ত
 $\Gamma$-তে~$!A$-এর পুনরাবৃত্তি-সংখ্যার
 (অর্থাৎ~$!A$-এর অনুলিপির সংখ্যার)
 বেশি নয়।
-% BN-SRC-585 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-585):} করোলারিতে উৎসের N2c নামটি N2i করা হয়েছে; লক্ষ্যসূত্র !C-কে ভিত্তি-প্রস্তাবনা অনুযায়ী ফাঁকা বা এক-সূত্রের $\Delta$-র সঙ্গে যুক্ত করা হয়েছে।}
-% BN-SRC-585 TARGET-CORRECTION-END
 \end{cor}
 
 \begin{proof}
@@ -86,12 +78,9 @@ $x:!A \Sequent !A$ স্বতঃসিদ্ধটি
 প্রমাণে \Elim{\land}, \Elim{\lif},
 \Elim{\lnot}, \Elim{\lforall}-এর
 অনুবাদে ফলের \Log{G2i} !!{proof}-এ
-\Cut{} প্রয়োগ আসে। তবে শুরুতে
-\Log{N2i}-!!{proof}-টি স্বাভাবিক হলে
+\Cut{} প্রয়োগ আসে। তবে আমরা যে
+\Log{N2i}-!!{proof} দিয়ে শুরু করি, তা হলে
 এটি এড়ানো যায়।
-% BN-SRC-586 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-586):} উৎসের অসম্পূর্ণ শর্তবাক্যে স্বাভাবিক হওয়ার পূর্বশর্ত নেই; পরের প্রস্তাবনার শর্ত অনুযায়ী সেটি স্পষ্ট করা হয়েছে।}
-% BN-SRC-586 TARGET-CORRECTION-END
 
 \Log{N2i}-!!{proof}~$\delta$-তে
 সিকোয়েন্ট-সংঘটনের তালিকা $S_1$,
@@ -128,15 +117,6 @@ $\Delta = \emptyset$।
 \end{prop}
 
 \begin{proof}
-ধ্রুপদি ক্ষেত্রটি আগে নিষ্পত্তি করি।
-\olref[nat][tni]{prop:N2-to-G2} অনুযায়ী \Log{N2c}-এর
-নিষ্পাদনকে \Log{G2c}-এ \Cut{}-সহ অনুবাদ করা যায়।
-\Log{G2c} ও \Log{G3c}-এর পূর্বে প্রতিষ্ঠিত অনুবাদ এবং
-সিকোয়েন্ট গণনার কর্তন-বর্জন প্রয়োগ করে একই শেষ-সিকোয়েন্টের
-কর্তনহীন \Log{G2c}-নিষ্পাদন পাই। ধ্রুপদি ক্ষেত্রে এই যুক্তির
-জন্য স্বাভাবিকতার শর্তও লাগে না। নিচের সরাসরি আরোহটি
-স্বজ্ঞাবাদী ক্ষেত্রের জন্য।
-
 এবার~$\Gamma \Sequent !A$-এর
 !!{proof}~$\delta$-তে বিধিপ্রয়োগের
 সংখ্যার উপর আরোহ করি।
@@ -151,7 +131,7 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
 ক্ষেত্রভেদ করি:
 \begin{enumerate}
   \item $R$ যদি !!a{introduction}
-  বিধি বা~\FalseInt হয়,
+  বিধি বা~\FalseInt{} হয়,
   \olref[nat][tni]{prop:N2-to-G2}-এর
   প্রমাণের মতোই অনুবাদ হয়;
   \Cut{} লাগে না।
@@ -231,13 +211,12 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   শেষ-সিকোয়েন্টের প্রসঙ্গে
   $x:!D \land !E$ থাকতে হবে।
   আরও, \Elim{\land}-এ শেষ হওয়া
-  উপ-!!{proof}-এর বদলে নতুন চিহ্নযুক্ত
-  $y:!D \Sequent !D$ বসিয়ে
+  উপ-!!{proof}-এর বদলে
+  $x:!D \Sequent !D$ বসিয়ে
   এবং প্রধান শাখার প্রতিটি
   সিকোয়েন্টের প্রসঙ্গে
   $x:!D \land !E$-র জায়গায়
-  $y:!D$ বসিয়ে, অন্য শাখাগুলি অপরিবর্তিত রেখে
-  প্রতিটি বিধিতে প্রসঙ্গ আবার গড়ে নিই। এতে !!{proof}~$\delta$-কে
+  $x:!D$ বসিয়ে !!{proof}~$\delta$-কে
   !!{proof}~$\delta_1$-এ
   রূপ দিতে পারি; অর্থাৎ
   \[
@@ -249,32 +228,20 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   \DisplayProof
   \quad\text{এর বদলে}\quad
   \bottomAlignProof
-  \Axiom$y:!D \fCenter !D$
-  \Deduce$y:!D, \Gamma_1 \fCenter !A$
+  \Axiom$x:!D \fCenter !D$
+  \Deduce$x:!D, \Gamma_1 \fCenter !A$
   \DisplayProof
   \]
   $\delta_1$-এ আরোহ-অনুমান
   প্রযোজ্য, কারণ $\delta$-তে
   বিধিপ্রয়োগের সংখ্যা
-  $\delta_1$-এর চেয়ে~$1$ বেশি।
-  % BN-SRC-587 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-587):} আরোহে নির্মিত উপপ্রমাণটি $\delta_1$; উৎসের পরের গণনাবাক্যে অনির্ধারিত $\delta'$ ছিল।}
-  % BN-SRC-587 TARGET-CORRECTION-END
+  $\delta'$-এর চেয়ে~$1$ বেশি।
 
   আরোহ-অনুমান থেকে
-  $!D, \Gamma_1' \Sequent !A$-র
+  $x:!D, \Gamma_1 \Sequent !A$-র
   একটি \Log{G2i}-!!{proof}~$\pi_1$
   পাই। \LeftR{\land} প্রয়োগ করে
   !!{proof}~$\pi$ পাই:
-  % BN-SRC-588 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-588):} উৎসগদ্যে $\pi_1$-এর G2i পূর্বধারণায় x-চিহ্ন ও অবদলিত $\Gamma_1$ আছে; প্রদর্শিত G2i বৃক্ষ অনুযায়ী চিহ্নহীন $\Gamma_1'$ নেওয়া হয়েছে।}
-  % BN-SRC-588 TARGET-CORRECTION-END
-% BN-SRC-884 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-884):} একই খোলা অনুমিতি অন্য শাখাতেও থাকতে পারে।
-তাই মূল চিহ্ন রেখে শুধু একটি শাখায় তার সূত্র বদলালে একই চিহ্নে
-দুটি ভিন্ন সূত্র হয়। নতুন চিহ্ন নিয়ে অপরিবর্তিত শাখাগুলির প্রসঙ্গ
-রাখা হয়েছে; চিহ্ন সরানোর পরে পুনরাবৃত্তি এলে বাঁ-সংকোচন করি।}
-% BN-SRC-884 TARGET-CORRECTION-END
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -284,13 +251,15 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   \DisplayProof
   \]
   $!A \ident \lfalse$ হলে
-  ডান অংশ ফাঁকাই রাখি; ডান-দুর্বলীকরণ লাগে না:
+  একটি \RightR{\Weakening} বসাই, যেমন:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
   \Deduce$!D, \Gamma_1' \fCenter $
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!D \land !E, \Gamma_1' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
   \DisplayProof
   \]
   \item $!C \ident !D \lor !E$ হলে
@@ -334,8 +303,9 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   $y: !D$ বা $z: !E$ অবমুক্ত না করে
   (অর্থাৎ সেগুলি গৌণ
   পূর্বধারণাগুলির প্রসঙ্গে
-  না থাকে), তবে অনুপস্থিত অনুমিতি বাঁ-দুর্বলীকরণে আনি।
-  $!A$ যদি $\lfalse$ হয়, সিদ্ধান্তের ডান অংশ ফাঁকাই রাখি। যেমন:
+  না থাকে), অথবা~$!A$ যদি $\lfalse$ হয়,
+  তবে কিছু \LeftR{\Weakening} ও
+  \RightR{\Weakening} যোগ করতে হয়। যেমন:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -349,6 +319,8 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   \UnaryInf$!E, \Gamma_2' \fCenter $
   \RightLabel{\LeftR{\lor}}
   \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
 
@@ -379,12 +351,12 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   $x:!D \lif !E, \Gamma_1$
   থাকতে হবে। আরও,
   \Elim{\lif}-এ শেষ হওয়া
-  উপ-!!{proof}-এর বদলে নতুন চিহ্নযুক্ত
-  $y:!E \Sequent !E$ বসিয়ে,
-  এবং প্রথম প্রসঙ্গ
+  উপ-!!{proof}-এর বদলে
+  $x:!E \Sequent !E$ বসিয়ে,
+  এবং প্রধান শাখার প্রতিটি
+  সিকোয়েন্টের প্রসঙ্গে
   $x:!D \lif !E, \Gamma_1$-র
-  জায়গায় $y:!E$ নিয়ে, অন্য শাখাগুলি অপরিবর্তিত
-  রেখে প্রতিটি বিধিতে প্রসঙ্গ আবার গড়ে নিই। তাতে
+  জায়গায় $x:!E$ বসিয়ে
   !!{proof}-খণ্ড~$\delta_2$-কে
   সঠিক !!{proof}~$\delta_2'$-তে
   রূপ দিতে পারি; অর্থাৎ
@@ -396,9 +368,9 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   \DisplayProof
   \quad\text{এর বদলে}\quad
   \bottomAlignProof
-  \Axiom$y:!E \fCenter !E$
+  \Axiom$x:!E \fCenter !E$
   \RightLabel{$\delta_2'$}
-  \Deduce$y:!E, \Gamma_2 \fCenter !A$
+  \Deduce$x:!E, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
   $\delta_1$ ও $\delta_2'$-তে
@@ -411,30 +383,16 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   \Elim{\lif} প্রয়োগ।
   (ওই প্রয়োগই $\delta$-র
   শেষ প্রয়োগ~$R$ হলে
-  $\delta_2$-তে $0$টি
+  $\delta_1$-তে $0$টি
   প্রয়োগ থাকে।)
-% BN-SRC-886 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-886):} প্রথম নিষ্কাশনই শেষ বিধি হলে তার নিচের
-অবশিষ্ট প্রমাণখণ্ডে কোনো বিধি নেই। যুক্তির প্রমাণটিতে তখনও
-একাধিক বিধি থাকতে পারে; তাই শূন্যসংখ্যাটি নিচের খণ্ডের।}
-% BN-SRC-886 TARGET-CORRECTION-END
 
   আরোহ-অনুমান থেকে
-  $\Gamma_1' \Sequent !D$
-  ও $!E, \Gamma_2' \Sequent !A$-র
+  $\Gamma_1 \Sequent !D$
+  ও $!E, \Gamma_1' \Sequent !A$-র
   \Log{G2i}-!!{proof}s
   যথাক্রমে $\pi_1$ ও $\pi_2$ পাই।
   \LeftR{\lif} প্রয়োগে
   !!{proof}~$\pi$ পাই:
-  % BN-SRC-589 TARGET-CORRECTION-BEGIN
-  \par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-589):} উৎসগদ্যে G2i পূর্বধারণাদুটির প্রসঙ্গ যথাক্রমে $\Gamma_1$ ও $\Gamma_1'$; প্রদর্শিত বিধিবৃক্ষ এবং চিহ্ন-অপসারণ অনুযায়ী সেগুলি $\Gamma_1'$ ও $\Gamma_2'$।}
-  % BN-SRC-589 TARGET-CORRECTION-END
-% BN-SRC-885 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-885):} বাদ দেওয়া উপপ্রমাণের অনুমিতি অন্য শাখা থেকেও
-আসতে পারে। তাই প্রতিটি নিচের প্রসঙ্গ থেকে প্রথম প্রসঙ্গের সব
-অনুমিতি মুছে দেওয়া যায় না। অপরিবর্তিত শাখাগুলির অবশিষ্ট প্রসঙ্গ
-বিধি অনুযায়ী রাখা হয়েছে; মিলিত বহুসেটে দরকারে বাঁ-সংকোচন করি।}
-% BN-SRC-885 TARGET-CORRECTION-END
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -446,9 +404,8 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
-  $!D$ মিথ্যা-সূত্র হলে যুক্তির পূর্বধারণায়
-  ডান-দুর্বলীকরণ লাগে। $!A \ident \lfalse$ হলে
-  সিদ্ধান্তের ডান অংশ ফাঁকাই রাখি। যেমন:
+  $!D$ এবং/অথবা $!A \ident \lfalse$ হলে
+  এক বা দুটি \RightR{\Weakening} বসাই, যেমন:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -458,8 +415,10 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   \AxiomC{}
   \RightLabel{$\pi_2$}
   \Deduce$!E, \Gamma_2' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!E, \Gamma_2' \fCenter !A$
   \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter $
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
 
@@ -468,34 +427,14 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
 বিচার করতে হয়; সেগুলি
 অনুশীলন হিসেবে রাখা হলো।
 \end{proof}
-% BN-SRC-887 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-887):} প্রস্তাবনায় অন্তিম সূত্র মিথ্যা হলে লক্ষ্য
-সিকোয়েন্টের ডান অংশ ফাঁকা। প্রদর্শিত তিন ক্ষেত্রে তাই শেষে
-মিথ্যা-সূত্র ফিরিয়ে আনার ডান-দুর্বলীকরণ বাদ গেছে। শর্তসূত্রের
-যুক্তি মিথ্যা হলে সেটিকে পূর্বধারণায় আনার ধাপটি অবশ্য রাখা হয়েছে।}
-% BN-SRC-887 TARGET-CORRECTION-END
 
 \begin{cor}
 স্বাভাবিক \Log{N1i} অথবা
 \Log{N2i}-!!{proof}-এ থাকা
-মিথ্যা-সূত্র ছাড়া প্রতিটি !!{formula} হলো
+প্রতিটি !!{formula} হলো
 শেষ-!!{formula} বা
-শেষ-সিকোয়েন্টে থাকা কোনো
-সূত্রের উপ-!!{formula};
-\Log{N1i}-র ক্ষেত্রে
-অবমুক্ত না হওয়া অনুমিতির
-সূত্রগুলির উপসূত্রও হতে পারে। পরিমাণসূচকের ক্ষেত্রে
-উপসূত্রের উপযুক্ত প্রতিস্থাপিত রূপও অনুমোদিত।
-% BN-SRC-590 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-590):} N1i-র খোলা অনুমিতির সূত্রও স্বাভাবিক প্রমাণে থাকতে পারে; শুধু শেষসূত্রের উপসূত্র বললে সেই ক্ষেত্র বাদ যায়। আগের উৎস-সংশোধনের একই পূর্বধারণা-সহ উপসূত্র-ধর্ম এখানে স্পষ্ট হয়েছে।}
-% BN-SRC-590 TARGET-CORRECTION-END
-% BN-SRC-883 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পাঠ-সংশোধন (BN-SRC-883):} মিথ্যা-সূত্র সিকোয়েন্টে ফাঁকা ডান অংশে
-রূপান্তরিত হয়, তাই সেটি অনূদিত প্রমাণে সূত্র হিসেবে থাকবেই বলা
-যায় না। নঞর্থক নিষ্কাশন থেকে মিথ্যা এসে অন্য সিদ্ধান্ত দেওয়া
-স্বাভাবিক প্রমাণেও ঘটতে পারে। পরিমাণসূচক বিধিতে উপসূত্রের
-প্রতিস্থাপিত রূপও আসে; আক্ষরিক উপসূত্রের দাবি যথেষ্ট নয়।}
-% BN-SRC-883 TARGET-CORRECTION-END
+শেষ-সিকোয়েন্টের একটি
+উপ-!!{formula}।
 \end{cor}
 
 \begin{proof}
@@ -506,13 +445,11 @@ $\delta$ কোনো বিধিপ্রয়োগে শেষ হলে
   অনুবাদ করা যায়। প্রমাণটি
   দেখলে বোঝা যায়,
   \Log{N2i}-!!{proof}-এ থাকা
-  মিথ্যা-সূত্র ছাড়া প্রতিটি !!{formula}
+  প্রতিটি !!{formula}
   \Log{G2i}-!!{proof}-এও
   থাকে। \Log{G2i}-তে
   \Cut{} বিধি নেই; তাই
-  তার উপ-!!{formula}-ধর্ম আছে, পরিমাণসূচকের
-  ক্ষেত্রে উপসূত্রের প্রতিস্থাপিত রূপসহ।
+  তার উপ-!!{formula}-ধর্ম আছে।
 \end{proof}
-% BN-NORM-174: display words remain localized; extra explanatory reader annotation withdrawn.
 
 \end{document}

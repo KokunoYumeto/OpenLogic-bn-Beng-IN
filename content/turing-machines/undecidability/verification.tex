@@ -38,8 +38,6 @@ $!C(M,w,n)$ একটি থামার কনফিগারেশন বর�
 $!C(M,w,n)\Entails !E(M,w)$ বলে আমরা পাই
 $!T(M,w)\Entails !E(M,w)$, অর্থাৎ
 $\Entails !T(M,w)\lif !E(M,w)$।
-% BN-SRC-180 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-180):} এই বৈধান্তে হিমায়িত ইংরেজি পাঠ প্রথম অনুগমনটির পূর্বপক্ষে $!T(M,w)$-এর বদলে $T(M,w)$ লিখেছে। বাংলা পাঠে সর্বত্র ব্যবহৃত অতিভাষিক বাক্যনাম $!T(M,w)$ পুনঃস্থাপন করা হয়েছে।} % BN-SRC-180 TARGET-CORRECTION-END
 
 বিপরীত দিকটির কৌশল খুব আলাদা। এখানে আমরা ধরি
 $\Entails !T(M,w)\lif !E(M,w)$ এবং প্রমাণ করতে হবে যে $M$ ইনপুট~$w$-তে
@@ -49,10 +47,8 @@ $\Entails !T(M,w)\lif !E(M,w)$ এবং প্রমাণ করতে হব�
 এর আধার হবে~$\Nat$, আর $M$-কে ইনপুট~$w$-তে চালানোর সময়কার
 কনফিগারেশনগুলি দিয়ে সব $\Obj Q_q$ ও $\Obj S_\sigma$-এর ব্যাখ্যা দেওয়া
 হবে। যেমন,
-$\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ যদি এবং কেবল যদি $M$-কে
+$\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ যদি এবং কেবল যদি $T$-কে
 ইনপুট~$w$-তে $n$ ধাপ চালানোর পর সেটি দশা~$q$-তে থাকে এবং ঘর~$m$ পড়ে।
-% BN-SRC-181 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-181):} হিমায়িত ইংরেজি উদাহরণটি এই বাক্যে চলমান যন্ত্র~$M$-এর বদলে অসংজ্ঞায়িত $T$-কে ইনপুটে চালিয়েছে। বাংলা পাঠে নির্মাণটির একমাত্র যন্ত্র~$M$ রাখা হয়েছে।} % BN-SRC-181 TARGET-CORRECTION-END
 এখন পূর্বধারণা অনুসারে $!T(M,w)\Entails !E(M,w)$ এবং নির্মাণ অনুসারে
 $\Sat{M}{!T(M,w)}$; অতএব $\Sat{M}{!E(M,w)}$। কিন্তু
 $\Sat{M}{!E(M,w)}$ যদি এবং কেবল যদি এমন কোনো
@@ -69,9 +65,8 @@ $!C(M,w,n)$ বলতে নিচের !!{sentence} বোঝানো হব�
 \]
 এখানে $n$ সময়ে $M$-এর দশা~$q$, $n$ সময়ে $M$ ঘর~$m$ পড়ছে, $n$ সময়ে
 $0\le i\le k$ ঘর~$i$-তে প্রতীক~$\sigma_i$, এবং $k$ হলো সময়~$0$-তে
-ইনপুটের শেষ ঘরের সূচক (ইনপুট শূন্য হলে~$0$) ও $n$ ধাপ পর্যন্ত
-আরম্ভিক অবস্থান~$1$-সহ ফিতা-হেডের দেখা সবচেয়ে ডানের ঘরের সূচক—এই
-দুটির মধ্যে বড়টি।
+ফিতার সবচেয়ে ডানের অ-ফাঁকা ঘর অথবা $n$ ধাপ পরে ফিতা-হেডের দেখা সবচেয়ে
+ডানের ঘর—এই দুটির মধ্যে বড়টি।
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -95,49 +90,36 @@ $!E(M,w)$ অনুগত করে:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-কারণ $\tuple{q,\sigma}\in X$, তাই
-$\Obj Q_q(\num{m},\num{n})\land\Obj S_\sigma(\num{m},\num{n})
-\Entails \bigvee_{\tuple{q',\sigma'}\in X}
-(\Obj Q_{q'}(\num{m},\num{n})\land
-\Obj S_{\sigma'}(\num{m},\num{n}))$।
-% BN-SRC-182 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-182):} হিমায়িত প্রমাণের শেষ অনুগমনে আগে নির্বাচিত $q,\sigma$-এর জায়গায় অবন্ধ $q',\sigma'$ বসানো হয়েছিল, $S_{\sigma'}$-এর আগে \texttt{\textbackslash Obj}-ও অনুপস্থিত ছিল, এবং তারপর উল্টোভাবে $\tuple{q',\sigma'}\in X$ দাবি করা হয়েছিল। বাংলা পাঠে সাক্ষী $q,\sigma$-কে পূর্বপক্ষে রাখা ও বিয়োজনের বাঁধা চলরাশিকে $q',\sigma'$ করা হয়েছে।} % BN-SRC-182 TARGET-CORRECTION-END
+কারণ $\Obj Q_{q'}(\num{m},\num{n})\land S_{\sigma'}(\num{m},\num{n})
+\Entails \bigvee_{\tuple{q,\sigma}\in X}
+(\Obj Q_q(\num{m},\num{n})\land
+\Obj S_{\sigma}(\num{m},\num{n}))$, যেহেতু $\tuple{q',\sigma'}\in X$।
 \end{proof}
 
 \begin{explain}
 অতএব $M$ ইনপুট~$w$-তে থামলে এমন কোনো~$n$ আছে যার জন্য
-$!C(M,w,n)\Entails !E(M,w)$। এখন আমরা দেখাব: $M$ থামার আগের প্রতিটি
-সময়~$n$ এবং প্রথম থামার সময়টির জন্য
+$!C(M,w,n)\Entails !E(M,w)$। এখন আমরা দেখাব যে যেকোনো সময়~$n$-এর জন্য
 $!T(M,w)\Entails !C(M,w,n)$।
 \end{explain}
 
 \begin{lem}
 \ollabel{lem:config}
-প্রতিটি~$n$-এর জন্য, $M$ যদি $n$-তম ধাপের আগে না থেমে থাকে, তবে
+প্রতিটি~$n$-এর জন্য, $M$ যদি $n$ ধাপ পরে না থেমে থাকে, তবে
 $!T(M,w)\Entails !C(M,w,n)$।
 \end{lem}
-% BN-SRC-183 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-183):} হিমায়িত সহায়ক উপপাদ্যের পূর্বধারণায় “after $n$ steps” ছিল, যা $n$-তম কনফিগারেশনটি থামার কনফিগারেশন হলে সেটিকেই বাদ দেয়; অথচ পরের সহায়ক উপপাদ্য প্রথম থামার সময়~$k$-তে এই ফল প্রয়োগ করে। বাংলা বিবৃতি ও দুই সারাংশে সঠিক পরিসর—$n$-তম ধাপের \emph{আগে} না-থামা, অর্থাৎ প্রথম থামার কনফিগারেশন পর্যন্ত—রাখা হয়েছে।} % BN-SRC-183 TARGET-CORRECTION-END
 
 \begin{proof}
-আরোহের ভিত্তি: $n=0$ এবং ইনপুট অশূন্য হলে $!C(M,w,0)$-এর সংযোজিত
-সূত্রগুলি $!T(M,w)$-এরও সংযোজিত সূত্র, তাই সেটি থেকে অনুসৃত হয়। ইনপুট
-শূন্য হলে হেডের আরম্ভিক অবস্থানের জন্য $k=1$। তখন
-$\num{0}<\num{1}$ এবং আরম্ভিক ফাঁকা-ফিতার স্বতঃসিদ্ধ থেকে ঘর~$1$-এর
-ফাঁকা-প্রতীক পাওয়া যায়; পরিযায়িতা দিয়ে একই স্বতঃসিদ্ধ থেকে
-$\lforall[x][(\num{1}<x\lif\Obj S_\TMblank(x,\num{0}))]$-ও পাওয়া যায়।
-তাই এই ক্ষেত্রেও $!T(M,w)\Entails !C(M,w,0)$।
+আরোহের ভিত্তি: $n=0$ হলে $!C(M,w,0)$-এর সংযোজিত সূত্রগুলি
+$!T(M,w)$-এরও সংযোজিত সূত্র, তাই সেটি থেকে অনুসৃত হয়।
 
 আরোহের অনুমান: $M$ যদি $n$-তম ধাপের আগে না থামে, তবে
 $!T(M,w)\Entails !C(M,w,n)$। দেখাতে হবে যে $!C(M,w,n)$ যদি থামার
 কনফিগারেশন না বর্ণনা করে, তবে
 $!T(M,w)\Entails !C(M,w,n+1)$।
 
-ধরা যাক $n\ge 0$, এবং $w$-তে শুরু করা $M$ যন্ত্রটি $n$ ধাপ পরে
+ধরা যাক $n > 0$, এবং $w$-তে শুরু করা $M$ যন্ত্রটি $n$ ধাপ পরে
 দশা~$q$-তে থেকে ঘর~$m$ পড়ছে। $M$ যদি $n$ ধাপ পরেই না থামে, তবে তার
 প্রোগ্রামে নিচের তিন আকারের কোনো একটি নির্দেশ অবশ্যই আছে:
-% BN-SRC-184 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-184):} হিমায়িত আরোহী ধাপটি $n>0$ ধরে নেওয়ায় ভিত্তি $C(0)$ থেকে $C(1)$-এ যাওয়ার ঘটনাটি বাদ পড়েছিল। বাংলা পাঠে $n\ge 0$ রাখা হয়েছে; থামার কনফিগারেশন না-হওয়ার পৃথক শর্তই অবস্থান্তরের অস্তিত্ব নিশ্চিত করে।} % BN-SRC-184 TARGET-CORRECTION-END
 
 \begin{enumerate}
 \item \ollabel{right} $\delta(q,\sigma)=\tuple{q',\sigma',\TMright}$
@@ -151,7 +133,7 @@ $!T(M,w)\Entails !C(M,w,n+1)$।
 
 \begin{enumerate}
 \item ধরা যাক, \olref{right} আকারের একটি নির্দেশ আছে।
-  \olref[rep]{defn:tm-descr}\olref[rep]{rep-right} অনুসারে এর অর্থ
+  \olref[rep]{defn:tm-descr} \olref[rep]{rep-right} অনুসারে এর অর্থ
 \begin{align*}
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x,
   y) \land \Obj S_\sigma(x, y)) \lif {}]]\\
@@ -183,8 +165,6 @@ $!T(M,w)\Entails !C(M,w,n+1)$।
 মোডাস পোনেন্সে আসে। মাঝের পঙ্‌ক্তির প্রতিটি সংযোজিত সূত্র—যেখানে
 $\Obj S_{\sigma_m}(\num{m},\num{n}')$ বাদ যায়—$!C(M,w,n)$-এর সংশ্লিষ্ট
 সংযোজিত সূত্র ও $!A(\num{m},\num{n})$ থেকে আসে।
-% BN-SRC-185 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-185):} হিমায়িত ব্যাখ্যায় এই বিধেয়-প্রকরণটির আগে \texttt{\textbackslash Obj} অনুপস্থিত ছিল। বাংলা পাঠে ভাষা~$\Lang L_M$-এর ঘোষণা ও আশপাশের সব ঘটনের সঙ্গে মিলিয়ে $\Obj S_{\sigma_m}$ রাখা হয়েছে।} % BN-SRC-185 TARGET-CORRECTION-END
 
 $m<k$ হলে $!T(M,w)\Proves \num{m}<\num{k}$
 (\olref[rep]{prop:mlessk}); আর $<$-এর পরিযায়িতা থেকে পাই
@@ -214,26 +194,26 @@ $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$। (এটির
 যাচাই অনুশীলনী হিসেবে রাখা হলো।)
 
 \item ধরা যাক, \olref{left} আকারের একটি নির্দেশ আছে। তাহলে
-  \olref[rep]{defn:tm-descr}\olref[rep]{rep-left} অনুসারে
+  \olref[rep]{defn:tm-descr} \olref[rep]{rep-left} অনুসারে
 \begin{align*}
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
-& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
+& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{হলো $!T(M,w)$-এর একটি সংযোজিত সূত্র। $m>0$ হলে $l=m-1$
   (অর্থাৎ $m=l+1$) ধরি। উপরের !!{sentence}-টির প্রথম সংযোজিত সূত্রটি অনুগত করে:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}', \num{n}))
+\num{n}') \land !A(\num{l}, \num{n}))
 \intertext{অন্যথায় $l=m=0$ ধরি এবং দ্বিতীয় সংযোজিত সূত্রটি যে নিচের
   !!{sentence}-টি অনুগত করে তা বিবেচনা করি:}
-& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n})))
 \intertext{দুটি বাক্যের যেটিই প্রযোজ্য হোক, সেটি অনুগত করে}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
@@ -246,12 +226,10 @@ $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$। (এটির
 আগের মতোই। (লক্ষ করো, প্রথম ঘটনায়
 $\num{l}'\ident\num{l+1}\ident\num{m}$ এবং দ্বিতীয় ঘটনায়
 $\num{l}\ident\num{0}$।) কিন্তু এটিই $!C(M,w,n+1)$।
-% BN-SRC-186 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-186):} হিমায়িত বাঁ-চলন প্রমাণটি উৎসের ভুল ফ্রেম-শর্ত পুনরাবৃত্তি করে $!A(x,y)$ এবং দৃষ্টান্তায়নের পরে $!A(\num{l},\num{n})$ ব্যবহার করেছে। লেখা হয় ঘর~$x'$, অর্থাৎ $\num{l}'=\num{m}$-এ; বাংলা সূত্রে তাই যথাক্রমে $!A(x',y)$ ও $!A(\num{l}',\num{n})$ রাখা হয়েছে।} % BN-SRC-186 TARGET-CORRECTION-END
 
 \item \olref{stay} ঘটনাটি অনুশীলনী হিসেবে রাখা হলো।
 \end{enumerate}
-আমরা দেখিয়েছি: যন্ত্রটি থামার আগের প্রতিটি~$n$ এবং প্রথম থামার সময়টির জন্য
+আমরা দেখিয়েছি যে যেকোনো~$n$-এর জন্য
 $!T(M,w)\Entails !C(M,w,n)$।
 \end{proof}
 
@@ -261,13 +239,10 @@ $!T(M,w)\Entails !C(M,w,n)$।
 \end{prob}
 
 \begin{prob}
-সংখ্যা ও~$<$-এর স্বতঃসিদ্ধগুলি ব্যবহার করে
 $\Obj S_{\sigma_i}(\num{i},\num{n})$ এবং
-$!A(\num{m},\num{n})$ থেকে
+$!A(m, n)$ থেকে
 $\Obj S_{\sigma_i}(\num{i},\num{n}')$-এর একটি !!a{derivation} দাও
 (ধরে নাও $i\neq m$, অর্থাৎ $i<m$ অথবা $m<i$)।
-% BN-SRC-187 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-187):} হিমায়িত অনুশীলনীতে প্রথম ও শেষ প্রকরণে সংখ্যাপদ থাকলেও মাঝের ফ্রেম-সূত্রটি $!A(m,n)$ লেখা হয়েছিল। একই নির্দিষ্ট ঘর ও সময়ে দৃষ্টান্তায়িত পূর্বধারণা পাওয়ার জন্য বাংলা পাঠে $!A(\num{m},\num{n})$ রাখা হয়েছে।} % BN-SRC-187 TARGET-CORRECTION-END
 \end{prob}
 
 \begin{prob}
@@ -277,8 +252,6 @@ $\lforall[x][\lforall[y][\lforall[z][((x<y\land y<z)\lif x<z)]]]$
 থেকে
 $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$-এর একটি
 !!a{derivation} দাও।
-% BN-SRC-197 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-197):} হিমায়িত অনুশীলনীর শেষ পূর্ণচ্ছেদের পরে একটি অনাবদ্ধ বন্ধনী ছিল। বাংলা পাঠে সেই অতিরিক্ত মুদ্রণচিহ্নটি বাদ দেওয়া হয়েছে।} % BN-SRC-197 TARGET-CORRECTION-END
 \end{prob}
 
 \begin{lem}
@@ -287,8 +260,8 @@ $M$ ইনপুট~$w$-তে থামলে $!T(M,w)\lif !E(M,w)$ বৈধ�
 \end{lem}
 
 \begin{proof}
-\olref{lem:config} থেকে জানি, $M$-এর প্রথম থামার সময় পর্যন্ত প্রতিটি
-সময়~$n$-এর কনফিগারেশনের বর্ণনা~$!C(M,w,n)$, অর্থাৎ সময়~$n$-এ তার বর্ণনা,
+\olref{lem:config} থেকে জানি, যেকোনো সময়~$n$-এর জন্য সময়~$n$-এ
+$M$-এর কনফিগারেশনের বর্ণনা~$!C(M,w,n)$,
 $!T(M,w)$-এর অনুগত। ধরা যাক, $M$ $k$ ধাপ পরে থামে। তখন কোনো
 $m\in\Nat$-এর জন্য সেটি ঘর~$m$ পড়বে। ফলে $!C(M,w,k)$, $M$-এর একটি
 থামার কনফিগারেশন বর্ণনা করে; অর্থাৎ এতে

@@ -36,7 +36,6 @@ $\Gamma \Sequent !A$ পাওয়া যায়।
   \RightLabel{$\Elim{\land}$}
   \UnaryInf$\Gamma \fCenter !B$
 \end{prooftree}
-% BN-SRC-619: optional earlier alteration withdrawn; source restored.
 $\Elim{\land}$ লেবেলটি স্বাভাবিক নিষ্পাদনের
 একই নামের বিধির সঙ্গে এই বিধির সম্পর্ক দেখায়।
 
@@ -117,7 +116,7 @@ $\Elim{\land}$ লেবেলটি স্বাভাবিক নিষ্প
 !!{derivation}s আছে তার একটি কলন হিসেবে ধরা
 যায়। এগুলি স্বাভাবিক নিষ্পাদনেরই বিকল্প
 লিখনরীতি: প্রতিটি ধাপে কেবল যে
-!!{formula} !!{derive}d হয়েছে সেটিই নয়, যে !!{undischarged} অনুমিতিগুলি
+!!{formula} !!{derive} হয়েছে সেটিই নয়, যে !!{undischarged} অনুমিতিগুলি
 থেকে সেটি !!{derive} করা হয়েছে, সেগুলিও লেখা
 থাকে।
 
@@ -125,16 +124,13 @@ $\Elim{\land}$ লেবেলটি স্বাভাবিক নিষ্প
   \Axiom$!A \fCenter !A$
   \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
   \Axiom $!B \fCenter !B$
-  \BinaryInf$!A, !B \fCenter \lfalse$
-  \UnaryInf$!B \fCenter !A \lif \lfalse$
-  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$!B \fCenter !B$
-  \BinaryInf$!B \fCenter \lfalse$
+  \BinaryInf$!A, !B\lif \fCenter \lfalse$
+  \UnaryInf$(!B \fCenter !A \lif \lfalse$
+  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
+  \Axiom$(!B \fCenter !B$
+  \BinaryInf$(!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
-% BN-SRC-620 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-620):} শেষ প্রমাণবৃক্ষে উৎসের অসম্পূর্ণ বন্ধনী, ভুল প্রসঙ্গ \( !B\lif \), চিহ্নগুলি সংশোধন করা হয়েছে। \( !B=( !A\lor(!A\lif\lfalse))\lif\lfalse \) ধরে প্রথমে \( !A,!B\Sequent\lfalse \), তারপর \( !B\Sequent !A\lif\lfalse \), পরে \( !B\Sequent !A\lor(!A\lif\lfalse) \), শেষে \( \Sequent !B\lif\lfalse \) পাওয়া যায়।}
-% BN-SRC-620 TARGET-CORRECTION-END
 এখানে $!B$ হলো $(!A \lor (!A \lif \lfalse))\lif \lfalse$-এর সংক্ষিপ্ত রূপ।
 
 \end{document}

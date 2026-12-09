@@ -16,11 +16,11 @@
 $\Gamma \Sequent !A$-র বাম প্রসঙ্গ~$\Gamma$-তে
 চলরাশি--!!{formula} যুগলের তালিকা থাকে। তাই
 \Log{N2i}-তে !!a{proof}-এর প্রতিটি সিকোয়েন্ট
-এ পর্যন্ত !!{proof} কী !!{prove}d করেছে
+এ পর্যন্ত !!{proof} কী !!{prove} করেছে
 (অর্থাৎ~$!A$), সেই তথ্যের সঙ্গে প্রতিটি ধাপে
 কোন অনুমিতিগুলি খোলা আছে (অর্থাৎ~$\Gamma$),
 সেই তথ্যও বহন করে। প্রত্যেক সিকোয়েন্টে
-$!A$ \emph{কীভাবে} !!{prove}d হয়েছে, সেই
+$!A$ \emph{কীভাবে} !!{prove} হয়েছে, সেই
 তথ্যও যোগ করলে কেমন হয়? এ জন্য
 \emph{পদ-লেবেলযুক্ত} \Log{tN2i} ব্যবস্থা
 সংজ্ঞায়িত করি, যেখানে সিকোয়েন্টের রূপ
@@ -49,7 +49,7 @@ $x$, $y$, \dots{} থেকে তৈরি করি; এ পর্যন্ত
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
 \RightLabel{\Intro{\land}}
-\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, M) : !A \land !B $
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N: !A \land !B$
@@ -57,9 +57,6 @@ $x$, $y$, \dots{} থেকে তৈরি করি; এ পর্যন্ত
 \UnaryInf$\Gamma \fCenter d^\land_1(N) : !A$
 \DisplayProof
 \]
-% BN-SRC-612 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-612):} দ্বিতীয় পূর্বধারণার পদ \(M\); সংযোজন-নির্মাতার ফলেও উৎসের ছোট হাতের \(m\) বদলে \(M\) রাখা হয়েছে।}
-% BN-SRC-612 TARGET-CORRECTION-END
 কোনো অনুমানবিধি একটি অনুমিতি অবমুক্ত করলে,
 অর্থাৎ বিধিটির কোনো পূর্বধারণায় চিহ্নিত
 !!{formula}~$x:!A$ থাকে অথচ সিদ্ধান্তের
@@ -95,7 +92,7 @@ $c^{\lif}([x:!A]N)$ লিখব। \Intro{\lor}
 \[
 \Axiom$\Gamma \fCenter N:!A$
 \RightLabel{\Intro{\lor}[1]}
-\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1(N):!A \lor !B$
+\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N:\lfalse$
@@ -103,9 +100,6 @@ $c^{\lif}([x:!A]N)$ লিখব। \Intro{\lor}
 \UnaryInf$\Gamma \fCenter d^\lfalse_{!A}(N):!A$
 \DisplayProof
 \]
-% BN-SRC-613 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-613):} \(\lor\)-প্রবর্তন-বিধির এক পূর্বধারণার প্রমাণপদ \(N\) উৎসের সিদ্ধান্তে বাদ ছিল; নির্মাতার আর্গুমেন্ট হিসেবে \((N)\) যোগ করা হয়েছে।}
-% BN-SRC-613 TARGET-CORRECTION-END
 
 এই ধারণাগুলি দিয়ে সিকোয়েন্ট-রীতির
 এমন একটি স্বাভাবিক নিষ্পাদন ব্যবস্থা
@@ -144,11 +138,8 @@ $\proj{i}{N}$ লিখব।
     $\proj{i}{N}$-ও প্রমাণপদ; এখানে
     $i$ হলো $1$ অথবা~$2$~(\Elim\land[i])।
   \item $N$ প্রমাণপদ এবং $!A$ সূত্র হলে
-    $\inj[!A]{i}{N}$ প্রমাণপদ; এখানে
+    $\inj[!A]{i}{!M}$ প্রমাণপদ; এখানে
     $i$ হলো $1$ অথবা~$2$~(\Intro\lor[i])।
-% BN-SRC-614 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎসসংশোধন (BN-SRC-614):} এই ধারায় \(N\) প্রমাণপদ হিসেবে বাঁধা; উৎসের \(\inj[!A]{i}{!M}\)-এ অনির্ধারিত \(M\) ও সূত্রচিহ্নের অতিরিক্ত বিস্ময়চিহ্ন ছিল। অনুরূপ tN2i বিধিতে \(\inj[!B]{1}{N}\) আছে।}
-% BN-SRC-614 TARGET-CORRECTION-END
   \item $M$, $N_1$, $N_2$ প্রমাণপদ,
     আর $x_1$, $x_2$ চলরাশি হলে
     $\dcase{M}{x_1}{N_1}{x_2}{N_2}$

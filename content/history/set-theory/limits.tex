@@ -16,15 +16,12 @@
 
 $\beta$ যত ছোট হতে থাকে, আমরা ঢালের
 তত ভালো কাছাকাছি মান পাই—এটি দেখেছি।
-% BN-SRC-487: the varying difference quotient, not the fixed f'(c), tends to the gradient.
 বস্তুত, $\beta$ যত ইচ্ছা $0$-এর কাছে
-এলে ভাগফল
-$\frac{f(c+\beta)-f(c)}{\beta}$-এর মান
-আমাদের কাঙ্ক্ষিত ঢালের দিকে এগোয়।
+এলে $f'(c)$-এর মান আমাদের কাঙ্ক্ষিত
+ঢালের দিকে “সীমাহীনভাবে এগোয়”।
 তাই $\beta = 0$ \emph{হলে} কী ঘটে
 তা না ভেবে, $\beta$ যখন $0$-এর
-দিকে যায় তখন ওই ভাগফল
-$\frac{f(c+\beta)-f(c)}{\beta}$-এর
+দিকে যায় তখন $f'(c)$-এর
 \emph{প্রবণতা} দেখলেই চলে।
 
 এইভাবে বললে সাধারণ সমস্যাটি
@@ -49,9 +46,8 @@ $x$-কে~$c$-এর যথাযথ কাছাকাছি
 নির্ভুলভাবে, আমরা স্থির করি যে
 $\lim_{x \rightarrow c} g(x) = \ell$
 মানে:
-% BN-SRC-486: a punctured neighborhood is required for a general limit.
 \[
-(\forall\epsilon > 0)(\exists \delta > 0)\forall x \left(0 < |x - c| < \delta \lif |g(x) - \ell| < \epsilon \right).
+(\forall\epsilon > 0)(\exists \delta > 0)\forall x \left(|x - c| < \delta \lif |g(x) - \ell| < \epsilon \right).
 \]
 এখানে উল্লম্ব দাগগুলি পরম
 মান বোঝায়। অর্থাৎ, $x \geq 0$
@@ -64,8 +60,7 @@ $\lim_{x \rightarrow c} g(x) = \ell$
 	\draw[->, gray] (-2.5,0) -- (2.5,0) node[right] {$x$};
 	\draw[->, gray] (0,-.2) -- (0,2.5) node[above] {$|x|$};
 
-	% BN-SRC-488 reviewed: explicit labels retained for clarity; pgffor repeats a missing field.
-	\foreach \x/\xtext in {-2/-2, -1/-1, 1/1, 2/2}
+	\foreach \x/\xtext in {-2/-2, -1,1, 1/1, 2/2}
 	\draw[shift={(\x,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {{$\xtext$}};
 
 	\foreach \y/\ytext in {1/1, 2/2}
@@ -76,19 +71,13 @@ $\lim_{x \rightarrow c} g(x) = \ell$
 \end{center}
 তাই সংজ্ঞাটির মোটামুটি অর্থ:
 আর্গুমেন্টের মান~$c$ থেকে
-$0$-এর চেয়ে বেশি এবং
-$\delta$-র কম দূরত্বে
-বেছে নিলে (অর্থাৎ,
-$0 < |x - c| < \delta$)
+$\delta$-র বেশি দূরে নয়
+এভাবে বেছে নিলে (অর্থাৎ,
+$|x - c| < \delta$)
 তোমার “ভুল” $\epsilon$-এর
 চেয়ে ছোট করা যায়
 (অর্থাৎ,
 $|g(x) - \ell| < \epsilon$)।
-% BN-SRC-857 TARGET-CORRECTION-BEGIN
-\par\noindent\textbf{পাঠ-সংশোধন।} সীমার সংজ্ঞা ও এই গদ্য উভয়েই কেন্দ্রবিন্দুটি
-বাদ দিতে হবে। সূত্রে আগেই সংশোধিত শূন্যের চেয়ে বড়
-দূরত্বের শর্তটি মূল গদ্যেও রাখা হয়েছে।
-% BN-SRC-857 TARGET-CORRECTION-END
 
 সীমার ধারণা সংজ্ঞায়িত হয়ে
 গেলে অতিক্ষুদ্র রাশি একেবারেই

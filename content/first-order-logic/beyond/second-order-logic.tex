@@ -136,15 +136,13 @@ $\Atom{R}{x_1, \dots, x_k}$ সম্পর্কের অস্তিত্ব
 আছে ধরলে তাদের আচরণ বর্ণনা করতে নিচের স্বতঃসিদ্ধগুলি যোগ করা যায়:
 \begin{enumerate}
 \item $\lforall[x][\lnot x' = \Obj 0]$
-\item $\lforall[x][\lforall[y][(x' = y' \lif x = y)]]$
+\item $\lforall[x][\lforall[y][(s(x) = s(y) \lif x = y)]]$
 \item $\lforall[x][(x + \Obj 0) = x]$
 \item $\lforall[x][\lforall[y][(x + y') = (x + y)']]$
 \item $\lforall[x][(x \times \Obj 0) = \Obj 0]$
 \item $\lforall[x][\lforall[y][(x \times y') = ((x \times y) + x)]]$
 \item $\lforall[x][\lforall[y][(x < y \liff \lexists[z][y = (x + z')])]]$
 \end{enumerate}
-% BN-SRC-110 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-110):} হিমায়িত ইংরেজি উৎসে ভাষাটির ঘোষিত উত্তরসূরি সংকেত $\Obj\prime$ ও অন্য সব স্বতঃসিদ্ধের প্রাইম-লিপির বদলে দ্বিতীয় স্বতঃসিদ্ধে অঘোষিত $s(x)$ ও $s(y)$ লেখা ছিল। বাংলা সূত্রে একই ঘোষিত লিপি অনুসারে $x'$ ও $y'$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-110 TARGET-CORRECTION-END
 পূর্ণ দ্বিতীয়-ক্রমীয় অর্থতত্ত্ব ব্যবহার করলে উপরের আরোহ-স্বতঃসিদ্ধসহ
 এই স্বতঃসিদ্ধগুলি পাটিগণিতের মানক মডেল !!{structure}~$\Struct{N}$-এর
 সমরূপতা-অবধি একক বর্ণনা দেয়, তা দেখানো কঠিন নয়। এই স্বতঃসিদ্ধগুলি
@@ -210,7 +208,7 @@ $\Assign{\prime}{M}$-এর অধীনে $P$ বদ্ধ। $\Struct M$-এ
 ব্যবস্থায় প্রমাণ করে” এবং $\Entails$-কে “দুর্বলতর অর্থতত্ত্বে যৌক্তিক
 ফলশ্রুতি” হিসেবে পড়লে দেখানো যায়: যখনই $\Gamma \Entails !A$, তখন
 $\Gamma \Proves !A$। নির্দিষ্ট ধর্মনির্দেশ-স্বতঃসিদ্ধগুলি
-!!{derivation} পদ্ধতিয় রাখতে চাইলে অর্থতত্ত্বকে ওই স্বতঃসিদ্ধগুলি
+!!{derivation} পদ্ধতিতে রাখতে চাইলে অর্থতত্ত্বকে ওই স্বতঃসিদ্ধগুলি
 পরিতৃপ্তকারী দ্বিতীয়-ক্রমীয় গঠনগুলিতে সীমিত করতে হবে। যেমন,
 $\Delta$ যদি ধর্মনির্দেশ-স্বতঃসিদ্ধগুলির একটি সেট (সম্ভবত সবগুলিই) হয়,
 তবে $\Gamma \cup \Delta \Entails !A$ হলে $\Gamma \cup \Delta

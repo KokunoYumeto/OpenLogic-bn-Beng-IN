@@ -15,9 +15,6 @@
 এখন !!{derivability}-সম্পর্কের কয়েকটি ধর্ম প্রতিষ্ঠা করব। এগুলি
 স্বতন্ত্রভাবেও গুরুত্বপূর্ণ; আবার প্রত্যেকটি পূর্ণতা উপপাদ্যের
 প্রমাণে কাজে লাগবে।
-\iftag{FOL}{প্রথম-ক্রমের ট্যাবলোগুলি জোড়ার আগে তাদের সহায়ক ধ্রুবকগুলির
-নাম প্রয়োজনে বদলে নতুন অনুমিতি ও অন্য ট্যাবলোর থেকে আলাদা করে নিই,
-যাতে পরিমাণসূচকের বিধির নতুনত্ব-শর্ত বজায় থাকে।}{}
 
 \begin{prop}\ollabel{prop:provability-contr}
   $\Gamma \Proves !A$ এবং $\Gamma \cup \{!A\}$ অসঙ্গত হলে
@@ -26,7 +23,7 @@
 
 \begin{proof}
 $\Gamma_0=\{!B_1,\dots,!B_n\}$ এবং
-$\Gamma_1=\{!C_1,\dots,!C_m\}\subseteq\Gamma$ এমন সসীম সেট আছে,
+$\Gamma_1=\{!C_1,\dots,!C_n\}\subseteq\Gamma$ এমন সসীম সেট আছে,
 যাদের জন্য
   \begin{align*}
     \{\sFmla{\False}{!A}, &
@@ -34,13 +31,11 @@ $\Gamma_1=\{!C_1,\dots,!C_m\}\subseteq\Gamma$ এমন সসীম সেট �
     \{\sFmla{\True}{!A}, &
     \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
   \end{align*}
--এর বদ্ধ !!{tableau}s আছে। $!A$-তে \Cut{} বিধি ব্যবহার করে এগুলিকে
+সেটদুটির বদ্ধ !!{tableau}s আছে। $!A$-তে \Cut{} বিধি ব্যবহার করে এগুলিকে
 একটি বদ্ধ !!{tableau}-তে একত্র করা যায়, যা দেখায়
 $\Gamma_0\cup\Gamma_1$ অসঙ্গত। যেহেতু
 $\Gamma_0\subseteq\Gamma$ এবং $\Gamma_1\subseteq\Gamma$, তাই
 $\Gamma_0\cup\Gamma_1\subseteq\Gamma$; অতএব $\Gamma$ অসঙ্গত।
-% BN-SRC-050 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-050):} হিমায়িত ইংরেজি গদ্যে $\Gamma_1$-কে $\{!C_1,\dots,!C_n\}$ বলা হলেও একই প্রদর্শন ও পরের ব্যবহার শেষ সূচক~$m$ দেয়। $\Gamma_0$-র $n$টি এবং $\Gamma_1$-এর $m$টি বাক্য আলাদা রাখতে বাংলা লক্ষ্যে $\{!C_1,\dots,!C_m\}$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-050 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{prop}
@@ -93,15 +88,13 @@ $\Gamma \cup \{!A\}$ অসঙ্গত—প্রমাণ করো।
   \[
   \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
   \]
--এর একটি বদ্ধ ট্যাবলো আছে। অনুমিতি \sFmla{\False}{!A}-এর বদলে
+সেটটির একটি বদ্ধ ট্যাবলো আছে। অনুমিতি \sFmla{\False}{!A}-এর বদলে
   \sFmla{\True}{\lnot !A} বসাই এবং অনুমিতিগুলির পরে
-  \sFmla{\True}{\lnot !A}-তে \TRule{\True}{\lnot} প্রয়োগের সিদ্ধান্ত
+  \sFmla{\False}{!A}-তে \TRule{\True}{\lnot} প্রয়োগের সিদ্ধান্ত
   যোগ করি। পুরোনো !!{tableau}-তে পংক্তি~$1$ উল্লেখ করে সমর্থিত
-  প্রত্যেক !!{sentence} এখন পংক্তি~$n+2$ উল্লেখ করে সমর্থিত। অতএব
+  প্রত্যেক !!{sentence} এখন পংক্তি~$n+1$ উল্লেখ করে সমর্থিত। অতএব
   পুরোনো !!{tableau}-টি বদ্ধ হলে নতুনটিও বদ্ধ। নতুন !!{tableau}-টি দেখায়
   $\Gamma$ অসঙ্গত, কারণ সব অনুমিতিই~$\Gamma$-তে আছে।
-% BN-SRC-051 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-051):} হিমায়িত ইংরেজি গদ্যে $\TRule{\True}{\lnot}$ বিধির সিদ্ধান্তটিকে ভুল করে $\sFmla{\False}{!A}$-তে বিধিটি প্রয়োগের ফল বলা হয়েছে। একই বাক্যে যে প্রতিস্থাপিত অনুমিতি দেওয়া আছে এবং বিধির সংজ্ঞা অনুসারে বাংলা লক্ষ্যে প্রয়োগের পূর্বধারণা $\sFmla{\True}{\lnot !A}$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-051 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{prop}\ollabel{prop:provability-exhaustive}
@@ -129,8 +122,6 @@ $\Gamma \cup \{!A\}$ অসঙ্গত—প্রমাণ করো।
   প্রতিটি বিধি-প্রয়োগ এখনও সঠিক, কারণ
   $\sFmla{\True}{!A}$-সহ প্রথম !!{tableau}-টির প্রতিটি অনুমিতি পাওয়া
   যাচ্ছে। ফলে $\sFmla{\True}{!A}$-এর নিচের প্রতিটি শাখা বদ্ধ হয়।
-% BN-SRC-052 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-052):} পূর্ববর্তী ইংরেজি গদ্যে “বাঁ বাঁ দিক” মুদ্রণপ্রমাদ ছিল; বর্তমান ইংরেজিতে সেটি সংশোধিত। বৃক্ষের দ্বিবিভাজন অনুসারে বাংলা লক্ষ্যে একবারই “বাঁ দিক” লেখা হয়েছে।} % BN-SRC-052 TARGET-CORRECTION-END
 
   ডান দিকে দ্বিতীয় !!{tableau}-টির অনুমিতির নিচের অংশ যোগ করি এবং
   $\sFmla{\True}{\lnot !A}$-তে~$\TRule{\True}{\lnot}$ প্রয়োগের

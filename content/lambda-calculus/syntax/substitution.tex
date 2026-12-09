@@ -31,18 +31,14 @@ $\lambd[x][(\lambd[y][y]) x]$ পাওয়া যায়। মুক্ত
       অন্যথায় এটি অসংজ্ঞায়িত।
       \ollabel{defn:substitution-4}
   \end{enumerate}
-% BN-SRC-282 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{পূর্ববর্তী উৎস-সংশোধনের পুনর্মূল্যায়ন (BN-SRC-282):} এই সংজ্ঞায় প্রতিস্থাপন ইচ্ছাকৃতভাবেই আংশিক। আগের বাংলা সংস্করণে যোগ করা ছায়াবৃত চলরাশির ধারাটি প্রত্যাহার করা হয়েছে: সেটি রাখলে পরের বিপরীত প্রতিস্থাপনের উপপাদ্য মিথ্যা হয়। যেমন, ওই অতিরিক্ত ধারায় $\Subst{\lambd[x][x]}{y}{x}=\lambd[x][x]$, কিন্তু এর পরে $x$ দিয়ে~$y$ প্রতিস্থাপন অধিগ্রহণ-শর্তে অসংজ্ঞায়িত। সংজ্ঞাটির মূল আংশিক রূপ এবং তার সঙ্গে সঙ্গত উপপাদ্যগুলি তাই বজায় রাখা হয়েছে।} % BN-SRC-282 TARGET-CORRECTION-END
 \end{defn}
 
 \begin{explain}
-\olref{defn:substitution}\olref{defn:substitution-4}-এ আমরা $x \neq y$
+\olref{defn:substitution} \olref{defn:substitution-4}-এ আমরা $x \neq y$
 চাই, কারণ $M$-এ চলরাশি~$x$-এর \emph{বদ্ধ} সংঘটনগুলিকে~$N$ দিয়ে
-প্রতিস্থাপন করতে চাই না। যেমন,
-অধিগ্রহণ এড়িয়ে $\lambd[x][x]$-এ মুক্ত~$x$ প্রতিস্থাপন করার অভিপ্রেত
-ফল $\lambd[x][x]$; $\lambd[x][y]$ হলে বদ্ধ সংঘটন বদলে যেত। তবে
-এই মুহূর্তের আংশিক সংজ্ঞায় $\Subst{\lambd[x][x]}{y}{x}$ অসংজ্ঞায়িত।
-পরে বদ্ধ চলরাশির নাম বদলে প্রতিস্থাপনকে সংজ্ঞায়িত করার উপায় দেখব।
+প্রতিস্থাপন করতে চাই না। যেমন, আমরা যদি $\Subst{\lambd[x][x]}{y}{x}$
+প্রতিস্থাপনটি গণনা করি, তবে ফলটি $\lambd[x][y]$ হওয়া উচিত নয়, বরং
+স্রেফ $\lambd[x][x]$।
 
 $\lambd[y][P]$-এ $x$-এর জায়গায়~$N$ বসানোর সময় আমরা
 $y \notin \FV{N}$-ও চাই। যেমন, $\lambd[y][x]$-এ $x$-এর জায়গায়
@@ -77,21 +73,19 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
   \item $M$-এর রূপ $\lambd[y][P]$। যেহেতু
     $\Subst{\lambd[y][P]}{N}{x}$ সংজ্ঞায়িত, সেটি অবশ্যই
     $\lambd[y][\Subst{P}{N}{x}]$। অতএব $\Subst{P}{N}{x}$-ও
-    সংজ্ঞায়িত; আরও, $x \neq y$ এবং $x \notin \FV{P}$। তখন:
+    সংজ্ঞায়িত; আরও, $x \neq y$ এবং $x \notin \FV{Q}$। তখন:
     \begin{multline*}
       \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{\olref{defn:substitution-4} অনুসারে}\\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} &&
-      \text{\olref[fv]{def:fv}\olref[fv]{def:fv2} অনুসারে}\\
+      \text{\olref[fv]{def:fv} \olref[fv]{def:fv2} অনুসারে}\\
       & = \FV{P} \setminus \{y\} && \text{আরোহ-অনুমান অনুসারে} \\
-      & = \FV{\lambd[y][P]} && \text{\olref[fv]{def:fv}\olref[fv]{def:fv2} অনুসারে}
+      & = \FV{\lambd[y][P]} && \text{\olref[fv]{def:fv} \olref[fv]{def:fv2} অনুসারে}
     \end{aligned}
     \end{multline*}
   \end{enumerate}
-% BN-SRC-276 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-276):} হিমায়িত প্রমাণের বিমূর্তন-ক্ষেত্রে $x\notin\FV{Q}$ লেখা হয়েছে, যদিও ওই ক্ষেত্রে কোনো~$Q$ নেই এবং আরোহ-অনুমান প্রয়োগ করতে $x\notin\FV{P}$ দরকার। বাংলা প্রমাণে বিমূর্তনের দেহ~$P$ পুনরুদ্ধার করা হয়েছে।} % BN-SRC-276 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{prob}
@@ -109,7 +103,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
   \begin{enumerate}
   \item $M$ একটি চলরাশি: অনুশীলনী।
   \item $M$-এর রূপ $PQ$। যেহেতু
-    $\Subst{(PQ)}{N}{x}$ সংজ্ঞায়িত, সেটি অবশ্যই
+    $\Subst{(PQ)}{N}{y}$ সংজ্ঞায়িত, সেটি অবশ্যই
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$, যেখানে দুটি প্রতিস্থাপনই
     সংজ্ঞায়িত। আবার $x \in \FV{PQ}$ বলে $x \in \FV{P}$ অথবা
     $x \in \FV{Q}$, অথবা দুটিই। বাকিটুকু অনুশীলনী হিসেবে রইল।
@@ -117,22 +111,20 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
     $\Subst{\lambd[y][P]}{N}{x}$ সংজ্ঞায়িত, সেটি অবশ্যই
     $\lambd[y][\Subst{P}{N}{x}]$; এখানে $\Subst{P}{N}{x}$
     সংজ্ঞায়িত, $x \neq y$ এবং $y \notin \FV{N}$। আরও, যেহেতু
-    $x \in \FV{\lambd[y][P]}$, তাই $x \in \FV{P}$-ও। এখন:
+    $y \in \FV{\lambd[x][P]}$, তাই $y \in \FV{P}$-ও। এখন:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
+      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
        && \text{আরোহ-অনুমান অনুসারে} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && y \notin \FV{N} \\
+       && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}
   \end{enumerate}
-% BN-SRC-277 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-277):} হিমায়িত দ্বিতীয় উপপাদ্য ও প্রমাণে পরস্পর-সংযুক্ত কয়েকটি চলরাশি ও সেট-অভিব্যক্তি অসঙ্গত: অনুমানের পরে একটি অতিরিক্ত বন্ধনী আছে; প্রয়োগ-ক্ষেত্রে $x$-এর বদলে~$y$ প্রতিস্থাপিত; বিমূর্তন-ক্ষেত্রে অনুমানটি $x\in\FV{\lambd[y][P]}$ হওয়ার বদলে $y\in\FV{\lambd[x][P]}$; এবং আরোহ-ধাপে $\FV{P}\setminus\{x\}$ ও $\FV{N}$-এর সংযোজন থেকে~$y$ বাদ দেওয়ার বদলে ভুল চলরাশিগুলি বাদ দেওয়া হয়েছে। বাংলা পাঠে উপপাদ্যের ঘোষিত $x$-প্রতিস্থাপন এবং $y\notin\FV{N}$ শর্তের সঙ্গে মিলিয়ে চারটিই পুনরুদ্ধার করা হয়েছে।} % BN-SRC-277 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{prob}
@@ -140,10 +132,8 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
 \end{prob}
 
 \begin{thm}\ollabel{thm:clr}
-  $\Subst{M}{N}{x}$ সংজ্ঞায়িত এবং $x \notin \FV{N}$ হলে
-  $x \notin \FV{\Subst{M}{N}{x}}$।
-% BN-SRC-283 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{স্পষ্টীকরণ (BN-SRC-283):} উৎসের ``ডান দিকটি সংজ্ঞায়িত'' কথাটি এখানে সদস্যতা-সম্পর্কের ডান দিকের মুক্ত-চলরাশির সেটকে নির্দেশ করতে পারে। তাই এটিকে গাণিতিক ত্রুটি ধরা হচ্ছে না। বাংলা পাঠে সম্ভাব্য অস্পষ্টতা এড়াতে আংশিক পদ $\Subst{M}{N}{x}$ সংজ্ঞায়িত থাকার শর্তটি সরাসরি বলা হয়েছে।} % BN-SRC-283 TARGET-CORRECTION-END
+  $x \notin \FV{\Subst{M}{N}{x}}$, যদি ডান দিকটি সংজ্ঞায়িত হয় এবং
+  $x \notin \FV{N}$।
 \end{thm}
 
 \begin{proof}
@@ -173,8 +163,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
     \end{align*}
   \item $M$-এর রূপ $\lambd[z][N]$। যেহেতু
     $\Subst{\lambd[z][N]}{y}{x}$ সংজ্ঞায়িত, আমরা জানি
-    $z \neq x$ এবং $z \neq y$। উভয় শর্তই বিপরীত প্রতিস্থাপনে
-    বিমূর্তনের ধারাটি প্রয়োগ করতে লাগে। অতএব:
+    $z \neq y$। অতএব:
     \begin{align*}
       \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}\\
       & = \Subst{(\lambd[z][\Subst{N}{y}{x}])}{x}{y} \\

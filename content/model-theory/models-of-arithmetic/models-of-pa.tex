@@ -54,21 +54,17 @@ $\Th{PA}$ নিচেরগুলি প্রমাণ করে:
 \item $\lforall[x][\lforall[y][\lforall[z][((x < y \land y < z) \lif x < z)]]]$
 \item $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y])]]$
 \end{enumerate}
-% BN-SRC-128 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-128):} হিমায়িত ইংরেজি উৎসে তৃতীয় সর্বব্যাপী সূত্রটির শেষে খোলা গোলবন্ধনীর তুলনায় একটি অতিরিক্ত সমাপ্তি-গোলবন্ধনী আছে। বাংলা সূত্রে ওই অতিরিক্ত চিহ্নটি বাদ দিয়ে ত্রিবিভাগের সূত্রটি ভারসাম্যপূর্ণ করা হয়েছে।} % BN-SRC-128 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:M-discrete} $\nsless$-ক্রমে $\nszero$ হলো
 $\Domain{M}$-এর ক্ষুদ্রতম !!{element}। যেকোনো~$x$-এর জন্য
 $x \nsless x^\nssucc$, এবং এই ধর্মসম্পন্ন $\nsless$-ক্ষুদ্রতম
-!!{element} হলো $x^\nssucc$। শূন্য নয় এমন যেকোনো~$x$-এর জন্য এমন
+!!{element} হলো $x^\nssucc$। যেকোনো~$x$-এর জন্য এমন
 একটি অনন্য~$y$ আছে,
 যাতে $y^\nssucc=x$। (আমরা $y$-কে $\Struct{M}$-এ $x$-এর
 ``পূর্বসূরি'' বলি এবং $^\nssucc x$ দিয়ে চিহ্নিত করি।)
 \end{prop}
-% BN-SRC-129 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-129):} হিমায়িত প্রতিজ্ঞাটি প্রত্যেক~$x$-এর একটি পূর্বসূরি দাবি করে, অথচ একই প্রতিজ্ঞায় $\nszero$-কে ক্ষুদ্রতম উপাদান বলা হয়েছে এবং $\Th{PA}$-তে শূন্য কোনো উত্তরসূরি নয়। বাংলা বিবৃতি ও পরের খণ্ড-প্রমাণে পূর্বসূরির দাবিটি শূন্য নয় এমন উপাদানে সীমিত করা হয়েছে; অমানক খণ্ডের সব উপাদান এই শর্ত পূরণ করে।} % BN-SRC-129 TARGET-CORRECTION-END
 
 \begin{proof}
 অনুশীলনী।
@@ -111,9 +107,9 @@ $x \nsplus n=y$ অথবা $y \nsplus n=x$।
 \end{prop}
 
 \begin{proof}
-এমন সেট~$[x]$ সব সময়ই আছে; কারণ $\Domain{M}$-এর প্রত্যেক অমানক
+এমন সেট~$[x]$ সব সময়ই আছে; কারণ $\Domain{M}$-এর প্রত্যেক
 !!{element}~$y$-এর একটি অনন্য উত্তরসূরি~$y^\nssucc$ এবং একটি অনন্য
-পূর্বসূরি~$^\nssucc y$ আছে, আর দুটিই আবার অমানক। পরপর
+পূর্বসূরি~$^\nssucc y$ আছে। পরপর
 !!{element}s~$y$, $y^\nssucc$-এর জন্য $y \nsless y^\nssucc$, এবং
 $y^\nssucc$ হলো $\nsless$-ক্রমে $\Domain{M}$-এর ক্ষুদ্রতম
 !!{element}, যার চেয়ে $y$ হলো $\nsless$-ছোট। সব সময়
@@ -167,7 +163,7 @@ $y \nsless x$ হলেও একই যুক্তি।
 
 \begin{explain}
 এর অর্থ, খণ্ডগুলিকেই এমনভাবে ক্রমিত করা যায় যা $\nsless$-কে মানে:
-$[x] \nsless [y]$ যদি এবং কেবল যদি $[x] \neq [y]$ এবং $x \nsless y$; অথবা সমতুল্যভাবে,
+$[x] \nsless [y]$ যদি এবং কেবল যদি $x \nsless y$; অথবা সমতুল্যভাবে,
 যেকোনো $u \in [x]$ ও~$v \in [y]$-এর জন্য $u \nsless v$ হলে। স্পষ্টতই
 মানক খণ্ড~$[0]$ ক্ষুদ্রতম খণ্ড। কোনো অমানক খণ্ডের সঙ্গে তার ছেদ নেই,
 এবং দুটি অমানক খণ্ডের মধ্যেও ছেদ নেই। বিশেষত বারবার উত্তরসূরি বা
@@ -206,7 +202,7 @@ $x=y \nsplus y$, নয় $x=(y \nsplus y)^\nssucc$; তাই $y \nsless x$
 \end{proof}
 
 \begin{prop}
-$\Struct{M}$ অমানক হলে কোনো বৃহত্তম খণ্ড নেই।
+কোনো বৃহত্তম খণ্ড নেই।
 \end{prop}
 
 \begin{proof}
@@ -226,11 +222,9 @@ $\Struct{M}$ অমানক হলে কোনো বৃহত্তম খণ
 \begin{proof}
 ধরা যাক, $x \nsless y$। আগের মতো $x \nsplus y$-কে দুই দিয়ে ভাগ করা
 যায় (সম্ভবত ভাগশেষ রেখে): এমন $z \in \Domain{M}$ আছে, যাতে হয়
-$x \nsplus y = z \nsplus z$, নয়
-$x \nsplus y = (z \nsplus z)^\nssucc$। উপাদান~$z$, $x$ ও~$y$-এর
+$x \oplus y = z \oplus z$, নয়
+$x \oplus y = (z \oplus z)^\nssucc$। উপাদান~$z$, $x$ ও~$y$-এর
 ``গড়'', এবং $x \nsless z$ ও~$z \nsless y$।
-% BN-SRC-130 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-130):} এই অংশে গঠনের যোগের জন্য সর্বত্র $\nsplus$ স্থির করা হলেও হিমায়িত উৎসের গড়-সমীকরণে চারবার $\oplus$ ব্যবহৃত। পূর্বনির্ধারিত মুদ্রণে দুটির চিহ্ন একই; বাংলা সূত্রে সংকেতের ধারাবাহিকতা রাখতে ওই চারটি ক্ষেত্রে $\nsplus$ রাখা হয়েছে।} % BN-SRC-130 TARGET-CORRECTION-END
 \end{proof}
 
 \begin{prob}
@@ -241,10 +235,8 @@ $[x] \neq [z]$ ও~$[z] \neq [y]$?
 \end{prob}
 
 \begin{explain}
-অতএব কোনো গণনীয় অমানক মডেলের অমানক খণ্ডগুলি মূলদ সংখ্যার মতো
+অতএব অমানক খণ্ডগুলি মূলদ সংখ্যার মতো
 ক্রমিত: তারা অন্তবিন্দুহীন একটি !!a{denumerable} ঘন রৈখিক ক্রম গঠন করে।
-% BN-SRC-131 TARGET-CORRECTION-BEGIN
-\par\smallskip\noindent\textnormal{\small\textbf{উৎস-সংশোধন (BN-SRC-131):} হিমায়িত উৎসটি কোনো গণনীয়তার অনুমান ছাড়াই সব অমানক খণ্ডকে $\Rat$-এর মতো এবং !!{denumerable} বলে, যদিও অগণনীয় মডেলের খণ্ডের সেটও অগণনীয় হতে পারে। বাংলা পাঠে এই সিদ্ধান্তকে গণনীয় অমানক মডেলে সীমিত করা হয়েছে; ঘনতা ও অন্তবিন্দুহীনতার আগের দাবিগুলি অপরিবর্তিত।} % BN-SRC-131 TARGET-CORRECTION-END
 দেখানো যায়, এমন যেকোনো দুটি !!{denumerable} ক্রম পরস্পর সমরূপ। এর
 ফলে সত্য পাটিগণিতের যেকোনো দুটি !!{enumerable} অমানক মডেল
 $\Struct{M}_1$ ও~$\Struct{M_2}$-এর কেবল $<$ ও~$=$-যুক্ত ভাষায়

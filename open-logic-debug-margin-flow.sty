@@ -127,11 +127,22 @@
  \marginnote{\expandafter\zsavepos\expandafter{\OLPMarginKey}\copy\OLPMarginBox}[\OLPMarginShift]%
  \endgroup
 }
+\gdef\OLPDeferredLongtableNotes{}
 \AddToHook{begindocument/end}{%
  \OLPMarginPrepare
  \RenewDocumentCommand\oldebugnote{s o m}{%
-  \IfBooleanT{#1}{\reversemarginpar}%
-  \OLPMarginNote{\IfBooleanTF{#1}{L}{R}}{\IfNoValueTF{#2}{}{\color{#2}}}{#3}%
-  \IfBooleanT{#1}{\normalmarginpar}}%
+  \ifdefstring{\@currenvir}{longtable}{%
+   \IfBooleanTF{#1}{%
+    \IfNoValueTF{#2}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote*{#3}}}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote*[#2]{#3}}}%
+   }{%
+    \IfNoValueTF{#2}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote{#3}}}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote[#2]{#3}}}%
+   }%
+  }{%
+   \IfBooleanT{#1}{\reversemarginpar}%
+   \OLPMarginNote{\IfBooleanTF{#1}{L}{R}}{\IfNoValueTF{#2}{}{\color{#2}}}{#3}%
+   \IfBooleanT{#1}{\normalmarginpar}%
+  }%
+ }%
+ \AfterEndEnvironment{longtable}{\OLPDeferredLongtableNotes\gdef\OLPDeferredLongtableNotes{}}%
 }
 \makeatother

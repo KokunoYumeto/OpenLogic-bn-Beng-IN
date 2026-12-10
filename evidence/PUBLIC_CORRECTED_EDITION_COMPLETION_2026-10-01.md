@@ -2,9 +2,7 @@
 
 হিমায়িত Open Logic মূলের সব ৭২২টি বিষয়বস্তু-এককের ভারতীয় বাংলা
 সংস্করণ এখন [অনলাইনে HTML](https://kokunoyumeto.github.io/OpenLogic-bn-Beng-IN/),
-[GitHub প্রকাশনা](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/v1.0.1-corrected-edition)
-ও [Zenodo DOI](https://doi.org/10.5281/zenodo.23084857)-এ পাওয়া যায়।
-Zenodo-র একই সংরক্ষণ-পরিবার `10.5281/zenodo.22848704` অক্ষত।
+ও [GitHub প্রকাশনা](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/v1.0.1-corrected-edition)-এ পাওয়া যায়।
 ৮৯১-পৃষ্ঠার PDF তার প্রধান পাঠযোগ্য পূর্বদৃশ্য। EPUB, সম্পাদনযোগ্য
 LaTeX ও মূল–অনুবাদসহ উৎস-সংগ্রহ একই সংস্করণের সঙ্গে প্রকাশিত।
 

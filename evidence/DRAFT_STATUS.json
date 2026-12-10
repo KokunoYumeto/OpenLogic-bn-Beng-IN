@@ -861,7 +861,6 @@
       "sha256": "ac1dc96f298b217b0a2e00e2374bbea3cffcdaabe57652e5868a3b1be03dea16"
     },
     "zenodo": {
-      "record": "https://zenodo.org/records/22848705",
       "doi": "10.5281/zenodo.22848705",
       "concept_doi": "10.5281/zenodo.22848704",
       "license": "CC BY 4.0"

@@ -1,8 +1,6 @@
 {
   "schema": "openlogic-bn-zenodo-lineage-audit/1",
   "method": "Anonymous read-only Zenodo public API record and versions readback; no deposit, authentication or access-state change.",
-  "public_record": "https://zenodo.org/records/22848705",
-  "api_record": "https://zenodo.org/api/records/22848705",
   "record_id": 22848705,
   "concept_record_id": 22848704,
   "doi": "10.5281/zenodo.22848705",

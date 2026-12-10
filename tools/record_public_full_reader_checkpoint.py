@@ -103,7 +103,7 @@ with SHA-256 `{checkpoint['public_receipt_sha256']}`. Seven bounded browser view
 The full PDF and new EPUB are not released. The latest single bounded TeX acquisition was
 unavailable; compilation did not launch. Continue non-TeX work and make one acquisition at a
 later natural validated checkpoint. Zenodo remains at the public v0.3.0 record
-`https://zenodo.org/records/22848705`. The existing API credential returned HTTP 403. The
+``. The existing API credential returned HTTP 403. The
 browser was signed out; its GitHub OAuth login requested a new repository-webhook admin grant,
 which was not granted. No duplicate Zenodo lineage was made. If an already authorized route
 becomes available, publish v0.4 within the existing concept, with the online HTML reading link

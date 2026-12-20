@@ -1,0 +1,216 @@
+{
+  "components": [
+    {
+      "id": "olp",
+      "reader_checks": [
+        {
+          "all_of": [
+            "Richard Zach",
+            "Aldo Antonelli",
+            "Andrew Arana",
+            "Jeremy Avigad",
+            "Tim Button",
+            "Walter Dean",
+            "Benedict Eastaugh",
+            "Gillian Russell",
+            "Nicole Wyatt",
+            "Audrey Yap",
+            "Samara Burns",
+            "Dana Hägg",
+            "Zesen Qian"
+          ],
+          "id": "original-contributors"
+        }
+      ]
+    },
+    {
+      "id": "slc",
+      "reader_checks": [
+        {
+          "all_of": [
+            "Richard Zach",
+            "Sets, Logic, Computation",
+            "Open Logic Text",
+            "CC BY 4.0"
+          ],
+          "id": "book-author-and-licence"
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "reader_checks": [
+        {
+          "all_of": [
+            "OpenAI Codex",
+            "GPT-5.6 Sol",
+            "GPT-6 Sol",
+            "GPT-6.1 Sol",
+            "GPT-6 Astra",
+            "Ultra",
+            "এআই অনুবাদ"
+          ],
+          "id": "actual-models"
+        }
+      ]
+    },
+    {
+      "id": "cover-portraits",
+      "reader_checks": [
+        {
+          "all_of": [
+            "ম্যাথিউ লেডবিটারের",
+            "অ্যাট্রিবিউশন-ননকমার্শিয়াল",
+            "৪.০ আন্তর্জাতিক লাইসেন্স"
+          ],
+          "id": "cover-artist-and-licence"
+        }
+      ]
+    },
+    {
+      "id": "photographs",
+      "reader_checks": [
+        {
+          "all_of": [
+            "Otto Zeth",
+            "Universitätsarchiv",
+            "UAHW",
+            "Bild 102"
+          ],
+          "id": "cantor-georg"
+        },
+        {
+          "all_of": [
+            "Alonzo Church Papers",
+            "C0948",
+            "Box 60",
+            "Folder 3",
+            "Princeton University",
+            "অন্য যেকোনো ব্যবহারের জন্য",
+            "অনুমতি প্রয়োজন"
+          ],
+          "id": "church-alonzo"
+        },
+        {
+          "all_of": [
+            "গেরহার্ড গেৎসেন",
+            "Ekhart Mentzler-Trott"
+          ],
+          "id": "gentzen-gerhard"
+        },
+        {
+          "all_of": [
+            "Shelby White and Leon Levy",
+            "Institute for Advanced Study",
+            "C0282",
+            "Box 14b",
+            "#110000",
+            "অন্য যেকোনো ব্যবহারের জন্য",
+            "অনুমতি প্রয়োজন"
+          ],
+          "id": "goedel-kurt"
+        },
+        {
+          "all_of": [
+            "এমি নোয়েটার",
+            "Göttingen",
+            "754",
+            "Bl. 14 Nr. 73",
+            "Joel Fuller"
+          ],
+          "id": "noether-emmy"
+        },
+        {
+          "all_of": [
+            "বার্ট্রান্ড রাসেল",
+            "William Ready",
+            "McMaster",
+            "Box 2, f. 4"
+          ],
+          "id": "russell-bertrand"
+        },
+        {
+          "all_of": [
+            "Alfred Tarski Papers",
+            "Banc MSS 84/49",
+            "Joel Fuller",
+            "অবাণিজ্যিক",
+            "অন্য যেকোনো ব্যবহারের জন্য Bancroft Library-র অনুমতি প্রয়োজন"
+          ],
+          "id": "tarski-alfred"
+        },
+        {
+          "all_of": [
+            "Alan Mathison Turing",
+            "Elliott & Fry",
+            "x82217",
+            "National Portrait Gallery",
+            "BY-NC-ND 3.0"
+          ],
+          "id": "turing-alan"
+        },
+        {
+          "all_of": [
+            "এর্নস্ট জার্মেলো",
+            "Göttingen",
+            "754",
+            "Bl. 6 Nr. 25"
+          ],
+          "id": "zermelo-ernst"
+        }
+      ]
+    },
+    {
+      "id": "bundled-bengali-fonts",
+      "reader_checks": [
+        {
+          "all_of": [
+            "Noto Serif Bengali",
+            "TeX Gyre Pagella",
+            "XeLaTeX",
+            "OLP Bengali Serif"
+          ],
+          "id": "font-colophon"
+        }
+      ]
+    },
+    {
+      "id": "installed-font-notices",
+      "reader_checks": []
+    },
+    {
+      "id": "nowidow",
+      "reader_checks": []
+    },
+    {
+      "id": "bundled-stix-math",
+      "reader_checks": [
+        {
+          "all_of": [
+            "STIX Two Math 2.12 b168",
+            "GPT-6.1 Sol",
+            "Ultra",
+            "SIL OFL 1.1"
+          ],
+          "id": "stix-source-producer-and-license"
+        }
+      ]
+    },
+    {
+      "id": "course-edition",
+      "reader_checks": [
+        {
+          "id": "current-text",
+          "all_of": [
+            "a699128f",
+            "GPT-6.3 Astra",
+            "Richard Zach",
+            "Matthew Leadbeater",
+            "CC BY 4.0",
+            "TeX Gyre Pagella"
+          ]
+        }
+      ]
+    }
+  ]
+}

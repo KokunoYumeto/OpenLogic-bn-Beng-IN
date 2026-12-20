@@ -1,0 +1,244 @@
+\babel@toc {bengali}{}\relax 
+\babel@toc {bengali}{}\relax 
+\contentsline {chapter}{ভূমিকা}{xv}{chapter*.3}%
+\contentsline {paragraph}{শিক্ষকদের জন্য কয়েকটি কথা}{xix}{section*.5}%
+\contentsline {part}{\partnumberline {I}সেট, সম্পর্ক, অপেক্ষক}{1}{part*.6}%
+\contentsline {chapter}{\chapternumberline {1}সেট}{2}{chapter*.7}%
+\contentsline {section}{\numberline {1.1}সদস্যভিত্তিক সমতার নীতি}{2}{section*.8}%
+\contentsline {section}{\numberline {1.2}উপসেট ও ঘাত সেট}{4}{section*.17}%
+\contentsline {section}{\numberline {1.3}কয়েকটি গুরুত্বপূর্ণ সেট}{6}{section*.32}%
+\contentsline {section}{\numberline {1.4}সংযোগ ও ছেদ}{7}{section*.39}%
+\contentsline {section}{\numberline {1.5}যুগল, টিউপল ও কার্তেসীয় গুণফল}{11}{section*.62}%
+\contentsline {section}{\numberline {1.6}রাসেলের কূটাভাস}{13}{section*.76}%
+\contentsline {section}{সারাংশ}{14}{section*.80}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{15}{section*.81}%
+\contentsline {chapter}{\chapternumberline {2}সম্পর্ক}{16}{chapter*.102}%
+\contentsline {section}{\numberline {2.1}সেট হিসেবে সম্পর্ক}{16}{section*.103}%
+\contentsline {section}{\numberline {2.2}সম্পর্কের বিশেষ ধর্ম}{18}{section*.108}%
+\contentsline {section}{\numberline {2.3}তুল্যতা সম্পর্ক}{20}{section*.123}%
+\contentsline {section}{\numberline {2.4}ক্রমসম্পর্ক}{21}{section*.133}%
+\contentsline {section}{\numberline {2.5}গ্রাফ}{24}{section*.165}%
+\contentsline {section}{\numberline {2.6}বৃক্ষ}{26}{section*.170}%
+\contentsline {section}{\numberline {2.7}সম্পর্কের উপর ক্রিয়া}{29}{section*.188}%
+\contentsline {section}{সারাংশ}{30}{section*.197}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{30}{section*.198}%
+\contentsline {chapter}{\chapternumberline {3}অপেক্ষক}{32}{chapter*.211}%
+\contentsline {section}{\numberline {3.1}প্রাথমিক ধারণা}{32}{section*.212}%
+\contentsline {section}{\numberline {3.2}অপেক্ষকের প্রকারভেদ}{35}{section*.229}%
+\contentsline {section}{\numberline {3.3}সম্পর্ক হিসেবে অপেক্ষক}{37}{section*.244}%
+\contentsline {section}{\numberline {3.4}অপেক্ষকের বিপরীত}{39}{section*.254}%
+\contentsline {section}{\numberline {3.5}অপেক্ষকের মিশ্রণ}{42}{section*.273}%
+\contentsline {section}{\numberline {3.6}আংশিক অপেক্ষক}{44}{section*.280}%
+\contentsline {section}{সারাংশ}{45}{section*.292}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{46}{section*.293}%
+\contentsline {chapter}{\chapternumberline {4}সেটের আকার}{47}{chapter*.310}%
+\contentsline {section}{\numberline {4.1}ভূমিকা}{47}{section*.311}%
+\contentsline {section}{\numberline {4.2}তালিকায়ন ও গণনীয় সেট}{47}{section*.312}%
+\contentsline {section}{\numberline {4.3}কান্টরের আঁকাবাঁকা পথের পদ্ধতি}{53}{section*.346}%
+\contentsline {section}{\numberline {4.4}যুগলায়ন অপেক্ষক ও সংকেত}{54}{section*.352}%
+\contentsline {section}{\numberline {4.5}একটি বিকল্প যুগলায়ন অপেক্ষক}{56}{section*.355}%
+\contentsline {section}{\numberline {4.6}অগণনীয় সেট}{58}{section*.360}%
+\contentsline {section}{\numberline {4.7}হ্রাসকরণ}{62}{section*.367}%
+\contentsline {section}{\numberline {4.8}সমসংখ্যকতা}{63}{section*.369}%
+\contentsline {section}{\numberline {4.9}ভিন্ন আকারের সেট ও কান্টরের উপপাদ্য}{65}{section*.378}%
+\contentsline {section}{\numberline {4.10}আকারের ধারণা ও শ্র্যোডার--বার্নস্টাইন}{67}{section*.386}%
+\contentsline {section}{সারাংশ}{68}{section*.390}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{69}{section*.391}%
+\contentsline {part}{\partnumberline {II}প্রথম-ক্রমের যুক্তিবিদ্যা}{73}{part*.448}%
+\contentsline {chapter}{\chapternumberline {5}প্রথম-ক্রমের যুক্তিবিদ্যার পরিচয়}{74}{chapter*.449}%
+\contentsline {section}{\numberline {5.1}প্রথম-ক্রমের যুক্তিবিদ্যা}{74}{section*.450}%
+\contentsline {section}{\numberline {5.2}সংকেতবিন্যাস}{76}{section*.452}%
+\contentsline {section}{\numberline {5.3}সূত্র}{77}{section*.453}%
+\contentsline {section}{\numberline {5.4}পরিতৃপ্তি}{79}{section*.461}%
+\contentsline {section}{\numberline {5.5}বাক্য}{81}{section*.470}%
+\contentsline {section}{\numberline {5.6}অর্থতাত্ত্বিক ধারণা}{82}{section*.475}%
+\contentsline {section}{\numberline {5.7}প্রতিস্থাপন}{83}{section*.476}%
+\contentsline {section}{\numberline {5.8}মডেল ও তত্ত্ব}{84}{section*.477}%
+\contentsline {section}{\numberline {5.9}বিশুদ্ধতা ও পূর্ণতা}{85}{section*.478}%
+\contentsline {chapter}{\chapternumberline {6}প্রথম-ক্রমের যুক্তিবিদ্যার সংকেতবিন্যাস}{88}{chapter*.479}%
+\contentsline {section}{\numberline {6.1}ভূমিকা}{88}{section*.480}%
+\contentsline {section}{\numberline {6.2}প্রথম-ক্রমের ভাষা}{89}{section*.481}%
+\contentsline {section}{\numberline {6.3}পদ ও সূত্র}{91}{section*.498}%
+\contentsline {section}{\numberline {6.4}একক পাঠযোগ্যতা}{95}{section*.536}%
+\contentsline {section}{\numberline {6.5}সূত্রের প্রধান অপারেটর}{98}{section*.570}%
+\contentsline {section}{\numberline {6.6}উপসূত্র}{100}{section*.582}%
+\contentsline {section}{\numberline {6.7}গঠন-অনুক্রম}{102}{section*.603}%
+\contentsline {section}{\numberline {6.8}মুক্ত চলরাশি ও বাক্য}{107}{section*.654}%
+\contentsline {section}{\numberline {6.9}প্রতিস্থাপন}{108}{section*.670}%
+\contentsline {section}{সারাংশ}{110}{section*.694}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{111}{section*.695}%
+\contentsline {chapter}{\chapternumberline {7}প্রথম-ক্রমের যুক্তিবিদ্যার অর্থতত্ত্ব}{113}{chapter*.716}%
+\contentsline {section}{\numberline {7.1}ভূমিকা}{113}{section*.717}%
+\contentsline {section}{\numberline {7.2}প্রথম-ক্রমের ভাষার গঠন}{114}{section*.718}%
+\contentsline {section}{\numberline {7.3}প্রথম-ক্রমের ভাষার আচ্ছাদিত গঠন}{116}{section*.737}%
+\contentsline {section}{\numberline {7.4} গঠন-এ সূত্র-এর পরিতৃপ্তি}{117}{section*.746}%
+\contentsline {section}{\numberline {7.5}চলরাশি-আরোপ}{124}{section*.776}%
+\contentsline {section}{\numberline {7.6}ব্যাপ্তিগততা}{128}{section*.807}%
+\contentsline {section}{\numberline {7.7}অর্থতাত্ত্বিক ধারণা}{130}{section*.824}%
+\contentsline {section}{সারাংশ}{132}{section*.850}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{133}{section*.851}%
+\contentsline {chapter}{\chapternumberline {8}তত্ত্ব ও তাদের মডেল}{136}{chapter*.890}%
+\contentsline {section}{\numberline {8.1}ভূমিকা}{136}{section*.891}%
+\contentsline {section}{\numberline {8.2}গঠন-এর ধর্ম প্রকাশ}{138}{section*.900}%
+\contentsline {section}{\numberline {8.3}প্রথম-ক্রমের তত্ত্বের উদাহরণ}{140}{section*.905}%
+\contentsline {section}{\numberline {8.4} গঠন-এ সম্পর্ক প্রকাশ}{143}{section*.916}%
+\contentsline {section}{\numberline {8.5}সেটের তত্ত্ব}{144}{section*.921}%
+\contentsline {section}{\numberline {8.6}গঠন-এর আকার প্রকাশ}{147}{section*.922}%
+\contentsline {section}{সারাংশ}{149}{section*.929}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{150}{section*.930}%
+\contentsline {chapter}{\chapternumberline {9}নিষ্পাদন পদ্ধতি}{152}{chapter*.950}%
+\contentsline {section}{\numberline {9.1}ভূমিকা}{152}{section*.951}%
+\contentsline {section}{\numberline {9.2}সিকোয়েন্ট কলন}{154}{section*.954}%
+\contentsline {section}{\numberline {9.3}স্বাভাবিক নিষ্পাদন}{155}{section*.955}%
+\contentsline {section}{\numberline {9.4}ট্যাবলো}{157}{section*.956}%
+\contentsline {section}{\numberline {9.5}স্বতঃসিদ্ধমূলক নিষ্পাদন}{159}{section*.957}%
+\contentsline {chapter}{\chapternumberline {10}সিকোয়েন্ট কলন}{161}{chapter*.961}%
+\contentsline {section}{\numberline {10.1}বিধি ও নিষ্পাদন}{161}{section*.962}%
+\contentsline {section}{\numberline {10.2}বচনমূলক বিধি}{162}{section*.969}%
+\contentsline {subsection}{$\lnot $-এর বিধি}{162}{section*.970}%
+\contentsline {subsection}{$\land $-এর বিধি}{162}{section*.971}%
+\contentsline {subsection}{$\lor $-এর বিধি}{163}{section*.972}%
+\contentsline {subsection}{$\mathbin {\rightarrow }$-এর বিধি}{163}{section*.973}%
+\contentsline {section}{\numberline {10.3}পরিমাণসূচকের বিধি}{163}{section*.974}%
+\contentsline {subsection}{$\lforall $-এর বিধি}{163}{section*.975}%
+\contentsline {subsection}{$\lexists $-এর বিধি}{163}{section*.977}%
+\contentsline {section}{\numberline {10.4}গঠনগত বিধি}{165}{section*.978}%
+\contentsline {subsection}{দুর্বলীকরণ}{165}{section*.979}%
+\contentsline {subsection}{সংকোচন}{165}{section*.980}%
+\contentsline {subsection}{অদলবদল}{165}{section*.981}%
+\contentsline {section}{\numberline {10.5}নিষ্পাদন}{166}{section*.982}%
+\contentsline {section}{\numberline {10.6}নিষ্পাদন-এর উদাহরণ}{168}{section*.990}%
+\contentsline {section}{\numberline {10.7}পরিমাণসূচকসহ নিষ্পাদন}{172}{section*.999}%
+\contentsline {section}{\numberline {10.8}প্রমাণতাত্ত্বিক ধারণা}{173}{section*.1002}%
+\contentsline {section}{\numberline {10.9}নিষ্পাদনযোগ্যতা ও সঙ্গতি}{176}{section*.1028}%
+\contentsline {section}{\numberline {10.10}নিষ্পাদনযোগ্যতা ও বচনসংযোজক}{178}{section*.1041}%
+\contentsline {section}{\numberline {10.11}নিষ্পাদনযোগ্যতা ও পরিমাণসূচক}{179}{section*.1063}%
+\contentsline {section}{\numberline {10.12}বিশুদ্ধতা}{180}{section*.1074}%
+\contentsline {section}{\numberline {10.13}অভিন্নতার বিধেয়-সহ নিষ্পাদন}{187}{section*.1105}%
+\contentsline {section}{\numberline {10.14}অভিন্নতার বিধেয়-সহ বিশুদ্ধতা}{188}{section*.1110}%
+\contentsline {section}{সারাংশ}{189}{section*.1114}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{190}{section*.1115}%
+\contentsline {chapter}{\chapternumberline {11}স্বাভাবিক নিষ্পাদন}{193}{chapter*.1169}%
+\contentsline {section}{\numberline {11.1}বিধি ও নিষ্পাদন}{193}{section*.1170}%
+\contentsline {section}{\numberline {11.2}বচনমূলক বিধি}{194}{section*.1173}%
+\contentsline {subsection}{$\land $-এর বিধি}{194}{section*.1174}%
+\contentsline {subsection}{$\lor $-এর বিধি}{194}{section*.1175}%
+\contentsline {subsection}{$\mathbin {\rightarrow }$-এর বিধি}{194}{section*.1176}%
+\contentsline {subsection}{$\lnot $-এর বিধি}{194}{section*.1177}%
+\contentsline {subsection}{$\bot $-এর বিধি}{195}{section*.1178}%
+\contentsline {section}{\numberline {11.3}পরিমাণসূচকের বিধি}{195}{section*.1179}%
+\contentsline {subsection}{$\lforall $-এর বিধি}{195}{section*.1180}%
+\contentsline {subsection}{$\lexists $-এর বিধি}{196}{section*.1182}%
+\contentsline {section}{\numberline {11.4}নিষ্পাদন}{197}{section*.1183}%
+\contentsline {section}{\numberline {11.5}নিষ্পাদন-এর উদাহরণ}{199}{section*.1191}%
+\contentsline {section}{\numberline {11.6}পরিমাণসূচকসহ নিষ্পাদন}{203}{section*.1198}%
+\contentsline {section}{\numberline {11.7}প্রমাণতাত্ত্বিক ধারণা}{207}{section*.1205}%
+\contentsline {section}{\numberline {11.8}নিষ্পাদনযোগ্যতা ও সঙ্গতি}{209}{section*.1234}%
+\contentsline {section}{\numberline {11.9}নিষ্পাদনযোগ্যতা ও বচনসংযোজক}{211}{section*.1247}%
+\contentsline {section}{\numberline {11.10}নিষ্পাদনযোগ্যতা ও পরিমাণসূচক}{213}{section*.1269}%
+\contentsline {section}{\numberline {11.11}বিশুদ্ধতা}{214}{section*.1280}%
+\contentsline {section}{\numberline {11.12}অভিন্নতার বিধেয়-সহ নিষ্পাদন}{220}{section*.1306}%
+\contentsline {section}{\numberline {11.13}অভিন্নতার বিধেয়-সহ বিশুদ্ধতা}{221}{section*.1311}%
+\contentsline {section}{সারাংশ}{222}{section*.1315}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{223}{section*.1316}%
+\contentsline {chapter}{\chapternumberline {12}পূর্ণতা উপপাদ্য}{226}{chapter*.1372}%
+\contentsline {section}{\numberline {12.1}ভূমিকা}{226}{section*.1373}%
+\contentsline {section}{\numberline {12.2}প্রমাণের রূপরেখা}{227}{section*.1374}%
+\contentsline {section}{\numberline {12.3}পূর্ণ সঙ্গত বাক্য-সেট}{230}{section*.1375}%
+\contentsline {section}{\numberline {12.4}হেনকিন সম্প্রসারণ}{232}{section*.1389}%
+\contentsline {section}{\numberline {12.5}লিন্ডেনবাউমের সহায়ক উপপাদ্য}{235}{section*.1406}%
+\contentsline {section}{\numberline {12.6}একটি মডেলের নির্মাণ}{236}{section*.1410}%
+\contentsline {section}{\numberline {12.7}অভিন্নতা}{239}{section*.1438}%
+\contentsline {section}{\numberline {12.8}পূর্ণতা উপপাদ্য}{243}{section*.1473}%
+\contentsline {section}{\numberline {12.9}সংহতি উপপাদ্য}{244}{section*.1480}%
+\contentsline {section}{\numberline {12.10}সংহতি উপপাদ্যের সরাসরি প্রমাণ}{247}{section*.1494}%
+\contentsline {section}{\numberline {12.11}লোয়েনহাইম--স্কোলেম উপপাদ্য}{248}{section*.1511}%
+\contentsline {section}{সারাংশ}{249}{section*.1520}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{250}{section*.1521}%
+\contentsline {chapter}{\chapternumberline {13}প্রথম-ক্রমের যুক্তিবিদ্যার পরিসরের বাইরে}{253}{chapter*.1550}%
+\contentsline {section}{\numberline {13.1}সারসংক্ষেপ}{253}{section*.1551}%
+\contentsline {section}{\numberline {13.2}বহুজাতীয় যুক্তিবিদ্যা}{254}{section*.1552}%
+\contentsline {section}{\numberline {13.3}দ্বিতীয়-ক্রমের যুক্তিবিদ্যা}{256}{section*.1553}%
+\contentsline {section}{\numberline {13.4}উচ্চতর-ক্রমের যুক্তিবিদ্যা}{261}{section*.1565}%
+\contentsline {section}{\numberline {13.5}স্বজ্ঞাবাদী যুক্তিবিদ্যা}{264}{section*.1577}%
+\contentsline {section}{\numberline {13.6}মোডাল যুক্তিবিদ্যা}{269}{section*.1597}%
+\contentsline {section}{\numberline {13.7}অন্যান্য যুক্তিবিদ্যা}{271}{section*.1601}%
+\contentsline {part}{\partnumberline {III}টুরিং যন্ত্র}{275}{part*.1602}%
+\contentsline {chapter}{\chapternumberline {14}টুরিং-যন্ত্রের গণনা}{276}{chapter*.1603}%
+\contentsline {section}{\numberline {14.1}ভূমিকা}{276}{section*.1604}%
+\contentsline {section}{\numberline {14.2}টুরিং যন্ত্রের উপস্থাপন}{278}{section*.1610}%
+\contentsline {section}{\numberline {14.3}টুরিং যন্ত্র}{282}{section*.1621}%
+\contentsline {section}{\numberline {14.4}কনফিগারেশন ও গণনা}{284}{section*.1630}%
+\contentsline {section}{\numberline {14.5}সংখ্যার এককীয় উপস্থাপনা}{286}{section*.1651}%
+\contentsline {section}{\numberline {14.6}থামা-দশা}{290}{section*.1670}%
+\contentsline {section}{\numberline {14.7}শৃঙ্খলাবদ্ধ যন্ত্র}{291}{section*.1673}%
+\contentsline {section}{\numberline {14.8}টুরিং যন্ত্রের সংযোজন}{292}{section*.1686}%
+\contentsline {section}{\numberline {14.9}টুরিং যন্ত্রের বিভিন্ন রূপ}{295}{section*.1699}%
+\contentsline {section}{\numberline {14.10}চার্চ--টুরিং থিসিস}{298}{section*.1701}%
+\contentsline {section}{সারাংশ}{299}{section*.1704}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{300}{section*.1705}%
+\contentsline {chapter}{\chapternumberline {15}অনির্ণেয়তা}{303}{chapter*.1734}%
+\contentsline {section}{\numberline {15.1}ভূমিকা}{303}{section*.1735}%
+\contentsline {section}{\numberline {15.2}টুরিং যন্ত্রের তালিকায়ন}{305}{section*.1736}%
+\contentsline {section}{\numberline {15.3}সার্বজনীন টুরিং যন্ত্র}{308}{section*.1745}%
+\contentsline {section}{\numberline {15.4}থামার সমস্যা}{311}{section*.1761}%
+\contentsline {section}{\numberline {15.5}বৈধান্ত সমস্যা}{313}{section*.1776}%
+\contentsline {section}{\numberline {15.6}টুরিং যন্ত্রের উপস্থাপন}{314}{section*.1777}%
+\contentsline {section}{\numberline {15.7}উপস্থাপনের যাচাই}{318}{section*.1799}%
+\contentsline {section}{\numberline {15.8}বৈধান্ত সমস্যাটি অসমাধানযোগ্য}{325}{section*.1822}%
+\contentsline {section}{\numberline {15.9}ট্রাখতেনব্রোটের উপপাদ্য}{327}{section*.1832}%
+\contentsline {section}{সারাংশ}{330}{section*.1851}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{331}{section*.1852}%
+\contentsline {appendix}{\chapternumberline {A}প্রমাণ}{335}{chapter*.1879}%
+\contentsline {section}{\numberline {A.1}ভূমিকা}{335}{section*.1880}%
+\contentsline {section}{\numberline {A.2}প্রমাণ শুরু করা}{336}{section*.1881}%
+\contentsline {section}{\numberline {A.3}সংজ্ঞার ব্যবহার}{337}{section*.1882}%
+\contentsline {section}{\numberline {A.4}অনুমানের রীতি}{339}{section*.1890}%
+\contentsline {subsection}{সংযোজনের ব্যবহার}{340}{section*.1891}%
+\contentsline {subsection}{সংযোজন প্রমাণ}{340}{section*.1892}%
+\contentsline {subsection}{বিযোজন প্রমাণ}{340}{section*.1893}%
+\contentsline {subsection}{শর্তাধীন প্রমাণ}{340}{section*.1894}%
+\contentsline {subsection}{সার্বিক দাবি}{341}{section*.1895}%
+\contentsline {subsection}{ক্ষেত্রবিচারে প্রমাণ}{342}{section*.1899}%
+\contentsline {subsection}{অস্তিত্ব-দাবি প্রমাণ}{343}{section*.1904}%
+\contentsline {subsection}{অস্তিত্ব-দাবির ব্যবহার}{344}{section*.1908}%
+\contentsline {section}{\numberline {A.5}একটি উদাহরণ}{346}{section*.1912}%
+\contentsline {section}{\numberline {A.6}আরেকটি উদাহরণ}{349}{section*.1916}%
+\contentsline {section}{\numberline {A.7}স্ববিরোধের সাহায্যে প্রমাণ}{351}{section*.1920}%
+\contentsline {section}{\numberline {A.8}প্রমাণ পড়া}{355}{section*.1933}%
+\contentsline {section}{\numberline {A.9}আমি পারছি না!{}}{357}{section*.1938}%
+\contentsline {section}{\numberline {A.10}আরও পাঠসামগ্রী}{358}{section*.1943}%
+\contentsline {subsection}{উৎসাহ জোগানোর ভিডিও}{359}{section*.1944}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{359}{section*.1945}%
+\contentsline {appendix}{\chapternumberline {B}আরোহ}{360}{chapter*.1953}%
+\contentsline {section}{\numberline {B.1}ভূমিকা}{360}{section*.1954}%
+\contentsline {section}{\numberline {B.2}$\mathbb {N}$-এর উপর আরোহ}{361}{section*.1957}%
+\contentsline {section}{\numberline {B.3}প্রবল আরোহ}{364}{section*.1968}%
+\contentsline {section}{\numberline {B.4}আরোহী সংজ্ঞা}{365}{section*.1969}%
+\contentsline {section}{\numberline {B.5}গঠনগত আরোহ}{368}{section*.1980}%
+\contentsline {section}{\numberline {B.6}সম্পর্ক ও অপেক্ষক}{370}{section*.1998}%
+\contentsline {section}{\bbl@ensure@bengali {অনুশীলন}}{373}{section*.2013}%
+\contentsline {appendix}{\chapternumberline {C}জীবনী}{375}{chapter*.2026}%
+\contentsline {section}{\numberline {C.1}গেয়র্গ কান্টর}{375}{section*.2027}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{376}{section*.2030}%
+\contentsline {section}{\numberline {C.2}অ্যালোনজো চার্চ}{377}{section*.2031}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{378}{section*.2034}%
+\contentsline {section}{\numberline {C.3}গেরহার্ড গেৎসেন}{378}{section*.2035}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{379}{section*.2038}%
+\contentsline {section}{\numberline {C.4}কুর্ট গ্যোডেল}{380}{section*.2039}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{381}{section*.2042}%
+\contentsline {section}{\numberline {C.5}এমি নোয়েটার}{382}{section*.2043}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{384}{section*.2046}%
+\contentsline {section}{\numberline {C.6}বার্ট্রান্ড রাসেল}{384}{section*.2047}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{385}{section*.2050}%
+\contentsline {section}{\numberline {C.7}আলফ্রেড তার্স্কি}{386}{section*.2051}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{387}{section*.2054}%
+\contentsline {section}{\numberline {C.8}অ্যালান টুরিং}{387}{section*.2055}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{389}{section*.2058}%
+\contentsline {section}{\numberline {C.9}এর্নস্ট জার্মেলো}{390}{section*.2059}%
+\contentsline {paragraph}{\bbl@ensure@bengali {অতিরিক্ত পাঠ}}{391}{section*.2062}%
+\contentsline {appendix}{\chapternumberline {D}গ্রিক বর্ণমালা}{392}{chapter*.2063}%
+\contentsline {chapter}{পরিভাষাকোষ}{393}{section*.2064}%
+\contentsline {chapter}{\bbl@ensure@bengali {ছবির স্বীকৃতি}}{400}{chapter*.2067}%
+\contentsline {chapter}{\bbl@ensure@bengali {গ্রন্থপঞ্জি}}{402}{chapter*.2069}%
+\contentsline {chapter}{ওপেন লজিক প্রকল্প সম্পর্কে}{410}{chapter*.2071}%

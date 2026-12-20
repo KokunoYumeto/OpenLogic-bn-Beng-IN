@@ -1,0 +1,2478 @@
+{
+  "product": "slc-screen-pdf",
+  "locale": "bn",
+  "book_directory": "locale/bn/textbooks/sets-logic-computation",
+  "edition_commit": "f42061a72adeeec71ef2164ea00aa5515cfc05e7",
+  "book_commit": "7d3180a783538dce02c3657d0d1c7b2ca3031be9",
+  "files": {
+    "LICENSE.md": {
+      "bytes": 17068,
+      "sha256": "bb5e0179a1e9bdb55634a4303784cf73c297a1dcee27b92cd546bf398075531c"
+    },
+    "assets/diagrams/bijective.tikz": {
+      "bytes": 7893,
+      "sha256": "c6b3bf38943e8a2ecef195c57cbe77a2e016610ebd853fca1eba044a9c6789d5"
+    },
+    "assets/diagrams/composition.tikz": {
+      "bytes": 13841,
+      "sha256": "d712231c90796b4b2987506502723cd756fa9c5b7f4111e65284d107a79d2d4b"
+    },
+    "assets/diagrams/difference.tikz": {
+      "bytes": 4614,
+      "sha256": "c4214baef02f0261773a29b793a8221144fbe1d022ef1e753054c56080e4cdfc"
+    },
+    "assets/diagrams/function.tikz": {
+      "bytes": 9766,
+      "sha256": "0f9ad6d025a743c8b90509d7507bd88bfc6934e555175adc29d36c8ce93a04c9"
+    },
+    "assets/diagrams/injective.tikz": {
+      "bytes": 9530,
+      "sha256": "7e2a17dfe1cab68938c4eed21fe135a33c0af33895cfe386fb38f270829060c2"
+    },
+    "assets/diagrams/intersection.tikz": {
+      "bytes": 3937,
+      "sha256": "d95d0e70278ddbdc46e76f94930b6f29aedec8b91a3550338e553ba35067464c"
+    },
+    "assets/diagrams/surjective.tikz": {
+      "bytes": 7262,
+      "sha256": "324e03fb275baee81614586cadb5243deaf801050d061b9ec33d7ccebd4a282d"
+    },
+    "assets/diagrams/turing-machine.tikz": {
+      "bytes": 32195,
+      "sha256": "9bd7deae83ae88cd03ceacaec3b17bbc00b3020660dedcbded89c6fa5c4df092"
+    },
+    "assets/diagrams/union.tikz": {
+      "bytes": 5031,
+      "sha256": "f9ca5508f0bac1f848271027572c4a59a6caba3db1f2c31bdd844f5bcea3e22e"
+    },
+    "assets/logos/aboer-screen.png": {
+      "bytes": 147689,
+      "sha256": "7ac519ac6da7b0509b38093e28fb362b8328b64718e07788abdf5c68852bbc8c"
+    },
+    "assets/logos/openlogic-logo-bw.pdf": {
+      "bytes": 1084,
+      "sha256": "1c5933c487dbe3f804474ee439e1e189c8547e608ed4eef0edeb21f6981db8d0"
+    },
+    "assets/logos/ti-screen.pdf": {
+      "bytes": 13591,
+      "sha256": "082cd4b5f5350404327d31bdce81bbfb24c2cfa961c97b23e145bf23edf5ab92"
+    },
+    "assets/photos/README.md": {
+      "bytes": 1351,
+      "sha256": "8c24a313830fe66d4bf010c26f0e5e8fd149ace67d036bff0030e20de52393c1"
+    },
+    "assets/photos/cantor-georg/README.md": {
+      "bytes": 489,
+      "sha256": "460249fa567aec90d366c749e3a7c8baaf41f8f6d4d02c8670b338bbb8fd3261"
+    },
+    "assets/photos/cantor-georg/cantor-georg-credit.tex": {
+      "bytes": 196,
+      "sha256": "56bf0d795187692806afcfbb1232e01159b6ecb92c0e092713b5879d9fd3ae44"
+    },
+    "assets/photos/cantor-georg/cantor-georg-large.png": {
+      "bytes": 415275,
+      "sha256": "4b883398c2121f31feded13228b3ff22bbbefb97c1bee3f59df19c2009d4d4e2"
+    },
+    "assets/photos/cantor-georg/cantor-georg-small.png": {
+      "bytes": 77681,
+      "sha256": "fcf2d6e515dad4fdec9adab876fdf46532af5234931cd105520ac80cf951fce8"
+    },
+    "assets/photos/church-alonzo/README.md": {
+      "bytes": 796,
+      "sha256": "ed366ae571cf7611b5ab3d7b1e7c8f10a432fa6b8a26871f2b2d7538428171d0"
+    },
+    "assets/photos/church-alonzo/church-alonzo-credit.tex": {
+      "bytes": 508,
+      "sha256": "b1f035bc45c7b40b7ee9c602ff82c07586e50dd1aa8a3339171e5fc9e8d7870e"
+    },
+    "assets/photos/church-alonzo/church-alonzo-large.png": {
+      "bytes": 618615,
+      "sha256": "d810d4962253f8068fba85723b644c6d18481aaa231600e8a130f2663e49aa61"
+    },
+    "assets/photos/church-alonzo/church-alonzo-small.png": {
+      "bytes": 56666,
+      "sha256": "41a708886ccdfdac8e84ddaaef2216e1bd5de312b13dd4cf398bfd3122e94144"
+    },
+    "assets/photos/gentzen-gerhard/README.md": {
+      "bytes": 389,
+      "sha256": "8fc3a02eea02599381c3b6c0b5c514a78848ae0ddffd1f0a4731aa1b73a5f32a"
+    },
+    "assets/photos/gentzen-gerhard/gentzen-gerhard-credit.tex": {
+      "bytes": 80,
+      "sha256": "913f32e3c521c3e72a7016725f6dd87b4845d4e8a69356f49189af1245482f6d"
+    },
+    "assets/photos/gentzen-gerhard/gentzen-gerhard-large.png": {
+      "bytes": 419479,
+      "sha256": "1ee39542a56bcf6b72ca4fa9c18fa4871f1a163de1b573c7ae41968bfbb1723a"
+    },
+    "assets/photos/gentzen-gerhard/gentzen-gerhard-small.png": {
+      "bytes": 47868,
+      "sha256": "07d24ee7434628022d6493ded9ed72ffb7de82f8ff7051508e6630a77cc19d13"
+    },
+    "assets/photos/goedel-kurt/README.md": {
+      "bytes": 938,
+      "sha256": "1909c563312d73cec23e6911652479374bfde86b05e6bac738e32acf6a3b22af"
+    },
+    "assets/photos/goedel-kurt/goedel-kurt-credit.tex": {
+      "bytes": 656,
+      "sha256": "c90a039e10829f9d85e0a17d985f411a5bf8efd0e7861bc1103f63becb7321a9"
+    },
+    "assets/photos/goedel-kurt/goedel-kurt-large.png": {
+      "bytes": 881707,
+      "sha256": "b3399afe71e30f67828ffb9e456bda42068d8648df04e94e64384c8c84c13ea4"
+    },
+    "assets/photos/goedel-kurt/goedel-kurt-small.png": {
+      "bytes": 81226,
+      "sha256": "5fb344771a18ba62b9b77d9a0478afe364c6758f961c5f2d2852f9a6cec34e4e"
+    },
+    "assets/photos/noether-emmy/README.md": {
+      "bytes": 506,
+      "sha256": "18e8652a9eae7ce6fce3fd4fda2577872c007946e05f5cfe0dd9deb56a155ddd"
+    },
+    "assets/photos/noether-emmy/noether-emmy-credit.tex": {
+      "bytes": 408,
+      "sha256": "0d73a266dd1d12e6afe7c970a86c3d5f939652610348ff0c50eba2f5df9777b0"
+    },
+    "assets/photos/noether-emmy/noether-emmy-large.png": {
+      "bytes": 520249,
+      "sha256": "e5286b0a1840854ba1708ecce3895fa4d91dd09cf3b8e2e5189e8eb49a34ecd9"
+    },
+    "assets/photos/noether-emmy/noether-emmy-small.png": {
+      "bytes": 66783,
+      "sha256": "024677f0d153f8151b3b61d3587ffe5e46eb823b2148a70dc2eb297a72de3bff"
+    },
+    "assets/photos/peter-rozsa/README.md": {
+      "bytes": 380,
+      "sha256": "ca52da86f686c57f0ecb355872ccd83f89b060018c4c341d37e4d370b3048ef7"
+    },
+    "assets/photos/robinson-julia/README.md": {
+      "bytes": 543,
+      "sha256": "fbeb72e3f5b84f0760ee0b0071654061123cf15634fccba605fcc73835e0548e"
+    },
+    "assets/photos/russell-bertrand/README.md": {
+      "bytes": 547,
+      "sha256": "7a6a78ef118f2515bd6412453faf30f24f3837dee47cb1e2dcf7eb6411614c7d"
+    },
+    "assets/photos/russell-bertrand/russell-bertrand-credit.tex": {
+      "bytes": 238,
+      "sha256": "e3a94c92dd793a7af81d0605c67a9f62596fa5fa6761c93e518ed5eb4a0687c0"
+    },
+    "assets/photos/russell-bertrand/russell-bertrand-large.png": {
+      "bytes": 705436,
+      "sha256": "423814a0701ba0e0c60757e291540706326122aaf11cd5a39b6cefabc6c9deac"
+    },
+    "assets/photos/russell-bertrand/russell-bertrand-small.png": {
+      "bytes": 65629,
+      "sha256": "9a8a753a5b39e1cce4676134971f9c07aaee1b805e4b263fd64217053d7080a6"
+    },
+    "assets/photos/tarski-alfred/README.md": {
+      "bytes": 571,
+      "sha256": "aeac17a1fa1ec88f7487b184ac6efeb06268403d1f2c0f44784bd36cecc5ea69"
+    },
+    "assets/photos/tarski-alfred/tarski-alfred-credit.tex": {
+      "bytes": 471,
+      "sha256": "f33a0851891e4d4e4690aad4757225f70395d3014d07c441189a1d3b71bafede"
+    },
+    "assets/photos/tarski-alfred/tarski-alfred-large.png": {
+      "bytes": 619047,
+      "sha256": "0387d5fc13950cd34aec6c0de766c8bfee3bcb4ee58b6e1911fd9c418dc46453"
+    },
+    "assets/photos/tarski-alfred/tarski-alfred-small.png": {
+      "bytes": 65037,
+      "sha256": "68bfa6a270f1e95ead76c667bf2ac39f4a6ab446206026ae6dda41f31ab0ad77"
+    },
+    "assets/photos/turing-alan/README.md": {
+      "bytes": 596,
+      "sha256": "4fe9fff31ca7024c7a0dc55942b93d4722aaa650f2d0199b0800f8c01f7c0288"
+    },
+    "assets/photos/turing-alan/turing-alan-credit.tex": {
+      "bytes": 325,
+      "sha256": "07a38ecb47dfd20f6a62d2bb9318e024deb3804fe7d249ba0f8fb2c5f80f9928"
+    },
+    "assets/photos/turing-alan/turing-alan-large.png": {
+      "bytes": 254797,
+      "sha256": "e724109a38dcb1785e2b503b3059e209b45f79b2770e6fbedf78cdb0b421c213"
+    },
+    "assets/photos/turing-alan/turing-alan-small.png": {
+      "bytes": 64966,
+      "sha256": "a59dc606caa27c4614d40151e736f356017c656e241e3c63098b06fb9fe83e56"
+    },
+    "assets/photos/zermelo-ernst/README.md": {
+      "bytes": 657,
+      "sha256": "9485bdcf86f4ad1ce01efc2066403eb54eef6f971443aedd4aa0dedfd17bf787"
+    },
+    "assets/photos/zermelo-ernst/zermelo-ernst-credit.tex": {
+      "bytes": 361,
+      "sha256": "b996e8f70e635feee7289d541b4d6389d72ae0baa295e91a4572090ad0713616"
+    },
+    "assets/photos/zermelo-ernst/zermelo-ernst-large.png": {
+      "bytes": 627711,
+      "sha256": "ceecb2f1eb18a60c3a9bf8e284b89e7a79bd14c35fe3fae2b2bca80921abae51"
+    },
+    "assets/photos/zermelo-ernst/zermelo-ernst-small.png": {
+      "bytes": 73183,
+      "sha256": "cd83b5a8ca694fee7d3f77aa01b8a428279226d5084dd34f6f4a0be34ec0a6cc"
+    },
+    "assets/portraits/LICENSE.md": {
+      "bytes": 591,
+      "sha256": "b81f750dff1e0e95f740a119dcae0f70bcb79b5888554c544f9956dcacf187f4"
+    },
+    "assets/portraits/README.md": {
+      "bytes": 1860,
+      "sha256": "519b9325566f44d69e40a2f580cefe707e044330aaa0f2835cf2ee62e7cf4aca"
+    },
+    "assets/portraits/cantor-circle.pdf": {
+      "bytes": 422747,
+      "sha256": "fa571a4b9cbbe5e9926dd4f1da82a1f0d4a23567ce9c47ad805403dc7836762e"
+    },
+    "assets/portraits/goedel-circle.pdf": {
+      "bytes": 418998,
+      "sha256": "c4eb7e2c8d974c8f8b08532c09072c2c86f0dd35c5c72d4a97cb86f2290b94b6"
+    },
+    "assets/portraits/noether-circle.pdf": {
+      "bytes": 418334,
+      "sha256": "03e7a5be0b89e68dc6cd5abe3002db857af8fff4eca727c9d8749a50df32209e"
+    },
+    "assets/portraits/skolem-circle.pdf": {
+      "bytes": 418101,
+      "sha256": "637f3df3470a275313c22123ccaf96bb033cc2c041644ab30221ee7188a6df6d"
+    },
+    "assets/portraits/turing-circle.pdf": {
+      "bytes": 420140,
+      "sha256": "9044863e5efe19abacd8097e9dfb3266d45797626945082333acb65897ea0b6c"
+    },
+    "bib/natbib-oup.bst": {
+      "bytes": 30142,
+      "sha256": "4d4c270e756cf495d1ca07faa95a69b698737aa3083b976a9752336ae4a1c580"
+    },
+    "bib/open-logic.bib": {
+      "bytes": 34704,
+      "sha256": "7123e60c0c35c6aea9c42a16f9dc9bf0b6d10ee530dae77f47c36312341d3f30"
+    },
+    "include/open-logic-chapter.tex": {
+      "bytes": 865,
+      "sha256": "b7c56fcf068804920944aec3f83b9b2b76d1c3e0ce4d3536837b670425538035"
+    },
+    "include/open-logic-part.tex": {
+      "bytes": 817,
+      "sha256": "159ab7dc9aba109f49dff927380416666f0a0c9f350b84145fc5e7567e9f48cd"
+    },
+    "include/open-logic-section.tex": {
+      "bytes": 877,
+      "sha256": "ec19546024e721960520d46aec3005ad4473b683700e1666c1a71f7d94de2de0"
+    },
+    "locale/bn/bib/open-logic-local-additions.bib": {
+      "bytes": 315,
+      "sha256": "d61e5da2d74bf127edd6f41e25501b63423c9d57cb85c0966a4953ff6d665136"
+    },
+    "locale/bn/content/first-order-logic/beyond/beyond.tex": {
+      "bytes": 1449,
+      "sha256": "eb7551568f8934ac853146739b4e5f11ab3a67c205b8fa8882ac08e34b704b26"
+    },
+    "locale/bn/content/first-order-logic/beyond/higher-order-logic.tex": {
+      "bytes": 13151,
+      "sha256": "526305e07f7c76c7961f6fb460c0c28c134bbbecd0fbdd947d1023abc70ed519"
+    },
+    "locale/bn/content/first-order-logic/beyond/introduction.tex": {
+      "bytes": 5665,
+      "sha256": "f4ed3d0945cde20f1bb6ebfbf90ece3d8300027a513b410904cf8917deb8b2ba"
+    },
+    "locale/bn/content/first-order-logic/beyond/intuitionistic-logic.tex": {
+      "bytes": 21450,
+      "sha256": "d0436f6dec0e6ce72d609844650aeed0690f7208d6889e0a74e6c72bdb5aba8e"
+    },
+    "locale/bn/content/first-order-logic/beyond/many-sorted-logic.tex": {
+      "bytes": 7105,
+      "sha256": "a265768174acee44cb21144c4f199e390e78fbdadd30a6f3a1dc5ed6c139c5a1"
+    },
+    "locale/bn/content/first-order-logic/beyond/modal-logics.tex": {
+      "bytes": 9193,
+      "sha256": "a8ea7a3667c274181378c2354bb262186d8fecbe67f2e744cd7639c3b865e918"
+    },
+    "locale/bn/content/first-order-logic/beyond/other-logics.tex": {
+      "bytes": 4453,
+      "sha256": "2cb3c545950c4687783da3a047a0fcf0bb79896cdd00e30b812460ad71ddde33"
+    },
+    "locale/bn/content/first-order-logic/beyond/second-order-logic.tex": {
+      "bytes": 25095,
+      "sha256": "8493dfae1d8e6e874b3455fa53b86bc703a5f0d999c40dc5064fe9ee774eab4a"
+    },
+    "locale/bn/content/first-order-logic/completeness/compactness-direct.tex": {
+      "bytes": 9146,
+      "sha256": "e0cd7f7bbad468f8e255aab57209e4553759e6706f619b882d2bfb253c5792f4"
+    },
+    "locale/bn/content/first-order-logic/completeness/compactness.tex": {
+      "bytes": 15008,
+      "sha256": "c7f3aede586ffa6a0be2386e9f27b0f93e2e7b7446d15a233f153c6d0e014534"
+    },
+    "locale/bn/content/first-order-logic/completeness/complete-consistent-sets.tex": {
+      "bytes": 11843,
+      "sha256": "2c1cecd8fa4dd607661dd803531ebc809abb1ca467a6b613bb9b3a24a2404ea8"
+    },
+    "locale/bn/content/first-order-logic/completeness/completeness-thm.tex": {
+      "bytes": 7699,
+      "sha256": "98a68a396ddbae7c21a5193f0bf603b270c9efdea2b745be6303296f978b0560"
+    },
+    "locale/bn/content/first-order-logic/completeness/completeness.tex": {
+      "bytes": 691,
+      "sha256": "e84a554ede086bf560eda8ede7ecc178f8080a0ebafa6c72e6bdfe07a88d480d"
+    },
+    "locale/bn/content/first-order-logic/completeness/construction-of-model.tex": {
+      "bytes": 16848,
+      "sha256": "9937566ce33903285cf9360a7373a9f7627df05d916b5af4ddfc55d29650d2f5"
+    },
+    "locale/bn/content/first-order-logic/completeness/downward-ls.tex": {
+      "bytes": 4634,
+      "sha256": "4cb8225c204b4737623357b5588ca92e6791f23a353213eaf9f9805b651b9039"
+    },
+    "locale/bn/content/first-order-logic/completeness/henkin-expansions.tex": {
+      "bytes": 12995,
+      "sha256": "2782412782af552b7e95f90e330f03c6b1ad4df8dbaeb63e51e0d3ff644364e8"
+    },
+    "locale/bn/content/first-order-logic/completeness/identity.tex": {
+      "bytes": 11288,
+      "sha256": "c6d38a21d381b926690666ec6fa675c7caa6eda1dfba12a9295344cbd30c3e79"
+    },
+    "locale/bn/content/first-order-logic/completeness/introduction.tex": {
+      "bytes": 7362,
+      "sha256": "b86a44f9ac670a8b242151fcb2c2478f23674a565e7a1a6473640b3e2beef0f0"
+    },
+    "locale/bn/content/first-order-logic/completeness/lindenbaums-lemma.tex": {
+      "bytes": 6437,
+      "sha256": "ee20c5996cf2c128abb7b7ebbf731165fca491e63eb3787475ef81f50ed73310"
+    },
+    "locale/bn/content/first-order-logic/completeness/outline.tex": {
+      "bytes": 16468,
+      "sha256": "d31539f9ee64ab62285a849b91a402cd08dbfae83d87da37c3cf210cc882e10b"
+    },
+    "locale/bn/content/first-order-logic/first-order-logic.tex": {
+      "bytes": 2722,
+      "sha256": "9e83cd636268f23a1c4d05e16458376025531e5363924264b1d7138b70af1b26"
+    },
+    "locale/bn/content/first-order-logic/introduction/first-order-logic.tex": {
+      "bytes": 9840,
+      "sha256": "122fd2a525310cf2219bf554812902d4fd3d938674140ca332f7104d5f6b95b7"
+    },
+    "locale/bn/content/first-order-logic/introduction/formulas.tex": {
+      "bytes": 7590,
+      "sha256": "41a5b251a8f1dca9cbd4cd132a3d1f3386df75eeced0a7fcd27db34f3f388aac"
+    },
+    "locale/bn/content/first-order-logic/introduction/introduction.tex": {
+      "bytes": 517,
+      "sha256": "caad0076eeb26da6227b70bdb3b2105cd026cac30133eeddf8263da65b1134b7"
+    },
+    "locale/bn/content/first-order-logic/introduction/models-theories.tex": {
+      "bytes": 7800,
+      "sha256": "5b52c39100eaadb48d015a4b287b4f54efb52c57472152fa952f50ee899d95fb"
+    },
+    "locale/bn/content/first-order-logic/introduction/satisfaction.tex": {
+      "bytes": 10480,
+      "sha256": "31a1c10d7256bc52905a78f2cc4df21a06fc0fd7308271bebbcb23440e82ae3a"
+    },
+    "locale/bn/content/first-order-logic/introduction/semantic-notions.tex": {
+      "bytes": 4789,
+      "sha256": "4251181041d338c6f7266e2a09bd0a972df65594f488a529e9eddc75515b5f15"
+    },
+    "locale/bn/content/first-order-logic/introduction/sentences.tex": {
+      "bytes": 5118,
+      "sha256": "ef368d51e4345a69787ae7bb1c87f76a7e1b2f9de51fe51cab2ff4f1302bbbed"
+    },
+    "locale/bn/content/first-order-logic/introduction/soundness-completeness.tex": {
+      "bytes": 7250,
+      "sha256": "d590f31bf21e5e69e6cffb4880075cdf2d1fae03aa979d10a643239097190fed"
+    },
+    "locale/bn/content/first-order-logic/introduction/substitution.tex": {
+      "bytes": 4375,
+      "sha256": "3b9ac7d29649192ce61efcd5beb3822b9b032d5593b6b58e8cde7d283a40974b"
+    },
+    "locale/bn/content/first-order-logic/introduction/syntax.tex": {
+      "bytes": 5601,
+      "sha256": "26f649a881e45130ad4e6123c0d98022f466c5528735f8e8cc60c1dc419debe6"
+    },
+    "locale/bn/content/first-order-logic/models-theories/expressing-props-of-structures.tex": {
+      "bytes": 5299,
+      "sha256": "59837e48cc726ceb55f30ea52f52b3e2ed4970b0bc2c8b0d866094a332b06aa7"
+    },
+    "locale/bn/content/first-order-logic/models-theories/expressing-relations.tex": {
+      "bytes": 8766,
+      "sha256": "9028dfdba27beaf75c99f177b697fe5e252ea90a7f1c146248954177a492b01c"
+    },
+    "locale/bn/content/first-order-logic/models-theories/introduction.tex": {
+      "bytes": 11058,
+      "sha256": "996deeb461afc7f0d1b5be132a7b3b86e67a2df818b086aeb729b8ffb7241531"
+    },
+    "locale/bn/content/first-order-logic/models-theories/models-theories.tex": {
+      "bytes": 420,
+      "sha256": "206a836cce2e3e5ca5e2aea68750f36706b008d414917d2228ae544731ba0a1a"
+    },
+    "locale/bn/content/first-order-logic/models-theories/set-theory.tex": {
+      "bytes": 14334,
+      "sha256": "408789aeb64207a79cdc0128f086515c179ee12716b143b4d854b4d603efe70e"
+    },
+    "locale/bn/content/first-order-logic/models-theories/size-of-structures.tex": {
+      "bytes": 3446,
+      "sha256": "b6228c695c95cf5157c7b7b2735550210eeb7e315060de5808e8eb3b59e10e2c"
+    },
+    "locale/bn/content/first-order-logic/models-theories/theories.tex": {
+      "bytes": 10821,
+      "sha256": "684626c520aa88d88d906ec4437017729cbaf764de6374435f7ead78f0a1d369"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/derivations.tex": {
+      "bytes": 5671,
+      "sha256": "c6bdd56ae1e471f32ea339620b1ceb98bf71820bb3756d00b8b2dbba01c0168f"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/identity.tex": {
+      "bytes": 4709,
+      "sha256": "a21e40074d38b2aba16db2faedf6eb0544224fb3724fa0f4b0c636eb94090961"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/natural-deduction.tex": {
+      "bytes": 1391,
+      "sha256": "215722555bcec357d3da9a27b57c458cfa475a2c439596b3144e2ab5863cb37e"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/proof-theoretic-notions.tex": {
+      "bytes": 7556,
+      "sha256": "b399c8ec5cc6773d31b0b3bcf7bd9096959199bfff20143262bbcad13ed49bad"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/propositional-rules.tex": {
+      "bytes": 2929,
+      "sha256": "0152f7a01a56de8b360179edb65a16f1ec1f6cfa3f79bfd166d768a77533699a"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/provability-consistency.tex": {
+      "bytes": 4906,
+      "sha256": "6178e5204ed8ce85bd5148c228455a775baacce4d874a89dd1844b9d759611de"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/provability-propositional.tex": {
+      "bytes": 4640,
+      "sha256": "806284b11b02f342149a9680a1727a62ba19d4ffcbada5f13dd5225eae1526ba"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/provability-quantifiers.tex": {
+      "bytes": 2131,
+      "sha256": "d2334d585d3c7b512655f4788493591613ce63978cfab2563981cd2bcf888f53"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/proving-things-quant.tex": {
+      "bytes": 13417,
+      "sha256": "2c127019500bb8a507fc61d600d2f380488c79428e77643d11d1dd596d6ab4d7"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/proving-things.tex": {
+      "bytes": 15343,
+      "sha256": "b4eeacd15c5423279bf3a668bd3cd005e63c69c196b01d43532d706bc31d56a4"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/quantifier-rules.tex": {
+      "bytes": 5996,
+      "sha256": "49ab046d1ce0f6f8f9f570cf94a94c6d40703a3fc24f7a5dddcd216d9433537d"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/rules-and-proofs.tex": {
+      "bytes": 3665,
+      "sha256": "5847180bd3c1a07d9345dc7b40c578a52ffa1e43dba924e8b1065b5fc9e90eac"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/soundness-identity.tex": {
+      "bytes": 2364,
+      "sha256": "3afaaba4da563845ab0528fd85b6f95aa0737768cb5416104d7b06b61071c9db"
+    },
+    "locale/bn/content/first-order-logic/natural-deduction/soundness.tex": {
+      "bytes": 19180,
+      "sha256": "3f9f2bcb81cd22d78d447e23fef1fb18161bea71c40a0e4c61b4c9b13df3fc22"
+    },
+    "locale/bn/content/first-order-logic/proof-systems/axiomatic-deduction.tex": {
+      "bytes": 7632,
+      "sha256": "88c0f637e6cb6e796633ae3c6cf7e901786f9bc16d5118782192794a4d08add7"
+    },
+    "locale/bn/content/first-order-logic/proof-systems/introduction.tex": {
+      "bytes": 11046,
+      "sha256": "63ca12d66c4e84c74ba4b208b32b246041de042d978ff333244fecc1efe3f9a0"
+    },
+    "locale/bn/content/first-order-logic/proof-systems/natural-deduction.tex": {
+      "bytes": 9563,
+      "sha256": "debb3ad4caa10eb58bf27f7133a2fc59b020f8cf42850b6d8b47521fcee4f0c7"
+    },
+    "locale/bn/content/first-order-logic/proof-systems/proof-systems.tex": {
+      "bytes": 1039,
+      "sha256": "b19c0b0d8a7da88113304ae9b08ea5fb4f1a5511f448dd94c19a83a36d542c78"
+    },
+    "locale/bn/content/first-order-logic/proof-systems/sequent-calculus.tex": {
+      "bytes": 5463,
+      "sha256": "90f5248eb8a82ad489a7a21debaf62dfcd88aa740b6a3d4ed42f95507f0ee914"
+    },
+    "locale/bn/content/first-order-logic/proof-systems/tableaux.tex": {
+      "bytes": 6787,
+      "sha256": "b74c5dbda24df85eb244daf0971eddf8117e5c7611e4d0ea71edc79cc2cd2995"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/derivations.tex": {
+      "bytes": 6588,
+      "sha256": "0e8fea838a02302d648932eb1f998d3217b56d5161be7afaea9905313a0552b7"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/identity.tex": {
+      "bytes": 2969,
+      "sha256": "f7d45aaf634d01a3c6eeebfb5b9e56c3bf20835d2602972c2c6049a2da15b514"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex": {
+      "bytes": 8807,
+      "sha256": "0d66a412a6d8c16cbde7298b94d041c72340ccd02ec404e235b4d9303c6afc89"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/propositional-rules.tex": {
+      "bytes": 2079,
+      "sha256": "66f26b2650ab2eea64dc525df5d93765bab5b7a9912ac82622ca7324ed009a98"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/provability-consistency.tex": {
+      "bytes": 4977,
+      "sha256": "ef110464700973463484c2b186e8e273a6d173af08b57cf7bc750eceb81243fa"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/provability-propositional.tex": {
+      "bytes": 5348,
+      "sha256": "9306724d696dfa915bf0e446cef4c76e736fed10a38c243f6f1fb4a1755a0e5c"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/provability-quantifiers.tex": {
+      "bytes": 2258,
+      "sha256": "7010eff41af3c7d0294a27aff7edf72bb2465f5d08bfd58cce8c76d5b10d2a40"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/proving-things-quant.tex": {
+      "bytes": 6325,
+      "sha256": "d0ff88e7799fee61a53dd757c2eb7e4fae6024fde85f5f96eae48203d6c36277"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/proving-things.tex": {
+      "bytes": 16575,
+      "sha256": "aa87f66a589bf305ccdc90fa73641e96e0f473e0888ab877fff1b499f6200d2a"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/quantifier-rules.tex": {
+      "bytes": 6065,
+      "sha256": "2435dcb77bf8013d9b194932196e000336b50ee38b3de79c0112e3c6e2a6b5f6"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/rules-and-proofs.tex": {
+      "bytes": 5104,
+      "sha256": "a920c17c6674067a1f66080fdaee62d9c860bd558a0c0bc6f6e18f697830a400"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/sequent-calculus.tex": {
+      "bytes": 1555,
+      "sha256": "9d8ac625dbe57ca86f13dd957dafedaa6668de953de9ae10efeb5a55a091c34b"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/soundness-identity.tex": {
+      "bytes": 2716,
+      "sha256": "fc2b3a2c3ea6b6806266a616141a06148d491e3fb7c5a86f3c5c7ee8be9080d2"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/soundness.tex": {
+      "bytes": 26583,
+      "sha256": "c5f25ed20599b94b8da23ffc6ee33ab2b07dd015ff6be6637cecebcaf8698ffa"
+    },
+    "locale/bn/content/first-order-logic/sequent-calculus/structural-rules.tex": {
+      "bytes": 2912,
+      "sha256": "f5552ce39870cdf900419f14fef82493630164a7d734d8ef9836ba435b5652d9"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/assignments.tex": {
+      "bytes": 20522,
+      "sha256": "db4419d061413c0c34a23ebb1ccae0b35e89ca27ce427aa1f3674688c107c3d7"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/covered-structures.tex": {
+      "bytes": 3757,
+      "sha256": "1e23ebc89d6830b6de8e07e8967970ae19086b07671ac540efbf2aefb9441e6c"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/extensionality.tex": {
+      "bytes": 7790,
+      "sha256": "751a28778d64ec471b6e03f0b43f31ea09098cdbd356907880f65eb713375ca1"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/first-order-languages.tex": {
+      "bytes": 11818,
+      "sha256": "90ea07df5c5a8dace84f6558a5b590e54b63f1668af35f3a33899bc805dc749e"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/formation-sequences.tex": {
+      "bytes": 15856,
+      "sha256": "6e9f3fbf93fa5933e2730bfd1d3daef96b478a3ccb16eb5c2cca89ffe9158886"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex": {
+      "bytes": 5643,
+      "sha256": "d88ca2b3a1218d9f9e99d689ef1c0b0d9b3baf4be8f5ad644438fa3e83ef68d0"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/intro-semantics.tex": {
+      "bytes": 4609,
+      "sha256": "7197f4fd7d4e543ef00cd47a549bf6c8412c1b7548468dbcb295bbcf7cecaf28"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/intro-syntax.tex": {
+      "bytes": 2923,
+      "sha256": "5b45c2552f53391474639ab716a7a7b8aaea58e95f2da3d1fdfd9cbc7bfde950"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/main-operator.tex": {
+      "bytes": 5555,
+      "sha256": "59749d2661dbc0a2da8fd7130f517d83bab635914f5c121b59142695964df305"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/satisfaction.tex": {
+      "bytes": 24932,
+      "sha256": "f8b5361a650796467002113f6c5184cf1d514b6b992ef19f52c135dae890c1da"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/semantic-notions.tex": {
+      "bytes": 9021,
+      "sha256": "18a9c007b19acd949412f3ffaa22bcb7e87558f559ffacb102d7134ad15a0afb"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/semantics.tex": {
+      "bytes": 479,
+      "sha256": "78b35b0d10972e92a9380e1ba451baceb75df346524f188db2cce757e6fc4a0b"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/structures.tex": {
+      "bytes": 8426,
+      "sha256": "073a6773c71f3354463576db0fd23f4fa26125094c72aacee1cc0b28223e0fbb"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/subformulas.tex": {
+      "bytes": 6724,
+      "sha256": "3d0608f682de9f5f41f9d00a518bf82c4a1ea2eb9d2a648bc16b7a660de20db0"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/substitution.tex": {
+      "bytes": 7498,
+      "sha256": "0d423bde306f2970b2f762378f4f11b14e21fd77c6656f0cffbd686da578a718"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/syntax.tex": {
+      "bytes": 551,
+      "sha256": "6f59fed75bf374c61a6798d75c17f0070bc968704b94d95088acdea2fa7d7a25"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/terms-formulas.tex": {
+      "bytes": 14797,
+      "sha256": "c0c656916c1b1c256550487d35175eb7186c48111a02ea4958977d64ee77b7d3"
+    },
+    "locale/bn/content/first-order-logic/syntax-and-semantics/unique-readability.tex": {
+      "bytes": 12430,
+      "sha256": "42b4648c9e2ce955ca235d901f599afcc2534b69a55f2eef0c438958cb9d7497"
+    },
+    "locale/bn/content/history/biographies/alan-turing.tex": {
+      "bytes": 8388,
+      "sha256": "2c71718ff92dfaae0701c9be7938f0b4cc3a90e747d1f6506bfcabd0c4c66ecd"
+    },
+    "locale/bn/content/history/biographies/alfred-tarski.tex": {
+      "bytes": 5642,
+      "sha256": "4aead3e06481207c6849a64c93513f6102db99b39c9cf5cafe3958db1ad9144d"
+    },
+    "locale/bn/content/history/biographies/alonzo-church.tex": {
+      "bytes": 5417,
+      "sha256": "e26d2ce816a410d4ab5348ae37123bf3f2309cd7954d3619bc1c887d1faab39c"
+    },
+    "locale/bn/content/history/biographies/bertrand-russell.tex": {
+      "bytes": 7359,
+      "sha256": "3ae53db03b2e95c0f57eb7d7f4f0fca32284462e244f1d2ec31f74d52244b2eb"
+    },
+    "locale/bn/content/history/biographies/emmy-noether.tex": {
+      "bytes": 8276,
+      "sha256": "70fe80737b54b01427d9c55452b5d8727de37c88e3da358af947da518aa27d39"
+    },
+    "locale/bn/content/history/biographies/ernst-zermelo.tex": {
+      "bytes": 6280,
+      "sha256": "f59ee3af2226b366cb3ccbcbc35dc3a123e66ddb029449627d8d771dcc5ecc8e"
+    },
+    "locale/bn/content/history/biographies/georg-cantor.tex": {
+      "bytes": 4481,
+      "sha256": "2d7a03aa750b5aa0c1c4f695bf8089fcc9a034d24f44269a3ca9bc6984cf880a"
+    },
+    "locale/bn/content/history/biographies/gerhard-gentzen.tex": {
+      "bytes": 6952,
+      "sha256": "ed1acd8e91e0560d233c57c1f3b6b49ba31ab5c79dd8d1c09d3b5aac6ad2c519"
+    },
+    "locale/bn/content/history/biographies/kurt-goedel.tex": {
+      "bytes": 8566,
+      "sha256": "8d95ecb25254e2ea0269487de9e69a73c95bbb3194317498e39a9c2985bad3fa"
+    },
+    "locale/bn/content/methods/induction/induction-on-N.tex": {
+      "bytes": 11374,
+      "sha256": "578622d413c7e90a42bfbeed11e73cfdd06b3f1d11bdd84e7e59c8e439c6ff15"
+    },
+    "locale/bn/content/methods/induction/induction.tex": {
+      "bytes": 359,
+      "sha256": "c75f9a5a90fadb2b48d01d09913171818afbdaa00454eebc3863d85bff9522dd"
+    },
+    "locale/bn/content/methods/induction/inductive-definitions.tex": {
+      "bytes": 12314,
+      "sha256": "bfbdb40a0ee12d8641b64520442ad0a2830105d3832d9b3b3a5e5824562d1564"
+    },
+    "locale/bn/content/methods/induction/introduction.tex": {
+      "bytes": 4624,
+      "sha256": "3e4c0b54fdebc119714b9a98ef6204588427c8103f7c0301012910c0ef8edb9a"
+    },
+    "locale/bn/content/methods/induction/relations.tex": {
+      "bytes": 11456,
+      "sha256": "0382be59c1e13f0b1aa83cba7b09726b7985a0b75049e4214038364e83a3953c"
+    },
+    "locale/bn/content/methods/induction/strong-induction.tex": {
+      "bytes": 5210,
+      "sha256": "262d4ff100917a73d0df44bdcf12b941dab47bbe0547b6145501f8bf3b4fd425"
+    },
+    "locale/bn/content/methods/induction/structural-induction.tex": {
+      "bytes": 7717,
+      "sha256": "c5bf3c5db04aa74d3cf0650d2cc3d4e106eca14ae16abdb4c3707363d31080db"
+    },
+    "locale/bn/content/methods/proofs/cant-do-it.tex": {
+      "bytes": 5614,
+      "sha256": "d34907560775761c4563daafd1c23f7ec4af2e00dda33c967f85a2174f1cb17a"
+    },
+    "locale/bn/content/methods/proofs/example-1.tex": {
+      "bytes": 11713,
+      "sha256": "1c0112933d996418b08f24fbbaff2c807e59f843b7422d93bbbe94cf90d3baf2"
+    },
+    "locale/bn/content/methods/proofs/example-2.tex": {
+      "bytes": 6624,
+      "sha256": "6e3e8b0720430b0d4613d32c249a2d7dd0f8750299e633cf0f5b8ccc7c7428d5"
+    },
+    "locale/bn/content/methods/proofs/inference-patterns.tex": {
+      "bytes": 27993,
+      "sha256": "04974e290334909ce1137b9b82638462f2f56323a3f0e23a789f758315a07eb1"
+    },
+    "locale/bn/content/methods/proofs/introduction.tex": {
+      "bytes": 7394,
+      "sha256": "01da14fd4fc4f9232c3b2db193619bddb36c23bec80cd893d4616438cd62c03d"
+    },
+    "locale/bn/content/methods/proofs/proof-by-contradiction.tex": {
+      "bytes": 15698,
+      "sha256": "6bd82a8485eb1eaddc704ad99b4f67a0c01d559212d185614c343946cd37e2c6"
+    },
+    "locale/bn/content/methods/proofs/proofs.tex": {
+      "bytes": 458,
+      "sha256": "659a0a84ca18e947546db7cbcf4e31c08a34aba92362434de16c28d5e1c3e0ff"
+    },
+    "locale/bn/content/methods/proofs/reading-proofs.tex": {
+      "bytes": 7080,
+      "sha256": "f171c1469ea56894dd5cddd9a08678e5ca7432eff293e4bf666068a979ac344b"
+    },
+    "locale/bn/content/methods/proofs/resources.tex": {
+      "bytes": 2169,
+      "sha256": "ba077469b742d97f3662d94035771df51c2a3362ddd148d991cf9fcdfb0a7eff"
+    },
+    "locale/bn/content/methods/proofs/starting-proofs.tex": {
+      "bytes": 2581,
+      "sha256": "4211ec6c2ffde0d20f1f74780f1cd96e8ea890f51a82e04d0b93ad151388fc21"
+    },
+    "locale/bn/content/methods/proofs/using-definitions.tex": {
+      "bytes": 8706,
+      "sha256": "c2d461ca2037b810237e161c7923be38d278f63fef3343efb1730587714de413"
+    },
+    "locale/bn/content/open-logic-about.tex": {
+      "bytes": 3188,
+      "sha256": "7674f10be470436059740987df1aaa2f1facc2469b9fb9bbeee9ca3061121d75"
+    },
+    "locale/bn/content/reference/greek-alphabet/greek-alphabet.tex": {
+      "bytes": 1208,
+      "sha256": "332d516cef65082c18e67a1e9eb4a850a914b0cf4fe245f375b7fc48be5c0c66"
+    },
+    "locale/bn/content/sets-functions-relations/functions/composition.tex": {
+      "bytes": 4234,
+      "sha256": "36a95e40bda7caa9764feaba70207853ce2065b787ba23aa0069d514317df278"
+    },
+    "locale/bn/content/sets-functions-relations/functions/function-basics.tex": {
+      "bytes": 12084,
+      "sha256": "0281ce01b07cb4b6e9e0b6ef3d9e05b33fc11ed47c0c304ceaba09e6454a134d"
+    },
+    "locale/bn/content/sets-functions-relations/functions/function-kinds.tex": {
+      "bytes": 7046,
+      "sha256": "b28402a11217a109631a2b4f16d3a7af6212fcb75f9696ea99a58e639f065483"
+    },
+    "locale/bn/content/sets-functions-relations/functions/functions-relations.tex": {
+      "bytes": 7464,
+      "sha256": "507f5451bea9edf52ed8818490a90ffb6159ab3ff630dd2a54e71f6417ed754e"
+    },
+    "locale/bn/content/sets-functions-relations/functions/functions.tex": {
+      "bytes": 411,
+      "sha256": "25505e304c4f96ffb7d6bb28d91313b99f01e403a4a1847a5a6bb65970038d7f"
+    },
+    "locale/bn/content/sets-functions-relations/functions/inverses.tex": {
+      "bytes": 13127,
+      "sha256": "3472d01b1637fc9d1dc55baa275b062ae141e4170a1ff43e3b7de5ceb1720faa"
+    },
+    "locale/bn/content/sets-functions-relations/functions/partial-functions.tex": {
+      "bytes": 4953,
+      "sha256": "46bfe63352d4f8ee61d60868b050719a8cdb85e66b62b12541f7cd2ad300b88f"
+    },
+    "locale/bn/content/sets-functions-relations/relations/equivalence-relations.tex": {
+      "bytes": 6203,
+      "sha256": "cb5b135cc3d7fed67493863e1e1b2588a15059f4ab9b2d01b5167fdf2609b28c"
+    },
+    "locale/bn/content/sets-functions-relations/relations/graphs.tex": {
+      "bytes": 5366,
+      "sha256": "326832ae6d55b1f079344f421a6e15e9e1eb55f31fbaffa1a3c9b2252b338b41"
+    },
+    "locale/bn/content/sets-functions-relations/relations/operations.tex": {
+      "bytes": 3696,
+      "sha256": "0bef5a3fec3b729e4a222de2990d21e0e7e6404e523779d65ac884d330a1a5fe"
+    },
+    "locale/bn/content/sets-functions-relations/relations/orders.tex": {
+      "bytes": 11410,
+      "sha256": "7dc95f57e2f2ff3c591d665f14a14b8bbbec8cddd2f0fc5163d3cff9e43c90d0"
+    },
+    "locale/bn/content/sets-functions-relations/relations/relations-as-sets.tex": {
+      "bytes": 9603,
+      "sha256": "7a4caa766a16be540dcf28afed20d172f757efd65c401eb5da3442b5705d746c"
+    },
+    "locale/bn/content/sets-functions-relations/relations/relations.tex": {
+      "bytes": 389,
+      "sha256": "f1886f524d68816dd759fc926cc9254f112645ff8446a1073407dff0db84a027"
+    },
+    "locale/bn/content/sets-functions-relations/relations/special-properties.tex": {
+      "bytes": 6062,
+      "sha256": "2f8279f9a7d9f27b297f4c6cfb4dcb0686297bca0cb33c956a12145ba3488704"
+    },
+    "locale/bn/content/sets-functions-relations/relations/trees.tex": {
+      "bytes": 10100,
+      "sha256": "01494157cd9eb5754b5dc5ea199685fede24096ed959979e69b8d0864ab6df01"
+    },
+    "locale/bn/content/sets-functions-relations/sets-functions-relations.tex": {
+      "bytes": 1606,
+      "sha256": "08e7e89137cc29797bbd5122d2ad645ebda0099c5a4b27840105cb520e924a32"
+    },
+    "locale/bn/content/sets-functions-relations/sets/basics.tex": {
+      "bytes": 7827,
+      "sha256": "9149fee781ed6c9458a64a9bb3880ed737a955406aaa1ffdba9d54950ef451fb"
+    },
+    "locale/bn/content/sets-functions-relations/sets/important-sets.tex": {
+      "bytes": 4607,
+      "sha256": "c52ab4db53bb945574e37f45c858a02987971b727c8191aa860c8f3add10db66"
+    },
+    "locale/bn/content/sets-functions-relations/sets/pairs-and-products.tex": {
+      "bytes": 7551,
+      "sha256": "3e2a4b049c056d354710d339aab184ed0fe79766a135cc4e6ea8af35b5f14f88"
+    },
+    "locale/bn/content/sets-functions-relations/sets/russells-paradox.tex": {
+      "bytes": 7536,
+      "sha256": "0d535f84894b9c32e7a7db4cb70ed70a55d6000b182a137485ce63e1e6caa6ce"
+    },
+    "locale/bn/content/sets-functions-relations/sets/sets.tex": {
+      "bytes": 361,
+      "sha256": "2281c8f7e0e251170c68a4f361b6e1c55b94da5aa5df3228555c5ab8c930344f"
+    },
+    "locale/bn/content/sets-functions-relations/sets/subsets.tex": {
+      "bytes": 6369,
+      "sha256": "4103117a08bdb24b1af0e0d7b3f08cae577c5705aaceff3c4f54a95fe3cc1c16"
+    },
+    "locale/bn/content/sets-functions-relations/sets/unions-and-intersections.tex": {
+      "bytes": 9357,
+      "sha256": "40314566dc5186c6df9a85ec51bf6ac5dd74b27e7c54d58b976859097f4840e2"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/comparing-size.tex": {
+      "bytes": 12050,
+      "sha256": "b28622db85c1ee99b234995716b09430ce31d51a2b99791340f062ed5d3a5584"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/enumerability.tex": {
+      "bytes": 22752,
+      "sha256": "0e3fd0eddbcfe33a4d1d13eb26b14bda189569dca7b336394cff4da77bad6148"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/equinumerous-sets.tex": {
+      "bytes": 6961,
+      "sha256": "2507058962598c31adc4884550771e157b34a9c81867b3759fcd309a0ff623e3"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/introduction.tex": {
+      "bytes": 2205,
+      "sha256": "53f17e041540abec48729357a27e8cf9921386d8ccf5ca13b364945f2b96c294"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/non-enumerability.tex": {
+      "bytes": 16358,
+      "sha256": "e2d969b4bd89fd22a233070eaf8249fdb28aac091f0c21411de7b02f182b3327"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/pairing-alt.tex": {
+      "bytes": 7604,
+      "sha256": "43cf8846ee9b71d9c6f34513a1c466cda8608c41aa8293a7764494550b8a0e0d"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/pairing.tex": {
+      "bytes": 7793,
+      "sha256": "40a485a3e66e68363b7242a2b3383252e5b707f00340163b6116ce118d25628f"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/reduction.tex": {
+      "bytes": 9966,
+      "sha256": "969c23304ec912e5b399c760ccb5afe171c2e22d02609dd865047bd77fc02948"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/schroder-bernstein.tex": {
+      "bytes": 3500,
+      "sha256": "f1837bce071f503fa0eb61ae266c99bbb150ddaf025510cff4bfeaf1f7df4e28"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/size-of-sets.tex": {
+      "bytes": 1300,
+      "sha256": "806922e00fa0dbe4a1687ef9ba847511677b44ee04000f5ba87baedcbe1b4f34"
+    },
+    "locale/bn/content/sets-functions-relations/size-of-sets/zig-zag.tex": {
+      "bytes": 6374,
+      "sha256": "2a58d184639fd594f842685082f8bfa730f255cff030f1e1c19305a8a341735a"
+    },
+    "locale/bn/content/turing-machines/machines-computations/church-turing-thesis.tex": {
+      "bytes": 4328,
+      "sha256": "d016563349ee01278e3f2b5acb053e0e1632e5b78ebbbf85abcef1a03ceadc5a"
+    },
+    "locale/bn/content/turing-machines/machines-computations/combining-machines.tex": {
+      "bytes": 12077,
+      "sha256": "eb9b1c930eff0a7e9932e434ad6b4fc5cd8182c3ba1bae87e225458f4e1236e2"
+    },
+    "locale/bn/content/turing-machines/machines-computations/configuration.tex": {
+      "bytes": 7734,
+      "sha256": "75dcad192b349e06cc82dcf716fee34bfc95a379037fb59b1fc8cebc12277c1a"
+    },
+    "locale/bn/content/turing-machines/machines-computations/disciplined-machines.tex": {
+      "bytes": 6919,
+      "sha256": "91390c895ac220e207370153ebd77448322e81ff04dd01511f75a1ec53985e4a"
+    },
+    "locale/bn/content/turing-machines/machines-computations/halting-states.tex": {
+      "bytes": 4957,
+      "sha256": "472c38433e7569211aa138e37d6ecaba04ffa0b7e786b3d417ddec5cde62578a"
+    },
+    "locale/bn/content/turing-machines/machines-computations/introduction.tex": {
+      "bytes": 13853,
+      "sha256": "7cd76b007ccd2ab72f76a52cc83600e1cb08a1bf820a527c502d70751da9e1b0"
+    },
+    "locale/bn/content/turing-machines/machines-computations/machines-computations.tex": {
+      "bytes": 529,
+      "sha256": "336523a28fac894a54c2b4b60977ad4b0059cfa72763f74cf17b4501e15cc9c8"
+    },
+    "locale/bn/content/turing-machines/machines-computations/representing-tms.tex": {
+      "bytes": 20818,
+      "sha256": "175b473d3d6ac8703eae730b1083ad605be0ffb524adabcfd93d363ea6aa650e"
+    },
+    "locale/bn/content/turing-machines/machines-computations/turing-machines.tex": {
+      "bytes": 4161,
+      "sha256": "2098f4bee56ecbe4f1582c4665ef70eaef8821980fdf95baead1b741ee74253e"
+    },
+    "locale/bn/content/turing-machines/machines-computations/unary-numbers.tex": {
+      "bytes": 15830,
+      "sha256": "5ae7783f95c82cb1d0899d238a1cf3dce6d56816a7cfbf990c2c42dc63f3ce51"
+    },
+    "locale/bn/content/turing-machines/machines-computations/variants.tex": {
+      "bytes": 9649,
+      "sha256": "823866ebe381b47ce7b0e6152c2b12439cbda4a5351a7742d3a3326961a3b9a7"
+    },
+    "locale/bn/content/turing-machines/turing-machines.tex": {
+      "bytes": 281,
+      "sha256": "12fa2f606318ec83e7353ff4f47259cadf5aea53cab9fabc692d43d31429617e"
+    },
+    "locale/bn/content/turing-machines/undecidability/decision-problem.tex": {
+      "bytes": 4355,
+      "sha256": "402e4617f886960b30975661338ee89acc31ce986293ebbe7fff8ebecbca2f1c"
+    },
+    "locale/bn/content/turing-machines/undecidability/enumerating-tms.tex": {
+      "bytes": 12012,
+      "sha256": "76ad12987296e750783651e4288fbfe4c3601ed9a597951970c41544a4134955"
+    },
+    "locale/bn/content/turing-machines/undecidability/halting-problem.tex": {
+      "bytes": 11546,
+      "sha256": "898dd642785d61e20459a0ffb7b7eec109e97a66f3bc365f7fd7128796965adc"
+    },
+    "locale/bn/content/turing-machines/undecidability/introduction.tex": {
+      "bytes": 11622,
+      "sha256": "b3c0bbd8b01a2efa100bcf506d8f0c11e8d3d0fca62459159a12cbf95227c4df"
+    },
+    "locale/bn/content/turing-machines/undecidability/representing-tms.tex": {
+      "bytes": 13396,
+      "sha256": "ca5aaae5e838e5640402faeb675dbf123e7dad350af4aa74ecd053b43639e5c3"
+    },
+    "locale/bn/content/turing-machines/undecidability/trakhtenbrot.tex": {
+      "bytes": 17730,
+      "sha256": "123c4903f9e276bbc4145a48f036ce76b90bf884db04632fbc06dbcfdb76c15f"
+    },
+    "locale/bn/content/turing-machines/undecidability/undecidability.tex": {
+      "bytes": 480,
+      "sha256": "01f879c750eb0d98e4bd2c617c09df6a562239511acb924ec690f3cfbf643d06"
+    },
+    "locale/bn/content/turing-machines/undecidability/universal-tm.tex": {
+      "bytes": 14644,
+      "sha256": "21490a7b3fdee77ad4e2782f26a57269af3137decc8e285123ca194b825d813a"
+    },
+    "locale/bn/content/turing-machines/undecidability/unsolvability-decision-problem.tex": {
+      "bytes": 7835,
+      "sha256": "af05a006bfa86186ad64b68ff3161884d071991b0e5be4db3ef754f66ff22415"
+    },
+    "locale/bn/content/turing-machines/undecidability/verification.tex": {
+      "bytes": 21032,
+      "sha256": "612dfbb2ef365b5dc2417384b346e065881d1edef8a9c4bdee5741787af485a9"
+    },
+    "locale/bn/fonts/FONT_DERIVATION.md": {
+      "bytes": 1398,
+      "sha256": "04f58ddc0713db40bf97c3341467e7606bb6a084992e8ad296b7a81fe35361d2"
+    },
+    "locale/bn/fonts/NOTO-LICENSE.txt": {
+      "bytes": 5224,
+      "sha256": "e32f96f41ac0716274169461d2685b9ea70bf3de8bfe846d063063e71e03de99"
+    },
+    "locale/bn/fonts/Noto-fonts-LICENSE.txt": {
+      "bytes": 4377,
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb"
+    },
+    "locale/bn/fonts/NotoSerifBengali-Bold.ttf": {
+      "bytes": 258728,
+      "sha256": "f752131cd292f3e0fd7a25c8fc86f5424062bc06e29f6dfadcb3c09ff4881dd0"
+    },
+    "locale/bn/fonts/NotoSerifBengali-Regular.ttf": {
+      "bytes": 263780,
+      "sha256": "04935aea18655c451d05b1d4bb5bdc835226a221663f89a2ecfbcfdc4483e399"
+    },
+    "locale/bn/fonts/OLPBengaliSerif-Bold.ttf": {
+      "bytes": 609024,
+      "sha256": "06d2e5a1566db0b2ca3ab326b2843f2cc81483e34ab057ca112cb3c4c87de412"
+    },
+    "locale/bn/fonts/OLPBengaliSerif-Regular.ttf": {
+      "bytes": 611632,
+      "sha256": "59cbc9d9efa120ec908eec4ef2287bac4d7baa9768b0f6b6c8d21db4885c9ee3"
+    },
+    "locale/bn/open-logic-config.sty": {
+      "bytes": 14635,
+      "sha256": "a9813499a1a9676bfdfc7a33092175e41c6fafc5f98830219a9afe9c6006f78c"
+    },
+    "locale/bn/open-logic-heading-adapter.sty": {
+      "bytes": 1403,
+      "sha256": "cc5cb4a9aba4d77a0d603fa4d7006b544163ab866729a98e1d9f4554ab0dd852"
+    },
+    "locale/bn/open-logic-layout-preamble.tex": {
+      "bytes": 1365,
+      "sha256": "08c943478cb05abc7056968a45059557383ea4e24ac080e0fe07d4852a5649ea"
+    },
+    "locale/bn/open-logic-locale.sty": {
+      "bytes": 4526,
+      "sha256": "9aee4c071c63f939773a7a3b50ebaf24fbf28bc7dc6e15386a1cc46fb24fd6a0"
+    },
+    "locale/bn/open-logic-native-helpers.sty": {
+      "bytes": 1508,
+      "sha256": "d6306470b448d9f81dfa4c7c7c2dc7cf1cea2f369d57626b55e6ca2f57848721"
+    },
+    "locale/bn/open-logic-reference-ui.sty": {
+      "bytes": 3299,
+      "sha256": "a04615aeb0528f95222a7d9a9a7d495ac4268ce3f66a8909f6c709cdad18e3bb"
+    },
+    "locale/bn/open-logic-remaining-layout.sty": {
+      "bytes": 740,
+      "sha256": "6d715be8cd28c8eacecfabff8dc266dda28a16f140bb918c17d85a36a793df71"
+    },
+    "locale/bn/photocredits/cantor-georg-credit.tex": {
+      "bytes": 251,
+      "sha256": "f798ad861695670edad4fcac8e68bcc5b112f9d44f2d2ec3e600f2d4b279a10c"
+    },
+    "locale/bn/photocredits/church-alonzo-credit.tex": {
+      "bytes": 790,
+      "sha256": "d7fac0b710e2a8779ea6131bd10409e56f3287c7f52742c99eebe7b0487739ac"
+    },
+    "locale/bn/photocredits/gentzen-gerhard-credit.tex": {
+      "bytes": 140,
+      "sha256": "30f9c29e5398613778d09839c7cf371f51ca07958262727b5ed1800afa1f918a"
+    },
+    "locale/bn/photocredits/goedel-kurt-credit.tex": {
+      "bytes": 1014,
+      "sha256": "438e4ab0411b72b94b2e597558bff1a099f3ab6f6a0c3a21ec9bed783feb68fb"
+    },
+    "locale/bn/photocredits/noether-emmy-credit.tex": {
+      "bytes": 541,
+      "sha256": "a1dae05871fe0fe6787308f4477ecf1116e4bfb0ebb50b37791315e549838ee7"
+    },
+    "locale/bn/photocredits/peter-rozsa-credit.tex": {
+      "bytes": 177,
+      "sha256": "608a460c88790b44f144e9c09be8f711aeff75c9d90a77366789195a7c7956ec"
+    },
+    "locale/bn/photocredits/robinson-julia-credit.tex": {
+      "bytes": 515,
+      "sha256": "776afd5cb023fb1ec2cffd6dfbb2696fffb26d79666017de88d0e0070ea1d523"
+    },
+    "locale/bn/photocredits/russell-bertrand-credit.tex": {
+      "bytes": 294,
+      "sha256": "af39b0cc5506a685e35bbfaff512548eb60f8bfa3fa054c776c234298249c843"
+    },
+    "locale/bn/photocredits/tarski-alfred-credit.tex": {
+      "bytes": 831,
+      "sha256": "b4ed320b8d27e806ab4d31c19b5229cad40becbd0eadf4f65ea466c532a63121"
+    },
+    "locale/bn/photocredits/turing-alan-credit.tex": {
+      "bytes": 431,
+      "sha256": "c632b3b203d857c5401e0ebdc0d824c5438884e03f388a3705ce711e06c42b2b"
+    },
+    "locale/bn/photocredits/zermelo-ernst-credit.tex": {
+      "bytes": 412,
+      "sha256": "3cb417c80a43470696ba4144bd45b47d5e73af79c88eb5d57551968a4cb4d3ae"
+    },
+    "locale/bn/textbooks/sets-logic-computation/LICENSE.md": {
+      "bytes": 17068,
+      "sha256": "bb5e0179a1e9bdb55634a4303784cf73c297a1dcee27b92cd546bf398075531c"
+    },
+    "locale/bn/textbooks/sets-logic-computation/OFL.txt": {
+      "bytes": 4882,
+      "sha256": "bec17cee6412788db45fd2644b301afbc99cc5d372ddd3345dc4a7bfdefb9f04"
+    },
+    "locale/bn/textbooks/sets-logic-computation/SLCBnSTIXtxexs.pfb": {
+      "bytes": 3620,
+      "sha256": "2baa0b8b05726abeffd730945e860d6a4282799b803000b82b9da14ecc613045"
+    },
+    "locale/bn/textbooks/sets-logic-computation/SLCMathTrialNewTXMI.pfb": {
+      "bytes": 8479,
+      "sha256": "1c12f708dc5bd58250c73c405d1382f1428c70a78d94b62045caa97015c366a2"
+    },
+    "locale/bn/textbooks/sets-logic-computation/SLCMathTrialtxexas.pfb": {
+      "bytes": 1698,
+      "sha256": "e836bc5aec7249eed5acfeccefecf503f7e2ea9978dd984a3547a7992b3eb811"
+    },
+    "locale/bn/textbooks/sets-logic-computation/SLCMathTrialtxmiaX.pfb": {
+      "bytes": 2677,
+      "sha256": "20fd6a693cd6b40d43707b51e278d9e8e91be1da7b6b4d7905c9ef72bfa0be2c"
+    },
+    "locale/bn/textbooks/sets-logic-computation/SLCMathTrialtxsym.pfb": {
+      "bytes": 4325,
+      "sha256": "d05dc854c53b49888ebf93db462c1d912ccce174d7f57ae527dff2cea2c3bacc"
+    },
+    "locale/bn/textbooks/sets-logic-computation/SLCMathTrialtxsys.pfb": {
+      "bytes": 8469,
+      "sha256": "a0fe3a588f80e3f63c5efb455a3c5ef41ec4e9de9a81cae94207ebdff4c5736b"
+    },
+    "locale/bn/textbooks/sets-logic-computation/STIX-MATH-CREDITS.md": {
+      "bytes": 1439,
+      "sha256": "42ef90723fbd97d3f4ab58b07c5e6f1d62b8185ba228cecdca3c6bc6988266af"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/BOONDOX-README.txt": {
+      "bytes": 2385,
+      "sha256": "01d13c8ded10d7e4263aa1332419858abff73927b0a4f74e35e860c0e31ae5cd"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/Baskervaldx-NOTICE.txt": {
+      "bytes": 1640,
+      "sha256": "74d9aa36af078672f9d0c82edafe7c4935411fb171defc232cd825d8e491d5ee"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/CM-BRIGHT-LICENSE.txt": {
+      "bytes": 692,
+      "sha256": "3e98388339c7b7ca37581b9fdde2808777b11ba7408cdc2483841a64db7da002"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/CM-SUPER-README.txt": {
+      "bytes": 9630,
+      "sha256": "8d5eaaae218d4330992b506cd080ddac5a91382103b697eb3d1456957c8a68fe"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/GPL-2.0.txt": {
+      "bytes": 17992,
+      "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/GUST-FONT-LICENSE.txt": {
+      "bytes": 1377,
+      "sha256": "49ea6cb9257bbee0a3979c48a774cd221550ac1c20c95549efe45fc99cc18050"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/HFBRIGHT-README.txt": {
+      "bytes": 2920,
+      "sha256": "977a16ee771cb1799aa61e6ddb2419606a1e46e45bbdc30c6d448f04ecfd9967"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/LATIN-MODERN-README.txt": {
+      "bytes": 33548,
+      "sha256": "7cac4a4a78985ccb1ed429bb2eddf32eeb2e413c94493c7b268385bb7b525250"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/LPPL-1.3c.txt": {
+      "bytes": 19106,
+      "sha256": "5f05fcf6ef25a6c31bccd2df7c0c46b23107bbeb2ce5cdba74efb5cc357f4dbb"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/MR-SLC-FONT-CREDITS.md": {
+      "bytes": 5274,
+      "sha256": "c4b7525bffe863bf245f521fbc53b665b729dc5bffc2e32804956217e6ee2ff4"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/STIX-Two-Math-OFL.txt": {
+      "bytes": 4882,
+      "sha256": "bec17cee6412788db45fd2644b301afbc99cc5d372ddd3345dc4a7bfdefb9f04"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/STIX_Font_License_2010.txt": {
+      "bytes": 5181,
+      "sha256": "dca4874677776fbccd50b83f5c2a395f8292a04eaea73fba66abfb0caced19d4"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/TX-FONTS-COPYRIGHT.txt": {
+      "bytes": 572,
+      "sha256": "339ed0e30e6fe614a7a677f1c77e6d0736a7822b23c2a43cc046fac43bb80d63"
+    },
+    "locale/bn/textbooks/sets-logic-computation/font-notices/URW-PALLADIO-NOTICE.txt": {
+      "bytes": 475,
+      "sha256": "b0199b93ec7030f437c3c2cf5039789c11ba52e21ea064223448fc2553b4f707"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-newtx-unicode.map": {
+      "bytes": 459,
+      "sha256": "ec53c375b6f1b3a9d1822fdd843fe1f4e180fd6b0fbd5bad194390625481737a"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-stix-NewTXMI.cmap": {
+      "bytes": 996,
+      "sha256": "a89f52a75916e47c8f23dbd0069e1f3308d9e48c65a99cc47b0848ae13a90298"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-stix-txexs.cmap": {
+      "bytes": 574,
+      "sha256": "68459678f7182ad88d32b4a214589f67d43077a81af25a6e566a8739fdbe3b77"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-stix-txmiaX.cmap": {
+      "bytes": 406,
+      "sha256": "43c772fefd2d66d1acbc81a44732726eaf2989516d45ff8b4cf7f8e12c2c0c41"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-stix-txsym.cmap": {
+      "bytes": 582,
+      "sha256": "d9bf546be4509967593933ced3fd830eb29bdfd76096b2a54cb887481dd188f4"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-txexas.cmap": {
+      "bytes": 365,
+      "sha256": "70d08f95a9d9ac2a58d30dc80bd2d38ca81367163eb7f6bad291a7ad9e0d411a"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-txsyc.cmap": {
+      "bytes": 388,
+      "sha256": "33e56e30b336de09f85868d67ae9e221b8cfc96678b12c863d64e267801db52d"
+    },
+    "locale/bn/textbooks/sets-logic-computation/fonts/bn-slc-txsys.cmap": {
+      "bytes": 1037,
+      "sha256": "5fc9498c0cb853fec4c3c557af7eb3273bad4fcd2e4e06ade73530bf2cc26f94"
+    },
+    "locale/bn/textbooks/sets-logic-computation/illustrations/CantorChapter.png": {
+      "bytes": 112660,
+      "sha256": "d7271522700bf222f6a7618d36630753c0ba0ff8224097817b3694e0b8a41dc0"
+    },
+    "locale/bn/textbooks/sets-logic-computation/illustrations/GodelChapter.png": {
+      "bytes": 103992,
+      "sha256": "766d57f88c263b51a82d5557cbf05b4d5b1481ec791a17dbd387ba2a69556ed3"
+    },
+    "locale/bn/textbooks/sets-logic-computation/illustrations/NoetherChapter.png": {
+      "bytes": 104855,
+      "sha256": "18b892188e7e512dbf358fa99bce08bcc9290cae6453f7f4b8142f90779121b2"
+    },
+    "locale/bn/textbooks/sets-logic-computation/illustrations/SkolemChapter.png": {
+      "bytes": 106596,
+      "sha256": "a60e50fc747e58b0baa0af56a77e65065fd48d3951aa2fd2e3df199e8cf7d83e"
+    },
+    "locale/bn/textbooks/sets-logic-computation/illustrations/TuringChapter.png": {
+      "bytes": 111949,
+      "sha256": "b6bc553fc022939436e4aef07bee3016ec902c2eb06be85c22a0ca6a1d2cc098"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/glossary-adapter.tex": {
+      "bytes": 192,
+      "sha256": "064e6173fe766e5abd7fcf78dc0011bb7783977776a0090fac95cd7bd1b83795"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/glossary.tex": {
+      "bytes": 33060,
+      "sha256": "cc013dedb8471fbfe35f04c1de0fb3fa18ebe0f65413408858340d3782585b77"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/preface.tex": {
+      "bytes": 31055,
+      "sha256": "f2de6f2375b3e848fb03f540f6839bd8c6acc2e37f47af6b6cefe166cd91bf76"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-1.tex": {
+      "bytes": 3290,
+      "sha256": "14d5d6e874568101a8ad6e4e7988eab73f78f037f0a3944341eb7f070a36056d"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-10.tex": {
+      "bytes": 4472,
+      "sha256": "9f2ef909496ae7966fc583e4483d3bf619ee9021db86bd85dd8543096a002714"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-11.tex": {
+      "bytes": 4552,
+      "sha256": "a5fdd2dd47605c3a852689935d7db14360fb90359e13006b36a718f3a068b163"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-12.tex": {
+      "bytes": 4775,
+      "sha256": "ff881d6204b04dd8fd4da3fe9c8b4e08c5456c25eda678bb3b8f1acb93be2518"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-14.tex": {
+      "bytes": 4816,
+      "sha256": "2fd9434d4f831ef10c000ee9aa2856632838e95673e2aaec76410b0e11cde0a0"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-15.tex": {
+      "bytes": 4214,
+      "sha256": "b3e2216b807ab62968478606a211d38292aae8d02861d0c43d1c01c95119a121"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-2.tex": {
+      "bytes": 4023,
+      "sha256": "4f287c2c31c7e9905743345340da83d2db214fe3989b43900bb4fe441936fc98"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-3.tex": {
+      "bytes": 3165,
+      "sha256": "3a9c3da7aaeda7d197cc405f682bdd9f0758835461486558eb1e01532f3fe8ca"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-4.tex": {
+      "bytes": 4938,
+      "sha256": "cc794c38571c34bf375f2b1b6c23f483ddd92c83c024973a891fb73e9d454873"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-6.tex": {
+      "bytes": 2955,
+      "sha256": "522d44e5c87578c764acb98d07892760efdc5b8d1b85d755c5161e85a4dc18f0"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-7.tex": {
+      "bytes": 3294,
+      "sha256": "1eda03148d63a937ccf161b92b64c32a42a3dc8b9ba936ed7a21a9146b105f60"
+    },
+    "locale/bn/textbooks/sets-logic-computation/include/summary-8.tex": {
+      "bytes": 4270,
+      "sha256": "3ce3d633fcbac89329cb4956637dc87d05e3f4687f15b1be981e2f247b86853d"
+    },
+    "locale/bn/textbooks/sets-logic-computation/nowidow.dtx": {
+      "bytes": 7670,
+      "sha256": "a7899d2a640abbba93a02b3d9da4bf55206293a922962aeb752eea87aee9b7d9"
+    },
+    "locale/bn/textbooks/sets-logic-computation/nowidow.ins": {
+      "bytes": 2311,
+      "sha256": "a52f243af2240761d63dc15c3260e1a7b97860695dca758fb085e15fe15f763c"
+    },
+    "locale/bn/textbooks/sets-logic-computation/nowidow.sty": {
+      "bytes": 1779,
+      "sha256": "510a3f62dc3ce70fd256ae720251ecc871cffc397198e7cc98815c4213e5a83a"
+    },
+    "locale/bn/textbooks/sets-logic-computation/olpkit-after-olp.tex": {
+      "bytes": 2046,
+      "sha256": "9d6e537bb0d86ecda776537e5d228efba9d2bb6f71183e99b59229c9f3ed5f7c"
+    },
+    "locale/bn/textbooks/sets-logic-computation/olpkit-before-class.tex": {
+      "bytes": 137,
+      "sha256": "c1db0923dc023db580d3f985bd762783069a931c0bff9c196589b2f5187e8c57"
+    },
+    "locale/bn/textbooks/sets-logic-computation/olpkit-before-olp.tex": {
+      "bytes": 446,
+      "sha256": "603b6009acb4b1bb665cad89263d355c6189a4098d1b54c2ef106dbebad367a0"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-config.sty": {
+      "bytes": 915,
+      "sha256": "718104b8004f0ca54c01c6e6b4d11cdef699c310442f1be71395c6a1ecb393e8"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-displays.sty": {
+      "bytes": 2284,
+      "sha256": "7157f9d087e4c781505e93c1587f5231415e26e44133b9cdfe6eae06a678b529"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-envs.sty": {
+      "bytes": 46,
+      "sha256": "9f68f3c88ec48e89c8a8923f840fa96b9c2b9e12d755bd7275bebb840db6f6df"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-layout.sty": {
+      "bytes": 4881,
+      "sha256": "fe2e1a02c0eb73538bf3e63635b56904c86c8894122d95abeb27a123c7af09e4"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-metadata.tex": {
+      "bytes": 6328,
+      "sha256": "c1fc97f295e2899ba51829b3a11585314d99cf75f0857486b75fbdd2281cac67"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-print-bn.xmpdata": {
+      "bytes": 656,
+      "sha256": "61808c7054138beb9693155db3381fc0aaafd51f20bea1e030cbc7e2e3a181bf"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-print-cover.tex": {
+      "bytes": 2853,
+      "sha256": "d9a247ceb292647e71c030e6c1bfc35227bc53f746e2041056e513d744b5f77d"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-print.tex": {
+      "bytes": 1462,
+      "sha256": "acf043e2921cf672902b326d891571428d7bc5e638dde7fce9216a42dcd5da33"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-screen-bn.xmpdata": {
+      "bytes": 656,
+      "sha256": "61808c7054138beb9693155db3381fc0aaafd51f20bea1e030cbc7e2e3a181bf"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc-screen.tex": {
+      "bytes": 1979,
+      "sha256": "185d4759d45462c07f196245150a64027ea3770e0f27aac1ab425008944adc09"
+    },
+    "locale/bn/textbooks/sets-logic-computation/slc.tex": {
+      "bytes": 2458,
+      "sha256": "e41c08e52bd5d14e5e9a99aa11f7acc8684a4bdfb011d92e7b3d8245fc90824b"
+    },
+    "open-logic-config.sty": {
+      "bytes": 50435,
+      "sha256": "76af3674c68139572b71de9908d690700cd7e324d221d649930ecda020935724"
+    },
+    "open-logic-locale.sty": {
+      "bytes": 5093,
+      "sha256": "64d5ad8d6cfbdea609ae31a93c92c8b9f2aff680a76383148d76cffb2662cebc"
+    },
+    "sty/bpextra.sty": {
+      "bytes": 193,
+      "sha256": "84a3738910ad1eb1960ddb70b5f7cd458f027a9ff912912a56f0c7325832e322"
+    },
+    "sty/bussproofs-extra.sty": {
+      "bytes": 9351,
+      "sha256": "4b678f8c9b57fdb270ed12aeac66b9da234b99956c685d4c1fd1def14575caf2"
+    },
+    "sty/open-logic-book-envs.sty": {
+      "bytes": 5504,
+      "sha256": "b3ae7d0525abebea87a05bc3501d730b6d1eadd0f4d790135c73d27458f21391"
+    },
+    "sty/open-logic-book.cls": {
+      "bytes": 16638,
+      "sha256": "9b74749e890929ba027385db1a6022ac9affc235cd46cf3d53837b9fe17d89b3"
+    },
+    "sty/open-logic-debug.sty": {
+      "bytes": 1587,
+      "sha256": "394fafe5d28498f099b8c2eb168f8b8769d2b7ad27b4fb76ecd236f214f9e073"
+    },
+    "sty/open-logic-defer.sty": {
+      "bytes": 4936,
+      "sha256": "303d1930a644e77e6a8ba2071e86b4c9ea031ab5927cff4afc21337f427099f3"
+    },
+    "sty/open-logic-formulas.sty": {
+      "bytes": 1570,
+      "sha256": "e423085b198e355af8bbffea36afd511528eca67089cafb88f97b224a9242011"
+    },
+    "sty/open-logic-referencing.sty": {
+      "bytes": 3241,
+      "sha256": "70b8b92d71ebf121794f886d1a495a543aaf6bb732ecbad7730bfed9d4def837"
+    },
+    "sty/open-logic-selective.sty": {
+      "bytes": 4089,
+      "sha256": "85c9d7bfe98984922692681fbb16d784e99d33da6c1ead2e44b89a5048c93503"
+    },
+    "sty/open-logic-tokenize.sty": {
+      "bytes": 4166,
+      "sha256": "e6b0287892308cff1effa7475894dbaef3a10dd0ed0769b7d2c768f9079387c2"
+    },
+    "sty/open-logic.sty": {
+      "bytes": 11121,
+      "sha256": "b95737087a1335ea81cb737ee74926f9e0ae451ffc8a0578886208e609d34eef"
+    },
+    "sty/ptolemaicastronomy.sty": {
+      "bytes": 2919,
+      "sha256": "450f79a006fbf105046f366f31d4243d6b8a4903783d8ae05717c4106c9aad85"
+    }
+  },
+  "sources": {
+    "olp": {
+      "commit": "a699128f273f258ed289b7219c29db3a037c4877",
+      "manifest_sha256": "aeeada6f3536b00f6cee71e95e18e1a33288c604ea268200743641da4f87ed06"
+    },
+    "photos": {
+      "commit": "81c1990df896568410b452fea68b81cbb6ce46fa",
+      "manifest_sha256": "a34d50abc10c7bb3bf56f2b95a4c6462e9c7b26d8d9a8fa6fcf59f495f067d10"
+    },
+    "portraits": {
+      "commit": "1a92d54a0bf964d35b5300f45f1830749c462544",
+      "manifest_sha256": "104b22a26e2fa7c1758cfea478180aca8f26814526a6ab2a204aab2223d87030"
+    },
+    "slc": {
+      "commit": "6178f32f61645f3b62ef621b4c5a88f8e67778ad",
+      "manifest_sha256": "4c2ac6ae3400f6805124eea54ee9e55aebfae6c1e2b1d34d30d964510da07adb"
+    }
+  },
+  "units": [
+    {
+      "english_fill": false,
+      "id": "OLP-0001",
+      "path": "content/open-logic-about.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0004",
+      "path": "content/sets-functions-relations/sets/sets.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0005",
+      "path": "content/sets-functions-relations/sets/basics.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0006",
+      "path": "content/sets-functions-relations/sets/subsets.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0007",
+      "path": "content/sets-functions-relations/sets/important-sets.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0008",
+      "path": "content/sets-functions-relations/sets/unions-and-intersections.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0009",
+      "path": "content/sets-functions-relations/sets/pairs-and-products.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0010",
+      "path": "content/sets-functions-relations/sets/russells-paradox.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0012",
+      "path": "content/sets-functions-relations/relations/relations-as-sets.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0014",
+      "path": "content/sets-functions-relations/relations/special-properties.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0015",
+      "path": "content/sets-functions-relations/relations/equivalence-relations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0016",
+      "path": "content/sets-functions-relations/relations/orders.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0017",
+      "path": "content/sets-functions-relations/relations/graphs.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0018",
+      "path": "content/sets-functions-relations/relations/trees.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0019",
+      "path": "content/sets-functions-relations/relations/operations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0020",
+      "path": "content/sets-functions-relations/functions/functions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0021",
+      "path": "content/sets-functions-relations/functions/function-basics.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0022",
+      "path": "content/sets-functions-relations/functions/function-kinds.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0023",
+      "path": "content/sets-functions-relations/functions/functions-relations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0024",
+      "path": "content/sets-functions-relations/functions/inverses.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0025",
+      "path": "content/sets-functions-relations/functions/composition.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0026",
+      "path": "content/sets-functions-relations/functions/partial-functions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0028",
+      "path": "content/sets-functions-relations/size-of-sets/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0029",
+      "path": "content/sets-functions-relations/size-of-sets/enumerability.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0030",
+      "path": "content/sets-functions-relations/size-of-sets/zig-zag.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0031",
+      "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0032",
+      "path": "content/sets-functions-relations/size-of-sets/pairing-alt.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0033",
+      "path": "content/sets-functions-relations/size-of-sets/non-enumerability.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0034",
+      "path": "content/sets-functions-relations/size-of-sets/reduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0035",
+      "path": "content/sets-functions-relations/size-of-sets/equinumerous-sets.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0036",
+      "path": "content/sets-functions-relations/size-of-sets/comparing-size.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0037",
+      "path": "content/sets-functions-relations/size-of-sets/schroder-bernstein.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0063",
+      "path": "content/first-order-logic/proof-systems/proof-systems.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0064",
+      "path": "content/first-order-logic/proof-systems/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0065",
+      "path": "content/first-order-logic/proof-systems/sequent-calculus.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0066",
+      "path": "content/first-order-logic/proof-systems/natural-deduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0067",
+      "path": "content/first-order-logic/proof-systems/tableaux.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0068",
+      "path": "content/first-order-logic/proof-systems/axiomatic-deduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0069",
+      "path": "content/first-order-logic/sequent-calculus/sequent-calculus.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0070",
+      "path": "content/first-order-logic/sequent-calculus/rules-and-proofs.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0071",
+      "path": "content/first-order-logic/sequent-calculus/propositional-rules.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0072",
+      "path": "content/first-order-logic/sequent-calculus/quantifier-rules.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0073",
+      "path": "content/first-order-logic/sequent-calculus/structural-rules.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0074",
+      "path": "content/first-order-logic/sequent-calculus/derivations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0075",
+      "path": "content/first-order-logic/sequent-calculus/proving-things.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0076",
+      "path": "content/first-order-logic/sequent-calculus/proving-things-quant.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0077",
+      "path": "content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0078",
+      "path": "content/first-order-logic/sequent-calculus/provability-consistency.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0079",
+      "path": "content/first-order-logic/sequent-calculus/provability-propositional.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0080",
+      "path": "content/first-order-logic/sequent-calculus/provability-quantifiers.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0081",
+      "path": "content/first-order-logic/sequent-calculus/soundness.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0082",
+      "path": "content/first-order-logic/sequent-calculus/identity.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0083",
+      "path": "content/first-order-logic/sequent-calculus/soundness-identity.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0084",
+      "path": "content/first-order-logic/natural-deduction/natural-deduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0085",
+      "path": "content/first-order-logic/natural-deduction/rules-and-proofs.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0086",
+      "path": "content/first-order-logic/natural-deduction/propositional-rules.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0087",
+      "path": "content/first-order-logic/natural-deduction/quantifier-rules.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0088",
+      "path": "content/first-order-logic/natural-deduction/derivations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0089",
+      "path": "content/first-order-logic/natural-deduction/proving-things.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0090",
+      "path": "content/first-order-logic/natural-deduction/proving-things-quant.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0091",
+      "path": "content/first-order-logic/natural-deduction/proof-theoretic-notions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0092",
+      "path": "content/first-order-logic/natural-deduction/provability-consistency.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0093",
+      "path": "content/first-order-logic/natural-deduction/provability-propositional.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0094",
+      "path": "content/first-order-logic/natural-deduction/provability-quantifiers.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0095",
+      "path": "content/first-order-logic/natural-deduction/soundness.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0096",
+      "path": "content/first-order-logic/natural-deduction/identity.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0097",
+      "path": "content/first-order-logic/natural-deduction/soundness-identity.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0126",
+      "path": "content/first-order-logic/completeness/completeness.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0127",
+      "path": "content/first-order-logic/completeness/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0128",
+      "path": "content/first-order-logic/completeness/outline.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0129",
+      "path": "content/first-order-logic/completeness/complete-consistent-sets.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0130",
+      "path": "content/first-order-logic/completeness/henkin-expansions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0131",
+      "path": "content/first-order-logic/completeness/lindenbaums-lemma.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0132",
+      "path": "content/first-order-logic/completeness/construction-of-model.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0133",
+      "path": "content/first-order-logic/completeness/identity.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0134",
+      "path": "content/first-order-logic/completeness/completeness-thm.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0135",
+      "path": "content/first-order-logic/completeness/compactness.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0136",
+      "path": "content/first-order-logic/completeness/compactness-direct.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0137",
+      "path": "content/first-order-logic/completeness/downward-ls.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0138",
+      "path": "content/first-order-logic/first-order-logic.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0139",
+      "path": "content/first-order-logic/introduction/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0140",
+      "path": "content/first-order-logic/introduction/first-order-logic.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0141",
+      "path": "content/first-order-logic/introduction/syntax.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0142",
+      "path": "content/first-order-logic/introduction/formulas.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0143",
+      "path": "content/first-order-logic/introduction/satisfaction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0144",
+      "path": "content/first-order-logic/introduction/sentences.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0145",
+      "path": "content/first-order-logic/introduction/semantic-notions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0146",
+      "path": "content/first-order-logic/introduction/substitution.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0147",
+      "path": "content/first-order-logic/introduction/models-theories.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0148",
+      "path": "content/first-order-logic/introduction/soundness-completeness.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0149",
+      "path": "content/first-order-logic/syntax-and-semantics/syntax.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0150",
+      "path": "content/first-order-logic/syntax-and-semantics/intro-syntax.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0151",
+      "path": "content/first-order-logic/syntax-and-semantics/first-order-languages.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0152",
+      "path": "content/first-order-logic/syntax-and-semantics/terms-formulas.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0153",
+      "path": "content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0154",
+      "path": "content/first-order-logic/syntax-and-semantics/main-operator.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0155",
+      "path": "content/first-order-logic/syntax-and-semantics/subformulas.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0156",
+      "path": "content/first-order-logic/syntax-and-semantics/formation-sequences.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0157",
+      "path": "content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0158",
+      "path": "content/first-order-logic/syntax-and-semantics/substitution.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0159",
+      "path": "content/first-order-logic/syntax-and-semantics/semantics.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0160",
+      "path": "content/first-order-logic/syntax-and-semantics/intro-semantics.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0161",
+      "path": "content/first-order-logic/syntax-and-semantics/structures.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0162",
+      "path": "content/first-order-logic/syntax-and-semantics/covered-structures.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0163",
+      "path": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0164",
+      "path": "content/first-order-logic/syntax-and-semantics/assignments.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0165",
+      "path": "content/first-order-logic/syntax-and-semantics/extensionality.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0166",
+      "path": "content/first-order-logic/syntax-and-semantics/semantic-notions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0167",
+      "path": "content/first-order-logic/models-theories/models-theories.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0168",
+      "path": "content/first-order-logic/models-theories/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0169",
+      "path": "content/first-order-logic/models-theories/expressing-props-of-structures.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0170",
+      "path": "content/first-order-logic/models-theories/theories.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0171",
+      "path": "content/first-order-logic/models-theories/expressing-relations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0172",
+      "path": "content/first-order-logic/models-theories/set-theory.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0173",
+      "path": "content/first-order-logic/models-theories/size-of-structures.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0174",
+      "path": "content/first-order-logic/beyond/beyond.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0175",
+      "path": "content/first-order-logic/beyond/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0176",
+      "path": "content/first-order-logic/beyond/many-sorted-logic.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0177",
+      "path": "content/first-order-logic/beyond/second-order-logic.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0178",
+      "path": "content/first-order-logic/beyond/higher-order-logic.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0179",
+      "path": "content/first-order-logic/beyond/intuitionistic-logic.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0180",
+      "path": "content/first-order-logic/beyond/modal-logics.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0181",
+      "path": "content/first-order-logic/beyond/other-logics.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0252",
+      "path": "content/turing-machines/turing-machines.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0253",
+      "path": "content/turing-machines/machines-computations/machines-computations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0254",
+      "path": "content/turing-machines/machines-computations/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0255",
+      "path": "content/turing-machines/machines-computations/representing-tms.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0256",
+      "path": "content/turing-machines/machines-computations/turing-machines.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0257",
+      "path": "content/turing-machines/machines-computations/configuration.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0258",
+      "path": "content/turing-machines/machines-computations/unary-numbers.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0259",
+      "path": "content/turing-machines/machines-computations/halting-states.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0260",
+      "path": "content/turing-machines/machines-computations/disciplined-machines.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0261",
+      "path": "content/turing-machines/machines-computations/combining-machines.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0262",
+      "path": "content/turing-machines/machines-computations/variants.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0263",
+      "path": "content/turing-machines/machines-computations/church-turing-thesis.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0264",
+      "path": "content/turing-machines/undecidability/undecidability.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0265",
+      "path": "content/turing-machines/undecidability/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0266",
+      "path": "content/turing-machines/undecidability/enumerating-tms.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0267",
+      "path": "content/turing-machines/undecidability/universal-tm.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0268",
+      "path": "content/turing-machines/undecidability/halting-problem.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0269",
+      "path": "content/turing-machines/undecidability/decision-problem.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0270",
+      "path": "content/turing-machines/undecidability/representing-tms.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0271",
+      "path": "content/turing-machines/undecidability/verification.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0272",
+      "path": "content/turing-machines/undecidability/unsolvability-decision-problem.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0273",
+      "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0602",
+      "path": "content/methods/proofs/proofs.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0603",
+      "path": "content/methods/proofs/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0604",
+      "path": "content/methods/proofs/starting-proofs.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0605",
+      "path": "content/methods/proofs/using-definitions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0606",
+      "path": "content/methods/proofs/inference-patterns.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0607",
+      "path": "content/methods/proofs/example-1.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0608",
+      "path": "content/methods/proofs/example-2.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0609",
+      "path": "content/methods/proofs/proof-by-contradiction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0610",
+      "path": "content/methods/proofs/reading-proofs.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0611",
+      "path": "content/methods/proofs/cant-do-it.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0612",
+      "path": "content/methods/proofs/resources.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0613",
+      "path": "content/methods/induction/induction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0614",
+      "path": "content/methods/induction/introduction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0615",
+      "path": "content/methods/induction/induction-on-N.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0616",
+      "path": "content/methods/induction/strong-induction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0617",
+      "path": "content/methods/induction/inductive-definitions.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0618",
+      "path": "content/methods/induction/structural-induction.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0619",
+      "path": "content/methods/induction/relations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0622",
+      "path": "content/history/biographies/georg-cantor.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0623",
+      "path": "content/history/biographies/alonzo-church.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0624",
+      "path": "content/history/biographies/gerhard-gentzen.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0625",
+      "path": "content/history/biographies/kurt-goedel.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0626",
+      "path": "content/history/biographies/emmy-noether.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0629",
+      "path": "content/history/biographies/bertrand-russell.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0630",
+      "path": "content/history/biographies/alfred-tarski.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0631",
+      "path": "content/history/biographies/alan-turing.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0632",
+      "path": "content/history/biographies/ernst-zermelo.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0641",
+      "path": "content/reference/greek-alphabet/greek-alphabet.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0719",
+      "path": "content/sets-functions-relations/relations/relations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0720",
+      "path": "content/sets-functions-relations/sets-functions-relations.tex",
+      "state": "current"
+    },
+    {
+      "english_fill": false,
+      "id": "OLP-0722",
+      "path": "content/sets-functions-relations/size-of-sets/size-of-sets.tex",
+      "state": "current"
+    }
+  ],
+  "base_role": "Locale and earlier course revisions. The distributed book files are identified by their individual SHA-256 values."
+}

@@ -1,23 +1,62 @@
-% ---------------------------------------------------------------------------
-% Names for cross-references.
-% The texts use \zcref and \zcpageref. These lines work with both versions of
-% sty/open-logic.sty. If it loads zref-clever, the names are declared below
-% and the \crefname lines in the files of this translation have no effect.
-% If it loads cleveref, \zcref is passed on to cleveref.
-\ifdefined\zcsetup
-\providecommand*\crefname[3]{}
-\providecommand*\Crefname[3]{}
-\providecommand*\crefformat[2]{}
-\providecommand*\Crefformat[2]{}
-\providecommand*\crefpairconjunction{}
-\providecommand*\crefmiddleconjunction{}
-\providecommand*\creflastconjunction{}
-\providecommand*\crefpairgroupconjunction{}
-\providecommand*\crefmiddlegroupconjunction{}
-\providecommand*\creflastgroupconjunction{}
-\providecommand*\crefrangeconjunction{}
+% বাংলা অনুবাদের স্থায়ী পাঠ
+
+\setlocalecaption{bengali}{photocredits}{ছবির স্বীকৃতি}
+\setlocalecaption{bengali}{history}{ঐতিহাসিক টীকা}
+\setlocalecaption{bengali}{reading}{অতিরিক্ত পাঠ}
+\setlocalecaption{bengali}{appendix}{পরিশিষ্ট}
+\setlocalecaption{bengali}{appendices}{পরিশিষ্ট}
+
+\setlocalecaption{bengali}{theorem}{উপপাদ্য}
+\setlocalecaption{bengali}{example}{উদাহরণ}
+\setlocalecaption{bengali}{definition}{সংজ্ঞা}
+\setlocalecaption{bengali}{lemma}{সহায়ক উপপাদ্য}
+\setlocalecaption{bengali}{proposition}{প্রস্তাব}
+\setlocalecaption{bengali}{corollary}{অনুসিদ্ধান্ত}
+\setlocalecaption{bengali}{problem}{অনুশীলন}
+\setlocalecaption{bengali}{problems}{অনুশীলন}
+\setlocalecaption{bengali}{remark}{মন্তব্য}
+\setlocalecaption{bengali}{axiom}{স্বতঃসিদ্ধ}
+\setlocalecaption{bengali}{note}{টীকা}
+\setlocalecaption{bengali}{case}{ক্ষেত্র}
+\setlocalecaption{bengali}{convention}{রীতি}
+
+\setlocalecaption{bengali}{OLP}{ওপেন লজিক প্রকল্প}
+\setlocalecaption{bengali}{OLT}{ওপেন লজিক পাঠ}
+\setlocalecaption{bengali}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
+\setlocalecaption{bengali}{license}{ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক লাইসেন্স}
+\setlocalecaption{bengali}{instigator}{উদ্যোক্তা}
+\setlocalecaption{bengali}{editorialboard}{সম্পাদনা পর্ষদ}
+\setlocalecaption{bengali}{contributors}{অবদানকারীরা}
+
+\setlocalecaption{bengali}{contents}{সূচিপত্র}
+\setlocalecaption{bengali}{chapter}{অধ্যায়}
+\setlocalecaption{bengali}{part}{ভাগ}
+\setlocalecaption{bengali}{figure}{চিত্র}
+\setlocalecaption{bengali}{table}{সারণি}
+\setlocalecaption{bengali}{listfigure}{চিত্রসূচি}
+\setlocalecaption{bengali}{listtable}{সারণিসূচি}
+\setlocalecaption{bengali}{proof}{প্রমাণ}
+\setlocalecaption{bengali}{abstract}{সারাংশ}
+\setlocalecaption{bengali}{bib}{গ্রন্থপঞ্জি}
+\setlocalecaption{bengali}{ref}{গ্রন্থপঞ্জি}
+\setlocalecaption{bengali}{index}{নির্ঘণ্ট}
+\setlocalecaption{bengali}{glossary}{পরিভাষাকোষ}
+
+% babel sets the fixed texts of a language that it loads from its locale files
+% inside a language switch. The address of the source has to stay without it.
+\babelensure[exclude=\OLTlinkname]{bengali}
+
+% Names for cross-references. The texts use \zcref and \zcpageref.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section, and a paragraph that of a paragraph.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=paragraph,subparagraph=paragraph}}}
 \zcDeclareLanguage[variants={nom,obj,gen,loc}]{bengali}
 \zcsetup{cap=false,lang=bengali}
+% A range in the text (\zcref[range]) stays a range when it has only two members (Pedro Lima's settings, 20 Dec 2026).
+\zcsetup{rangetopair=false}
 \zcLanguageSetup{bengali}{
   namesep={\nobreakspace},
   pairsep={ ও },
@@ -115,10 +154,10 @@
     Name-pl={পৃষ্ঠা},
   type=part,
     variant=nom,
-    name-sg={অংশ},
-    name-pl={অংশ},
-    Name-sg={অংশ},
-    Name-pl={অংশ},
+    name-sg={ভাগ},
+    name-pl={ভাগ},
+    Name-sg={ভাগ},
+    Name-pl={ভাগ},
   type=problem,
     variant=nom,
     name-sg={অনুশীলন},
@@ -156,8 +195,7 @@
     Name-sg={উপপাদ্য},
     Name-pl={উপপাদ্য},
 }
-
-% Keep the language-specific reference names for these types.
+% keep the names declared here for the types that the style files set up without a name
 \AddToHook{begindocument/end}[olp-locale-reference-names]{%
  \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
  \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
@@ -165,99 +203,43 @@
  \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
  \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
 }
-\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter},rangetopair=false}
-\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=section,subparagraph=section}}}
-\else
-\makeatletter
-\DeclareRobustCommand*\zcref[2][]{%
-  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
-  \ifx\olzcreftype\olzcrefS \Cref{#2}%
-  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
-  \else \cref{#2}\fi\fi}
-\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
-\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
-\makeatother
-\AddToHook{begindocument/end}[olp-locale-reference-appendix]{%
-  \crefname{appendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}\Crefname{appendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}%
-  \crefname{subappendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}\Crefname{subappendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}%
-}
-\fi
-% ---------------------------------------------------------------------------
 
-% Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
-\setlocalecaption{bengali}{theorem}{উপপাদ্য}
-\setlocalecaption{bengali}{example}{উদাহরণ}
-\setlocalecaption{bengali}{definition}{সংজ্ঞা}
-\setlocalecaption{bengali}{lemma}{সহায়ক উপপাদ্য}
-\setlocalecaption{bengali}{proposition}{প্রস্তাব}
-\setlocalecaption{bengali}{corollary}{অনুসিদ্ধান্ত}
-\setlocalecaption{bengali}{problem}{অনুশীলন}
-\setlocalecaption{bengali}{problems}{অনুশীলন}
-\setlocalecaption{bengali}{remark}{মন্তব্য}
-\setlocalecaption{bengali}{axiom}{স্বতঃসিদ্ধ}
-\setlocalecaption{bengali}{note}{টীকা}
-\setlocalecaption{bengali}{case}{ক্ষেত্র}
-\setlocalecaption{bengali}{convention}{রীতি}
-\setlocalecaption{bengali}{history}{ঐতিহাসিক টীকা}
-\setlocalecaption{bengali}{reading}{অতিরিক্ত পাঠ}
-\setlocalecaption{bengali}{photocredits}{ছবির স্বীকৃতি}
-\setlocalecaption{bengali}{appendix}{পরিশিষ্ট}
-\setlocalecaption{bengali}{appendices}{পরিশিষ্ট}
-\setlocalecaption{bengali}{OLP}{ওপেন লজিক প্রকল্প}
-\setlocalecaption{bengali}{OLT}{ওপেন লজিক পাঠ}
-\setlocalecaption{bengali}{contents}{সূচিপত্র}
-\setlocalecaption{bengali}{chapter}{অধ্যায়}
-\setlocalecaption{bengali}{part}{ভাগ}
-\setlocalecaption{bengali}{figure}{চিত্র}
-\setlocalecaption{bengali}{table}{সারণি}
-\setlocalecaption{bengali}{proof}{প্রমাণ}
-\setlocalecaption{bengali}{bib}{গ্রন্থপঞ্জি}
-\AddToHook{begindocument/end}{
-\crefname{thm}{উপপাদ্য}{উপপাদ্য}\Crefname{thm}{উপপাদ্য}{উপপাদ্য}
-\crefname{ex}{উদাহরণ}{উদাহরণ}\Crefname{ex}{উদাহরণ}{উদাহরণ}
-\crefname{defn}{সংজ্ঞা}{সংজ্ঞা}\Crefname{defn}{সংজ্ঞা}{সংজ্ঞা}
-\crefname{lem}{সহায়ক উপপাদ্য}{সহায়ক উপপাদ্য}\Crefname{lem}{সহায়ক উপপাদ্য}{সহায়ক উপপাদ্য}
-\crefname{prop}{প্রস্তাব}{প্রস্তাব}\Crefname{prop}{প্রস্তাব}{প্রস্তাব}
-\crefname{cor}{অনুসিদ্ধান্ত}{অনুসিদ্ধান্ত}\Crefname{cor}{অনুসিদ্ধান্ত}{অনুসিদ্ধান্ত}
-\crefname{prob}{অনুশীলন}{অনুশীলন}\Crefname{prob}{অনুশীলন}{অনুশীলন}
-\crefname{rem}{মন্তব্য}{মন্তব্য}\Crefname{rem}{মন্তব্য}{মন্তব্য}
-\crefname{axiom}{স্বতঃসিদ্ধ}{স্বতঃসিদ্ধ}\Crefname{axiom}{স্বতঃসিদ্ধ}{স্বতঃসিদ্ধ}
-\crefname{note}{টীকা}{টীকা}\Crefname{note}{টীকা}{টীকা}
-\crefname{case}{ক্ষেত্র}{ক্ষেত্র}\Crefname{case}{ক্ষেত্র}{ক্ষেত্র}
-\crefname{conv}{রীতি}{রীতি}\Crefname{conv}{রীতি}{রীতি}
-\crefname{figure}{চিত্র}{চিত্র}\Crefname{figure}{চিত্র}{চিত্র}
-\crefname{table}{সারণি}{সারণি}\Crefname{table}{সারণি}{সারণি}
-}
-
-\setlocalecaption{bengali}{OLP}{ওপেন লজিক প্রকল্প}
-\setlocalecaption{bengali}{OLT}{ওপেন লজিক পাঠ}
-\setlocalecaption{bengali}{license}{ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক লাইসেন্স}
-\setlocalecaption{bengali}{instigator}{উদ্যোক্তা}
-\setlocalecaption{bengali}{editorialboard}{সম্পাদনা পর্ষদ}
-\setlocalecaption{bengali}{contributors}{অবদানকারীরা}
-\setlocalecaption{bengali}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
-
-% Keep the repository URL directly expandable in footer hyperlinks.
-\usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extrasbengali\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-
-\renewcommand*{\ollicensetext}[3]{#2-এর রচনা #1 প্রকাশের লাইসেন্স #3।}
-\renewcommand*{\olshortlicensetext}[1]{#1-এর রচনা \textit{\href{\OLTlinkname}{\jobname}}\ifgitinfo{} / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
-\renewcommand*{\oluselicensetext}{এই বইটি \href{https://openlogicproject.org/}{\OLPname}-এর
-  \textit{\href{\OLTlinkname}{\OLTname}} অবলম্বনে রচিত।
-  মূল পাঠ \href{https://creativecommons.org/licenses/by/4.0/}{\licensename}-এর শর্তে ব্যবহৃত।}
-\renewcommand*{\olshortuselicensetext}[2]{#2-এর রচনা \textit{#1}, \href{https://openlogicproject.org/}{OLP} অবলম্বনে / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
-\renewcommand*{\olremixedby}{পুনঃসংকলন করেছেন \OLPauthor}
-\renewcommand*{\olacknowledgements}{%
-  ওপেন লজিক প্রকল্প ইউনিভার্সিটি অব ক্যালগারির
-  \href{https://taylorinstitute.ucalgary.ca/}{টেলর ইনস্টিটিউট অব টিচিং অ্যান্ড লার্নিং}
-  এবং আলবার্টা ওপেন এডুকেশনাল রিসোর্সেস (ABOER) উদ্যোগের উদার সহায়তার জন্য
-  কৃতজ্ঞ। আলবার্টা সরকারের অর্থায়নে এই উদ্যোগ সম্ভব হয়েছে।}
-\renewcommand*{\olillustrations}{%
-  প্রচ্ছদের অলংকরণ \href{http://mattleadbeater.com}{ম্যাথিউ লেডবিটারের} (Matthew Leadbeater)।
-  চিত্রগুলি \href{https://creativecommons.org/licenses/by-nc/4.0/}{%
-  ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন-ননকমার্শিয়াল ৪.০ আন্তর্জাতিক লাইসেন্স}-এর
+% লাইসেন্স, প্রচ্ছদ ও প্রারম্ভিক পৃষ্ঠার পাঠ
+\renewcommand*{\ollicensetext}[3]
+  {#2-এর রচনা \textit{#1} #3-এর অধীনে প্রকাশিত।}
+\renewcommand*{\olshortlicensetext}[1]
+  {\textit{\href{\OLTlinkname}{\jobname}}
+  \ifgitinfo\ 
+  রচনা: #1 /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
+\renewcommand*{\oluselicensetext}
+  {এটি \href{http://openlogicproject.org/}{\OLPname}-এর
+  \textit{\href{\OLTlinkname}{\OLTname}} অবলম্বনে রচিত, যা
+  \href{http://creativecommons.org/licenses/by/4.0/}{\licensename}-এর
   শর্তে ব্যবহৃত।}
-\renewcommand*{\olcolophon}{অক্ষরবিন্যাস Xe\LaTeX{} দিয়ে OLP Bengali Serif ও TeX Gyre Pagella-তে করা হয়েছে।}
-\renewcommand*{\olbookrevision}{\emph{\OLPbooktitle} বইটির এই সংস্করণটি ওপেন লজিক প্রকল্পের \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} সংস্করণ থেকে তৈরি। বিনামূল্যে ডাউনলোড করার ঠিকানা \url{\OLPsourcelink}।}
+\renewcommand*{\olshortuselicensetext}[2]
+  {\textit{#1}, রচনা: #2,
+  \href{http://openlogicproject.org/}{OLP} অবলম্বনে /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
+
+\renewcommand*{\olremixedby}
+  {পুনঃসংকলন করেছেন \OLPauthor}
+\renewcommand*{\olacknowledgements}
+  {ওপেন লজিক প্রকল্প ইউনিভার্সিটি অব ক্যালগারির
+  \href{https://taylorinstitute.ucalgary.ca/}{টেলর ইনস্টিটিউট অব টিচিং
+  অ্যান্ড লার্নিং} এবং আলবার্টা ওপেন এডুকেশনাল রিসোর্সেস (ABOER) উদ্যোগের
+  উদার সহায়তার জন্য কৃতজ্ঞ। আলবার্টা সরকারের অর্থায়নে এই উদ্যোগ সম্ভব হয়েছে।}
+\renewcommand*{\olillustrations}
+  {প্রচ্ছদের অলংকরণ \href{http://mattleadbeater.com}{ম্যাথিউ লেডবিটারের}
+  (Matthew Leadbeater)। চিত্রগুলি
+  \href{https://creativecommons.org/licenses/by-nc/4.0/}{ক্রিয়েটিভ কমন্স
+  অ্যাট্রিবিউশন-ননকমার্শিয়াল ৪.০ আন্তর্জাতিক লাইসেন্স}-এর শর্তে ব্যবহৃত।}
+\renewcommand*{\olcolophon}
+  {অক্ষরবিন্যাস Xe\LaTeX{} দিয়ে OLP Bengali Serif ও TeX Gyre Pagella-তে
+  করা হয়েছে।}
+\renewcommand*{\olbookrevision}
+  {\emph{\OLPbooktitle} বইটির এই সংস্করণ বাংলা অনুবাদের \gitAbbrevHash{}
+  (\gitAuthorDate) সংশোধন থেকে তৈরি। বিনামূল্যে ডাউনলোড:\\[.5ex]
+  \url{\OLPsourcelink}}
+% শব্দকোষের প্রতিটি ভুক্তির শেষে দাঁড়ি (glossaries প্যাকেজ নিজে ইংরেজি পূর্ণচ্ছেদ বসায়)
+\AtBeginDocument{\ifdefined\glspostdescription\renewcommand*{\glspostdescription}{।}\fi}

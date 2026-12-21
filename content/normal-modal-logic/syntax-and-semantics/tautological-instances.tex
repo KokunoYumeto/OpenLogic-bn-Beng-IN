@@ -18,7 +18,7 @@
 উদাহরণ $\Box p \lor \lnot \Box p$ কি বৈধ? এখানে
 \emph{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত দৃষ্টান্ত} ধারণাটি কাজে লাগে:
 এটি কোনো (মোডাল অপারেটরবিহীন) সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত
-!!a{formula}। এমন প্রত্যেকটি উদাহরণ বৈধ—বিষয়টি অপ্রত্যাশিত না হলেও
+!!a{formula}। এমন প্রত্যেকটি উদাহরণ বৈধ---বিষয়টি অপ্রত্যাশিত না হলেও
 এর প্রমাণ প্রয়োজন।
 \end{explain}
 
@@ -39,7 +39,7 @@
   \dots, $!D_n$ মোডাল !!{formula}s। যেকোনো সত্যমান-আরোপ $\pAssign{v}$,
   মডেল $\mModel{M} = \tuple{W, R, V}$ এবং $w \in W$-এর জন্য,
   $\pAssign{v}(p_i) = \True$ তখনই এবং কেবল তখনই, যখন
-  $\mSat{M}{!D_i}[w]$—এমন হলে $\pSat{v}{!A}$ তখনই এবং কেবল তখনই, যখন
+  $\mSat{M}{!D_i}[w]$---এমন হলে $\pSat{v}{!A}$ তখনই এবং কেবল তখনই, যখন
   $\mSat{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
       \subst{!D_n}{p_n}}}[w]$।
 \end{lem}
@@ -48,9 +48,9 @@
   $!A$-এর ওপর আরোহ প্রয়োগ করি।
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\pSat/{v}{\lfalse}$
-      এবং $\mSat/{M}{\lfalse}[w]$—দুটিই সত্য।}}{}
+      এবং $\mSat/{M}{\lfalse}[w]$---দুটিই সত্য।}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\pSat{v}{\ltrue}$
-      এবং $\mSat{M}{\ltrue}[w]$—দুটিই সত্য।}}{}
+      এবং $\mSat{M}{\ltrue}[w]$---দুটিই সত্য।}}{}
   \item \indcase{!A}{p_i}{%
     \begin{align*}
       \pSat{v}{p_i} \Leftrightarrow {} & \pAssign{v}(p_i) = \True \\
@@ -68,7 +68,7 @@
         &\qquad \text{$\pSat{v}{}$-এর সংজ্ঞা অনুসারে};\\
         \Leftrightarrow {} & \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের অনুমান অনুসারে}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -84,7 +84,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ এবং } \\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের অনুমান অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \land !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -99,7 +99,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ অথবা }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের অনুমান অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lor !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -115,7 +115,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ অথবা }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহ-অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের অনুমান অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lif !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -136,7 +136,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ এবং }\\
         & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad\text{আরোহ-অনুমান অনুসারে}\\
+        &\qquad\text{আরোহের অনুমান অনুসারে}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{(!B \liff !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\

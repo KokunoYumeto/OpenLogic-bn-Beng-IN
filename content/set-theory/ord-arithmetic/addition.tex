@@ -7,7 +7,7 @@
 
 ধরি, আমরা $\alpha$ ও $\beta$ যোগ করতে চাই।
 $\alpha$-র একটি {অনুলিপির} ঠিক পরে $\beta$-র একটি
-অনুলিপি বসালেই হয়। (অনুলিপি নিতে হয়, কারণ
+অনুলিপি বসালেই হয়। (\emph{অনুলিপি} নিতে হয়, কারণ
 \olref[ordinals][basic]{ordinalsaresubsets} থেকে জানি,
 $\alpha \subseteq \beta$ অথবা $\beta \subseteq \alpha$।)
 স্বজ্ঞাগতভাবে এতে প্রথমে $\alpha$-দীর্ঘ একটি ধাপক্রম,
@@ -41,7 +41,7 @@ $A$ ও $B$-র \emph{বিযুক্ত যোগফল} হলো $A \disjo
 
 এটি \emph{বিপরীত অভিধানিক} ক্রম: আগে দ্বিতীয়
 স্থানাঙ্ক, তার পরে প্রথম স্থানাঙ্ক দিয়ে তুলনা করা হয়।
-আমাদের উদ্দেশ্য ছিল, $\alpha$-র একটি অনুলিপির পরে
+এবার মনে করো, আমাদের উদ্দেশ্য ছিল, $\alpha$-র একটি অনুলিপির পরে
 $\beta$-র একটি অনুলিপি বসিয়ে যে ক্রম পাওয়া যায়,
 তার ক্রমপ্রকারকে $\alpha \ordplus \beta$ বলা। তাই ধরি:
 
@@ -67,7 +67,7 @@ $\tuple{\alpha \disjointsum \beta, \rlexless}$
 \end{lem}
 
 \begin{proof}
-$\alpha \disjointsum \beta$-তে $\rlexless$-এর অধীনে
+স্পষ্টতই $\alpha \disjointsum \beta$-তে $\rlexless$-এর অধীনে
 যেকোনো দুটি ভিন্ন উপাদান তুলনাযোগ্য। এটি সুভিত্তিক
 দেখাতে একটি অশূন্য $X \subseteq \alpha \disjointsum \beta$
 নিই। $X$-এর যে উপসেটে দ্বিতীয় স্থানাঙ্কটি সম্ভাব্য
@@ -77,8 +77,8 @@ $Y = \Setabs{\tuple{\gamma, i} \in X}{(\forall
 ক্ষুদ্রতম প্রথম স্থানাঙ্কের উপাদানটি নিই।
 \end{proof}
 \noindent
-অতএব ক্রমসংখ্যার যোগের একটি সুস্পষ্ট, সরাসরি সংজ্ঞা
-পেলাম। এবার একটি প্রত্যাশিত ফল (\olref[z][infinity-again]{defnomega}
+অতএব ক্রমসংখ্যার যোগের একটি সুন্দর, সুস্পষ্ট সংজ্ঞা
+পেলাম। এবার একটি প্রত্যাশিত ফল (মনে করো, \olref[z][infinity-again]{defnomega}
 অনুযায়ী $1 = \{0\}$):
 \begin{prop}
 যেকোনো ক্রমসংখ্যা $\alpha$-র জন্য
@@ -126,8 +126,7 @@ $\alpha\disjointsum1 = (\alpha \times \{0\})
 $\alpha \ordplus \beta$ হলো
 $X = \Setabs{\alpha \ordplus \delta}{\delta < \beta}$-র
 একটি কঠোর ঊর্ধ্বসীমা। আবার $\alpha \leq \gamma <
-\alpha \ordplus \beta$ হলে কোনো $\delta < \beta$-র
-জন্য $\gamma = \alpha \ordplus \delta$। সুতরাং
+\alpha \ordplus \beta$ হলে স্পষ্টতই কোনো $\delta < \beta$-র জন্য $\gamma = \alpha \ordplus \delta$। সুতরাং
 $\alpha \ordplus \beta = \supstrict_{\delta < \beta}
 (\alpha\ordplus \delta)$।
 \end{proof}
@@ -201,7 +200,7 @@ $\delta \in \gamma$ হলেই $(\alpha \ordplus \beta)
 
 \begin{prob}
 \olref[sth][ord-arithmetic][add]{ordinaladditionisnice}-এর
-অবশিষ্ট দাবিগুলি প্রমাণ করুন।
+অবশিষ্ট দাবিগুলি প্রমাণ করো।
 \end{prob}
 
 এই সব দিক থেকে ক্রমসংখ্যার যোগ বেশ পরিচিত মনে হবে।
@@ -214,7 +213,7 @@ $1 \ordplus \omega = \omega < \omega \ordplus 1$।
 \end{prop}
 
 \begin{proof}
-লক্ষ করুন, $1 \ordplus \omega = \supstrict_{n < \omega}
+লক্ষ করো, $1 \ordplus \omega = \supstrict_{n < \omega}
 (1 \ordplus n) = \omega \in \omega \cup \{\omega\} =
 \ordsucc{\omega} = \omega \ordplus 1$।
 \end{proof}

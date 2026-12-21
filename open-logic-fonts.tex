@@ -1,0 +1,27 @@
+% বাংলা পাঠের ফন্ট (XeLaTeX)। fonts/FONT_DERIVATION.md দেখুন।
+\PassOptionsToPackage{provide=*}{babel}
+\usepackage[no-math]{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{TeX Gyre Cursor}
+% so that text copied from the PDF, or searched in it, is the text as written
+\XeTeXgenerateactualtext=1
+\AddToHook{package/babel/after}{%
+\babelprovide[import,onchar=ids fonts]{english}
+\babelfont[english]{rm}{TeX Gyre Pagella}
+\babelfont[english]{sf}{TeX Gyre Heros}
+\babelfont[english]{tt}{TeX Gyre Cursor}
+\babelprovide[import,onchar=ids fonts]{bengali}
+\babelfont[bengali]{rm}[Path=\olpath/locale/\ollangid/fonts/,Script=Bengali,
+  BoldFont=OLPBengaliSerif-Bold.ttf,
+  ItalicFont=OLPBengaliSerif-Regular.ttf,ItalicFeatures={FakeSlant=.15},
+  BoldItalicFont=OLPBengaliSerif-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLPBengaliSerif-Regular.ttf}
+\babelfont[bengali]{sf}[Path=\olpath/locale/\ollangid/fonts/,Script=Bengali,
+  BoldFont=OLPBengaliSerif-Bold.ttf,
+  ItalicFont=OLPBengaliSerif-Regular.ttf,ItalicFeatures={FakeSlant=.15},
+  BoldItalicFont=OLPBengaliSerif-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLPBengaliSerif-Regular.ttf}
+\babelfont[bengali]{tt}[Path=\olpath/locale/\ollangid/fonts/,Script=Bengali,
+  BoldFont=OLPBengaliSerif-Bold.ttf,
+  ItalicFont=OLPBengaliSerif-Regular.ttf,ItalicFeatures={FakeSlant=.15},
+  BoldItalicFont=OLPBengaliSerif-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLPBengaliSerif-Regular.ttf}
+}

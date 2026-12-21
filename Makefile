@@ -1,33 +1,47 @@
-# AI-produced locale build interface; MIT.
-LATEXMK ?= latexmk
-ENGINE = -xelatex
-ALLTEXFILES = open-logic-complete.tex open-logic-debug.tex $(shell find content -name '*.tex' -exec grep -l '^\\documentclass' {} +)
-.PHONY: all everything clean clean-all
-all: open-logic-complete-bn.pdf
-open-logic-complete-bn.pdf: open-logic-complete.tex FORCE
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode $<
-.PHONY: FORCE
-FORCE:
-everything:
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode -cd $(ALLTEXFILES)
-%.pdf: %.tex
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode -cd $<
+# Open Logic Project, Bengali localization (clone it as locale/bn of an OpenLogic checkout)
+# Makefile
+
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk on whichever tex file you want to compile
+# The job of this makefile is to compile *everything*
+
+# Requires latexmk https://www.ctan.org/pkg/latexmk/ and XeLaTeX.
+# The file latexmkrc chooses XeLaTeX and adds -bn to the names of the PDFs.
+# The index page also requires pandoc http://pandoc.org/
+
+.PHONY : FORCE_MAKE all everything textbooks clean clean-all
+
+ALLTEXFILES = open-logic-debug.tex open-logic-complete.tex \
+	$(shell grep 'INPUT content/.*/.*\.tex' open-logic-debug-bn.fls | uniq | sed 's/INPUT //g' )
+
+ALLPDFFILES = $(ALLTEXFILES:.tex=-bn.pdf)
+
+all: open-logic-debug-bn.pdf open-logic-complete-bn.pdf index.html
+
+everything: $(ALLPDFFILES) index.html
+
+TEXTBOOKS = sets-logic-computation incompleteness-computability boxes-and-diamonds set-theory intermediate-logic what-if sequents-proofs-types
+
+textbooks: FORCE_MAKE
+	for text in $(TEXTBOOKS) ; do \
+		$(MAKE) -C textbooks/$$text all ;\
+	done
+
+%-bn.pdf : %.tex FORCE_MAKE
+	latexmk -r latexmkrc -cd $<
+
 clean:
-	$(LATEXMK) -c -cd $(ALLTEXFILES)
+	latexmk -r latexmkrc -cd -c $(ALLTEXFILES)
+
 clean-all:
-	$(LATEXMK) -C -cd $(ALLTEXFILES)
+	latexmk -r latexmkrc -cd -C $(ALLTEXFILES)
 
-
-.PHONY: debug textbooks indexes
-debug: open-logic-debug-bn.pdf
-open-logic-debug-bn.pdf: open-logic-debug.tex FORCE
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode $<
-textbooks:
-	$(MAKE) -C textbooks/sets-logic-computation all
-indexes: index.html
-	$(MAKE) -C textbooks/sets-logic-computation index.html
-
-PANDOC ?= pandoc
-INDEX_TEMPLATE ?= ../../misc/index-template.html
-index.html: INDEX.md $(wildcard $(INDEX_TEMPLATE)) FORCE
-	$(PANDOC) $< -f markdown -t html --standalone $(if $(wildcard $(INDEX_TEMPLATE)),--template $(INDEX_TEMPLATE),) -o $@
+index.html: FORCE_MAKE
+	cp INDEX.md index-bn.md
+	echo "<h2>ভাগ, অধ্যায়, অনুচ্ছেদ</h2>" >> index-bn.md
+	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-bn.pdf>/g' >> index-bn.md
+	echo "<p>Git সংশোধন <code>" >> index-bn.md
+	grep shash .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/\1/' >>index-bn.md
+	grep authsdate .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/(\1)/' >> index-bn.md
+	echo "</code></p>" >> index-bn.md
+	pandoc index-bn.md --template ../../misc/index-template.html -o index.html

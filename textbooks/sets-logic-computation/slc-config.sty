@@ -1,24 +1,37 @@
-% Bengali (India) configuration for Sets, Logic, Computation.
+% Configuration file for Sets, Logic, Computation textbook
+
+% Let's be unpretentious and use A, B, C, etc. for formulas ...
 
 \ollatinformulas
 
+% ... and use bold italic instead of Fraktur for structures
+
 \DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+
 \DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
 
+% - `\TMblank` - symbol for a blank
 \DeclareDocumentMacro \TMblank {\sqcup}
+
+% - `\TMstroke` - single stroke symbol on tape
 \DeclareDocumentMacro \TMstroke {I}
 
-% SLC uses “countable” for finite or countably infinite sets.
-\settexttoken{enumerable}{গণনীয়}{গণনীয়}[গণনীয়][গণনীয়]
-\settexttoken{nonenumerable}{অগণনীয়}{অগণনীয়}[অগণনীয়][অগণনীয়]
-\settexttoken{denumerable}{অসীম গণনীয়}{অসীম গণনীয়}[অসীম গণনীয়][অসীম গণনীয়]
+% I think I like ``countable'' and ``uncountable'' better?
+
+\settexttoken{enumerable}{গণনীয়}{গণনীয়}[গণনীয়][গণনীয়]\definetoken{a}{enumerable}{}\definetoken{A}{enumerable}{}
+
+\settexttoken{nonenumerable}{অগণনীয়}{অগণনীয়}[অগণনীয়][অগণনীয়]\definetoken{a}{nonenumerable}{}\definetoken{A}{nonenumerable}{}
+
+\settexttoken{denumerable}{অসীম গণনীয়}{অসীম গণনীয়}[অসীম গণনীয়][অসীম গণনীয়]\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{}
+
+% Biconditional, verum are defined symbols
 
 \tagtrue{defIff,defTrue}
 \tagfalse{prvIff,prvTrue}
+
+% I'll leave cases for conditional, universal quantifier as exercises
 
 \tagtrue{probAnd,probIf,probAll}
 
 \tagtrue{prfND,prfSC}
 \tagfalse{prfAX,prfTab}
-
-\DeclareDocumentMacro \TAss {\text{অনুমান}}

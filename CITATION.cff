@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "এই অনুবাদ উদ্ধৃত করলে লেখক হিসেবে Open Logic Project এবং ব্যবহৃত সংস্করণটি উল্লেখ করুন।"
+title: "Open Logic Text: বাংলা অনুবাদ"
+type: software
+authors:
+  - name: "Open Logic Project"
+repository-code: "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN"
+license: CC-BY-4.0
+abstract: >-
+  Open Logic Text-এর বাংলা অনুবাদ, OpenLogic-এর স্থানীয়করণের বিন্যাসে। অনুবাদ, সম্পাদনা ও অক্ষরবিন্যাস কৃত্রিম বুদ্ধিমত্তা করেছে; কোনো মানুষ এটি পর্যালোচনা করেননি।
+preferred-citation:
+  type: book
+  title: "Open Logic Text: বাংলা অনুবাদ"
+  authors:
+    - name: "Open Logic Project"
+  translators:
+    - name: "OpenAI Codex, GPT-5.6 Sol (reasoning effort ultra)"
+    - name: "OpenAI Codex, GPT-6 Sol (reasoning effort ultra)"
+    - name: "OpenAI Codex, GPT-6.1 Sol (reasoning effort ultra)"
+    - name: "OpenAI Codex, GPT-6.3 Astra (reasoning effort max)"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN"
+references:
+  - type: book
+    title: "Open Logic Text"
+    authors:
+      - name: "Open Logic Project"
+    url: "https://openlogicproject.org/"

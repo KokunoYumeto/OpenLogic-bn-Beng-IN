@@ -21,8 +21,7 @@
   \begin{enumerate}
   \item $\mSat{M}{!A}$ হলে $\mSat/{M}{\lnot !A}$; কিন্তু এর বিপরীতটি
     \emph{সত্য নয়}।
-  \item $\mSat{M}{!A \lif !B}$ হলে $\mSat{M}{!A}$ থেকে
-    $\mSat{M}{!B}$ পাওয়া যায়; কিন্তু এর বিপরীতটি \emph{সত্য নয়}।
+  \item $\mSat{M}{!A \lif !B}$ হলে $\mSat{M}{!A}$ কেবল তখনই, যখন $\mSat{M}{!B}$; কিন্তু এর বিপরীতটি \emph{সত্য নয়}।
   \end{enumerate}
 \end{prop}
 
@@ -69,8 +68,8 @@
       \draw[->] (w1) to (w3);
     \end{tikzpicture}
   \end{center}
-  নিচের !!{formula}s ও স্কিমাগুলি কি মডেল $\mModel{M}$-এ, অর্থাৎ
-  $\mModel{M}$-এর প্রত্যেক জগতে, সত্য? ব্যাখ্যা করো। এখানে বচনচলটি উল্লিখিত তিনটির যেকোনোটি বোঝায়।
+  নিচের !!{formula}s ও ছকগুলি কি মডেল $\mModel{M}$-এ, অর্থাৎ
+  $\mModel{M}$-এর প্রত্যেক জগতে, সত্য? ব্যাখ্যা করো।
   \begin{enumerate}
   \item $p\lif \Diamond p$ ($p$ পরমাণু হলে);
   \item $!A\lif \Diamond !A$ ($!A$ যেকোনো সূত্র হলে);

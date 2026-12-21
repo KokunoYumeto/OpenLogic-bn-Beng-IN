@@ -25,7 +25,7 @@
 \begin{prop}\ollabel{prop:provability-land}
   \begin{enumerate}
   \item \ollabel{prop:provability-land-left} $!A \land !B \Proves !A$
-    এবং $!A \land !B \Proves !B$—উভয়ই সত্য।
+    এবং $!A \land !B \Proves !B$---উভয়ই সত্য।
   \item \ollabel{prop:provability-land-right} $!A, !B \Proves !A \land
     !B$।
   \end{enumerate}
@@ -33,7 +33,7 @@
 
 \begin{proof}
   \begin{enumerate}
-  \item $!A \land !B \Sequent !A$ এবং $!A \land !B \Sequent !B$—দুটি
+  \item $!A \land !B \Sequent !A$ এবং $!A \land !B \Sequent !B$---দুটি
     সিকোয়েন্টই !!{derivable}:
     \begin{prooftree}
       \Axiom$!A \fCenter !A$
@@ -58,7 +58,7 @@
 \begin{prop}\ollabel{prop:provability-lor}
   \begin{enumerate}
   \item $!A \lor !B, \lnot !A, \lnot !B$ অসঙ্গত।
-  \item $!A \Proves !A \lor !B$ এবং $!B \Proves !A \lor !B$—উভয়ই সত্য।
+  \item $!A \Proves !A \lor !B$ এবং $!B \Proves !A \lor !B$---উভয়ই সত্য।
   \end{enumerate}
 \end{prop}
 
@@ -82,7 +82,7 @@
     \end{prooftree}
     (মনে করো, দ্বিগুণ অনুমান-রেখা দিয়ে কয়েকটি দুর্বলীকরণ, সংকোচন ও
     অদলবদল অনুমান বোঝানো হয়।)
-  \item $!A \Sequent !A \lor !B$ এবং $!B \Sequent !A \lor !B$—দুটি
+  \item $!A \Sequent !A \lor !B$ এবং $!B \Sequent !A \lor !B$---দুটি
     সিকোয়েন্টেরই !!{derivation}s আছে:
     \begin{prooftree}
       \Axiom$!A \fCenter !A$
@@ -100,7 +100,7 @@
   \begin{enumerate}
   \item \ollabel{prop:provability-lif-left} $!A, !A \lif !B \Proves !B$।
   \item \ollabel{prop:provability-lif-right}
-    $\lnot !A \Proves !A \lif !B$ এবং $!B \Proves !A \lif !B$—উভয়ই সত্য।
+    $\lnot !A \Proves !A \lif !B$ এবং $!B \Proves !A \lif !B$---উভয়ই সত্য।
   \end{enumerate}
 \end{prop}
 
@@ -114,7 +114,7 @@
         \BinaryInf$!A \lif !B, !A  \fCenter !B$
       \end{prooftree}
     \item $\lnot !A \Sequent !A \lif !B$ এবং $!B
-      \Sequent !A \lif !B$—দুটি সিকোয়েন্টই !!{derivable}:
+      \Sequent !A \lif !B$---দুটি সিকোয়েন্টই !!{derivable}:
       \begin{prooftree}
         \Axiom$!A \fCenter !A$
         \RightLabel{\LeftR{\lnot}}

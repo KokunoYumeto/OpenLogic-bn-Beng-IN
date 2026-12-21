@@ -23,7 +23,7 @@ $\Gamma$-র সব !!{sentence}s সত্য; তাই $\Gamma$ পরিত�
 
 একই পদ্ধতিতে দেখানো যায়, বাক্যের একটি সসীমভাবে পরিতৃপ্তিযোগ্য সেট
 পরিতৃপ্তিযোগ্য। শুধু সত্যতা-সহায়ক উপপাদ্যের আগের ফলগুলির অনুরূপ রূপ
-প্রমাণ করতে হবে, যেখানে “সঙ্গত”-এর বদলে “সসীমভাবে পরিতৃপ্তিযোগ্য” বসবে।
+প্রমাণ করতে হবে, যেখানে ``সঙ্গত''-এর বদলে ``সসীমভাবে পরিতৃপ্তিযোগ্য'' বসবে।
 
 \begin{prop}
 \ollabel{prop:fsat-ccs}
@@ -99,7 +99,7 @@ $\Gamma_n$ সসীমভাবে পরিতৃপ্তিযোগ্য �
 \olref[fol][com][cpd]{lem:fsat-lindenbaum} প্রমাণ করো। (ইঙ্গিত: সংকটপূর্ণ
 ধাপটি হলো, $\Gamma_n$ সসীমভাবে পরিতৃপ্তিযোগ্য হলে $\Gamma_n \cup
 \{!A_n\}$ অথবা $\Gamma_n \cup \{\lnot !A_n\}$-এর অন্তত একটি সসীমভাবে
-পরিতৃপ্তিযোগ্য—এটি দেখানো।)
+পরিতৃপ্তিযোগ্য---এটি দেখানো।)
 \end{prob}
 \tagendprob
 
@@ -108,7 +108,7 @@ $\Gamma_n$ সসীমভাবে পরিতৃপ্তিযোগ্য �
 \olref[pl][com][cpd]{lem:fsat-lindenbaum} প্রমাণ করো। (ইঙ্গিত: সংকটপূর্ণ
 ধাপটি হলো, $\Gamma_n$ সসীমভাবে পরিতৃপ্তিযোগ্য হলে $\Gamma_n \cup
 \{!A_n\}$ অথবা $\Gamma_n \cup \{\lnot !A_n\}$-এর অন্তত একটি সসীমভাবে
-পরিতৃপ্তিযোগ্য—এটি দেখানো।)
+পরিতৃপ্তিযোগ্য---এটি দেখানো।)
 \end{prob}
 \tagendprob
 
@@ -134,12 +134,12 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। অবশ্যই এই
 \iftag{FOL}{পদ-মডেল~$\Struct{M(\Gamma^*)}$}{!!{valuation}~$\pAssign{v(\Gamma^*)}$}
 নির্মাণ করি।\iftag{FOL}{ লক্ষ করো, \olref[mod]{prop:quant-termmodel},
 $\Gamma^*$-র সঙ্গতির (এমনকি !!{complete} বা সম্পৃক্ততারও) ওপর নির্ভর
-করেনি; শুধু $\Struct{M(\Gamma^*)}$ আচ্ছাদিত—এই তথ্যের ওপর নির্ভর করেছে।}{}
+করেনি; শুধু $\Struct{M(\Gamma^*)}$ আচ্ছাদিত---এই তথ্যের ওপর নির্ভর করেছে।}{}
 সত্যতা-সহায়ক উপপাদ্যের (\olref[mod]{lem:truth}) প্রমাণটি কার্যকর থাকে,
-যদি \olref[ccs]{prop:ccs}-এর উল্লেখের বদলে
-\olref{prop:fsat-ccs}-এর উল্লেখ বসাই\iftag{FOL}{ এবং
-\olref[hen]{prop:saturated-instances}-এর বদলে
-\olref{prop:fsat-instances}-এর উল্লেখ বসাই}{}।
+যদি \olref[ccs]{prop:ccs}\iftag{FOL}{ ও
+\olref[hen]{prop:saturated-instances}}{}-এর উল্লেখের বদলে
+\olref{prop:fsat-ccs}\iftag{FOL}{ ও \olref{prop:fsat-instances}-এর, যথাক্রমে,}{-এর}
+উল্লেখ বসাই।
 \end{proof}
 
 \tagprob{FOL}

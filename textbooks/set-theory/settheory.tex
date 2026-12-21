@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{সারাংশ}\addcontentsline{toc}{section}{সারাংশ}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{উপক্রমণিকা}
+
+\olchapter{his}{set}{ইতিহাস ও পুরাণকথা}
+
+সেটতত্ত্বের দার্শনিক তাৎপর্য বুঝতে হলে, সেটতত্ত্ব আদৌ কেন
+গড়ে উঠল, সে সম্পর্কে কিছুটা ধারণা থাকা সহায়ক হবে। আর তা
+বুঝতে হলে গণিতের ইতিহাস ও পুরাণকথা নিয়ে একটু
+ভাবা সহায়ক হবে। তাই সেটতত্ত্ব নিয়ে আদৌ আলোচনা শুরু করার
+আগে আমরা খুব সংক্ষিপ্ত একটি ``ইতিহাস'' দিয়ে শুরু করব। তবে শব্দটিকে আমরা
+সতর্কতাসূচক উদ্ধৃতিচিহ্নের মধ্যে রাখছি, কারণ এটি খুবই সংক্ষিপ্ত, অত্যন্ত বাছাই করা,
+এবং কিছুটা তর্কসাপেক্ষ।
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{পথরেখা}
+
+আগের বিভাগটির শিক্ষার একটি অংশ হলো, গণিতের
+ইতিহাস মূলত বিজয়ীরাই লিখেছেন। তাঁদের নিজস্ব অভিসন্ধি
+ছিল; দার্শনিক ও গাণিতিক অভিসন্ধি। গণিতের ইতিহাসের গুরুতর
+অধ্যয়ন গুরুতর রকমের কঠিন (এবং ফলপ্রসূ), আর
+মিনার্ভার পেঁচা ওড়ে কেবল গোধূলিতেই।
+
+তা সত্ত্বেও এ কথা তর্কাতীত যে ``অস্বাভাবিক'' ফলগুলির
+সঙ্গে জড়িত ছিল চমকপ্রদ নতুন গাণিতিক সরঞ্জামের বিকাশ, এবং
+গাণিতিক কঠোরতার মানদণ্ড নিয়ে পুনর্বিবেচনা। যেমন, এগুলির জন্য
+প্রয়োজন হয়েছিল সতত সমষ্টিকে (``বাস্তব সংখ্যারেখা''-কে) একটি বিশেষ
+ভাবে ভাবা, এবং অপেক্ষককে বিন্দু ধরে ধরে করা চিত্রণ হিসেবে ভাবা। আর শেষ
+পর্যন্ত এই সব সরঞ্জামের পূর্ণ বিকাশের জন্য প্রয়োজন হয়েছিল
+সেটতত্ত্বের কঠোর বিকাশ। এই বইয়ের বাকি অংশে
+সেই বিকাশের কিছুটা ব্যাখ্যা করা হবে।
+
+\Olref[sfr][][]{part}-এ \emph{অনানুষ্ঠানিক} সেটতত্ত্বের
+একটি রূপ উপস্থাপন করা হবে, যা এইমাত্র বর্ণিত সমস্ত গণিত গড়ে তোলার জন্য
+অনায়াসেই যথেষ্ট। এতে কিছুটা সময় লাগবে। তবে
+\olref[sfr][][]{part}-এর শেষে আমরা বুঝতে পারার অবস্থায় থাকব, কীভাবে
+বাস্তব সংখ্যাকে নির্দিষ্ট কিছু সেট হিসেবে, এবং তাদের উপর সংজ্ঞায়িত
+অপেক্ষককে---স্থানপূরক বক্ররেখা সমেত---\emph{আরও} সেট হিসেবে গণ্য করা যায়।
+
+কিন্তু এই সেটতত্ত্বের \emph{অনানুষ্ঠানিকতা} প্রকাশ পাবে
+\olref[sth][][]{part}-এ, যখন আমরা সেটতাত্ত্বিক কূটাভাসের মুখোমুখি হব, এবং
+বিষয়গুলিকে অনেক বেশি সুনির্দিষ্টভাবে বর্ণনা করার প্রয়োজন অনুভব করব। তখন
+আমাদের সেটের একটি স্বতঃসিদ্ধমূলক আলোচনা গড়ে তুলতে হবে, যা
+ব্যবহার করে আমরা আমাদের সব অনানুষ্ঠানিক ফল আবার পেতে পারব, এবং সেই সঙ্গে (আশা করা যায়)
+কূটাভাস এড়াতে পারব। (গাণিতিক কঠোরতার পেঁচাও ওড়ে
+কেবল গোধূলিতেই।)
+
+\OLEndChapterHook
+
+\olpart{sfr}{অনানুষ্ঠানিক সেটতত্ত্ব}
+
+\section*{\Olref[sfr][][]{part}-এর ভূমিকা}
+
+\olref[sfr][][]{part}-এ আমরা সেটকে দেখব স্বতঃস্ফূর্ত, অনানুষ্ঠানিক
+ভাবে। \Olref[sfr][set][]{chap}-এ এই মূল ধারণাটি প্রবর্তিত হবে যে, সেট
+হলো সদস্যভিত্তিকভাবে বিবেচিত সংগ্রহ, এবং অত্যন্ত মৌলিক কয়েকটি
+ক্রিয়া প্রবর্তিত হবে। তারপর \zcref[range]{sfr:rel::chap,sfr:fun::chap}-এ
+ব্যাখ্যা করা হবে, সেটতত্ত্ব কীভাবে আমাদের সম্পর্ক এবং
+(সেই কারণে) অপেক্ষক সম্পর্কে কথা বলার সুযোগ দেয়।
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap}-এ এরপর বিবেচনা করা হবে
+অনানুষ্ঠানিক সেটতত্ত্বের কয়েকটি প্রাথমিক সাফল্য।
+\olref[sfr][siz][]{chap}-এ আমরা অনুসন্ধান করি, আকারের দিক থেকে
+সেটগুলিকে কীভাবে তুলনা করা যায়। \olref[sfr][arith][]{chap}-এ আমরা অনুসন্ধান করি, কীভাবে
+পূর্ণসংখ্যা, মূলদ সংখ্যা ও বাস্তব সংখ্যাকে সেটতত্ত্ব ও
+মৌলিক পাটিগণিতে নামিয়ে আনা যায়। \olref[sfr][infinite][]{chap}-এ আমরা বিবেচনা করি, কীভাবে
+সেটতত্ত্বের মধ্যে মৌলিক পাটিগণিত রূপায়ণ করা যায়।
+
+আবার বলি, এ সবই করা হবে \emph{অনানুষ্ঠানিকভাবে}। কিন্তু
+\olref[sfr][][]{part}-এ আমরা যা কিছু করি, তার সবই সম্পূর্ণ কঠোরভাবে করা যায়
+সেই আনুষ্ঠানিক সেটতত্ত্বে, যা আমরা \olref[sth][][]{part}-এ প্রবর্তন করি।
+
+\olchapter{sfr}{set}{শুরুর কথা}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{সম্পর্ক}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{অপেক্ষক}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{সেটের আকার}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{সেটতাত্ত্বিক সংখ্যা-নির্মাণ}
+
+\olref[his][set][]{chap}-এ আমরা কিছু ঐতিহাসিক পটভূমি বিবেচনা
+করেছি, আমাদের আদৌ \emph{কেন} সেটতত্ত্ব আছে, সে সম্পর্কে।
+তারপর \zcref[range]{sfr:set::chap,sfr:siz::chap}-এ
+অনানুষ্ঠানিক সেটতত্ত্বের কয়েকটি নীতি নিয়ে কাজ করা হয়েছে। তাই এখন আমরা
+অনানুষ্ঠানিকভাবে বুঝি, কীভাবে সম্পর্ক ও অপেক্ষক নির্মাণ করতে হয় এবং
+সেটের আকার তুলনা করতে হয়, এবং \emph{এ ধরনের আরও কিছু}।
+
+এই প্রস্তুতি নিয়ে আমরা সেটতত্ত্বের কয়েকটি প্রাথমিক সাফল্যের
+আলোচনায় আসতে পারি, যেখানে গণিতের বড় বড় অংশকে
+(এক অর্থে) সেটতত্ত্ব ও পাটিগণিতে নামিয়ে আনা হয়েছে। এটিই এই
+অধ্যায়ের লক্ষ্য।
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{অসীম সেট}
+
+আগের অধ্যায়ে আমরা দেখিয়েছি, কীভাবে একগুচ্ছ
+জিনিস---পূর্ণসংখ্যা, মূলদ সংখ্যা ও বাস্তব সংখ্যা---নির্মাণ করা যায়, কিছুটা অনানুষ্ঠানিক
+সেটতত্ত্ব ও স্বাভাবিক সংখ্যা ধরে নিয়ে। এই অধ্যায়ের প্রশ্ন হলো:
+সেটতত্ত্ব ব্যবহার করে আমরা কি \emph{স্বয়ং} স্বাভাবিক সংখ্যার সেটটিকেই
+নির্মাণ করতে পারি?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{পর্যায়ক্রমিক সেট-নির্মাণের ধারণা}
+
+\section*{\Olref[sth][][]{part}-এর ভূমিকা}
+
+\Olref[sfr][][]{part}-এ সেট নিয়ে আলোচনা হয়েছিল স্বতঃস্ফূর্ত, অনানুষ্ঠানিকভাবে। এখন
+সময় হয়েছে একে আঁটসাঁট করার, এবং সেটের একটি আনুষ্ঠানিক তত্ত্ব দেওয়ার।
+এটিই \olref[sth][][]{part}-এর লক্ষ্য।
+
+আমাদের আনুষ্ঠানিক তত্ত্বটি একটি প্রথম-ক্রমের তত্ত্ব, যাতে আছে কেবল একটি দ্বি-স্থানীয়
+বিধেয়, $\in$। আমরা কয়েকটি স্বতঃসিদ্ধ স্থির করব, যেগুলি
+সদস্যতা সম্পর্কের আচরণ নিয়ন্ত্রণ করে। তবে আমরা এই
+স্বতঃসিদ্ধগুলি প্রবর্তন করব কেবল যখন যেটির প্রয়োজন হবে, এবং সেগুলির মুখোমুখি হওয়ার সময়
+বিবেচনা করব, কীভাবে সেগুলিকে ন্যায্য প্রতিপন্ন করা যেতে পারে। ফলে আমাদের স্বতঃসিদ্ধগুলি
+প্রবর্তিত হবে পরবর্তী অধ্যায়গুলির \emph{সর্বত্র}।
+
+তবে সব স্বতঃসিদ্ধের একটি তালিকা এক জায়গায় থাকলে পাঠকের হয়তো
+সুবিধা হবে। তাই এখানে রইল সেই \emph{সব} স্বতঃসিদ্ধ, যেগুলি আমরা
+\olref[sth][][]{part}-এ বিবেচনা করব। \olref[sfr][][]{part}-এর মতোই,
+ছোট হাতের ও বড় হাতের অক্ষরের নির্বাচন কেবল
+পাঠযোগ্যতার কথা ভেবে করা হয়েছে:
+
+\begin{defish}
+\emph{সদস্যভিত্তিক সমতার নীতি।}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{সংযোগ।}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+অর্থাৎ, $\bigcup A$ সেটটি আছে যেকোনো সেট~$A$-এর জন্য।
+\end{defish}
+
+\begin{defish}
+\emph{যুগল।}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+অর্থাৎ, $\{a, b\}$ সেটটি আছে যেকোনো $a$ ও~$b$-এর জন্য।
+\end{defish}
+
+\begin{defish}
+\emph{ঘাত সেট।}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+অর্থাৎ, $\Pow{A}$ সেটটি আছে যেকোনো সেট~$A$-এর জন্য।
+\end{defish}
+
+\begin{defish}
+\emph{অসীমতা।}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+অর্থাৎ, এমন একটি সেট আছে যার একটি !!a{element} হলো $\emptyset$ এবং যা
+$x \mapsto x \cup \{x\}$-এর অধীনে বদ্ধ।
+\end{defish}
+
+\begin{defish}
+\emph{ভিত্তি।}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+অর্থাৎ, $A = \emptyset$ অথবা $(\exists b \in A)A\cap b = \emptyset$।
+\end{defish}
+
+\begin{defish}
+\emph{সুক্রমবিন্যাস।}
+প্রতিটি সেট $A$-এর জন্য এমন একটি সম্পর্ক আছে, যা $A$-কে সুক্রমবিন্যস্ত করে।
+(প্রথম-ক্রমের যুক্তিবিদ্যায় এটি পুরোটা লিখে ফেলা এতই কষ্টকর যে তার ঝামেলায় যাওয়ার মানে হয় না।)
+\end{defish}
+
+\begin{defish}
+\emph{পৃথকীকরণ ছক।}
+যেকোনো সূত্র $\phi(x)$-এর জন্য, যাতে~``$S$'' নেই:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+অর্থাৎ, $\Setabs{x \in A}{\phi(x)}$ সেটটি আছে যেকোনো সেট~$A$-এর জন্য।
+\end{defish}
+
+\begin{defish}
+\emph{প্রতিস্থাপন ছক।} যেকোনো সূত্র $\phi(x, y)$-এর জন্য, যাতে~``$B$'' নেই:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+অর্থাৎ, $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ সেটটি আছে যেকোনো $A$-এর জন্য, যদি $\phi$ ``অপেক্ষকধর্মী'' হয়।
+\end{defish}
+
+দুটি ছকেই সূত্রগুলিতে পরামিতি থাকতে পারে। বস্তুত,
+\olref[sth][][]{part}-এর সর্বত্র আমরা এই রীতি মেনে চলি যে যেকোনো
+সূত্রে পরামিতি থাকতে পারে। (কোনো সূত্রে পরামিতি থাকতে পারে বলার
+অর্থ কী, তা মনে করে নিতে \olref[sfr][infinite][induction]{sec}
+দেখো।)
+
+\begin{description}
+\item[$\Zminus$] হলো সদস্যভিত্তিক সমতার নীতি, সংযোগ, যুগল, ঘাত সেট, অসীমতা, পৃথকীকরণ।
+\item[$\Z$] হলো $\Zminus$ এবং ভিত্তি।
+\item[$\ZFminus$] হলো $\Z$ এবং প্রতিস্থাপন।
+\item[$\ZF$] হলো $\ZFminus$ এবং ভিত্তি।
+\item[$\ZFC$] হলো $\ZF$ এবং সুক্রমবিন্যাস।
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$-এর দিকে কয়েকটি ধাপ}
+
+আগের অধ্যায়ে আমরা সেটের পর্যায়ক্রমিক ধারণাটি বিবেচনা
+করেছি। এই অধ্যায়ে আমরা জার্মেলোর সেটতত্ত্বের, অর্থাৎ~$\Z$-এর,
+অধিকাংশ স্বতঃসিদ্ধ বের করে আনার চেষ্টা করব। এই পদ্ধতিটি \emph{সম্পূর্ণভাবে}
+অনুপ্রাণিত \citet{Boolos1971},  \citet{Scott1974} এবং
+\citet{Shoenfield:AST} থেকে।
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{অঙ্কবাচক সংখ্যার পাটিগণিত}
+
+\olref[sth][cardinals][]{chap}-এ আমরা অঙ্কবাচক সংখ্যার একটি তত্ত্ব গড়ে তুলেছি।
+আমাদের পরবর্তী ধাপ হলো অঙ্কবাচক সংখ্যার পাটিগণিতের একটি তত্ত্বের রূপরেখা দেওয়া। এই
+অধ্যায়ে কয়েকটি প্রাথমিক তথ্য সংক্ষেপে বলা হয়েছে, এবং তারপর
+কয়েকটি জটিলতার দিকে নির্দেশ করা হয়েছে, যেগুলি চমকপ্রদ
+ও দার্শনিকভাবে সমৃদ্ধ বলে দেখা যায়।
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{পরিশিষ্ট}\addcontentsline{toc}{part}{পরিশিষ্ট}
+\def\figurename{চিত্র}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{জীবনী}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

@@ -26,7 +26,7 @@
   অপরিতৃপ্তিযোগ্য।
 \end{enumerate}
 এগুলি কোনো !!a{derivation} পদ্ধতির গুরুত্বপূর্ণ ধর্ম। এর কোনোটি সত্য
-না হলে !!{derivation} পদ্ধতিটি ত্রুটিপূর্ণ—সেটি অত্যধিক কিছু
+না হলে !!{derivation} পদ্ধতিটি ত্রুটিপূর্ণ---সেটি অত্যধিক কিছু
 !!{derive} করত। তাই কোনো !!a{derivation} পদ্ধতির বিশুদ্ধতা প্রতিষ্ঠা
 করা অত্যন্ত গুরুত্বপূর্ণ।
 \end{explain}
@@ -59,11 +59,11 @@ $\Gamma \Proves !A$ হলে $\Gamma \Entails !A$।
 $\Gamma$ থেকে~$!A$-এর !!{derivation}-এর দৈর্ঘ্যের ওপর আরোহ প্রয়োগ করি।
 অনুমানবিধি দিয়ে কোনো ধাপ সমর্থিত না
 হলে !!{derivation}-এর সব !!{formula}s হয় স্বতঃসিদ্ধের দৃষ্টান্ত, নয়তো
-$\Gamma$-তে আছে। আগের প্রতিজ্ঞা অনুযায়ী সব স্বতঃসিদ্ধ
+$\Gamma$-তে আছে। আগের প্রস্তাব অনুযায়ী সব স্বতঃসিদ্ধ
 \iftag{FOL}{বৈধ}{সর্বতঃসত্য}; তাই $!A$ স্বতঃসিদ্ধ হলে $\Gamma
 \Entails !A$। আর $!A \in \Gamma$ হলে তুচ্ছভাবেই $\Gamma \Entails !A$।
 
-~$!A$-এর !!{derivation}-এর শেষ ধাপটি মোডাস পোনেন্স দিয়ে সমর্থিত
+$!A$-এর !!{derivation}-এর শেষ ধাপটি মোডাস পোনেন্স দিয়ে সমর্থিত
 হলে !!{derivation}-এ !!{formula}s $!B$ ও~$!B \lif !A$ আছে এবং ওই
 !!{formula}s-এ শেষ হওয়া !!{derivation}-এর অংশগুলির ওপর আরোহের অনুমান
 প্রযোজ্য (কারণ সেগুলিতে অনুমান দিয়ে সমর্থিত অন্তত একটি কম ধাপ আছে)।
@@ -130,8 +130,9 @@ $\Gamma \Proves \lfalse$; অর্থাৎ~$\Gamma$ থেকে~$\lfalse$-এ
 !!a{derivation} আছে। \olref{thm:soundness} অনুযায়ী,
 \iftag{FOL}{যেকোনো !!{structure}~$\Struct{M}$}{যেকোনো !!{valuation}~$\pAssign{v}$}
 যা~$\Gamma$-কে পরিতৃপ্ত করে, সেটিকে~$\lfalse$-ও পরিতৃপ্ত করতে হবে।
-প্রত্যেক \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}-এর
-জন্য \iftag{FOL}{$\Sat/{M}{\lfalse}$}{$\pSat/{v}{\lfalse}$} বলে কোনো
+\iftag{FOL}{প্রত্যেক !!{structure}~$\Struct{M}$-এর জন্য
+  $\Sat/{M}{\lfalse}$}{প্রত্যেক !!{valuation}~$\pAssign{v}$-এর জন্য
+  $\pSat/{v}{\lfalse}$} বলে কোনো
 \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma$-কে পরিতৃপ্ত করতে
 পারে না; অর্থাৎ $\Gamma$ পরিতৃপ্তিযোগ্য নয়।
 \end{proof}

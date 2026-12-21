@@ -1,29 +1,47 @@
 % slc-screen.tex
 
 % driver file slc-screen.tex to produce the Sets, Logic, Computation
-% textbook on with same type block as in printed version, but but with
+% textbook on with same type block as in printed version, but with
 % on-screen features (color, links, etc).
 
-\input{olpkit-before-class}
-\def\OLPScreenEdition{1}
+% Unicode fonts for the script of the translation, as in the SLC of this localization: math in
+% Palatino, text fonts from the locale's font file (loaded after \ollangid below)
+\newcommand*{\OLPloadCoverSansFont}{}
+\newcommand*{\OLPloadSansFont}{}
+\newcommand*{\OLPloadMainFont}{}
+\newcommand*{\OLPloadMathFont}{\usepackage{mathpazo}}
+
 \documentclass[screen]{../../../../sty/open-logic-book}
 
 \usepackage[all]{nowidow}
+
+\definecolor{OLPcolor}{RGB}{248,154,14}
+\definecolor{OLPdkcolor}{RGB}{104,65,6}
+\definecolor{OLPltcolor}{RGB}{248,203,137}
 
 \def\oljobname{slc}
 
 % \olpath has to point to the location of the OLP main
 % directory/folder. We're compiling from subdirectory
-% locale/bn/courses/sets-logic-computation/, four levels below the source root.
+% courses/sets-logic-computation/, so the main directory is two
+% levels up.
 
 \newcommand{\olpath}{../../../..}
+
+\newcommand*{\ollangid}{bn}
+\newcommand*{\ollanguage}{bengali}
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
 
 % load all the Open Logic definitions. This will also load the
 % local definitions in open-logic-sample-config.sty
 
-\input{olpkit-before-olp}
 \input{\olpath/sty/open-logic.sty}
-\input{slc-layout.sty}
+
+% `glossaries` must come after `hyperref` (loaded by `open-logic.sty`),
+% or the links to the glossary entries have no targets
+
+\usepackage[nonumberlist,toc,style=index]{glossaries}
+\makeglossaries
 
 \input{slc-metadata}
 
@@ -33,26 +51,23 @@
 
 % load glossary entries
 
-\input{olpkit-after-olp}
-\input{include/glossary-adapter}
 \loadglsentries{include/glossary}
 
 % end preamble
 
-\input{slc-displays.sty}
-\patchcmd{\OLPscreencover}{\vspace*{1.7cm}}{\vspace*{1.1cm}}{}{\PackageError{OpenLogic}{Screen title spacing unavailable}{}}
-\patchcmd{\OLPscreencover}{\vspace*{1cm}}{\vspace*{.8cm}}{}{\PackageError{OpenLogic}{Screen subtitle spacing unavailable}{}}
-\input{slc-production}
 \begin{document}
 \raggedbottom
 
-\OLPscreencover{%
-  \centering
-  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\quad
-  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}\quad
-  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/turing-circle.pdf}\par\medskip
-  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}\quad
-  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/noether-circle.pdf}\par
+\OLPscreencover{\hfill\hspace{.29\textwidth}\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\hfill{}
+
+\hfill{}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
+\hfil\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/turing-circle.pdf}\hfil{}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}
+\hfill{}
+
+\hfill{}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/noether-circle.pdf}\hspace{.29\textwidth}\hfill{}
 }
 
 % Now load the actual text

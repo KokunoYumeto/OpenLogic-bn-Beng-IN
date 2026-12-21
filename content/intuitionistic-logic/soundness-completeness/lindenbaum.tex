@@ -23,13 +23,13 @@ $\mSat/{M}{!A}$।
 $\Proves !A$ সিদ্ধান্তে পৌঁছানো যায় না।
 
 সুতরাং মডেল~$\mModel{M}$ নির্মাণের সময় !!{formula}~$!A$-এর
-অ-!!{derivability}-র হিসাব রাখতে হবে। ফলে ধ্রুপদি প্রমাণের মতো
-পূর্ণ সেট $\Gamma^* \supseteq \Gamma$ দিয়ে মডেল~$\mModel{M}$
-বানানো যাবে না: প্রতিটি পূর্ণ সেট~$\Gamma^*$-তে
+অ-!!{derivability}-র হিসাব রাখতে হবে। ফলে মডেল~$\mModel{M}$ বানাতে
+পূর্ণ সেট $\Gamma^* \supseteq \Gamma$ ব্যবহার করা
+যাবে না, কারণ প্রতিটি পূর্ণ সেট~$\Gamma^*$-তে
 $\Gamma^* \Proves !A \lor \lnot !A$।
 
 পূর্ণ সেট~$\Gamma^*$-এর বদলে আমরা সূত্রসমূহের একটি
-\emph{প্রাইম সেট} ব্যবহার করব:
+প্রাইম সেট ব্যবহার করব:
 
 \begin{defn}\ollabel{defn:prime}
   !!{formula}s-এর সেট~$\Gamma$ \emph{প্রাইম} তখনই, যখন
@@ -73,8 +73,8 @@ $\Gamma^* \Proves !A \lor \lnot !A$।
     \Gamma_n \cup \{!C_{i(n)}\} & \text{অন্যথায়}
     \end{cases}
   \]
-  যদি $i(n)$ অনির্দিষ্ট হয়—অর্থাৎ $\Gamma_n \Proves !B \lor !C$
-  হলেই $!B \in \Gamma_n$ অথবা $!C \in \Gamma_n$—তবে
+  যদি $i(n)$ অনির্দিষ্ট হয়---অর্থাৎ $\Gamma_n \Proves !B \lor !C$
+  হলেই $!B \in \Gamma_n$ অথবা $!C \in \Gamma_n$---তবে
   $\Gamma_{n+1} = \Gamma_n$ ধরি। এবার
   $\Gamma^* = \bigcup_{n=0}^\infty \Gamma_n$ নিই।
 
@@ -89,7 +89,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$।
   \Proves !A$। নির্মাণ অনুযায়ী, $\Gamma_n \cup
   \{!B_i\} \Proves/ !A$ হলে $\Gamma_{n+1} = \Gamma_n \cup
   \{!B_i\}$; অন্যথায় $\Gamma_{n+1} = \Gamma_n \cup \{!C_i\}$।
-  প্রথমটি হতে পারে না, কারণ সেক্ষেত্রে $\Gamma_{n+1} \Proves/ !A$।
+  স্পষ্টতই প্রথমটি হতে পারে না, কারণ সেক্ষেত্রে $\Gamma_{n+1} \Proves/ !A$।
   অতএব $\Gamma_n \cup \{!B_i\} \Proves !A$ এবং
   $\Gamma_{n+1} = \Gamma_n \cup \{!C_i\}$। $i(n)$-এর সংজ্ঞায়
   $\Gamma _n \Proves !B_i \lor !C_i$। আবার
@@ -105,7 +105,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$।
   $\Gamma_n \Proves !A$ হয়, যা আগের ফল
   $\Gamma_n \Proves/ !A$-এর বিরোধী।
 
-  শেষে দেখাই, $\Gamma^*$ প্রাইম—অর্থাৎ
+  শেষে দেখাই, $\Gamma^*$ প্রাইম---অর্থাৎ
   \olref{defn:prime}-এর \olref{defn:prime1},
   \olref{defn:prime2} এবং~\olref{defn:prime3} শর্তগুলি পূরণ করে।
 
@@ -137,7 +137,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$।
 \end{proof}
 
 \begin{prob}
-  দেখান, $\Gamma \Proves/ \bot$ হলে ধ্রুপদি যুক্তিবিদ্যায়
+  দেখাও, $\Gamma \Proves/ \bot$ হলে ধ্রুপদি যুক্তিবিদ্যায়
   $\Gamma$ সঙ্গত; অর্থাৎ এমন একটি সত্যমান-আরোপ আছে যাতে
   $\Gamma$-র সব সূত্র সত্য।
 \end{prob}

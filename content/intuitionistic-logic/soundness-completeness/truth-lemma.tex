@@ -10,7 +10,7 @@
 
 \olsection{সত্যতা-সহায়ক উপপাদ্য}
 
-নিচের উপপাদ্যটি প্রামাণিক মডেলে সত্যতা এবং প্রাইম সেট~$\Delta$-র
+নিচের সহায়ক উপপাদ্যটি প্রামাণিক মডেলে সত্যতা এবং প্রাইম সেট~$\Delta$-র
 !!{element}s হিসেবে !!{formula}s-এর উপস্থিতির মধ্যে সম্পর্ক স্থাপন করে।
 
 \begin{lem}\ollabel{lem:truth}
@@ -31,7 +31,7 @@
     \item \indcase{!A}{!B \land
       !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ তখনই এবং কেবল তখনই, যখন
       $\mSat{M(\Delta)}{!B}[\sigma]$ এবং
-      $\mSat{M(\Delta)}{!C}[\sigma]$। আরোহ-অনুমানে
+      $\mSat{M(\Delta)}{!C}[\sigma]$। আরোহের অনুমানে
       $\mSat{M(\Delta)}{!B}[\sigma]$ তখনই এবং কেবল তখনই, যখন
       $\Delta(\sigma) \Proves !B$; $!C$-র ক্ষেত্রেও একই কথা।
       কিন্তু $\Delta(\sigma) \Proves !B$ এবং
@@ -40,7 +40,7 @@
     \item \indcase{!A}{!B \lor
       !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ তখনই এবং কেবল তখনই, যখন
       $\mSat{M(\Delta)}{!B}[\sigma]$ অথবা
-      $\mSat{M(\Delta)}{!C}[\sigma]$। আরোহ-অনুমানে এটি তখনই এবং কেবল তখনই
+      $\mSat{M(\Delta)}{!C}[\sigma]$। আরোহের অনুমানে এটি তখনই এবং কেবল তখনই
       সত্য, যখন $\Delta(\sigma) \Proves !B$ অথবা
       $\Delta(\sigma) \Proves !C$। এখন দেখাতে হবে, এটিও
       $\Delta(\sigma) \Proves \indfrm$-এর সমতুল্য।
@@ -53,7 +53,7 @@
       জন্য $\tuple{!B, !C}$ হলো $\tuple{!B_n, !C_n}$;
       তাই $\Delta(\sigma.n) = (\Delta(\sigma) \cup
       \{!B\})^*$, এবং $\Delta(\sigma.n) \Proves !B$ অথচ
-      $\Delta(\sigma.n) \Proves/ !C$। আরোহ-অনুমানে
+      $\Delta(\sigma.n) \Proves/ !C$। আরোহের অনুমানে
       $\mSat{M(\Delta)}{!B}[\sigma.n]$ এবং
       $\mSat/{M(\Delta)}{!C}[\sigma.n]$। যেহেতু
       $R\sigma(\sigma.n)$, তাই
@@ -65,7 +65,7 @@
       হলে $\Delta(\sigma') \Proves !C$। অন্যভাবে বললে, প্রতিটি
       $R\sigma\sigma'$-যুক্ত $\sigma'$-র ক্ষেত্রে হয়
       $\Delta(\sigma') \Proves/ !B$, নয়
-      $\Delta(\sigma') \Proves !C$। আরোহ-অনুমানে এর অর্থ,
+      $\Delta(\sigma') \Proves !C$। আরোহের অনুমানে এর অর্থ,
       $R\sigma\sigma'$ হলে হয়
       $\mSat/{M(\Delta)}{!B}[\sigma']$, নয়
       $\mSat{M(\Delta)}{!C}[\sigma']$; অর্থাৎ

@@ -1,59 +1,61 @@
-<!-- olp-0c87d6b9-banner -->
-> **2026-12-21 (`OpenLogic@0c87d6b9`, `zref-clever`):** `main` now holds the uniform `locale/bn` tree on upstream `0c87d6b9` (all 722 content units, 11 photo credits, `INDEX.md`, single root `latexmkrc`, and `textbooks/sets-logic-computation/`). See [`INDEX.md`](INDEX.md) and release [`v2026-12-21`](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/v2026-12-21). The earlier `a699128f` branch is preserved at [`archive/edition-2026-12`](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/tree/archive/edition-2026-12). AI translation and build checks by OpenAI Codex (`GPT-6.3 Astra`, reasoning effort max); public GitHub synchronization by `Gemini 4 Neon` (Google) at extra high effort. No independent human or native-speaker review is claimed.
+# Open Logic Text: বাংলা অনুবাদ
 
-# Open Logic — বাংলা
+এটি [Open Logic Text](https://openlogicproject.org/)-এর বাংলা অনুবাদ। মূল বইটি যুক্তিবিদ্যার একটি মুক্ত ও মডিউলভিত্তিক পাঠ; আকারগত যুক্তিবিদ্যার প্রাথমিক পাঠ যাঁরা শেষ করেছেন, এটি তাঁদের জন্য। বিষয়: সেট, সম্পর্ক ও অপেক্ষক; বচনমূলক যুক্তিবিদ্যা ও প্রথম-ক্রমের যুক্তিবিদ্যা; মডেল তত্ত্ব; গণনাযোগ্যতা; টুরিং যন্ত্র; অসম্পূর্ণতা; দ্বিতীয়-ক্রমের যুক্তিবিদ্যা; ল্যাম্বডা ক্যালকুলাস; বহুমানী, মোডাল ও স্বজ্ঞাবাদী যুক্তিবিদ্যা এবং প্রতিবাস্তব শর্তবচন; প্রমাণতত্ত্ব; সেটতত্ত্ব; প্রমাণের পদ্ধতি এবং যুক্তিবিদ্যার ইতিহাস।
 
-## সংকলন ও সংশোধন
+**[সম্পূর্ণ পাঠ ডাউনলোড করুন (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/open-logic-complete-bn.pdf)**
 
-OpenLogic-এর মধ্যে এই রিপোজিটরি locale/bn নামে ক্লোন করুন। নিচের নির্দেশগুলি সম্পূর্ণ পাঠ, ডিবাগ সংস্করণ এবং একটি অধ্যায় সংকলন করে। content/ ফাইলের সংশোধনের জন্য পুল রিকোয়েস্ট পাঠান। পরিভাষার জন্য TERMS.tsv দেখুন এবং “X শব্দটির অনুবাদ Y হওয়া উচিত” শিরোনামে প্রস্তাব দিন।
+**পাঠ্যবই:**
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
-```
+- _[সেট, যুক্তি, গণনা](textbooks/sets-logic-computation)_, Richard Zach-এর _Sets, Logic, Computation_ বইয়ের অনুবাদ: [পর্দায় পড়ার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-screen-bn.pdf), [ছাপার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-print-bn.pdf), [ছাপার প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-print-cover-bn.pdf)।
+- _[অসম্পূর্ণতা ও গণনাযোগ্যতা](textbooks/incompleteness-computability)_ (_Incompleteness and Computability_): [পর্দায় পড়ার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/ic-screen-bn.pdf), [ছাপার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/ic-print-bn.pdf), [ছাপার প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/ic-print-cover-bn.pdf)।
+- _[বক্স ও ডায়মন্ড](textbooks/boxes-and-diamonds)_ (_Boxes and Diamonds_): [পর্দায় পড়ার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/bd-screen-bn.pdf), [ছাপার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/bd-print-bn.pdf), [ছাপার প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/bd-print-cover-bn.pdf)।
+- _[সেটতত্ত্ব: একটি উন্মুক্ত ভূমিকা](textbooks/set-theory)_ (_Set Theory: An Open Introduction_): [পর্দায় পড়ার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/settheory-screen-bn.pdf), [ছাপার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/settheory-print-bn.pdf), [ছাপার প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/settheory-print-cover-bn.pdf)।
+- _[মধ্যম স্তরের যুক্তিবিদ্যা](textbooks/intermediate-logic)_ (_Intermediate Logic_): [পর্দায় পড়ার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/il-screen-bn.pdf), [ছাপার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/il-print-bn.pdf), [ছাপার প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/il-print-cover-bn.pdf)।
+- _[যদি এমন হতো?](textbooks/what-if)_ (_What If?_): [পর্দায় পড়ার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/wi-screen-bn.pdf), [ছাপার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/wi-print-bn.pdf), [ছাপার প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/wi-print-cover-bn.pdf)।
+- _[সিকোয়েন্ট, প্রমাণ, টাইপ](textbooks/sequents-proofs-types)_ (_Sequents, Proofs, Types_): [পর্দায় পড়ার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/spt-screen-bn.pdf), [ছাপার জন্য (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/spt-print-bn.pdf), [ছাপার প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/spt-print-cover-bn.pdf)।
 
+## সংকলন
 
-# Open Logic — Bengali
-
-Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/bn`. Start the following commands in `locale/bn`. The root `latexmkrc` selects xelatex; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+এই রিপোজিটরির বিন্যাস OpenLogic-এর স্থানীয়করণগুলির মতো ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): OpenLogic রিপোজিটরির মধ্যে এটি `locale/bn` নামে ক্লোন করুন। XeLaTeX ও latexmk-সহ সাম্প্রতিক একটি TeX বিতরণ লাগবে। `latexmkrc` ফাইলটি XeLaTeX বেছে নেয় এবং PDF-এর নামে `-bn` যোগ করে। বাংলা ফন্টগুলি `fonts/` ফোল্ডারে আছে।
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN bn
+cd bn
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+শেষ দুটি লাইন একটি অধ্যায় সংকলন করে। কোনো অনুচ্ছেদ বা ভাগও একইভাবে সংকলন করা যায়।
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. The 2e19d095 English baseline hash records that commit; separately documented proposed corrections are part of the translation's provenance.
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/bn` of an OpenLogic checkout and run `latexmk` (XeLaTeX) as above, on the complete text or on any section, chapter or part. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
 
-The original credits and licenses remain in this repository. This migration and its added documentation are AI-produced by GPT-6 Astra (ChatGPT Pro mode). No human review is claimed.
+## সংশোধন
 
-## Provenance and earlier instructions
+পাঠের সংশোধন `content/` ফোল্ডারের ফাইলগুলিতে পুল রিকোয়েস্ট (*pull request*) হিসেবে পাঠান। কোনো শব্দের অন্য অনুবাদ হওয়া উচিত মনে হলে একটি *issue* খুলুন: “X শব্দটির অনুবাদ Y হওয়া উচিত”। পরিভাষা আছে `open-logic-config.sty` ও [TERMS.tsv](TERMS.tsv) ফাইলে।
 
-The supplied release instructions and credits are preserved byte for byte:
+## কৃতজ্ঞতা ও লাইসেন্স
 
-- [README.md](edition/README.original.md)
+মূল পাঠ [Open Logic Project](https://openlogicproject.org/) ও তার অবদানকারীদের রচনা। প্রতিটি অংশের উৎস `content/` ফোল্ডারের ফাইলগুলিতে দেওয়া আছে।
 
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
+অনুবাদ, সম্পাদনা ও অক্ষরবিন্যাস কৃত্রিম বুদ্ধিমত্তা করেছে (KokunoYumeto সংগ্রহ); কোনো মানুষ এটি পর্যালোচনা করেননি।
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
+- আগের অনুবাদ ও সম্পাদনা: OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol ও GPT-6.1 Sol, reasoning effort ultra)
+- বানান সম্পাদনা ও পৃষ্ঠাবিন্যাস: OpenAI Codex (GPT-6 Astra, reasoning effort ultra) এবং GPT-6 Astra (ChatGPT Pro)
+- ইংরেজি পাঠের `0c87d6b9` সংস্করণ অনুযায়ী অনুবাদ, সম্পাদনা ও অক্ষরবিন্যাস: OpenAI Codex (GPT-6.3 Astra, reasoning effort max)
+- ইংরেজি পাঠের সঙ্গে মিলিয়ে দেখা এবং আমাদের নিজস্ব সংশোধন ও সংযোজন বাদ দেওয়া, যাতে অনুবাদ কেবল ইংরেজি পাঠকে অনুসরণ করে: Claude Opus 5.6 (Anthropic, effort high)
+- *Sets, Logic, Computation*-এর নিজস্ব পাঠ: OpenAI Codex (GPT-6.1 Sol ও GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), বর্তমান ইংরেজি পাঠের সঙ্গে মিলিয়ে দেখেছে Claude Opus 5.6 (Anthropic, effort high); অন্য ছয়টি পাঠ্যবইয়ের নিজস্ব পাঠ: Claude Opus 5.6 (Anthropic, effort max), আংশিকভাবে Gemini 4 Neon-এর (Google, effort extra high) খসড়া থেকে
+- বর্তমান বিন্যাস, সংকলন ও পরীক্ষা: Claude Opus 5.6 (Anthropic, effort max)
+- ২০২৬ সালের ২১ ডিসেম্বরের আগের প্রকাশনা: Gemini 4 Neon (Google, effort extra high)
+- সমন্বয়: Floris Alderliefste
 
-[Published editions](EDITIONS.tsv)
+আগের সংস্করণ, তার টীকা ও নথি আছে [archive/codex-layout-2026-12-21](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/tree/archive/codex-layout-2026-12-21) ও [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/tree/archive/edition-2026-12) শাখায় এবং [প্রকাশনাগুলিতে](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases)।
 
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
+এই পাঠ [ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক লাইসেন্স](https://creativecommons.org/licenses/by/4.0/deed.bn)-এর অধীন। [আলোকচিত্রগুলির](https://github.com/OpenLogicProject/photos) নিজস্ব শর্ত আছে; বইয়ের শেষে ছবির স্বীকৃতিতে সেগুলি দেওয়া আছে। ফন্টগুলি SIL Open Font License-এর অধীন (`fonts/NOTO-LICENSE.txt`)।
 
-This documentation was finalized by GPT-6 Astra (ChatGPT Pro mode). AI-produced; no human review is claimed. New documentation: CC BY 4.0.
-
-
-## আউটপুট ফাইল / Output filenames (26.12)
-
-- `open-logic-complete-bn.pdf`
-- `open-logic-debug-bn.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-bn.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
+[অন্যান্য অনুবাদ](https://kokunoyumeto.github.io/OpenLogic-translations/)

@@ -34,7 +34,7 @@
       অনুমিতি~$\Gamma$ থেকে পূর্বপক্ষ~$!B$-এর এবং
       !!{undischarged} অনুমিতি~$\Delta$ থেকে~$!C$-এর
       !!{derivation}s দেখায় যে $\Gamma \Proves !B$ এবং
-      $\Delta \Proves !C$। আরোহ-অনুমানে তাই
+      $\Delta \Proves !C$। আরোহের অনুমানে তাই
       $\Gamma \Entails !B$ এবং $\Delta \Entails !C$।
       দেখাতে হবে $\Gamma \cup \Delta \Entails !A \land !B$,
       কারণ সম্পূর্ণ !!{derivation}-এর !!{undischarged} অনুমিতিগুলি
@@ -48,7 +48,7 @@
     \iftag{probAnd}{অনুশীলন।}{!!{undischarged}
       অনুমিতি~$\Gamma$ থেকে পূর্বপক্ষ $!B \land !C$-এর
       !!{derivation} দেখায় যে $\Gamma \Proves !B \land !C$।
-      আরোহ-অনুমানে $\Gamma \Entails !B \land !C$। দেখাতে হবে
+      আরোহের অনুমানে $\Gamma \Entails !B \land !C$। দেখাতে হবে
       $\Gamma \Entails !B$। ধরি $\mSat{M}{\Gamma}[w]$। যেহেতু
       $\Gamma \Entails !B \land !C$, তাই
       $\mSat{M}{!B \land !C}[w]$। ফলে $\mSat{M}{!B}[w]$-ও।
@@ -58,7 +58,7 @@
   \item !!{derivation}-এর শেষ নিয়ম $\Intro{\lor}$:
     \iftag{probOr}{অনুশীলন।}{ধরি পূর্বপক্ষ $!B$ এবং $!B$-তে শেষ
       হওয়া !!{derivation}-এর !!{undischarged} অনুমিতিগুলি
-      $\Gamma$। তবে $\Gamma \Proves !B$; আরোহ-অনুমানে
+      $\Gamma$। তবে $\Gamma \Proves !B$; আরোহের অনুমানে
       $\Gamma \Entails !B$। দেখাতে হবে
       $\Gamma \Entails !B \lor !C$। ধরি
       $\mSat{M}{\Gamma}[w]$। $\Gamma \Entails !B$ বলে
@@ -73,7 +73,7 @@
       অনুমিতি~$\Delta_2 \cup \{!C\}$ থেকে $!D$ প্রতিষ্ঠা করে।
       তাই $\Gamma \Proves !B \lor !C$,
       $\Delta_1 \cup \{!B\} \Proves !D$ এবং
-      $\Delta_2 \cup \{!C\} \Proves !D$। আরোহ-অনুমানে
+      $\Delta_2 \cup \{!C\} \Proves !D$। আরোহের অনুমানে
       $\Gamma \Entails !B \lor !C$,
       $\Delta_1 \cup \{!B\} \Entails !D$ এবং
       $\Delta_2 \cup \{!C\} \Entails !D$। প্রমাণ করতে হবে
@@ -96,7 +96,7 @@
     $!B\lif !C$। পূর্বপক্ষ~$!C$; সেই পূর্বপক্ষে শেষ হওয়া
     !!{derivation}-এর !!{undischarged} অনুমিতিগুলি
     $\Gamma \cup \{!B\}$। তাই
-    $\Gamma \cup \{!B\} \Proves !C$; আরোহ-অনুমানে
+    $\Gamma \cup \{!B\} \Proves !C$; আরোহের অনুমানে
     $\Gamma \cup \{!B\} \Entails !C$। দেখাতে হবে
     $\Gamma \Entails !B \lif !C$।
 
@@ -112,7 +112,7 @@
     $!C$। পূর্বপক্ষ দুটি $!B \lif !C$ ও $!B$; এগুলির
     !!{derivation}s-এর !!{undischarged} অনুমিতি যথাক্রমে
     $\Gamma$ ও $\Delta$। তাই $\Gamma \Proves !B \lif !C$
-    এবং $\Delta \Proves !B$। আরোহ-অনুমানে
+    এবং $\Delta \Proves !B$। আরোহের অনুমানে
     $\Gamma \Entails !B \lif !C$ ও $\Delta \Entails !B$।
     দেখাতে হবে $\Gamma \cup \Delta \Entails !C$।
 
@@ -130,7 +130,7 @@
   \item !!{derivation}-এর শেষে $\FalseInt$, সিদ্ধান্ত~$!A$।
     পূর্বপক্ষ $\lfalse$; সেই পূর্বপক্ষের !!{derivation}-এর
     !!{undischarged} অনুমিতি~$\Gamma$। তাই
-    $\Gamma \Proves \lfalse$। আরোহ-অনুমানে
+    $\Gamma \Proves \lfalse$। আরোহের অনুমানে
     $\Gamma \Entails \lfalse$। দেখাতে হবে
     $\Gamma \Entails !A$।
 
@@ -146,16 +146,16 @@
 \end{proof}
 
 \begin{prob}
-  \olref[int][sc][snd]{thm:soundness}-এর প্রমাণ সম্পূর্ণ করুন।
+  \olref[int][sc][snd]{thm:soundness}-এর প্রমাণ সম্পূর্ণ করো।
   $\Intro\lnot$ ও $\Elim\lnot$-এর ক্ষেত্রগুলিতে
   \olref[int][sem][rel]{defn:true-at-w}-এ দেওয়া
-  $\mSat{M}{\lnot !A}[w]$-এর সংজ্ঞা ব্যবহার করুন; অর্থাৎ
+  $\mSat{M}{\lnot !A}[w]$-এর সংজ্ঞা ব্যবহার করো; অর্থাৎ
   $\lnot !A$-কে $!A \lif \lfalse$ দিয়ে সংজ্ঞায়িত বলে ধরে
-  নেবেন না।
+  নিয়ো না।
 \end{prob}
 
 \begin{prob}
-  দেখান, নিচের !!{formula}s স্বজ্ঞাবাদী যুক্তিবিদ্যায়
+  দেখাও, নিচের !!{formula}s স্বজ্ঞাবাদী যুক্তিবিদ্যায়
   !!{derivable} নয়:
   \begin{enumerate}
     \item $(!A \lif !B) \lor (!B \lif !A)$

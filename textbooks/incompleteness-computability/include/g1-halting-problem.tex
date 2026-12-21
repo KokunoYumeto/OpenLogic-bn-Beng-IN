@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[bn]{inc}{cpi}{hal}
+\olsection{থামার সমস্যার মাধ্যমে অসম্পূর্ণতা}
+
+\begin{thm}\ollabel{thm:undecidable}
+যদি $\Th{T}$ একটি $\omega$-সঙ্গত তত্ত্ব হয় যা সব
+আদিম পুনরাবৃত্ত সম্পর্ককে উপস্থাপন করে, তবে $\Th{T}$~অনির্ণেয়।
+\end{thm}
+
+\begin{proof}
+  যেহেতু $\Th{T}$ সব আদিম পুনরাবৃত্ত অপেক্ষককে উপস্থাপন করে, তাই এটি
+  বিশেষত ক্লিনির $T$ বিধেয়কে উপস্থাপন করে। অর্থাৎ, এমন একটি
+  !!{formula}~$!T(e, x, s)$ আছে যাতে:
+  \begin{enumerate}
+    \item\ollabel{case:def} যদি $\cfind{e}(n) \fdefined$ হয় তবে এমন একটি~$k \in \Nat$ আছে
+    যাতে $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$, এবং
+    \item\ollabel{case:undef} যদি $\cfind{e}(n) \fundefined$ হয়, তবে সব $k \in \Nat$-এর জন্য,
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$।
+  \end{enumerate}
+  আমরা দেখাব যে যদি $\Th{T}$ $\omega$-সঙ্গত হয় এবং
+  সব আদিম পুনরাবৃত্ত সম্পর্ককে উপস্থাপন করে, তবে আমরা
+  সেট $K = \Setabs{e}{\cfind{e}(e) \fdefined}$, অর্থাৎ ``স্ব-থামার
+  সমস্যা'', নির্ণয় করতে পারতাম।
+
+  যেহেতু $\Th{T}$ একটি তত্ত্ব, তাই এটি অনুসিদ্ধান্তের অধীনে বদ্ধ। বিশেষত
+  যদি $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$ হয়, তবে
+  $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$-ও হয়।
+  \olref{case:def}-এর সঙ্গে মিলিয়ে এর অর্থ হলো, যদি $\cfind{e}(e) \fdefined$ হয়,
+  তবে $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$। অন্যদিকে,
+  যেহেতু $\Th{T}$ $\omega$-সঙ্গত, তাই একই সঙ্গে
+  $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ প্রত্যেক $k
+  \in \Nat$-এর জন্য এবং তার সঙ্গে $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$, এই দুটি একত্রে হতে পারে না। তাই \olref{case:undef} অনুসারে, যদি $\cfind{e}(e) \fundefined$ হয়, তবে $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$। একত্রে আমরা পাই যে
+  $\cfind{e}(e) \fdefined$ যদি এবং কেবল যদি $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$।
+
+  যদি $\Th{T}$ নির্ণেয় হতো, তবে তার সাহায্যে আমরা
+  $\cfind{e}(e)$ সংজ্ঞায়িত কি না, অর্থাৎ $e \in K$ কি না, এই প্রশ্নের উত্তর দিতে পারতাম:
+  তার জন্য নির্ণয় করতাম $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ কি না।
+  কিন্তু $K$ অনির্ণেয় (\olref[cmp][thy][ncp]{thm:K})।
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  যদি\/ $\Th{T}$ একটি !!a{complete} সঙ্গত !!{c.e.} তত্ত্ব হয়, তবে
+  $\Th{T}$ নির্ণেয়।
+\end{thm}
+
+\begin{proof}
+  অনানুষ্ঠানিকভাবে বললে, কোনো !!a{c.e.} তত্ত্বের সব উপপাদ্যকে আমরা গণনাযোগ্যভাবে তালিকায়িত করতে পারি।
+  $\Th{T} \Proves !A$ কি না তা প্রদত্ত কোনো $!A$-এর জন্য নির্ণয় করতে শুধু
+  সব উপপাদ্যের এই তালিকায়নের মধ্যে অনুসন্ধান করে যাও, যতক্ষণ না
+  $!A$ অথবা~$\lnot !A$ পাওয়া যায়। যেহেতু $\Th{T}$ !!{complete}, তাই এটি
+  একসময় ঘটবেই। তালিকায়নে $!A$ দেখা দিলে আমরা
+  জানি যে $\Th{T} \Proves !A$। সঙ্গতি নিশ্চিত করে যে $!A$ ও
+  $\lnot !A$-এর মধ্যে কেবল একটিই উপপাদ্য। এতে, তালিকায়নে $\lnot !A$ দেখা দিলে আমরা
+  জানি যে $\Th{T} \Proves/ !A$।
+
+  আরও আনুষ্ঠানিকভাবে, যেহেতু $\Th{T}$ পূর্ণ, সঙ্গত এবং
+  কোনো গণনাযোগ্য অপেক্ষক~$f$ দ্বারা তালিকায়িত, তাই
+  $\Th{T}$-এর উপপাদ্যগুলির গ্যোডেল সংখ্যার সেটের পূরক হলো
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ যদি এবং কেবল যদি $!A$ আদৌ কোনো বাক্য না হয় অথবা তার
+  নঞর্থক রূপ~$\Th{T}$-এর একটি উপপাদ্য হয়।
+  \olref[cmp][thy][eqc]{thm:exists-char} অনুসারে $\Complement{\Gn{\Th{T}}}$
+  !!{c.e.}, এবং তাই \olref[cmp][thy][cmp]{thm:ce-comp} অনুসারে $\Th{T}$
+  নির্ণেয়।
+\end{proof}
+
+\begin{cor}
+  যদি\/ $\Th{T}$ $\omega$-সঙ্গত, !!{c.e.} হয় এবং সব
+  আদিম পুনরাবৃত্ত সম্পর্ককে উপস্থাপন করে, তবে এটি অসম্পূর্ণ।
+\end{cor}
+
+\begin{proof}
+  ধরি $\Th{T}$ পূর্ণ। যেহেতু $\omega$-সঙ্গত তত্ত্বগুলি
+  সঙ্গত, তাই \olref{thm:complete-decidable} অনুসারে $\Th{T}$ সঙ্গত ও
+  নির্ণেয়। এটি
+  \olref{thm:undecidable}-এর সঙ্গে বিরোধ সৃষ্টি করে।
+\end{proof}
+
+গ্যোডেলের প্রথম অসম্পূর্ণতা উপপাদ্যের এই প্রমাণটি
+কোনো অনির্ণেয় বাক্যের উদাহরণ দেয় না, যেমনটি কর্ণ সহায়ক উপপাদ্যের
+সাহায্যে করা প্রমাণ দেয় (\olref[inc][inp][1in]{sec} দেখো)।
+
+\begin{thm}\ollabel{thm:g1} ধরি $\Th{T}$ একটি $\omega$-সঙ্গত
+  !!{c.e.} তত্ত্ব যা সব আদিম পুনরাবৃত্ত সম্পর্ককে উপস্থাপন করে।
+  তবে এমন একটি !!a{sentence}~$G$ আছে যাতে $\Th{T} \Proves/ G$ এবং
+  $\Th{T} \Proves/ \lnot G$। $G$-কে
+  $\Th{T}$-এর\/ গণনাযোগ্য তালিকায়ন থেকে স্পষ্টভাবে নির্দিষ্ট করা যায়।
+\end{thm}
+
+\begin{proof}
+  ধরি $f$ হলো~$\Th{T}$-এর একটি গণনাযোগ্য তালিকায়ন। এমন
+  অপেক্ষক~$g(e)$ বিবেচনা করো, যা $0$ ফেরত দেয় যদি
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$-এর প্রমাণের জন্য~$f$ ব্যবহার করে করা অনুসন্ধান সফল হয়,
+  এবং তা না হলে অসংজ্ঞায়িত থাকে। ধরি $k$ হলো~$g$-এর সূচক, অর্থাৎ $g
+  = \cfind{k}$। তখন $g(e) \fdefined$ যদি এবং কেবল যদি $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$; এটি $g$-এর সংজ্ঞা থেকেই পাওয়া যায়।
+  ফলে এমন একটি $m$ আছে যাতে $T(k, e, m)$ হয়, যদি এবং কেবল যদি $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$। $e = k$ নিলে
+  পাই যে এমন একটি $m$ আছে যাতে $T(k, k, m)$ হয়, যদি এবং কেবল যদি $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$।
+
+  ধরি $g(k) \fdefined$, অর্থাৎ $\cfind{k}(k) \fdefined$, অর্থাৎ
+  কোনো $m$-এর জন্য $T(k, k, m)$ সত্য হয়। পূর্ববর্তী সমতুল্যতা অনুসারে, আমরা
+  পাই যে $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$। অন্যদিকে, যেহেতু $\Th{T}$~$T$-কে উপস্থাপন করে, তাই আমরা পাই যে
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$, এবং তাই $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$-ও হয়। এটি
+  $\Th{T}$-এর সঙ্গতির সঙ্গে বিরোধ সৃষ্টি করে। আমরা সিদ্ধান্তে আসতে পারি যে $g(k) \fundefined$,
+  অর্থাৎ $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$।
+
+  যেহেতু $g(k) \fundefined$, তাই $T(k, k, m)$ কোনো~$m$-এর জন্যই সত্য নয়। যেহেতু
+  $\Th{T}$~$T$-কে উপস্থাপন করে, তাই আমরা পাই যে $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$, এবং তা সব~$m$-এর জন্য। যেহেতু $\Th{T}$
+  $\omega$-সঙ্গত, তাই $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$।
+
+  আমরা দেখিয়েছি যে আমরা বাক্য $G$-কে
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$ পারি। আমাদের কাছে যদি
+  $g$-এর একটি স্পষ্ট বর্ণনা থাকে, তবে আমরা এমন~$k$ নির্ণয় করতে পারি যা~$g$-এর সূচক।
+  এর সঙ্গে~$T$-এর একটি স্পষ্ট বর্ণনা এবং
+  $T$ যে~$\Th{T}$-তে !!a{formula}~$!T$ হিসেবে উপস্থাপনযোগ্য, তার একটি কার্যকর প্রমাণ মেলালে আমরা পাই
+  যে $G$-কে
+  $\Th{T}$-এর গণনাযোগ্য তালিকায়ন থেকে কার্যকরভাবে খুঁজে পাওয়া যায়।
+\end{proof}
+
+মনে রেখো যে $\lexists[z][!T(\num{e}, \num{k}, z)]$ ``বলে যে''
+$\cfind{e}(k)\fdefined$। ফলে, $\lexists[z][!T(\num{k},
+\num{k}, z)]$ ``বলে যে'' $g(k) = \cfind{k}(k)\fdefined$, অথবা বলা যায় যে
+$g$ স্ব-থামে। তাহলে অন্য কথায়, $g$
+$\Th{T}$-তে এমন একটি সূত্রের প্রমাণ অনুসন্ধান করে যা বলে ``$g$ স্ব-থামে না'', এবং
+তেমন কোনো প্রমাণ থাকলে থামে, কিন্তু না থাকলে থামে না।
+
+\end{document}

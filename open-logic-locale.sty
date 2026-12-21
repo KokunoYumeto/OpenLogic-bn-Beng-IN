@@ -1,3 +1,189 @@
+% ---------------------------------------------------------------------------
+% Names for cross-references.
+% The texts use \zcref and \zcpageref. These lines work with both versions of
+% sty/open-logic.sty. If it loads zref-clever, the names are declared below
+% and the \crefname lines in the files of this translation have no effect.
+% If it loads cleveref, \zcref is passed on to cleveref.
+\ifdefined\zcsetup
+\providecommand*\crefname[3]{}
+\providecommand*\Crefname[3]{}
+\providecommand*\crefformat[2]{}
+\providecommand*\Crefformat[2]{}
+\providecommand*\crefpairconjunction{}
+\providecommand*\crefmiddleconjunction{}
+\providecommand*\creflastconjunction{}
+\providecommand*\crefpairgroupconjunction{}
+\providecommand*\crefmiddlegroupconjunction{}
+\providecommand*\creflastgroupconjunction{}
+\providecommand*\crefrangeconjunction{}
+\zcDeclareLanguage[variants={nom,obj,gen,loc}]{bengali}
+\zcsetup{cap=false,lang=bengali}
+\zcLanguageSetup{bengali}{
+  namesep={\nobreakspace},
+  pairsep={ ও },
+  listsep={, },
+  lastsep={ ও },
+  tpairsep={ ও },
+  tlistsep={, },
+  tlastsep={ ও },
+  rangesep={--},
+  type=axiom,
+    variant=nom,
+    name-sg={স্বতঃসিদ্ধ},
+    name-pl={স্বতঃসিদ্ধ},
+    Name-sg={স্বতঃসিদ্ধ},
+    Name-pl={স্বতঃসিদ্ধ},
+  type=case,
+    variant=nom,
+    name-sg={ক্ষেত্র},
+    name-pl={ক্ষেত্র},
+    Name-sg={ক্ষেত্র},
+    Name-pl={ক্ষেত্র},
+  type=appendix,
+    variant=nom,
+    name-sg={পরিশিষ্ট},
+    name-pl={পরিশিষ্টগুলি},
+    Name-sg={পরিশিষ্ট},
+    Name-pl={পরিশিষ্টগুলি},
+  type=chapter,
+    variant=nom,
+    name-sg={অধ্যায়},
+    name-pl={অধ্যায়গুলি},
+    Name-sg={অধ্যায়},
+    Name-pl={অধ্যায়গুলি},
+  type=conv,
+    variant=nom,
+    name-sg={রীতি},
+    name-pl={রীতি},
+    Name-sg={রীতি},
+    Name-pl={রীতি},
+  type=corollary,
+    variant=nom,
+    name-sg={অনুসিদ্ধান্ত},
+    name-pl={অনুসিদ্ধান্ত},
+    Name-sg={অনুসিদ্ধান্ত},
+    Name-pl={অনুসিদ্ধান্ত},
+  type=definition,
+    variant=nom,
+    name-sg={সংজ্ঞা},
+    name-pl={সংজ্ঞা},
+    Name-sg={সংজ্ঞা},
+    Name-pl={সংজ্ঞা},
+  type=equation,
+    variant=nom,
+    name-sg={সমীকরণ},
+    name-pl={সমীকরণগুলি},
+    Name-sg={সমীকরণ},
+    Name-pl={সমীকরণগুলি},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    variant=nom,
+    name-sg={উদাহরণ},
+    name-pl={উদাহরণ},
+    Name-sg={উদাহরণ},
+    Name-pl={উদাহরণ},
+  type=figure,
+    variant=nom,
+    name-sg={চিত্র},
+    name-pl={চিত্র},
+    Name-sg={চিত্র},
+    Name-pl={চিত্র},
+  type=item,
+    variant=nom,
+    name-sg={দফা},
+    name-pl={দফাগুলি},
+    Name-sg={দফা},
+    Name-pl={দফাগুলি},
+  type=lemma,
+    variant=nom,
+    name-sg={সহায়ক উপপাদ্য},
+    name-pl={সহায়ক উপপাদ্য},
+    Name-sg={সহায়ক উপপাদ্য},
+    Name-pl={সহায়ক উপপাদ্য},
+  type=note,
+    variant=nom,
+    name-sg={টীকা},
+    name-pl={টীকা},
+    Name-sg={টীকা},
+    Name-pl={টীকা},
+  type=page,
+    variant=nom,
+    name-sg={পৃষ্ঠা},
+    name-pl={পৃষ্ঠা},
+    Name-sg={পৃষ্ঠা},
+    Name-pl={পৃষ্ঠা},
+  type=part,
+    variant=nom,
+    name-sg={অংশ},
+    name-pl={অংশ},
+    Name-sg={অংশ},
+    Name-pl={অংশ},
+  type=problem,
+    variant=nom,
+    name-sg={অনুশীলন},
+    name-pl={অনুশীলন},
+    Name-sg={অনুশীলন},
+    Name-pl={অনুশীলন},
+  type=proposition,
+    variant=nom,
+    name-sg={প্রস্তাব},
+    name-pl={প্রস্তাব},
+    Name-sg={প্রস্তাব},
+    Name-pl={প্রস্তাব},
+  type=remark,
+    variant=nom,
+    name-sg={মন্তব্য},
+    name-pl={মন্তব্য},
+    Name-sg={মন্তব্য},
+    Name-pl={মন্তব্য},
+  type=section,
+    variant=nom,
+    name-sg={অনুচ্ছেদ},
+    name-pl={অনুচ্ছেদগুলি},
+    Name-sg={অনুচ্ছেদ},
+    Name-pl={অনুচ্ছেদগুলি},
+  type=table,
+    variant=nom,
+    name-sg={সারণি},
+    name-pl={সারণি},
+    Name-sg={সারণি},
+    Name-pl={সারণি},
+  type=theorem,
+    variant=nom,
+    name-sg={উপপাদ্য},
+    name-pl={উপপাদ্য},
+    Name-sg={উপপাদ্য},
+    Name-pl={উপপাদ্য},
+}
+
+% Keep the language-specific reference names for these types.
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter},rangetopair=false}
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=section,subparagraph=section}}}
+\else
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\AddToHook{begindocument/end}[olp-locale-reference-appendix]{%
+  \crefname{appendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}\Crefname{appendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}%
+  \crefname{subappendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}\Crefname{subappendix}{পরিশিষ্ট}{পরিশিষ্টগুলি}%
+}
+\fi
+% ---------------------------------------------------------------------------
+
 % Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
 \setlocalecaption{bengali}{theorem}{উপপাদ্য}
 \setlocalecaption{bengali}{example}{উদাহরণ}
@@ -55,3 +241,23 @@
 \usetikzlibrary{babel}
 \AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
 \expandafter\addto\csname extrasbengali\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+
+\renewcommand*{\ollicensetext}[3]{#2-এর রচনা #1 প্রকাশের লাইসেন্স #3।}
+\renewcommand*{\olshortlicensetext}[1]{#1-এর রচনা \textit{\href{\OLTlinkname}{\jobname}}\ifgitinfo{} / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\renewcommand*{\oluselicensetext}{এই বইটি \href{https://openlogicproject.org/}{\OLPname}-এর
+  \textit{\href{\OLTlinkname}{\OLTname}} অবলম্বনে রচিত।
+  মূল পাঠ \href{https://creativecommons.org/licenses/by/4.0/}{\licensename}-এর শর্তে ব্যবহৃত।}
+\renewcommand*{\olshortuselicensetext}[2]{#2-এর রচনা \textit{#1}, \href{https://openlogicproject.org/}{OLP} অবলম্বনে / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\renewcommand*{\olremixedby}{পুনঃসংকলন করেছেন \OLPauthor}
+\renewcommand*{\olacknowledgements}{%
+  ওপেন লজিক প্রকল্প ইউনিভার্সিটি অব ক্যালগারির
+  \href{https://taylorinstitute.ucalgary.ca/}{টেলর ইনস্টিটিউট অব টিচিং অ্যান্ড লার্নিং}
+  এবং আলবার্টা ওপেন এডুকেশনাল রিসোর্সেস (ABOER) উদ্যোগের উদার সহায়তার জন্য
+  কৃতজ্ঞ। আলবার্টা সরকারের অর্থায়নে এই উদ্যোগ সম্ভব হয়েছে।}
+\renewcommand*{\olillustrations}{%
+  প্রচ্ছদের অলংকরণ \href{http://mattleadbeater.com}{ম্যাথিউ লেডবিটারের} (Matthew Leadbeater)।
+  চিত্রগুলি \href{https://creativecommons.org/licenses/by-nc/4.0/}{%
+  ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন-ননকমার্শিয়াল ৪.০ আন্তর্জাতিক লাইসেন্স}-এর
+  শর্তে ব্যবহৃত।}
+\renewcommand*{\olcolophon}{অক্ষরবিন্যাস Xe\LaTeX{} দিয়ে OLP Bengali Serif ও TeX Gyre Pagella-তে করা হয়েছে।}
+\renewcommand*{\olbookrevision}{\emph{\OLPbooktitle} বইটির এই সংস্করণটি ওপেন লজিক প্রকল্পের \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} সংস্করণ থেকে তৈরি। বিনামূল্যে ডাউনলোড করার ঠিকানা \url{\OLPsourcelink}।}

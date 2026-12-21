@@ -1,0 +1,55 @@
+\setOLPbooktitle[সেট, যুক্তি,\\ গণনা]{সেট, যুক্তি, গণনা}
+\setOLPbooksubtitle{অধিযুক্তিবিদ্যার একটি উন্মুক্ত ভূমিকা}
+\setOLPauthor{Richard Zach}
+\setOLPbookversion{ভারতীয় বাংলা সংস্করণ (শরৎকালীন সেমেস্টার ২০২৫)}{বাংলা (ভারত) F25}
+\setOLPsourcelink{https://slc.openlogicproject.org/}
+\setOLPauthorlink{https://richardzach.org/}
+\patchcmd{\OLPfrontmatter}{\vspace{100pt}}{\vspace{54pt}}{}{\PackageError{slc}{Title spacing not found}{}}
+\patchcmd{\OLPfrontmatter}{\fontsize{14pt}{14pt}}{\fontsize{12pt}{13pt}}{}{\PackageError{slc}{Title credit size not found}{}}
+\patchcmd{\OLPfrontmatter}{\textsc{\OLPbookversion}}{\textbf{\OLPbookversion}}{}{\PackageError{slc}{Edition text not found}{}}
+\patchcmd{\OLPfrontmatter}{\noindent\olacknowledgements}{\fontsize{9.5pt}{10.5pt}\selectfont\noindent\olacknowledgements}{}{\PackageError{slc}{Credit page not found}{}}
+\patchcmd{\OLPfrontmatter}{\pagestyle{OLPpage}}{\normalsize\pagestyle{OLPpage}}{}{\PackageError{slc}{Contents font size not found}{}}
+\AtBeginDocument{%
+\renewcommand*{\olacknowledgements}{%
+  ওপেন লজিক প্রকল্প ইউনিভার্সিটি অব ক্যালগারির
+  \href{https://taylorinstitute.ucalgary.ca/}{টেলর ইনস্টিটিউট অব টিচিং অ্যান্ড লার্নিং}
+  এবং আলবার্টা ওপেন এডুকেশনাল রিসোর্সেস (ABOER) উদ্যোগের উদার সহায়তার জন্য
+  কৃতজ্ঞ। আলবার্টা সরকারের অর্থায়নে এই উদ্যোগ সম্ভব হয়েছে।}
+\renewcommand*{\olillustrations}{%
+  প্রচ্ছদের অলংকরণ \href{https://github.com/OpenLogicProject/portraits}{ম্যাথিউ লেডবিটারের} (Matthew Leadbeater)।
+  চিত্রগুলি \href{https://creativecommons.org/licenses/by-nc/4.0/}{%
+  ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন-ননকমার্শিয়াল ৪.০ আন্তর্জাতিক লাইসেন্স}-এর
+  শর্তে ব্যবহৃত।}
+
+  \renewcommand*{\olremixedby}{%
+    পুনঃসংকলন করেছেন \href{\OLPauthorlink}{\OLPauthor}\par
+    ওপেন লজিক প্রকল্পের পাঠের উপর ভিত্তি করে।\par\medskip
+    ভারতীয় বাংলা পাঠ: OpenAI Codex-এর এআই অনুবাদ।\par
+    এই পাঠ্যবইয়ের অনুবাদ, সম্পাদনা ও অক্ষরবিন্যাস:
+    GPT-6.1 Sol (Ultra)।\par
+    পুনর্ব্যবহৃত বাংলা ওপেন লজিক পাঠে GPT-5.6 Sol ও GPT-6 Sol-এর
+    অনুবাদ এবং GPT-6.1 Sol-এর সম্পাদনা রয়েছে (Ultra)।\par
+    অভিন্ন নির্মাণব্যবস্থায় ফন্ট ও পৃষ্ঠাবিন্যাসের সংশোধন করেছে OpenAI Codex — GPT-6 Astra (Ultra)। বাংলা বহুবচনের বিভক্তির বানান সম্পাদনা করেছে OpenAI Codex-এর GPT-6 Astra (Ultra)।}%
+  \renewcommand*{\olcolophon}{বাংলা অক্ষর OLP Bengali Serif-এ (Noto Serif Bengali ও Noto Serif থেকে তৈরি) এবং লাতিন অক্ষর TeX Gyre Pagella-তে। গণিতের ছয়টি Type 1 ফন্টের অক্ষররেখা
+    \href{https://github.com/stipub/stixfonts}{STIX Two Math 2.12 b168} থেকে নেওয়া।
+    OpenAI Codex — GPT-6.1 Sol (Ultra) মারাঠি সংস্করণের জন্য
+    ফন্টগুলি তৈরি করেছে। বাংলা সংস্করণের বড় বাঁ দিকের বন্ধনীর
+    রেখাটিও একই মডেল একই STIX উৎস থেকে তৈরি করেছে।
+    ছয়টি ফন্টের লাইসেন্স SIL OFL 1.1। মুদ্রাক্ষরবিন্যাস XeLaTeX-এ।}%
+  \renewcommand*{\olbookrevision}{মূল পাঠ: \href{https://github.com/rzach/sets-logic-computation/tree/6178f32f61645f3b62ef621b4c5a88f8e67778ad}{Richard Zach, \emph{Sets, Logic, Computation}}।
+    ভিত্তি: \href{https://github.com/OpenLogicProject/OpenLogic/tree/1e960beff9ed7835bf3e3f1335e21af3439cd107}{\emph{Open Logic Text}}।
+    আগের সংস্করণের \href{https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/tree/f42061a72adeeec71ef2164ea00aa5515cfc05e7}{বাংলা অধ্যায়গুলির} ইংরেজি ভিত্তি
+    \href{https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877}{Open Logic Text (a699128f)}।
+    বর্তমান সংস্করণের ভিত্তি \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9}।
+    অনুবাদ, পরিভাষাকোষের সংযোগ, সম্পাদনা ও পৃষ্ঠাবিন্যাসে OpenAI Codex (GPT-6.3 Astra, max)।
+    পাঠের লাইসেন্স CC BY 4.0। প্রচ্ছদের প্রতিকৃতি ও জীবনীতে ব্যবহৃত
+    আলোকচিত্রের স্বত্ব ও ব্যবহারের শর্ত পৃথক। আলোকচিত্রের স্বীকৃতি
+    বইয়ের শেষে।}%
+  \renewcommand*{\oluselicense}[2]{%
+    \parbox[b]{.67\linewidth}{\footnotesize
+      এই বইয়ের পাঠ \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}
+      লাইসেন্সে প্রকাশিত। এটি Richard Zach-এর \emph{Sets, Logic, Computation}
+      ও ওপেন লজিক প্রকল্পের পাঠের উপর ভিত্তি করে।}\hfill
+    \href{https://openlogicproject.org/}{%
+      \includegraphics[width=.28\linewidth]{\olpath/assets/logos/openlogic-logo-bw}}}%
+}

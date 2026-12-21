@@ -3,7 +3,11 @@ LATEXMK ?= latexmk
 ENGINE = -xelatex
 ALLTEXFILES = open-logic-complete.tex open-logic-debug.tex $(shell find content -name '*.tex' -exec grep -l '^\\documentclass' {} +)
 .PHONY: all everything clean clean-all
-all: open-logic-complete.pdf
+all: open-logic-complete-bn.pdf
+open-logic-complete-bn.pdf: open-logic-complete.tex FORCE
+	$(LATEXMK) $(ENGINE) -interaction=nonstopmode $<
+.PHONY: FORCE
+FORCE:
 everything:
 	$(LATEXMK) $(ENGINE) -interaction=nonstopmode -cd $(ALLTEXFILES)
 %.pdf: %.tex
@@ -12,3 +16,18 @@ clean:
 	$(LATEXMK) -c -cd $(ALLTEXFILES)
 clean-all:
 	$(LATEXMK) -C -cd $(ALLTEXFILES)
+
+
+.PHONY: debug textbooks indexes
+debug: open-logic-debug-bn.pdf
+open-logic-debug-bn.pdf: open-logic-debug.tex FORCE
+	$(LATEXMK) $(ENGINE) -interaction=nonstopmode $<
+textbooks:
+	$(MAKE) -C textbooks/sets-logic-computation all
+indexes: index.html
+	$(MAKE) -C textbooks/sets-logic-computation index.html
+
+PANDOC ?= pandoc
+INDEX_TEMPLATE ?= ../../misc/index-template.html
+index.html: INDEX.md $(wildcard $(INDEX_TEMPLATE)) FORCE
+	$(PANDOC) $< -f markdown -t html --standalone $(if $(wildcard $(INDEX_TEMPLATE)),--template $(INDEX_TEMPLATE),) -o $@

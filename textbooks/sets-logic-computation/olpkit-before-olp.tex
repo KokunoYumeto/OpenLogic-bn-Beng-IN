@@ -1,0 +1,11 @@
+\newcommand*{\ollangid}{bn}
+\newcommand*{\ollanguage}{bengali}
+\newcommand*{\olreferencelanguage}{english}
+\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
+\errorcontextlines=32
+\definecolor{OLPcolor}{RGB}{151,86,7}
+\definecolor{OLPdkcolor}{RGB}{104,65,6}
+\definecolor{OLPltcolor}{RGB}{248,203,137}
+% Unicode text extraction for the legacy NewTX mathematics fonts.
+\AtBeginDvi{\special{pdf:mapfile fonts/bn-slc-newtx-unicode.map}}
+\AtBeginDvi{\special{pdf:docinfo << /Author (Richard Zach, Open Logic Project) >>}}

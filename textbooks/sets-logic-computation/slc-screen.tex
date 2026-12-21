@@ -1,0 +1,62 @@
+% slc-screen.tex
+
+% driver file slc-screen.tex to produce the Sets, Logic, Computation
+% textbook on with same type block as in printed version, but but with
+% on-screen features (color, links, etc).
+
+\input{olpkit-before-class}
+\def\OLPScreenEdition{1}
+\documentclass[screen]{../../../../sty/open-logic-book}
+
+\usepackage[all]{nowidow}
+
+\def\oljobname{slc}
+
+% \olpath has to point to the location of the OLP main
+% directory/folder. We're compiling from subdirectory
+% locale/bn/courses/sets-logic-computation/, four levels below the source root.
+
+\newcommand{\olpath}{../../../..}
+
+% load all the Open Logic definitions. This will also load the
+% local definitions in open-logic-sample-config.sty
+
+\input{olpkit-before-olp}
+\input{\olpath/sty/open-logic.sty}
+\input{slc-layout.sty}
+
+\input{slc-metadata}
+
+% we want all the problems deferred to the very end
+
+\input{\olpath/sty/open-logic-defer.sty}
+
+% load glossary entries
+
+\input{olpkit-after-olp}
+\input{include/glossary-adapter}
+\loadglsentries{include/glossary}
+
+% end preamble
+
+\input{slc-displays.sty}
+\patchcmd{\OLPscreencover}{\vspace*{1.7cm}}{\vspace*{1.1cm}}{}{\PackageError{OpenLogic}{Screen title spacing unavailable}{}}
+\patchcmd{\OLPscreencover}{\vspace*{1cm}}{\vspace*{.8cm}}{}{\PackageError{OpenLogic}{Screen subtitle spacing unavailable}{}}
+\input{slc-production}
+\begin{document}
+\raggedbottom
+
+\OLPscreencover{%
+  \centering
+  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\quad
+  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}\quad
+  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/turing-circle.pdf}\par\medskip
+  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}\quad
+  \includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/noether-circle.pdf}\par
+}
+
+% Now load the actual text
+
+\input{slc}
+
+\end{document}

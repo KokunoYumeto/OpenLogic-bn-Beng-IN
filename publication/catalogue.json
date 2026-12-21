@@ -21,13 +21,13 @@
       "মূল রচনা ওপেন লজিক প্রকল্পের লেখক ও অবদানকারীদের। ভারতীয় বাংলা পাঠ OpenAI Codex-এর এআই অনুবাদ। পূর্ববর্তী অনুবাদ ও পর্যালোচনায় GPT-5.6 Sol ও GPT-6 Sol ব্যবহৃত হয়েছে। প্রকাশিত সংশোধন ও পুনঃপর্যালোচনায় GPT-6.1 Sol ব্যবহৃত হয়েছে। নথিভুক্ত প্রচেষ্টা-স্তর Ultra।"
     ],
     "repository": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN",
-    "release": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/v1.0.1-corrected-edition",
-    "release_tag": "v1.0.1-corrected-edition",
+    "release": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/tag/v2026-12-21",
+    "release_tag": "v2026-12-21",
     "license": "CC-BY-4.0; inherited component and font exceptions retained",
     "source_units_translated": 722,
     "release_source_units_translated": 722,
     "public_source_checkpoint_units": 722,
-    "public_source_checkpoint_commit": "b0b7de3cae0105c065d21e22f142e66bb084dcf9",
+    "public_source_checkpoint_commit": "30f2548442afcb228b924e577f2ac5253f92e038",
     "standalone_reader_units": 722,
     "coverage_basis": "স্থির ইংরেজি উৎসের ৭২২টি বিষয়বস্তু-একক বাংলা PDF, HTML, EPUB ও সম্মিলিত LaTeX-এ আছে। সম্পাদনযোগ্য উৎস ZIP-এ ৭২২টি বাংলা বিষয়বস্তু ফাইল আছে।",
     "status": [
@@ -692,6 +692,31 @@
     },
     "supplementary_downloads": [
       {
+        "title": "আগের সম্পূর্ণ সংস্করণ — complete-a699128f-2026-12-11 (৮২৬ পৃষ্ঠা, Open Logic a699128f)",
+        "note": "Open Logic a699128f-এর পূর্ববর্তী সংস্করণ ও উৎস ZIP।",
+        "downloads": [
+          {
+            "name": "openlogic-bn-Beng-IN-complete-a699128f.pdf",
+            "bytes": 7624413,
+            "sha256": "2fdc66d8d0a1e025476fca6046ddd7f33537da9e61cc0311a670eefcb8e3254b",
+            "format": "PDF",
+            "download_label": "সম্পূর্ণ PDF — ৭২২টি একক, ৮২৬ পৃষ্ঠা",
+            "source_units": 722,
+            "pages": 826,
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/complete-a699128f-2026-12-11/openlogic-bn-Beng-IN-complete-a699128f.pdf"
+          },
+          {
+            "name": "openlogic-bn-Beng-IN-repository-a699128f.zip",
+            "bytes": 23660671,
+            "sha256": "d1a52b4d377ceb45de423102b130135392bd1dff25b1a4055a18f57d522aba69",
+            "format": "ZIP",
+            "download_label": "এই সংস্করণের রিপোজিটরি (ZIP) — OpenLogic/locale/bn-এর LaTeX উৎস",
+            "source_units": 722,
+            "url": "https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/download/complete-a699128f-2026-12-11/openlogic-bn-Beng-IN-repository-a699128f.zip"
+          }
+        ]
+      },
+      {
         "title": "আগের সম্পূর্ণ সংস্করণ — ৬ ডিসেম্বর ২০২৬ (৮৭৬ পৃষ্ঠা, Open Logic 26.12 বিন্যাস)",
         "downloads": [
           {
@@ -786,35 +811,46 @@
           }
         ]
       }
-    ]
+    ],
+    "layout": "openlogic-locale-0c87d6b9"
   },
   "release_discovery": "latest",
   "release_selection": {
-    "tag": "complete-a699128f-2026-12-11",
+    "tag": "v2026-12-21",
     "assets": [
       {
-        "name": "openlogic-bn-Beng-IN-complete-a699128f.pdf",
-        "bytes": 7624413,
-        "sha256": "2fdc66d8d0a1e025476fca6046ddd7f33537da9e61cc0311a670eefcb8e3254b",
+        "name": "open-logic-complete-bn.pdf",
+        "bytes": 7425162,
+        "sha256": "bc9c4abbdb8f1f125ab32cd79ffc48c69f0243b2715d2306736947a2d9a10a7a",
         "format": "PDF",
-        "download_label": "সম্পূর্ণ PDF — ৭২২টি একক, ৮২৬ পৃষ্ঠা",
+        "scope_kind": "complete",
         "source_units": 722,
-        "pages": 826
+        "pages": 785,
+        "download_label": "সম্পূর্ণ বাংলা PDF — ৭২২ একক, ৭৮৫ পৃষ্ঠা (0c87d6b9)"
       },
       {
-        "name": "openlogic-bn-Beng-IN-repository-a699128f.zip",
-        "bytes": 23660671,
-        "sha256": "d1a52b4d377ceb45de423102b130135392bd1dff25b1a4055a18f57d522aba69",
+        "name": "slc-screen-bn.pdf",
+        "bytes": 4375668,
+        "sha256": "ea9ad05b471eee733f1d618c735ae639de36b808d40ca8110d5558384ae5f8a9",
+        "format": "PDF",
+        "scope_kind": "textbook",
+        "pages": 437,
+        "download_label": "পাঠ্যবই সেট, যুক্তি, গণনা (SLC) — স্ক্রিন PDF (৪৩৭ পৃষ্ঠা)"
+      },
+      {
+        "name": "open-logic-bn-source-0c87d6b9.zip",
+        "bytes": 24168383,
+        "sha256": "4fe1fcf522950264d10e378445a215303ae007b7bab754acde3b5d79e8e268ae",
         "format": "ZIP",
-        "download_label": "এই সংস্করণের রিপোজিটরি (ZIP) — OpenLogic/locale/bn-এর LaTeX উৎস",
-        "source_units": 722
+        "scope_kind": "complete",
+        "source_units": 722,
+        "download_label": "সম্পাদনযোগ্য উৎস ও পাঠ্যবইয়ের ZIP (OpenLogic/locale/bn)"
       }
     ],
-    "epub_coverage_note": "এই সংস্করণে EPUB ও HTML নেই; v1.0.1-এর সম্পূর্ণ HTML ও EPUB (৭২২টি একক) নিচে আছে।",
-    "readme_note": "**৭২২/৭২২ · ৮২৬ পৃষ্ঠা।** Open Logic a699128f-এর গৃহীত ইংরেজি ও 26.12 স্থানীয়করণ বিন্যাসে সম্পূর্ণ PDF ও রিপোজিটরি ZIP; আগের সংস্করণ, HTML, EPUB ও সম্মিলিত LaTeX নিচে আছে। স্বাধীন মানব ভাষাগত পর্যালোচনা নেই।",
-    "readback": "evidence/OLP_A699128F_LOCALE_BN_READBACK_20261211.json",
-    "coverage_basis": "Open Logic a699128f-এর গৃহীত ইংরেজি উৎসের ৭২২টি বিষয়বস্তু-একক, পুরনো ৮৯২টি উৎস-সংশোধনী টীকা ত্রুটি-তালিকায় নথিভুক্ত করে পাঠ থেকে সরিয়ে (১০ ডিসেম্বর ২০২৬-এর প্যাচে অবশিষ্ট অগৃহীত প্রস্তাব-সম্পাদনা EFR-042-সহ) এবং বাংলা মুদ্রণ-ত্রুটি সংশোধন করে, স্থানীয়করণ বিন্যাসে 826 পৃষ্ঠার সম্পূর্ণ PDF-এ আছে। আগের PDF, HTML, EPUB ও সম্মিলিত LaTeX নিচে আছে।",
-    "layout": "openlogic-locale-26.12"
+    "readback": "evidence/OLP_0C87D6B9_CODEX4_20261221_READBACK.json",
+    "layout": "openlogic-locale-0c87d6b9",
+    "coverage_basis": "Open Logic 0c87d6b9 (zref-clever)-এর সব ৭২২টি একক locale/bn কাঠামোয় XeLaTeX-এ নির্মিত (৭৮৫ পৃষ্ঠা), সঙ্গে SLC পাঠ্যবই (৪৩৭ পৃষ্ঠা) ও উৎস ZIP।",
+    "epub_coverage_note": "সম্পূর্ণ PDF (৭৮৫ পৃষ্ঠা) ও SLC পাঠ্যবই (৪৩৭ পৃষ্ঠা) Open Logic 0c87d6b9-এ প্রকাশিত। পূর্ববর্তী v1.0.1-এর ৭২২-এককের EPUB ও HTML অতিরিক্ত ডাউনলোডে রয়েছে।"
   },
   "textbook": {
     "id": "bn",

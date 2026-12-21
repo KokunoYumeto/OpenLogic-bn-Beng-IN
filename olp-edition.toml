@@ -20,7 +20,7 @@ attribution_policy = "preserve-recorded-else-unresolved"
 
 [pins.olp]
 repository = "https://github.com/OpenLogicProject/OpenLogic"
-commit = "a699128f273f258ed289b7219c29db3a037c4877"
+commit = "0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb"
 
 [pins.slc]
 repository = "https://github.com/rzach/sets-logic-computation"
@@ -43,4 +43,4 @@ license = "মূল পাঠ ও বাংলা অনুবাদ Creative C
 
 [public.catalogue]
 path = "publication/catalogue.json"
-sha256 = "6346ceed5522573f87681964320b9439ae4c59bb8013bf0141b03ae6f47b6f8f"
+sha256 = "a65360de8c5997890af9ef3fa3e9acf36390a4791cb7225c52a65689cb3e634a"

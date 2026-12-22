@@ -158,12 +158,8 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমে
 
 \begin{ex}
   $\Sat{M}{\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
-  \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$ তখনই,
-  যখন এমন কোনো $N \subseteq \Domain{M}$ আছে যাতে
-  $\Sat{M}{(\lexists[y][\Atom{Y}{y}] \land \lforall[z][(\Atom{X}{z}
-  \liff \lnot \Atom{Y}{z})])}[\Subst{s}{N}{Y}]$। কথাটি সিদ্ধ হয় তখনই, যখন $N \neq \emptyset$
-  (যাতে $\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$) এবং,
-  আগের উদাহরণের মতো, $N = \Domain{M} \setminus s(X)$---দুটি শর্তই পূরণ হয়। অন্যভাবে বললে,
+  \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$, যদি এমন কোনো $N \subseteq \Domain{M}$ থাকে যাতে $\Sat{M}{(\lexists[y][\Atom{Y}{y}] \land \lforall[z][(\Atom{X}{z}
+  \liff \lnot \Atom{Y}{z})])}[\Subst{s}{N}{Y}]$। আর কথাটি সিদ্ধ হয় যেকোনো $N \neq \emptyset$-এর জন্য (যাতে $\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$) এবং, আগের উদাহরণের মতো, $N = \Domain{M} \setminus s(X)$-এর জন্য। অন্যভাবে বললে,
   $\Sat{M}{\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
   \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$ তখনই,
   যখন $\Domain{M} \setminus s(X)$ অশূন্য, অর্থাৎ $s(X) \neq

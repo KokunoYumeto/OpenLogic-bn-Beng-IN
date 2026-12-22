@@ -19,7 +19,7 @@
 \Gamma_1 \nSequent \dots \nSequent \Gamma_n
 \]
 এখানে প্রতিটি $\Gamma_1$ ভাষা~$\Lang L$-এর !!{sentence}s-এর
-একটি সসীম (সম্ভবত ফাঁকা) অনুক্রম।
+একটি সসীম (ফাঁকাও হতে পারে এমন) অনুক্রম।
 \end{defn}
 
 \begin{defn}[প্রারম্ভিক সিকোয়েন্ট]
@@ -54,8 +54,7 @@ $\Proves/[\Log{L}] !A$।
 
 \begin{defn}[!!^{derivability}]
 কোনো !!^a{sentence}~$!A$ $n$-মানী যুক্তিবিদ্যা~$\Log{L}$-এ
-!!{sentence}s-এর সেট~$\Gamma$ থেকে \emph{!!{derivable}}, অর্থাৎ
-$\Gamma \Proves[\Log{L}] !A$, তখনই, যখন একটি সসীম
+!!{sentence}s-এর সেট~$\Gamma$ থেকে \emph{!!{derivable}}, অর্থাৎ $\Gamma \Proves[\Log{L}] !A$, তখনই এবং কেবল তখনই, যখন একটি সসীম
 উপসেট~$\Gamma_0 \subseteq \Gamma$ এবং $\Gamma_0$-র
 !!{sentence}s-এর একটি অনুক্রম $\Gamma_0'$ আছে, যাতে নিচের
 সিকোয়েন্টটির একটি !!a{derivation} থাকে:
@@ -71,9 +70,8 @@ $3$-পাশবিশিষ্ট সিকোয়েন্ট কলন আ�
 $\Gamma \nSequent \Pi \nSequent \Delta$ সিকোয়েন্টে
 $\Gamma$-র অবস্থান~$\False$, $\Delta$-র অবস্থান~$\True$,
 আর $\Pi$-র অবস্থান~$\Undef$-এর সঙ্গে সংশ্লিষ্ট।
-প্রারম্ভিক সিকোয়েন্টগুলি $!A \nSequent !A \nSequent !A$।
-শুধু $\True$ মনোনীত বলে $\Gamma \Proves[\LogLuk[3]] !A$
-তখনই, যখন $\Gamma \nSequent \Gamma \nSequent !A$
+স্বতঃসিদ্ধগুলি $!A \nSequent !A \nSequent !A$।
+শুধু $\True$ মনোনীত বলে $\Gamma \Proves[\LogLuk[3]] !A$ তখনই এবং কেবল তখনই, যখন $\Gamma \nSequent \Gamma \nSequent !A$
 সিকোয়েন্টটির একটি !!a{derivation} থাকে। ($\Undef$-ও
 মনোনীত হলে $\Gamma \nSequent !A \nSequent !A$-এর একটি
 !!a{derivation} দরকার হতো।)

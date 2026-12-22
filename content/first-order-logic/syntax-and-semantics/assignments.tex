@@ -54,9 +54,7 @@ $s_1(x_i) = s_2(x_i)$; তাই $\Value{t}{M}[s_1] = s_1(x_i) = s_2(x_i) =
 
 \begin{prop}\ollabel{prop:satindep}
 $!A$-এর মুক্ত !!{variable}s যদি $x_1$, \dots,~$x_n$-এর মধ্যে থাকে
-এবং $i = 1$, \dots,~$n$-এর জন্য $s_1(x_i) = s_2(x_i)$ হয়, তাহলে
-$\Sat{M}{!A}[s_1]$ তখনই, যখন $\Sat{M}{!A}[s_2]$।
-\end{prop}
+এবং $i = 1$, \dots,~$n$-এর জন্য $s_1(x_i) = s_2(x_i)$ হয়, তাহলে $\Sat{M}{!A}[s_1]$ ঠিক তখনই, যখন $\Sat{M}{!A}[s_2]$। \end{prop}
 
 \begin{proof}
 $!A$-এর জটিলতার উপর আরোহ করি। ভিত্তির ক্ষেত্রে, যখন $!A$ পরমাণু,
@@ -102,8 +100,7 @@ $\eq[t_1][t_2]$। শেষের দুটি ক্ষেত্রে আম�
     তাই $\Sat{M}{\eq[t_1][t_2]}[s_2]$।}
 \end{enumerate}
 
-এবার ধরি, $!A$-এর চেয়ে কম জটিল সব !!{formula}s $!B$-এর জন্য
-$\Sat{M}{!B}[s_1]$ তখনই, যখন $\Sat{M}{!B}[s_2]$। $!A$-এর প্রধান
+এবার ধরি, $!A$-এর চেয়ে কম জটিল সব !!{formula}s $!B$-এর জন্য $\Sat{M}{!B}[s_1]$ ঠিক তখনই, যখন $\Sat{M}{!B}[s_2]$। $!A$-এর প্রধান
 অপারেটর দ্বারা নির্ধারিত ক্ষেত্র ধরে আরোহের ধাপ এগোয়। প্রতিটি ক্ষেত্রে
 আমরা !!{biconditional}-এর শুধু সম্মুখ দিকটি দেখাই; বিপরীত দিকের প্রমাণ
 প্রতিসম। পরিমাণসূচকের ক্ষেত্রগুলি ছাড়া সব ক্ষেত্রেই $!A$-এর
@@ -191,9 +188,7 @@ $!A$-এর মুক্ত চলরাশিগুলিতে একমত �
       $\Sat{M}{\indfrm}[s_2]$।}}}
 \end{enumerate}
 আরোহ থেকে পাই: $!A$-এর মুক্ত !!{variable}s যদি $x_1$, \dots, $x_n$-এর
-মধ্যে থাকে এবং $i = 1$, \dots,~$n$-এর জন্য $s_1(x_i)=s_2(x_i)$ হয়,
-তাহলে $\Sat{M}{!A}[s_1]$ তখনই, যখন $\Sat{M}{!A}[s_2]$।
-\end{proof}
+মধ্যে থাকে এবং $i = 1$, \dots,~$n$-এর জন্য $s_1(x_i)=s_2(x_i)$ হয়, তাহলে $\Sat{M}{!A}[s_1]$ ঠিক তখনই, যখন $\Sat{M}{!A}[s_2]$। \end{proof}
 
 \begin{probtag}{probNot,probOr,probAnd,probIf,probIff,probEx,probAll}
 \olref[fol][syn][ass]{prop:satindep}-এর প্রমাণ সম্পূর্ণ করো।
@@ -212,17 +207,13 @@ $!A$-এর মুক্ত চলরাশিগুলিতে একমত �
 \begin{cor}
 \ollabel{cor:sat-sentence}
 $!A$ যদি !!a{sentence} এবং $s$ যদি চলরাশি-আরোপ হয়, তাহলে প্রত্যেক
-চলরাশি-আরোপ~$s'$-এর জন্য $\Sat{M}{!A}[s]$ তখনই, যখন
-$\Sat{M}{!A}[s']$।
-\end{cor}
+চলরাশি-আরোপ~$s'$-এর জন্য $\Sat{M}{!A}[s]$ ঠিক তখনই, যখন $\Sat{M}{!A}[s']$। \end{cor}
 
 \begin{proof}
   ধরি $s'$ যেকোনো চলরাশি-আরোপ। $!A$ একটি !!a{sentence} বলে তার কোনো
   মুক্ত চলরাশি নেই; তাই প্রতিটি চলরাশি-আরোপ~$s'$,~$s$-এর মতোই স্বতই
   $!A$-এর সব মুক্ত চলরাশিকে একই বস্তু আরোপ করে। ফলে
-  \olref{prop:satindep}-এর শর্ত পূর্ণ, এবং $\Sat{M}{!A}[s]$ তখনই,
-  যখন $\Sat{M}{!A}[s']$।
-\end{proof}
+  \olref{prop:satindep}-এর শর্ত পূর্ণ, এবং $\Sat{M}{!A}[s]$ ঠিক তখনই, যখন $\Sat{M}{!A}[s']$। \end{proof}
 
 \begin{defn}
 \ollabel{defn:satisfaction}
@@ -245,9 +236,7 @@ $\Sat{M}{!A}$ হয়।
 
 \begin{prop}\ollabel{prop:sentence-sat-true}
   ধরি $\Struct{M}$ একটি !!a{structure}, $!A$ একটি !!a{sentence} এবং
-  $s$ একটি চলরাশি-আরোপ। তাহলে $\Sat{M}{!A}$ তখনই, যখন
-  $\Sat{M}{!A}[s]$।
-\end{prop}
+  $s$ একটি চলরাশি-আরোপ। তাহলে $\Sat{M}{!A}$ ঠিক তখনই, যখন $\Sat{M}{!A}[s]$। \end{prop}
 
 \begin{proof}
 অনুশীলনী।
@@ -261,10 +250,8 @@ $\Sat{M}{!A}$ হয়।
   ধরি $!A(x)$-তে শুধু $x$ মুক্ত এবং $\Struct M$ একটি
   !!a{structure}। তাহলে:
   \begin{tagenumerate}{prvEx,prvAll}
-    \tagitem{prvEx}{$\Sat{M}{\lexists[x][!A(x)]}$ তখনই, যখন অন্তত একটি
-      চলরাশি-আরোপ~$s$-এর জন্য $\Sat{M}{!A(x)}[s]$।}{}
-    \tagitem{prvAll}{$\Sat{M}{\lforall[x][!A(x)]}$ তখনই, যখন সব
-  চলরাশি-আরোপ~$s$-এর জন্য $\Sat{M}{!A(x)}[s]$।}{}
+    \tagitem{prvEx}{$\Sat{M}{\lexists[x][!A(x)]}$ ঠিক তখনই, যখন অন্তত একটি চলরাশি-আরোপ~$s$-এর জন্য $\Sat{M}{!A(x)}[s]$।}{}
+    \tagitem{prvAll}{$\Sat{M}{\lforall[x][!A(x)]}$ ঠিক তখনই, যখন সব চলরাশি-আরোপ~$s$-এর জন্য $\Sat{M}{!A(x)}[s]$।}{}
 \end{tagenumerate}
 \end{prop}
 
@@ -291,41 +278,32 @@ $\Struct M$-এর ঠিক মতো, শুধু $\Assign{c}{M[a/c]} = a$।
 \tagitem{prvTrue}{%
   \indcase{!A}{\ltrue}{$\Struct{M} \VDash \indfrm$।}}{}
 
-\item \indcase{!A}{\Atom{R}{d_1, \dots, d_n}}{$\Struct M \VDash \indfrm$
-  তখনই, যখন $\langle \Assign{d_1}{M}, \dots, \Assign{d_n}{M} \rangle
+\item \indcase{!A}{\Atom{R}{d_1, \dots, d_n}}{$\Struct M \VDash \indfrm$ ঠিক তখনই, যখন $\langle \Assign{d_1}{M}, \dots, \Assign{d_n}{M} \rangle
   \in \Assign{R}{M}$।}
 
-\item \indcase{!A}{\eq[d_1][d_2]}{$\Struct M \VDash \indfrm$ তখনই,
-  যখন $\Assign{d_1}{M} = \Assign{d_2}{M}$।}
+\item \indcase{!A}{\eq[d_1][d_2]}{$\Struct M \VDash \indfrm$ ঠিক তখনই, যখন $\Assign{d_1}{M} = \Assign{d_2}{M}$।}
 
 \tagitem{prvNot}{%
-  \indcase{!A}{\lnot !B}{$\Struct{M} \VDash \indfrm$ তখনই, যখন
-    $\Struct{M} \VDash {!B}$ নয়।}}{}
+  \indcase{!A}{\lnot !B}{$\Struct{M} \VDash \indfrm$ ঠিক তখনই, যখন $\Struct{M} \VDash {!B}$ নয়।}}{}
 
 \tagitem{prvAnd}{%
   \indcase{!A}{(!B \land !C)}{$\Struct{M} \VDash
-    \indfrm$ তখনই, যখন $\Struct{M} \VDash!B$ এবং
-    $\Struct{M} \VDash !C$।}}{}
+    \indfrm$ ঠিক তখনই, যখন $\Struct{M} \VDash!B$ এবং $\Struct{M} \VDash !C$।}}{}
 
 \tagitem{prvOr}{%
-  \indcase{!A}{(!B \lor !C)}{$\Struct{M} \VDash \indfrm$ তখনই, যখন
-    $\Struct{M} \VDash !B$ অথবা $\Struct{M} \VDash !C$ (অথবা উভয়ই)।}}{}
+  \indcase{!A}{(!B \lor !C)}{$\Struct{M} \VDash \indfrm$ ঠিক তখনই, যখন $\Struct{M} \VDash !B$ অথবা $\Struct{M} \VDash !C$ (অথবা উভয়ই)।}}{}
 
 \tagitem{prvIf}{%
-  \indcase{!A}{(!B \lif !C)}{$\Struct{M} \VDash \indfrm$ তখনই, যখন
-    $\Struct {M} \VDash !B$ নয়, অথবা $\Struct M \VDash !C$ (অথবা
+  \indcase{!A}{(!B \lif !C)}{$\Struct{M} \VDash \indfrm$ ঠিক তখনই, যখন $\Struct {M} \VDash !B$ নয়, অথবা $\Struct M \VDash !C$ (অথবা
     উভয়ই)।}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\Struct{M} \VDash {\indfrm}$ তখনই, যখন
-    হয় $\Struct{M} \VDash {!B}$ ও $\Struct{M} \VDash {!C}$ উভয়ই,
+  \indcase{!A}{(!B \liff !C)}{$\Struct{M} \VDash {\indfrm}$ ঠিক তখনই, যখন হয় $\Struct{M} \VDash {!B}$ ও $\Struct{M} \VDash {!C}$ উভয়ই,
     নয়তো $\Struct{M} \VDash {!B}$ ও $\Struct{M} \VDash {!C}$
     কোনোটিই নয়।}}{}
 
 \tagitem{prvAll}{%
-  \indcase{!A}{\lforall[x][!B]}{$c$,~$!B$-তে সংঘটিত না হলে
-    $\Struct{M} \VDash {\indfrm}$ তখনই, যখন সব $a \in \Domain{M}$-এর
-    জন্য $\Struct{M[a/c]} \VDash \Subst{!B}{c}{x}$।}}{}
+  \indcase{!A}{\lforall[x][!B]}{$c$,~$!B$-তে সংঘটিত না হলে $\Struct{M} \VDash {\indfrm}$ ঠিক তখনই, যখন সব $a \in \Domain{M}$-এর জন্য $\Struct{M[a/c]} \VDash \Subst{!B}{c}{x}$।}}{}
 
 \tagitem{prvEx}{%
   \indcase{!A}{\lexists[x][!B]}{$c$,~$!B$-তে সংঘটিত না হলে
@@ -336,7 +314,7 @@ $\Struct M$-এর ঠিক মতো, শুধু $\Assign{c}{M[a/c]} = a$।
 $c_1$, \dots, $c_n$ হলো~$!A$-তে নেই এমন ধ্রুবকসংকেত,
 $a_1$, \dots, $a_n \in \Domain M$ এবং $s(x_i) = a_i$।
 
-দেখাও, $\Sat{M}{!A}[s]$ তখনই, যখন $\Struct M[a_1/c_1,\dots,a_n/c_n]
+দেখাও, $\Sat{M}{!A}[s]$ ঠিক তখনই, যখন $\Struct M[a_1/c_1,\dots,a_n/c_n]
 \VDash \Subst{\Subst{!A}{c_1}{x_1}\dots}{c_n}{x_n}$।
 
 (এই অনুশীলনীটি দেখায় যে, চলরাশি-আরোপ ছাড়াই প্রথম-ক্রমের যুক্তিবিদ্যার
@@ -345,9 +323,7 @@ $a_1$, \dots, $a_n \in \Domain M$ এবং $s(x_i) = a_i$।
 
 \begin{prob}
 ধরি $f$ এমন একটি অপেক্ষক সংকেত, যা~$!A(x,y)$-তে নেই। দেখাও, এমন
-!!a{structure}~$\Struct{M}$ আছে যাতে
-$\Sat{M}{\lforall[x][\lexists[y][!A(x,y)]]}$ তখনই, যখন এমন
-$\Struct M'$ আছে যাতে $\Sat{M'}{\lforall[x][!A(x,f(x))]}$।
+!!a{structure}~$\Struct{M}$ আছে যাতে $\Sat{M}{\lforall[x][\lexists[y][!A(x,y)]]}$ ঠিক তখনই, যখন এমন $\Struct M'$ আছে যাতে $\Sat{M'}{\lforall[x][!A(x,f(x))]}$।
 
 (এই অনুশীলনীটি স্কোলেমের উপপাদ্য নামে পরিচিত ফলাফলের একটি বিশেষ ক্ষেত্র;
 $\lforall[x][!A(x,f(x))]$-কে $\lforall[x][\lexists[y][!A(x,y)]]$-এর

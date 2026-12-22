@@ -31,8 +31,7 @@ $\Struct M$ ও~$\Struct M'$-কে একমত হতে হবে।
   সংঘটিত প্রত্যেক !!{constant}~$c$, সম্পর্ক সংকেত~$R$ এবং
   !!{function}~$f$-এর জন্য যদি $\Assign{c}{M_1} = \Assign{c}{M_2}$,
   $\Assign{R}{M_1}=\Assign{R}{M_2}$ এবং
-  $\Assign{f}{M_1} = \Assign{f}{M_2}$ হয়, তাহলে
-  $\Sat{M_1}{!A}[s]$ তখনই, যখন $\Sat{M_2}{!A}[s]$।
+  $\Assign{f}{M_1} = \Assign{f}{M_2}$ হয়, তাহলে $\Sat{M_1}{!A}[s]$ ঠিক তখনই, যখন $\Sat{M_2}{!A}[s]$।
 \end{prop}
 
 \begin{proof}
@@ -50,8 +49,7 @@ $\Struct M$ ও~$\Struct M'$-কে একমত হতে হবে।
 \begin{cor}[!!^{sentence}s-এর জন্য ব্যাপ্তিগততা]
   \ollabel{cor:extensionality-sent}
   ধরি $!A$ একটি !!a{sentence} এবং $\Struct{M_1}$, $\Struct{M_2}$
-  \olref{prop:extensionality}-এর মতো। তাহলে $\Sat{M_1}{!A}$ তখনই,
-  যখন $\Sat{M_2}{!A}$।
+  \olref{prop:extensionality}-এর মতো। তাহলে $\Sat{M_1}{!A}$ ঠিক তখনই, যখন $\Sat{M_2}{!A}$।
 \end{cor}
 
 \begin{proof}
@@ -106,8 +104,7 @@ $t$-এর উপর আরোহ করে।
 
 \begin{prop}\ollabel{prop:ext-formulas} ধরি $\Struct M$ একটি
 !!a{structure}, $!A$ একটি !!a{formula}, $t'$ একটি পদ এবং $s$ একটি
-চলরাশি-আরোপ। তাহলে $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ তখনই, যখন
-$\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$।
+চলরাশি-আরোপ। তাহলে $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ ঠিক তখনই, যখন $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$।
 \end{prop}
 
 \begin{proof}

@@ -18,7 +18,7 @@
 হলো কোনো !!a{structure}-এর একটি !!{element}---পদটি শুধু একটি ধ্রুবক হলে
 তার !!{value} হলো !!{structure}-টি ধ্রুবকটিকে যে বস্তু আরোপ করে, আর
 পদটি !!{function}s দিয়ে গঠিত হলে তার !!{value}, পদের ধ্রুবকগুলির
-!!{value}s এবং অপেক্ষক সংকেতগুলিকে আরোপিত অপেক্ষকগুলি থেকে গণনা করা হয়। কোনো
+!!{value}s এবং অপেক্ষকগুলিকে আরোপিত অপেক্ষকগুলি থেকে গণনা করা হয়। কোনো
 !!^a{formula} কোনো !!a{structure}-এ \emph{পরিতৃপ্ত} হয়, যদি
 বিধেয়গুলিকে দেওয়া ব্যাখ্যায় !!{structure}-টির আধারে
 !!{formula}-টি সত্য হয়। পরিতৃপ্তির এই ধারণাটি আরোহীভাবে নির্দিষ্ট:
@@ -91,7 +91,7 @@ $x$-বিকল্প।
 \end{defn}
 
 অন্যভাবে বললে, $\Subst{s}{m}{x}$ হলো $s$-এর সেই বিশেষ $x$-বিকল্প,
-যা আধারের !!{element}~$m$-কে $x$-এর মান আরোপ করে এবং $x$
+যা আধারের !!{element}~$m$-কে $x$-এর মান হিসেবে আরোপ করে এবং $x$
 ছাড়া অন্য !!{variable}s-কে $s$-এর আরোপিত বস্তুগুলিই আরোপ করে।
 
 \begin{defn}[পরিতৃপ্তি]
@@ -107,42 +107,33 @@ $\Sat/{M}{!A}[s]$ লিখি।)
 \tagitem{prvTrue}{%
   \indcase{!A}{\ltrue}{$\Sat{M}{\indfrm}[s]$।}}{}
 
-\item \indcase{!A}{\Atom{R}{t_1, \dots, t_n}}{$\Sat{M}{\indfrm}[s]$
-  তখনই, যখন $\langle \Value{t_1}{M}[s], \dots, \Value{t_n}{M}[s]
+\item \indcase{!A}{\Atom{R}{t_1, \dots, t_n}}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন $\langle \Value{t_1}{M}[s], \dots, \Value{t_n}{M}[s]
   \rangle \in \Assign{R}{M}$।}
 
-\item \indcase{!A}{\eq[t_1][t_2]}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন
-  $\Value{t_1}{M}[s] = \Value{t_2}{M}[s]$।}
+\item \indcase{!A}{\eq[t_1][t_2]}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন $\Value{t_1}{M}[s] = \Value{t_2}{M}[s]$।}
 
 \tagitem{prvNot}{%
-  \indcase{!A}{\lnot !B}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন
-    $\Sat/{M}{!B}[s]$।}}{}
+  \indcase{!A}{\lnot !B}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন $\Sat/{M}{!B}[s]$।}}{}
 
 \tagitem{prvAnd}{%
-  \indcase{!A}{(!B \land !C)}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন
-    $\Sat{M}{!B}[s]$ এবং $\Sat{M}{!C}[s]$।}}{}
+  \indcase{!A}{(!B \land !C)}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন $\Sat{M}{!B}[s]$ এবং $\Sat{M}{!C}[s]$।}}{}
 
 \tagitem{prvOr}{%
-  \indcase{!A}{(!B \lor !C)}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন
-    $\Sat{M}{!B}[s]$ অথবা $\Sat{M}{!C}[s]$ (অথবা উভয়ই)।}}{}
+  \indcase{!A}{(!B \lor !C)}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন $\Sat{M}{!B}[s]$ অথবা $\Sat{M}{!C}[s]$ (অথবা উভয়ই)।}}{}
 
 \tagitem{prvIf}{%
-  \indcase{!A}{(!B \lif !C)}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন
-    $\Sat/{M}{!B}[s]$ অথবা $\Sat{M}{!C}[s]$ (অথবা উভয়ই)।}}{}
+  \indcase{!A}{(!B \lif !C)}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন $\Sat/{M}{!B}[s]$ অথবা $\Sat{M}{!C}[s]$ (অথবা উভয়ই)।}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন হয়
-    $\Sat{M}{!B}[s]$ ও $\Sat{M}{!C}[s]$ উভয়ই, নয়তো
+  \indcase{!A}{(!B \liff !C)}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন হয় $\Sat{M}{!B}[s]$ ও $\Sat{M}{!C}[s]$ উভয়ই, নয়তো
     $\Sat{M}{!B}[s]$ ও $\Sat{M}{!C}[s]$ কোনোটিই নয়।}}{}
 
 \tagitem{prvAll}{%
-  \indcase{!A}{\lforall[x][!B]}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন
-    প্রত্যেক !!{element}~$m \in \Domain M$-এর জন্য
+  \indcase{!A}{\lforall[x][!B]}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন প্রত্যেক !!{element}~$m \in \Domain M$-এর জন্য
     $\Sat{M}{!B}[\Subst{s}{m}{x}]$।}}{}
 
 \tagitem{prvEx}{%
-  \indcase{!A}{\lexists[x][!B]}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন অন্তত
-  একটি !!{element}~$m \in \Domain M$-এর জন্য
+  \indcase{!A}{\lexists[x][!B]}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন অন্তত একটি !!{element}~$m \in \Domain M$-এর জন্য
   $\Sat{M}{!B}[\Subst{s}{m}{x}]$।}}{}
 \end{enumerate}
 \end{defn}
@@ -156,8 +147,7 @@ $\Sat{M}{!B(m)}$''---এভাবে $\lforall[x][!B(x)]$-এর পরিতৃ
 $\Sat{M}{!B(m)}$''---এভাবে $\lexists[x][!B(x)]$-এর পরিতৃপ্তি সংজ্ঞায়িত
 করতে পারি না।}{} কারণ $m \in \Domain M$ হলে $m$ ভাষার সংকেত নয়,
 তাই $!B(m)$ !!a{formula} নয় (অর্থাৎ $\Subst{!B}{m}{x}$ অসংজ্ঞায়িত)।
-আবার $\Struct{M}$-এর প্রত্যেক !!{element}-এর নাম দেয় এমন যথেষ্ট
-!!{constant}s বা পদ আমাদের আছে ধরে নিতেও পারি না, কারণ
+আবার $\Struct{M}$-এর প্রত্যেক !!{element}-এর নাম দেয় এমন !!{constant}s বা পদ আমাদের আছে ধরে নিতেও পারি না, কারণ
 !!{structure}s-এর সংজ্ঞায় তার কোনো শর্ত নেই। মানক ভাষায়
 !!{constant}s-এর সেট !!{denumerable}; তাই $\Domain{M}$
 !!{enumerable} না হলে প্রত্যেক বস্তুর নাম দেওয়ার মতো যথেষ্ট
@@ -165,11 +155,10 @@ $\Sat{M}{!B(m)}$''---এভাবে $\lexists[x][!B(x)]$-এর পরিতৃ
 
 চলরাশিকে আধারের !!{element}s-এর সঙ্গে সরাসরি যুক্ত করতে পারে
 এমন !!{variable} আরোপ প্রবর্তন করে সমস্যাটির সমাধান করি। তখন, যেমন,
-\iftag{prvEx}{$\lexists[x][!B(x)]$}{$\lforall[x][!B(x)]$},~$\Struct M$-এ
-পরিতৃপ্ত তখনই যখন \iftag{prvEx}{অন্তত একটি $m \in
+\iftag{prvEx}{$\lexists[x][!B(x)]$}{$\lforall[x][!B(x)]$},~$\Struct M$-এ পরিতৃপ্ত ঠিক তখনই যখন \iftag{prvEx}{অন্তত একটি $m \in
 \Domain{M}$-এর জন্য}{সব $m \in \Domain{M}$-এর জন্য}
 $\Sat{M}{!B(m)}$---এ কথা না বলে বলি, এটি~$\Struct M$-এ $s$-এর
-\emph{সাপেক্ষে} পরিতৃপ্ত তখনই, যখন \iftag{prvEx}{অন্তত একটি}{প্রত্যেক}
+\emph{সাপেক্ষে} পরিতৃপ্ত ঠিক তখনই, যখন \iftag{prvEx}{অন্তত একটি}{প্রত্যেক}
 $m \in \Domain M$-এর জন্য~$\Subst{s}{m}{x}$-এর সাপেক্ষে $!B(x)$
 পরিতৃপ্ত।
 \end{explain}
@@ -292,9 +281,7 @@ $s_1 = s$ ($s$ সব সময় নিজের একটি $x$-বিকল
   \]
   কারণ $\Sat{M}{\lforall[x][\lnot(R(b,x) \land R(x,b))]}[s]$;
   কোনো $m \in \Domain M$-এর জন্যই
-  $\Sat{M}{R(b,x) \land R(x,b)}[\Subst{s}{m}{x}]$ নয়। এই উদাহরণগুলি
-  থেকে অনুমান করা যায়, $\Sat{M}{\lexists[x][!A(x)]}[s]$ তখনই, যখন
-  অন্তত একটি $m \in \Domain M$-এর জন্য
+  $\Sat{M}{R(b,x) \land R(x,b)}[\Subst{s}{m}{x}]$ নয়। এই উদাহরণগুলি থেকে তুমি সম্ভবত অনুমান করতে পারো, $\Sat{M}{\lexists[x][!A(x)]}[s]$ ঠিক তখনই, যখন অন্তত একটি $m \in \Domain M$-এর জন্য
   $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$।}{}
 
 \iftag{defAll}{সার্বিকভাবে পরিমাণিত
@@ -316,8 +303,7 @@ $s_1 = s$ ($s$ সব সময় নিজের একটি $x$-বিকল
   \]
   কারণ $\Sat/{M}{R(a,x) \lif R(x,a)}[\Subst{s}{2}{x}]$; তাই
   $\Sat{M}{\lexists[x][\lnot(R(a,x) \lif R(x,a))]}[s]$। এই
-  উদাহরণগুলি থেকে অনুমান করা যায়, $\Sat{M}{\lforall[x][!A(x)]}[s]$
-  তখনই, যখন প্রত্যেক $m \in \Domain M$-এর জন্য
+  উদাহরণগুলি থেকে তুমি সম্ভবত অনুমান করতে পারো, $\Sat{M}{\lforall[x][!A(x)]}[s]$ ঠিক তখনই, যখন প্রত্যেক $m \in \Domain M$-এর জন্য
   $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$।}{}
 
 আরও জটিল একটি ক্ষেত্র হিসেবে বিবেচনা করো
@@ -356,8 +342,7 @@ $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{m}{x}]$ ($m = 1$, $2$ হলে);
 \Sat/{M}{\lexists[x][(R(a,x) \land \lforall[y][R(x,y)])]}[s].
 \]
 শুধু $m = 1$ ও $m = 2$-এর জন্যই
-$\Sat{M}{R(a,x)}[\Subst{s}{m}{x}]$। কিন্তু এই দুই মানের ক্ষেত্রেই
-এমন $n \in \Domain M$ আছে---$m=1$ হলে $n=4$ এবং $m=2$ হলে $n=1$---যাতে
+$\Sat{M}{R(a,x)}[\Subst{s}{m}{x}]$। কিন্তু এই দুই মানের ক্ষেত্রেই আবার এমন $n \in \Domain M$ আছে---যেমন, $m=1$ হলে $n=4$ এবং $m=2$ হলে $n=1$---যাতে
 $\Sat/{M}{R(x,y)}[\Subst{\Subst{s}{m}{x}}{n}{y}]$; তাই $m = 1$ ও
 $m = 2$-এর জন্য $\Sat/{M}{\lforall[y][R(x,y)]}[\Subst{s}{m}{x}]$।
 সব মিলিয়ে এমন কোনো $m \in \Domain M$ নেই যাতে
@@ -365,9 +350,7 @@ $\Sat{M}{R(a,x) \land \lforall[y][R(x,y)]}[\Subst{s}{m}{x}]$।
 \end{ex}
 
 \iftag{defEx}{%
-\begin{prop}\ollabel{prop:sat-ex}
-$\Sat{M}{\lexists[x][!B(x)]}[s]$ তখনই, যখন $s$-এর এমন একটি
-$x$-বিকল্প $s'$ আছে যাতে $\Sat{M}{!B(x)}[s']$।
+\begin{prop}\ollabel{prop:sat-ex} $\Sat{M}{\lexists[x][!B(x)]}[s]$ ঠিক তখনই, যখন $s$-এর এমন একটি $x$-বিকল্প $s'$ আছে যাতে $\Sat{M}{!B(x)}[s']$।
 \end{prop}
 
 \begin{proof}
@@ -382,9 +365,7 @@ $x$-বিকল্প $s'$ আছে যাতে $\Sat{M}{!B(x)}[s']$।
 \tagendprob
 
 \iftag{defAll}{%
-\begin{prop}\ollabel{prop:sat-all}
-$\Sat{M}{\lforall[x][!B(x)]}[s]$ তখনই, যখন $s$-এর প্রত্যেক
-$x$-বিকল্প~$s'$-এর জন্য $\Sat{M}{!B(x)}[s']$।
+\begin{prop}\ollabel{prop:sat-all} $\Sat{M}{\lforall[x][!B(x)]}[s]$ ঠিক তখনই, যখন $s$-এর প্রত্যেক $x$-বিকল্প~$s'$-এর জন্য $\Sat{M}{!B(x)}[s']$।
 \end{prop}
 
 \begin{proof}

@@ -40,7 +40,7 @@ $\Gamma \Entails !A$, যদি এবং কেবল যদি $\Sat{M}{\Gamma
 \end{defn}
 
 \begin{prop}
-কোনো বাক্য $!A$ তখনই বৈধ, যখন প্রত্যেক বাক্যের সেট~$\Gamma$-র জন্য
+কোনো বাক্য $!A$ ঠিক তখনই বৈধ, যখন প্রত্যেক বাক্যের সেট~$\Gamma$-র জন্য
 $\Gamma \Entails !A$।
 \end{prop}
 
@@ -58,7 +58,7 @@ $\Gamma = \{ \ltrue \}$, তখন $\ltrue$ বৈধ বলে $\Sat{M}{\Gamma}
 
 \begin{prop}
 \ollabel{prop:entails-unsat}
-$\Gamma \Entails !A$ তখনই, যখন $\Gamma \cup \{\lnot !A\}$
+$\Gamma \Entails !A$ ঠিক তখনই, যখন $\Gamma \cup \{\lnot !A\}$
 অপরিতৃপ্তিযোগ্য।
 \end{prop}
 
@@ -106,8 +106,7 @@ $\Gamma' \Entails !A$।
 
 \begin{thm}[অর্থগত নিঃসরণ উপপাদ্য]
 \ollabel{thm:sem-deduction}
-$\Gamma \cup \{!A\} \Entails !B$ তখনই, যখন
-$\Gamma \Entails !A \lif !B$।
+$\Gamma \cup \{!A\} \Entails !B$ ঠিক তখনই, যখন $\Gamma \Entails !A \lif !B$।
 \end{thm}
 
 \begin{proof}
@@ -126,7 +125,7 @@ $\Gamma \cup \{ !A \} \Entails !B$।
 \end{proof}
 
 \begin{prop}\ollabel{prop:quant-terms}
-  ধরি $\Struct{M}$ একটি !!a{structure}, $!A(x)$ শুধু একটি মুক্ত চলরাশি~$x$-সহ
+  ধরি $\Struct{M}$ একটি !!a{structure}, $!A(x)$ একটি মুক্ত চলরাশি~$x$-সহ
   !!a{formula} এবং $t$ একটি বদ্ধ পদ। তাহলে:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$!A(t) \Entails \lexists[x][!A(x)]$}{}

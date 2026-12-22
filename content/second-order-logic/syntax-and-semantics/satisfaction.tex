@@ -97,25 +97,25 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমে
 যোগ হয়:
 \begin{enumerate}
 \item \indcase{!A}{\Atom{X^n}{t_1, \dots, t_n}}{$\Sat{M}{\indfrm}[s]$
-  তখনই, যখন $\langle \Value{t_1}{M}[s], \dots, \Value{t_n}{M}[s]
+  ঠিক তখনই, যখন $\langle \Value{t_1}{M}[s], \dots, \Value{t_n}{M}[s]
   \rangle \in s(X^n)$।}
 \tagitem{prvAll}{%
-  \indcase{!A}{\lforall[X][!B]}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন প্রত্যেক
+  \indcase{!A}{\lforall[X][!B]}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন প্রত্যেক
   $M \subseteq \Domain{M}^n$-এর জন্য
   $\Sat{M}{!B}[\Subst{s}{M}{X}]$।}}{}
 
 \tagitem{prvEx}{%
-  \indcase{!A}{\lexists[X][!B]}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন অন্তত
+  \indcase{!A}{\lexists[X][!B]}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন অন্তত
   একটি $M \subseteq \Domain{M}^n$ আছে যাতে
   $\Sat{M}{!B}[\Subst{s}{M}{X}]$।}}{}
 
 \tagitem{prvAll}{%
-  \indcase{!A}{\lforall[u][!B]}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন প্রত্যেক
+  \indcase{!A}{\lforall[u][!B]}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন প্রত্যেক
   $f\colon \Domain{M}^n \to \Domain{M}$-এর জন্য
   $\Sat{M}{!B}[\Subst{s}{f}{u}]$।}}{}
 
 \tagitem{prvEx}{%
-  \indcase{!A}{\lexists[u][!B]}{$\Sat{M}{\indfrm}[s]$ তখনই, যখন অন্তত
+  \indcase{!A}{\lexists[u][!B]}{$\Sat{M}{\indfrm}[s]$ ঠিক তখনই, যখন অন্তত
   একটি $f\colon \Domain{M}^n \to \Domain{M}$ আছে যাতে
   $\Sat{M}{!B}[\Subst{s}{f}{u}]$।}}{}
 \end{enumerate}
@@ -161,7 +161,7 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমে
   \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$, যদি এমন কোনো $N \subseteq \Domain{M}$ থাকে যাতে $\Sat{M}{(\lexists[y][\Atom{Y}{y}] \land \lforall[z][(\Atom{X}{z}
   \liff \lnot \Atom{Y}{z})])}[\Subst{s}{N}{Y}]$। আর কথাটি সিদ্ধ হয় যেকোনো $N \neq \emptyset$-এর জন্য (যাতে $\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$) এবং, আগের উদাহরণের মতো, $N = \Domain{M} \setminus s(X)$-এর জন্য। অন্যভাবে বললে,
   $\Sat{M}{\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
-  \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$ তখনই,
+  \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$ ঠিক তখনই,
   যখন $\Domain{M} \setminus s(X)$ অশূন্য, অর্থাৎ $s(X) \neq
   \Domain{M}$। তাই, যেমন, $\Domain{M} = \{1, 2, 3\}$ ও $s(X) =
   \{1, 2\}$ হলে !!{formula}-টি পরিতৃপ্ত, কিন্তু $s(X) = \{1, 2, 3\}

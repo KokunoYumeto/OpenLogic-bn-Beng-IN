@@ -16,7 +16,7 @@ _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_-এর বাং
 - [প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-print-cover-bn.pdf)
 
 অনুবাদটি কৃত্রিম বুদ্ধিমত্তার করা, কোনো মানুষ এটি পর্যালোচনা করেননি। এই বইয়ের
-ভূমিকা, অধ্যায়গুলির সারাংশ ও পরিভাষাকোষ অনুবাদ ও সম্পাদনা করেছে OpenAI Codex
+মুখবন্ধ, অধ্যায়গুলির সারাংশ ও পরিভাষাকোষ অনুবাদ ও সম্পাদনা করেছে OpenAI Codex
 (GPT-6.1 Sol, reasoning effort ultra); বহুবচনের বিভক্তির বানান সম্পাদনা করেছে
 OpenAI Codex (GPT-6 Astra, reasoning effort ultra); ইংরেজি পাঠের `0c87d6b9`
 সংস্করণ অনুযায়ী অনুবাদ, পরিভাষাকোষের সংযোগ ও সম্পাদনা করেছে OpenAI Codex

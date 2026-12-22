@@ -62,12 +62,12 @@ $\rho\in\rotationsgroup$ যদি $r$ রেডিয়ান
 $2\pi-r$ রেডিয়ান ঘোরায়, ফলে
 $\rho\circ\rho^{-1}=0_\rotationsgroup$।
 
-মিশ্রণে বন্ধনী বদলেও একই ফল: যেকোনো
+মিশ্রণ সংযোগী: যেকোনো
 $\rho,\sigma,\tau\in\rotationsgroup$-র
 জন্য $\comp{\rho}{(\comp{\sigma}{\tau})}=
 \comp{(\comp{\rho}{\sigma})}{\tau}$।
 
-মিশ্রণ বিনিময়ী: যেকোনো
+মিশ্রণ বিনিমেয়: যেকোনো
 $\rho,\sigma\in\rotationsgroup$-র জন্য
 $\comp{\rho}{\sigma}=\comp{\sigma}{\rho}$।
 \end{proof}
@@ -77,11 +77,11 @@ $\comp{\rho}{\sigma}=\comp{\sigma}{\rho}$।
 উদ্ধার করা যায়:
 
 \begin{lem}\ollabel{disjointgroup}
-$\rotationsgroup$-এর দুটি বিযুক্ত ভাগ
-$\rotationsgroup_{1}$ ও
-$\rotationsgroup_{2}$ আছে; প্রত্যেক ভাগই
-উপযুক্ত মিশ্রণে পুরো
-$\rotationsgroup$-কে উৎপন্ন করে।
+$\rotationsgroup$-এর দুটি বিচ্ছিন্ন
+সেট $\rotationsgroup_{1}$ ও $\rotationsgroup_{2}$-তে
+এমন একটি বিভাজন
+আছে, যার উভয় সেটই
+$\rotationsgroup$-এর ভিত্তি।
 \end{lem}
 
 \begin{proof}
@@ -111,7 +111,7 @@ $\onesphere$-কে ভাগ করতে $\onesphere$-র
 সহজেই দেখা যায়:
 
 \begin{lem}
-$\sim$ একটি তুল্যতা-সম্পর্ক।
+$\sim$ একটি তুল্যতা সম্পর্ক।
 \end{lem}
 
 \begin{proof}
@@ -177,11 +177,11 @@ $s=\rho_1(r_1)=\rho_2(r_1)$,
 এবার বৃত্তে দলের আগের তথ্য প্রয়োগ করি:
 
 \begin{lem}\ollabel{pseudobanachtarski}
-$\onesphere$-র দুটি বিযুক্ত ভাগ
-$D_{1}$ ও $D_{2}$ আছে। $D_{1}$-কে
-গণনীয় সংখ্যক সেটে ভাগ করে
-ঘুরিয়ে $\onesphere$-র একটি প্রতিলিপি
-গড়া যায়; $D_{2}$-র ক্ষেত্রেও তাই।
+$\onesphere$-র দুটি বিচ্ছিন্ন সেট $D_{1}$
+ও $D_{2}$-তে এমন একটি বিভাজন আছে,
+যাতে $D_{1}$-কে গণনীয় সংখ্যক সেটে বিভাজিত করে
+সেগুলি ঘুরিয়ে $\onesphere$-র একটি প্রতিলিপি গড়া
+যায় ($D_{2}$-র ক্ষেত্রেও তাই)।
 \end{lem}
 
 \begin{proof}
@@ -195,11 +195,11 @@ $\rotationsgroup_2$ ব্যবহার করে নিই:
 \olref{vitalicover} অনুযায়ী এটি
 $\onesphere$-র বিভাজন; আর
 \olref{vitalinooverlap} অনুযায়ী
-$D_1$ ও $D_2$ বিযুক্ত। নির্মাণ থেকেই
-$D_1$-কে প্রত্যেক
-$\rho\in R_1$-এর জন্য
-$\funimage{\rho}{C}$-তে ভাগ করা যায়।
-এগুলি ঘুরিয়ে পুরো $\onesphere$ পাওয়া যায়,
+$D_1$ ও $D_2$ বিচ্ছিন্ন। নির্মাণ থেকেই
+$D_1$-কে গণনীয় সংখ্যক
+সেটে, অর্থাৎ প্রত্যেক $\rho\in R_1$-এর জন্য $\funimage{\rho}{C}$-তে,
+বিভাজিত করা যায়।
+এগুলি ঘুরিয়ে $\onesphere$-র একটি প্রতিলিপি পাওয়া যায়,
 কারণ \olref{disjointgroup} ও
 \olref{vitalicover} থেকে
 $\onesphere=\bigcup_{\rho\in
@@ -306,9 +306,9 @@ $\onesphere$-র \emph{দুটি} প্রতিলিপি
 $E$-র জন্য একটি মান $\mu(E)\in\Real$ দিতে
 হয়। বিশদ এখানে জরুরি নয়; শুধু $\mu$-কে
 গণনীয় যোগধর্ম মানতে হবে:
-বিযুক্ত সেটগুলির গণনীয় সংযোগের
+বিচ্ছিন্ন সেটগুলির গণনীয় সংযোগের
 পরিমাপ তাদের পৃথক পরিমাপের যোগফল। অর্থাৎ
-$X_n$-গুলি বিযুক্ত হলে
+$X_n$-গুলি বিচ্ছিন্ন হলে
 $\mu(\bigcup_{n<\omega}X_n)=
 \sum_{n<\omega}\mu(X_n)$। কোনো সেট
 ``অপরিমাপযোগ্য'' মানে, উপযুক্তভাবে তার
@@ -325,7 +325,7 @@ $\mu(\onesphere)=1$ এবং $X$ ও $Y$
 \end{cor}
 
 \begin{proof}
-বিরোধের জন্য অন্যথা ধরি। অর্থাৎ কোনো
+স্ববিরোধের জন্য অন্যথা ধরি। অর্থাৎ কোনো
 $\sigma\in\rotationsgroup$ ও
 $r\in\Real$-র জন্য
 $\mu(\funimage{\sigma}{C})=r$ ধরি।
@@ -338,7 +338,7 @@ $\funimage{\sigma}{C}$ সর্বসম; তাই
 \olref{vitalinooverlap} অনুযায়ী
 $\onesphere=\bigcup_{\rho\in\rotationsgroup}
 \funimage{\rho}{C}$ জোড়ায় জোড়ায়
-বিযুক্ত সেটের গণনীয় সংযোগ।
+বিচ্ছিন্ন সেটের গণনীয় সংযোগ।
 তাই গণনীয় যোগধর্মে
 $\mu(\onesphere)=1$ হলো প্রত্যেক
 $\funimage{\rho}{C}$-র পরিমাপের যোগফল:

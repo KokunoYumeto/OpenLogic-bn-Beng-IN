@@ -19,7 +19,7 @@ $V^+ = \{\True, \Undef\}$ স্থির করে একটি যুক্ত
 \begin{defn}
 \emph{কূটাভাসের যুক্তিবিদ্যা}~$\LogLP$ নিচের ম্যাট্রিক্স দিয়ে সংজ্ঞায়িত:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$-সহ প্রমিত বচনগত ভাষা $\Lang L_0$।
+  \item $\lnot$, $\land$, $\lor$, $\lif$-সহ মানক বচনমূলক ভাষা $\Lang L_0$।
   \item সত্যমানের সেট $V = \{\True, \Undef, \False\}$।
   \item $\True$ ও~$\Undef$ মনোনীত; অর্থাৎ
   $V^+ = \{\True, \Undef\}$।
@@ -28,11 +28,11 @@ $V^+ = \{\True, \Undef\}$ স্থির করে একটি যুক্ত
 \end{defn}
 
 \begin{defn}
-Halld\'en-এর \emph{অর্থহীনতার যুক্তিবিদ্যা}~$\LogHal$ নিচের ম্যাট্রিক্স
+হালডেনের \emph{অর্থহীনতার যুক্তিবিদ্যা}~$\LogHal$ নিচের ম্যাট্রিক্স
 দিয়ে সংজ্ঞায়িত:
 \begin{enumerate}
   \item $\lnot$, $\land$, $\lor$, $\lif$ এবং একটি $1$-স্থানীয় সংযোজক~$+$-সহ
-  প্রমিত বচনগত ভাষা $\Lang L_0$।
+  মানক বচনমূলক ভাষা $\Lang L_0$।
   \item সত্যমানের সেট $V = \{\True, \Undef, \False\}$।
   \item $\True$ ও~$\Undef$ মনোনীত; অর্থাৎ
   $V^+ = \{\True, \Undef\}$।
@@ -93,17 +93,17 @@ Halld\'en-এর \emph{অর্থহীনতার যুক্তিবি�
     = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$, যা (ক) ও~(খ)
     উভয়ই প্রতিপন্ন করে।
 
-    আরোহ-ধাপের জন্য ক্ষেত্রগুলি বিবেচনা করি:
+    আরোহের ধাপের জন্য ক্ষেত্রগুলি বিবেচনা করি:
     \item $!A \ident \lnot !B$।
     \begin{enumerate}
       \item ধরা যাক, $\pValue v(\lnot!B)[\LogKs] = \False$।
       $\tf{\lnot}[\LogKs]$-এর সংজ্ঞা অনুযায়ী
-      $\pValue v(!B)[\LogKs] = \True$। আরোহানুমান, ক্ষেত্র~(খ), থেকে
+      $\pValue v(!B)[\LogKs] = \True$। আরোহের অনুমান, ক্ষেত্র~(খ), থেকে
       $\pValue {v'}(!B)[\LogCL] = \True$; তাই
       $\pValue {v'}(\lnot !B)[\LogCL] = \False$।
       \item ধরা যাক, $\pValue v(\lnot!B)[\LogKs] = \True$।
       $\tf{\lnot}[\LogKs]$-এর সংজ্ঞা অনুযায়ী
-      $\pValue v(!B)[\LogKs] = \False$। আরোহানুমান, ক্ষেত্র~(ক), থেকে
+      $\pValue v(!B)[\LogKs] = \False$। আরোহের অনুমান, ক্ষেত্র~(ক), থেকে
       $\pValue {v'}(!B)[\LogCL] = \False$; তাই
       $\pValue {v'}(\lnot !B)[\LogCL] = \True$।
     \end{enumerate}
@@ -113,14 +113,14 @@ Halld\'en-এর \emph{অর্থহীনতার যুক্তিবি�
       \item ধরা যাক, $\pValue v(!B \land !C)[\LogKs] = \False$।
       $\tf{\land}[\LogKs]$-এর সংজ্ঞা অনুযায়ী
       $\pValue v(!B)[\LogKs] = \False$ অথবা
-      $\pValue v(!B)[\LogKs] = \False$। আরোহানুমান, ক্ষেত্র~(ক), থেকে
+      $\pValue v(!B)[\LogKs] = \False$। আরোহের অনুমান, ক্ষেত্র~(ক), থেকে
       $\pValue {v'}(!B)[\LogCL] = \False$ অথবা
       $\pValue {v'}(!C)[\LogCL] = \False$; তাই
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$।
       \item ধরা যাক, $\pValue v(!B \land !C)[\LogKs] = \True$।
       $\tf{\land}[\LogKs]$-এর সংজ্ঞা অনুযায়ী
       $\pValue v(!B)[\LogKs] = \True$ এবং
-      $\pValue v(!B)[\LogKs] = \True$। আরোহানুমান, ক্ষেত্র~(খ), থেকে
+      $\pValue v(!B)[\LogKs] = \True$। আরোহের অনুমান, ক্ষেত্র~(খ), থেকে
       $\pValue {v'}(!B)[\LogCL] = \True$ এবং
       $\pValue {v'}(!C)[\LogCL] = \True$; তাই
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$।
@@ -172,12 +172,12 @@ $\LogLuk[3]$-এ $\Undef$-কে মনোনীত করলে কী হয�
   \emph{3-মানী R-Mingle যুক্তিবিদ্যা}~$\LogRM[3]$ নিচের ম্যাট্রিক্স
   দিয়ে সংজ্ঞায়িত:
   \begin{enumerate}
-    \item $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$-সহ প্রমিত বচনগত
+    \item $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$-সহ মানক বচনমূলক
     ভাষা $\Lang L_0$।
     \item সত্যমানের সেট $V = \{\True, \Undef, \False\}$।
     \item $\True$ ও~$\Undef$ মনোনীত; অর্থাৎ
     $V^+ = \{\True, \Undef\}$।
-    \item সত্যমান-অপেক্ষকগুলি \L ukasiewicz যুক্তিবিদ্যা~$\LogLuk[3]$-এর মতোই।
+    \item সত্যমান-অপেক্ষকগুলি লুকাশেভিচ যুক্তিবিদ্যা~$\LogLuk[3]$-এর মতোই।
   \end{enumerate}
 \end{defn}
 
@@ -192,12 +192,12 @@ $\LogLuk[3]$-এ $\Undef$-কে মনোনীত করলে কী হয�
 \end{prob}
 
 মনোনীত মানগুলি বদলালেই কখনও কখনও আলাদা সত্যসারণি থেকে একই যুক্তিবিদ্যা
-(অনুসিদ্ধান্ত সম্পর্ক) পাওয়া যায়। যেমন, G\"odel যুক্তিবিদ্যায়
+(অনুসিদ্ধান্ত সম্পর্ক) পাওয়া যায়। যেমন, গ্যোডেল যুক্তিবিদ্যায়
 $V^+ = \{\True, \Undef\}$-কে~$\{\True\}$-এর বদলে নিলে এমনটি ঘটে।
 
 \begin{prop}\ollabel{prop:gl-udes}
   $V = \{\False, \Undef,\True\}$, $V^+=\{\True, \Undef\}$ এবং
-  $3$-মানী G\"odel যুক্তিবিদ্যার সত্যমান-অপেক্ষকবিশিষ্ট ম্যাট্রিক্সটি
+  $3$-মানী গ্যোডেল যুক্তিবিদ্যার সত্যমান-অপেক্ষকবিশিষ্ট ম্যাট্রিক্সটি
   ধ্রুপদি যুক্তিবিদ্যা সংজ্ঞায়িত করে।
 \end{prop}
 
@@ -206,7 +206,7 @@ $V^+ = \{\True, \Undef\}$-কে~$\{\True\}$-এর বদলে নিলে �
 \end{proof}
 
 \begin{prob}
-  \olref[mvl][thr][mul]{prop:gl-udes} প্রমাণ করো। এজন্য G\"odel
+  \olref[mvl][thr][mul]{prop:gl-udes} প্রমাণ করো। এজন্য গ্যোডেল
   যুক্তিবিদ্যার মতোই, কিন্তু $V^+=\{\True,\Undef\}$ নিয়ে সংজ্ঞায়িত
   যুক্তিবিদ্যা~$\Log L$-এর জন্য দেখাও যে
   $\Gamma \Entails/[\Log L] !B$ হলে

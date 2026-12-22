@@ -28,19 +28,19 @@
     \tuple{W, R, V}$ এবং $w \in
     W$ নিই। দেখাতে হবে, কোনো $v$ আছে যার জন্য~$Rwv$। বিপরীতটি ধরা যাক: তাহলে~$!A$ যাই হোক না কেন, $\mSat{M}{\Box !A}$ এবং $\mSat/{M}{\Diamond !A}[w]$ উভয়ই সত্য; বিশেষত~$p$-এর ক্ষেত্রেও। কিন্তু তখন $\mSat/{M}{\Box p \lif
       \Diamond p}[w]$, যা $\mModel{F}
-    \Entails \Box p \lif \Diamond p$ অনুমানের বিরোধী।
+    \Entails \Box p \lif \Diamond p$ অনুমিতির বিরোধী।
   \item ধরা যাক, $\mModel{F}$-এ \Ax{T} বৈধ, অর্থাৎ $\mModel{F} \Entails \Box
     p \lif p$। যেকোনো জগৎ $w \in W$ নিই; দেখাতে হবে $Rww$। $u \in V(p)$ তখনই এবং কেবল তখনই ধরি, যখন $Rwu$ ($p$ ছাড়া অন্য $q$-এর জন্য $V(q)$ নির্বিচার; যেমন $V(q) = \emptyset$)। ধরা যাক,
-    $\mModel{M} = \tuple{W, R, V}$। নির্মাণ অনুযায়ী, $Rwu$ হয় এমন সব $u$-এর জন্য $\mSat{M}{p}[u]$; তাই $\mSat{M}{\Box p}[w]$। কিন্তু অনুমান অনুযায়ী $w$-তে $\Box p \lif p$ সত্য। সুতরাং
+    $\mModel{M} = \tuple{W, R, V}$। নির্মাণ অনুযায়ী, $Rwu$ হয় এমন সব $u$-এর জন্য $\mSat{M}{p}[u]$; তাই $\mSat{M}{\Box p}[w]$। কিন্তু পূর্বধারণা অনুযায়ী $w$-তে $\Box p \lif p$ সত্য। সুতরাং
     $\mSat{M}{p}[w]$। অথচ $V$-এর সংজ্ঞা অনুযায়ী এটি কেবল~$Rww$ হলেই সম্ভব।
   \item প্রতিবিপরীত রূপ প্রমাণ করি: ধরা যাক, $\mModel{F}$ প্রতিসম নয়। দেখাব, \Ax{B}, অর্থাৎ $p \lif \Box\Diamond p$, $\mModel{F}= \tuple{W, R}$-এ বৈধ নয়। $\mModel{F}$ প্রতিসম না হলে এমন $u$, $v \in W$ আছে যে $Ruv$ কিন্তু $Rvu$ নয়। $V$ এমনভাবে সংজ্ঞায়িত করি, যেন $w \in V(p)$ তখনই এবং কেবল তখনই, যখন $Rvw$ নয় (অন্যান্য ক্ষেত্রে $V$ নির্বিচার)। ধরা যাক, $\mModel{M} =\tuple{W, R,
       V}$। এখন $V$-এর সংজ্ঞা অনুযায়ী, $Rvw$ নয় এমন সব $w$-এর জন্য $\mSat{M}{p}[w]$; বিশেষত, $Rvu$ নয় বলে $\mSat{M}{p}[u]$। আবার $Rvw$ তখনই এবং কেবল তখনই, যখন $w \notin V(p)$। তাই এমন কোনো~$w$ নেই যার জন্য $Rvw$ এবং $\mSat{M}{p}[w]$; সুতরাং $\mSat/{M}{\Diamond p}[v]$। যেহেতু~$Ruv$, তাই $\mSat/{M}{\Box\Diamond p}[u]$-ও। ফলে $\mSat/{M}{p \lif
       \Box\Diamond p}[u]$; অতএব $\Ax{B}$~$\mModel{F}$-এ বৈধ নয়।
-  \item ধরা যাক, $\mModel{F} = \tuple{W,R}$-এ \Ax{4} বৈধ, অর্থাৎ $\mModel{F} \Entails \Box p \lif \Box\Box p$। আবার $u$, $v$, $w \in W$ এমন নির্বিচার জগৎ যে $Ruv$ এবং $Rvw$; দেখাতে হবে $Ruw$। $V$ এমনভাবে সংজ্ঞায়িত করি, যেন $z \in V(p)$ তখনই এবং কেবল তখনই, যখন $Ruz$ (অন্যত্র $V$ নির্বিচার)। ধরা যাক, $\mModel{M} =\tuple{W, R, V}$। $V$-এর সংজ্ঞা অনুযায়ী $Ruz$ হয় এমন সব $z$-এর জন্য $\mSat{M}{p}[z]$; তাই $\mSat{M}{\Box p}[u]$। কিন্তু অনুমান অনুযায়ী \Ax{4}, অর্থাৎ $\Box p
+  \item ধরা যাক, $\mModel{F} = \tuple{W,R}$-এ \Ax{4} বৈধ, অর্থাৎ $\mModel{F} \Entails \Box p \lif \Box\Box p$। আবার $u$, $v$, $w \in W$ এমন নির্বিচার জগৎ যে $Ruv$ এবং $Rvw$; দেখাতে হবে $Ruw$। $V$ এমনভাবে সংজ্ঞায়িত করি, যেন $z \in V(p)$ তখনই এবং কেবল তখনই, যখন $Ruz$ (অন্যত্র $V$ নির্বিচার)। ধরা যাক, $\mModel{M} =\tuple{W, R, V}$। $V$-এর সংজ্ঞা অনুযায়ী $Ruz$ হয় এমন সব $z$-এর জন্য $\mSat{M}{p}[z]$; তাই $\mSat{M}{\Box p}[u]$। কিন্তু পূর্বধারণা অনুযায়ী \Ax{4}, অর্থাৎ $\Box p
     \lif \Box \Box p$, $u$-তে সত্য। ফলে $\mSat{M}{\Box \Box
       p}[u]$। $Ruv$ ও $Rvw$ বলে $\mSat{M}{p}[w]$; আর~$V$-এর সংজ্ঞা অনুযায়ী এটি কেবল $Ruw$ হলেই সম্ভব, যা দেখানোর ছিল।
   \item প্রতিবিপরীত রূপে এগোই: কাঠামো $\mModel{F} = \tuple{W, R}$ ইউক্লিডীয় নয় ধরে দেখাব, এতে~\Ax{5} ব্যর্থ হয়; অর্থাৎ $\mModel{F} \Entails/ \Diamond p \lif
-      \Box\Diamond p$। ধরা যাক, $u$, $v$, $w \in W$ এমন জগৎ যে $Rwu$ ও $Rwv$, কিন্তু~$Ruv$ নয়। $V$ এমনভাবে সংজ্ঞায়িত করি, যেন সব জগৎ $z$-এর জন্য $z \in V(p)$ তখনই এবং কেবল তখনই, যখন~$Ruz$ \emph{নয়}। ধরা যাক, $\mModel{M} =\tuple{W, R, V}$। তাহলে অনুমান থেকে $\mSat{M}{p}[v]$ এবং $Rwv$ বলে $\mSat{M}{\Diamond p}[w]$। কিন্তু $Ruy$ ও $\mSat{M}{p}[y]$ উভয়ই সত্য এমন কোনো জগৎ $y$ নেই। তাই $\mSat/{M}{\Diamond
+      \Box\Diamond p$। ধরা যাক, $u$, $v$, $w \in W$ এমন জগৎ যে $Rwu$ ও $Rwv$, কিন্তু~$Ruv$ নয়। $V$ এমনভাবে সংজ্ঞায়িত করি, যেন সব জগৎ $z$-এর জন্য $z \in V(p)$ তখনই এবং কেবল তখনই, যখন~$Ruz$ \emph{নয়}। ধরা যাক, $\mModel{M} =\tuple{W, R, V}$। তাহলে পূর্বধারণা থেকে $\mSat{M}{p}[v]$ এবং $Rwv$ বলে $\mSat{M}{\Diamond p}[w]$। কিন্তু $Ruy$ ও $\mSat{M}{p}[y]$ উভয়ই সত্য এমন কোনো জগৎ $y$ নেই। তাই $\mSat/{M}{\Diamond
       p}[u]$। $Rwu$ থেকে পাই $\mSat/{M}{\Box\Diamond
       p}[w]$; অতএব \Ax{5}, অর্থাৎ $\Diamond p \lif \Box\Diamond p$, জগৎ~$w$-তে ব্যর্থ।
   \end{enumerate}

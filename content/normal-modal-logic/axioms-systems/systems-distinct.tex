@@ -16,7 +16,7 @@
   $\Log{KD} \subsetneq \Log{KT}$
 \end{prop}
 
-\begin{proof} প্রতিটি প্রতিবিম্বী সম্পর্ক যে সিরিয়াল, এই অর্থতাত্ত্বিক তথ্যের প্রমাণতাত্ত্বিক প্রতিরূপ এটি। $\Log{KD} \subseteq \Log{KT}$ দেখাতে চাই: $\Log{KD} \Proves !B$ থেকে $\Log{KT} \Proves !B$ অনুসৃত হয়।
+\begin{proof} প্রতিটি প্রতিবিম্বী সম্পর্ক যে সিরিয়াল, এই অর্থগত তথ্যের সংকেতবিন্যাসগত প্রতিরূপ এটি। $\Log{KD} \subseteq \Log{KT}$ দেখাতে চাই: $\Log{KD} \Proves !B$ থেকে $\Log{KT} \Proves !B$ অনুসৃত হয়।
   এর কারণ $\Log{KT} \Proves \Log{D}$, যা \olref[prs]{prop:S5facts} \olref[prs]{prop:S5facts-KT-D}-এ দেখানো হয়েছে। অন্তর্ভুক্তিটি প্রকৃত দেখাতে, বিশুদ্ধতা (\olref[snd]{thm:soundness}) অনুসারে~\Log{KD}-এর এমন একটি মডেল দিলেই যথেষ্ট, যেখানে \Ax{T}, অর্থাৎ $\Box p \lif p$, ব্যর্থ (এটি সহজ অনুশীলন)। তখন বিশুদ্ধতা থেকে $\Log{KD} \Proves/ \Box p \lif p$।
 \end{proof}
 
@@ -25,7 +25,7 @@
 \end{prop}
 
 \begin{proof}
-  এমন একটি প্রতিসম মডেল নির্মাণ করি, যেখানে \Ax{4}-এর কোনো উদাহরণ ব্যর্থ। উদাহরণটি \Log{K4}-তে স্পষ্টতই !!{derivable}, কিন্তু \Log{KB}-তে নয়; তাই $\Log{K4} \nsubseteq \Log{KB}$। \olref{fig:Bnot4}-এর প্রতিসম মডেল $\mModel{M}$ বিবেচনা করো। মডেলটি প্রতিসম বলে $\mModel{M}$-এ \Ax{K} এবং~\Ax{B} সত্য (যথাক্রমে \olref[syn][sch]{prop:Kvalid} এবং \olref[frd][acc]{thm:soundschemas} অনুসারে)। কিন্তু $\mSat/{M}{\Box p \lif \Box\Box p}[w_1]$।
+  এমন একটি প্রতিসম মডেল নির্মাণ করি, যেখানে \Ax{4}-এর কোনো দৃষ্টান্ত ব্যর্থ। দৃষ্টান্তটি \Log{K4}-তে স্পষ্টতই !!{derivable}, কিন্তু \Log{KB}-তে নয়; তাই $\Log{K4} \nsubseteq \Log{KB}$। \olref{fig:Bnot4}-এর প্রতিসম মডেল $\mModel{M}$ বিবেচনা করো। মডেলটি প্রতিসম বলে $\mModel{M}$-এ \Ax{K} এবং~\Ax{B} সত্য (যথাক্রমে \olref[syn][sch]{prop:Kvalid} এবং \olref[frd][acc]{thm:soundschemas} অনুসারে)। কিন্তু $\mSat/{M}{\Box p \lif \Box\Box p}[w_1]$।
 \end{proof}
 
 \begin{figure}[htpb]
@@ -38,7 +38,7 @@
     \draw[->, bend left] (w1) to (w2);
     \draw[->, bend left] (w2) to (w1);
   \end{tikzpicture}
-  \caption{\Ax{4}-এর একটি উদাহরণ মিথ্যা করে এমন প্রতিসম মডেল।}
+  \caption{\Ax{4}-এর একটি দৃষ্টান্ত মিথ্যা করে এমন প্রতিসম মডেল।}
   \ollabel{fig:Bnot4}
 \end{figure}
 
@@ -47,9 +47,9 @@
 \end{thm}
 
 \begin{proof}
-  \olref[frd][acc]{thm:soundschemas} থেকে জানি, প্রতিটি প্রতিবিম্বী প্রতিসম মডেলে \Ax{T} এবং \Ax{B}-এর সব উদাহরণ (যথাক্রমে) সত্য। তাই বিশুদ্ধতা অনুসারে এমন একটি প্রতিবিম্বী প্রতিসম মডেল খুঁজলেই যথেষ্ট, যার কোনো জগতে~\Ax{4}-এর একটি উদাহরণ ব্যর্থ; একইভাবে~\Ax{5}-এর জন্যও। উভয় দাবির জন্য একই মডেল ব্যবহার করি। \olref{fig:KTBnot45}-এর প্রতিসম ও প্রতিবিম্বী মডেলটি বিবেচনা করো। সেখানে $\mSat/{M}{\Box p \to \Box \Box
+  \olref[frd][acc]{thm:soundschemas} থেকে জানি, প্রতিটি প্রতিবিম্বী প্রতিসম মডেলে \Ax{T} এবং \Ax{B}-এর সব দৃষ্টান্ত (যথাক্রমে) সত্য। তাই বিশুদ্ধতা অনুসারে এমন একটি প্রতিবিম্বী প্রতিসম মডেল খুঁজলেই যথেষ্ট, যার কোনো জগতে~\Ax{4}-এর একটি দৃষ্টান্ত ব্যর্থ; একইভাবে~\Ax{5}-এর জন্যও। উভয় দাবির জন্য একই মডেল ব্যবহার করি। \olref{fig:KTBnot45}-এর প্রতিসম ও প্রতিবিম্বী মডেলটি বিবেচনা করো। সেখানে $\mSat/{M}{\Box p \to \Box \Box
     p}[w_1]$, তাই $w_1$-এ \Ax{4} ব্যর্থ। একইভাবে $\mSat/{M}{\Diamond
-    \lnot p \lif \Box \Diamond \lnot p}[w_2]$, তাই $!A = \lnot p$-বিশিষ্ট~\Ax{5}-এর উদাহরণটি~$w_2$-এ ব্যর্থ।
+    \lnot p \lif \Box \Diamond \lnot p}[w_2]$, তাই $!A = \lnot p$-বিশিষ্ট~\Ax{5}-এর দৃষ্টান্তটি~$w_2$-এ ব্যর্থ।
 \end{proof}
 
 \begin{figure}[htpb]
@@ -80,7 +80,7 @@
 \end{thm}
 
 \begin{proof}
-  \olref[frd][acc]{thm:soundschemas} থেকে জানি, সব সিরিয়াল ইউক্লিডীয় মডেলে \Ax{D} এবং~\Ax{5}-এর সব উদাহরণ সত্য। তাই এমন একটি সিরিয়াল ইউক্লিডীয় মডেল খুঁজলেই যথেষ্ট, যার কোনো জগতে~\Ax{4}-এর উদাহরণ ব্যর্থ। \olref{fig:KD5not4}-এর মডেলটি বিবেচনা করো; লক্ষ করো, $\mSat/{M}{\Box p
+  \olref[frd][acc]{thm:soundschemas} থেকে জানি, সব সিরিয়াল ইউক্লিডীয় মডেলে \Ax{D} এবং~\Ax{5}-এর সব দৃষ্টান্ত সত্য। তাই এমন একটি সিরিয়াল ইউক্লিডীয় মডেল খুঁজলেই যথেষ্ট, যার কোনো জগতে~\Ax{4}-এর দৃষ্টান্ত ব্যর্থ। \olref{fig:KD5not4}-এর মডেলটি বিবেচনা করো; লক্ষ করো, $\mSat/{M}{\Box p
   \lif \Box\Box p}[w_1]$।
 \end{proof}
 

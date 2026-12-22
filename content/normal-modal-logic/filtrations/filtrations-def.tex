@@ -41,7 +41,7 @@ $V^*(p)$-র অর্থটি লক্ষ করা দরকার: $\mModel
 
 \begin{proof}
   $\Gamma$ উপসূত্রের অধীনে বদ্ধ, এই তথ্য ব্যবহার করে $!A$-র গঠনের উপর আরোহ করি। $!A \in \Gamma$ এবং $\Gamma$ উপ-!!{formula}s-এর অধীনে বদ্ধ বলে~$!A$-র সব উপ-!!{formula}s-ও $\in
-  \Gamma$। তাই প্রতিটি আরোহী ধাপে $!A$-র উপ-!!{formula}s-এর জন্য আরোহের অনুমান প্রযোজ্য।
+  \Gamma$। তাই প্রতিটি আরোহের ধাপে $!A$-র উপ-!!{formula}s-এর জন্য আরোহের অনুমান প্রযোজ্য।
   \begin{enumerate}
     \tagitem{prvFalse}{\indcase{!A}{\lfalse}{না
         $\mSat{M}{\indfrm}[w]$, না $\mSat{M^*}{\indfrm}[{[w]}]$।}}{}
@@ -49,7 +49,7 @@ $V^*(p)$-র অর্থটি লক্ষ করা দরকার: $\mModel
         $\mSat{M}{\indfrm}[w]$ এবং $\mSat{M^*}{\indfrm}[{[w]}]$।}}{}
     \item \indcase{!A}{p}{বাম থেকে ডানে যাওয়া সরাসরি: $\mSat{M}{\indfrm}[w]$ হলে $w \in V(p)$, ফলে $[w]
       \in V^*(p)$; অর্থাৎ $\mSat{M^*}{\indfrm}[{[w]}]$। বিপরীত দিকে ধরি $\mSat{M^*}{\indfrm}[{[w]}]$, অর্থাৎ $[w] \in
-      V^*(p)$। তখন কোনো $v \in V(p)$-র জন্য $w \equiv v$। অবশ্যই তখন $\mSat{M}{p}[v]$-ও। $w \equiv v$ বলে $w$ ও $v$-তে $\Gamma$-র একই !!{formula}s সত্য। অনুমান অনুসারে $p
+      V^*(p)$। তখন কোনো $v \in V(p)$-র জন্য $w \equiv v$। অবশ্যই তখন $\mSat{M}{p}[v]$-ও। $w \equiv v$ বলে $w$ ও $v$-তে $\Gamma$-র একই !!{formula}s সত্য। অনুমিতি অনুসারে $p
       \in \Gamma$ এবং $\mSat{M}{p}[v]$; সুতরাং $\mSat{M}{\indfrm}[w]$।}
 
     \tagitem{prvNot}{\indcase{!A}{\lnot !B}{\iftag{probNot}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M}{!B}[w]$। আরোহের অনুমানে $\mSat/{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M^*}{!B}[{[w]}]$। অবশেষে $\mSat/{M^*}{!B}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{\indfrm}[{[w]}]$।}}}{}

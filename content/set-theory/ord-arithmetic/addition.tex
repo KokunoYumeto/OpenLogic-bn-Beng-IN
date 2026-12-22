@@ -12,7 +12,7 @@ $\alpha$-র একটি {অনুলিপির} ঠিক পরে $\beta$
 $\alpha \subseteq \beta$ অথবা $\beta \subseteq \alpha$।)
 স্বজ্ঞাগতভাবে এতে প্রথমে $\alpha$-দীর্ঘ একটি ধাপক্রম,
 \emph{তার পরে} $\beta$-দীর্ঘ আরেকটি ধাপক্রম পাওয়া যায়।
-ফলের ক্রমটি সুক্রমবিন্যস্ত; তাই
+ফলের ক্রমটি সুক্রমিত; তাই
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}
 অনুযায়ী এটি একটি (অনন্য) ক্রমসংখ্যার সঙ্গে সমরূপ।
 সেই ক্রমসংখ্যাকে $\alpha$ ও $\beta$-র \emph{যোগফল}
@@ -67,8 +67,8 @@ $\tuple{\alpha \disjointsum \beta, \rlexless}$
 \end{lem}
 
 \begin{proof}
-স্পষ্টতই $\alpha \disjointsum \beta$-তে $\rlexless$-এর অধীনে
-যেকোনো দুটি ভিন্ন উপাদান তুলনাযোগ্য। এটি সুভিত্তিক
+স্পষ্টতই $\alpha \disjointsum \beta$-তে $\rlexless$
+সংযুক্ত। এটি সুপ্রতিষ্ঠিত
 দেখাতে একটি অশূন্য $X \subseteq \alpha \disjointsum \beta$
 নিই। $X$-এর যে উপসেটে দ্বিতীয় স্থানাঙ্কটি সম্ভাব্য
 ক্ষুদ্রতম, সেটি $Y$ হোক; অর্থাৎ
@@ -93,7 +93,7 @@ $\alpha\disjointsum1 = (\alpha \times \{0\})
 \tuple{\gamma, 0}$ এবং $f(\alpha) = \tuple{0, 1}$।
 \end{proof}
 \noindent
-এ ছাড়া দেখানো সহজ, যোগ কয়েকটি পুনরাবৃত্তিমূলক
+এ ছাড়া দেখানো সহজ, যোগ কয়েকটি পুনরাবৃত্ত
 শর্ত মেনে চলে:
 
 \begin{lem}\ollabel{ordadditionrecursion}
@@ -139,9 +139,9 @@ $\alpha \ordplus \beta = \supstrict_{\delta < \beta}
 ``$\ordsucc{\beta}$'' লিখতাম)।
 
 অতএব ক্রমসংখ্যার উপর ক্রিয়া সংজ্ঞায়িত করার দুটি পথ আছে।
-সুস্পষ্ট একটি সুক্রমবিন্যস্ত সেট নির্মাণ করে তার ক্রমপ্রকার
+সুস্পষ্ট একটি সুক্রমিত সেট নির্মাণ করে তার ক্রমপ্রকার
 নিলে পাই \emph{সংশ্লেষমূলক} সংজ্ঞা। শুধু
-পুনরাবৃত্তি-সমীকরণ দিলেও পাই \emph{পুনরাবৃত্তিমূলক}
+পুনরাবৃত্তি-সমীকরণ দিলেও পাই \emph{পুনরাবৃত্ত}
 সংজ্ঞা। ঠিকভাবে করলে দুটি পথেই একই ফল আসে। কারণ
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}
 নিশ্চিত করে, এই পুনরাবৃত্তি-সমীকরণগুলি \emph{অনন্য}
@@ -159,7 +159,7 @@ $\alpha, \beta, \gamma$ ক্রমসংখ্যা হলে:
 	\alpha\ordplus \gamma$ হলে $\beta = \gamma$;
 	\item\ollabel{ordaddition3} $\alpha \ordplus (\beta \ordplus
 	\gamma) = (\alpha \ordplus \beta) \ordplus \gamma$;
-	অর্থাৎ যোগ সংযোগী: বন্ধনী বদলালেও ফল বদলায় না;
+	অর্থাৎ যোগ সংযোগী;
 	\item\ollabel{ordaddition4} $\alpha \leq \beta$ হলে $\alpha
 	\ordplus \gamma \leq \beta \ordplus \gamma$।
 \end{enumerate}
@@ -174,7 +174,7 @@ $\gamma = 0$ হলে:
 (\alpha \ordplus \beta) \ordplus 0 = \alpha \ordplus \beta
 = \alpha \ordplus (\beta \ordplus 0)
 \]
-$\gamma = \delta\ordplus 1$ হলে আরোহ-অনুমান ধরি:
+$\gamma = \delta\ordplus 1$ হলে আরোহের অনুমান ধরি:
 $(\alpha \ordplus \beta) \ordplus \delta = \alpha
 \ordplus (\beta \ordplus \delta)$। এবার
 \olref{ordadditionrecursion} তিনবার প্রয়োগ করে পাই:
@@ -185,7 +185,7 @@ $(\alpha \ordplus \beta) \ordplus \delta = \alpha
 	&= \alpha \ordplus ((\beta \ordplus \delta)\ordplus 1)\\
 	&= \alpha \ordplus (\beta \ordplus (\delta\ordplus 1))
 \end{align*}
-$\gamma$ সীমা ক্রমসংখ্যা হলে আরোহ-অনুমান ধরি:
+$\gamma$ সীমা ক্রমসংখ্যা হলে আরোহের অনুমান ধরি:
 $\delta \in \gamma$ হলেই $(\alpha \ordplus \beta)
 \ordplus \delta = \alpha \ordplus (\beta \ordplus
 \delta)$। তখন:
@@ -208,7 +208,7 @@ $\delta \in \gamma$ হলেই $(\alpha \ordplus \beta)
 \emph{মতো নয়}।
 
 \begin{prop}\ollabel{ordsumnotcommute}
-ক্রমসংখ্যার যোগ {বিনিময়ী নয়};
+ক্রমসংখ্যার যোগ {বিনিমেয় নয়};
 $1 \ordplus \omega = \omega < \omega \ordplus 1$।
 \end{prop}
 

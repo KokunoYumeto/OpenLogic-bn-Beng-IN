@@ -1,7 +1,7 @@
 \Title{সিকোয়েন্ট, প্রমাণ, টাইপ: প্রমাণতত্ত্বের একটি উন্মুক্ত ভূমিকা}
 \Author{Richard Zach\sep Open Logic Project}
 \Language{bn}
-\Keywords{প্রমাণতত্ত্ব\sep সিকোয়েন্ট কলন\sep স্বাভাবিক নিষ্পাদন\sep টাইপ হিসেবে প্রস্তাবনা}
+\Keywords{প্রমাণতত্ত্ব\sep সিকোয়েন্ট কলন\sep স্বাভাবিক নিষ্পাদন\sep টাইপ হিসেবে বচন}
 \Copyright{CC BY 4.0}
 \PublicationType{book}
 \URLlink{https://github.com/rzach/sequents-proofs-types}

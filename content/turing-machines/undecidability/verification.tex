@@ -129,7 +129,7 @@ $!T(M,w)\Entails !C(M,w,n+1)$।
 \item \ollabel{stay} $\delta(q,\sigma)=\tuple{q',\sigma',\TMstay}$
 \end{enumerate}
 
-তিনটি ঘটনা একে একে বিবেচনা করব।
+তিনটি ক্ষেত্র একে একে বিবেচনা করব।
 
 \begin{enumerate}
 \item ধরা যাক, \olref{right} আকারের একটি নির্দেশ আছে।
@@ -141,7 +141,7 @@ $!T(M,w)\Entails !C(M,w,n+1)$।
   y') \land \Obj S_{\sigma'}(x, y') \land !A(x, y)))
 \intertext{হলো $!T(M,w)$-এর একটি সংযোজিত সূত্র। সার্বিক দৃষ্টান্তায়নে
   $x$-এর জায়গায় $\num{m}$ ও $y$-এর জায়গায় $\num{n}$ বসিয়ে এটি
-  নিচের !!{sentence}-টি অনুগত করে:}
+  থেকে নিচের !!{sentence}-টি অনুসৃত হয়:}
 & (\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
 \num{n})) \lif {}\\
 & \qquad (\Obj Q_{q'}(\num{m}', \num{n}') \land
@@ -151,7 +151,7 @@ $!T(M,w)\Entails !C(M,w,n+1)$।
 \land \dots \land \Obj S_{\sigma_k}(\num{k}, \num{n}) \land \\
 & \qquad\lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}))]\\
 \intertext{$n$ ধাপ পরে ফিতার ঘর~$m$-এ $\sigma$ আছে বলে সংশ্লিষ্ট
-  সংযোজিত সূত্রটি $\Obj S_\sigma(\num{m},\num{n})$; তাই এটি অনুগত করে:}
+  সংযোজিত সূত্রটি $\Obj S_\sigma(\num{m},\num{n})$; তাই এটি থেকে অনুসৃত হয়:}
 & \Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
    \num{n})
 \intertext{এখন আমরা পাই}
@@ -161,15 +161,15 @@ $!T(M,w)\Entails !C(M,w,n+1)$।
   \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
-নিচের যুক্তিতে। প্রথম পঙ্‌ক্তিটি আগের শর্তাধীনটির অনুপক্ষ থেকে সরাসরি
-মোডাস পোনেন্সে আসে। মাঝের পঙ্‌ক্তির প্রতিটি সংযোজিত সূত্র---যেখানে
+নিচের যুক্তিতে। প্রথম পংক্তিটি আগের শর্তাধীনটির অনুপক্ষ থেকে সরাসরি
+মোডাস পোনেন্সে আসে। মাঝের পংক্তির প্রতিটি সংযোজিত সূত্র---যেখানে
 $\Obj S_{\sigma_m}(\num{m},\num{n}')$ বাদ যায়---$!C(M,w,n)$-এর সংশ্লিষ্ট
 সংযোজিত সূত্র ও $!A(\num{m},\num{n})$ থেকে আসে।
 
 $m<k$ হলে $!T(M,w)\Proves \num{m}<\num{k}$
 (\olref[rep]{prop:mlessk}); আর $<$-এর পরিযায়িতা থেকে পাই
 $\lforall[x][(\num{k}<x\lif\num{m}<x)]$। $m=k$ হলেও শুধু যুক্তিবিদ্যা
-থেকেই $\lforall[x][(\num{k}<x\lif\num{m}<x)]$। তাহলে শেষ পঙ্‌ক্তিটি
+থেকেই $\lforall[x][(\num{k}<x\lif\num{m}<x)]$। তাহলে শেষ পংক্তিটি
 $!C(M,w,n)$-এর সংশ্লিষ্ট সংযোজিত সূত্র,
 $\lforall[x][(\num{k}<x\lif\num{m}<x)]$, এবং
 $!A(\num{m},\num{n})$ থেকে আসে। $m<k$ হলে এটিই ইতিমধ্যে
@@ -205,17 +205,17 @@ $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$। (এটির
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{হলো $!T(M,w)$-এর একটি সংযোজিত সূত্র। $m>0$ হলে $l=m-1$
-  (অর্থাৎ $m=l+1$) ধরি। উপরের !!{sentence}-টির প্রথম সংযোজিত সূত্রটি অনুগত করে:}
+  (অর্থাৎ $m=l+1$) ধরি। উপরের !!{sentence}-টির প্রথম সংযোজিত সূত্রটি থেকে অনুসৃত হয়:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
 \num{n}') \land !A(\num{l}, \num{n}))
-\intertext{অন্যথায় $l=m=0$ ধরি এবং দ্বিতীয় সংযোজিত সূত্রটি যে নিচের
-  !!{sentence}-টি অনুগত করে তা বিবেচনা করি:}
+\intertext{অন্যথায় $l=m=0$ ধরি এবং দ্বিতীয়
+  সংযোজিত সূত্রটি থেকে যে নিচের !!{sentence}-টি অনুসৃত হয় তা বিবেচনা করি:}
 & ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
 & \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n})))
-\intertext{দুটি বাক্যের যেটিই প্রযোজ্য হোক, সেটি অনুগত করে}
+\intertext{দুটি বাক্যের যেটিই প্রযোজ্য হোক, সেটি থেকে অনুসৃত হয়}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
 &\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
@@ -223,11 +223,11 @@ $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$। (এটির
 & \qquad  \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
-আগের মতোই। (লক্ষ করো, প্রথম ঘটনায়
-$\num{l}'\ident\num{l+1}\ident\num{m}$ এবং দ্বিতীয় ঘটনায়
+আগের মতোই। (লক্ষ করো, প্রথম ক্ষেত্রে
+$\num{l}'\ident\num{l+1}\ident\num{m}$ এবং দ্বিতীয় ক্ষেত্রে
 $\num{l}\ident\num{0}$।) কিন্তু এটিই $!C(M,w,n+1)$।
 
-\item \olref{stay} ঘটনাটি অনুশীলনী হিসেবে রাখা হলো।
+\item \olref{stay} ক্ষেত্রটি অনুশীলনী হিসেবে রাখা হলো।
 \end{enumerate}
 আমরা দেখিয়েছি যে যেকোনো~$n$-এর জন্য
 $!T(M,w)\Entails !C(M,w,n)$।
@@ -235,7 +235,7 @@ $!T(M,w)\Entails !C(M,w,n)$।
 
 \begin{prob}
 \olref[tur][und][ver]{lem:config}-এর প্রমাণের
-\olref[tur][und][ver]{stay} ঘটনাটি সম্পূর্ণ করো।
+\olref[tur][und][ver]{stay} ক্ষেত্রটি সম্পূর্ণ করো।
 \end{prob}
 
 \begin{prob}
@@ -262,7 +262,7 @@ $M$ ইনপুট~$w$-তে থামলে $!T(M,w)\lif !E(M,w)$ বৈধ�
 \begin{proof}
 \olref{lem:config} থেকে জানি, যেকোনো সময়~$n$-এর জন্য সময়~$n$-এ
 $M$-এর কনফিগারেশনের বর্ণনা~$!C(M,w,n)$,
-$!T(M,w)$-এর অনুগত। ধরা যাক, $M$ $k$ ধাপ পরে থামে। তখন কোনো
+$!T(M,w)$ থেকে অনুসৃত। ধরা যাক, $M$ $k$ ধাপ পরে থামে। তখন কোনো
 $m\in\Nat$-এর জন্য সেটি ঘর~$m$ পড়বে। ফলে $!C(M,w,k)$, $M$-এর একটি
 থামার কনফিগারেশন বর্ণনা করে; অর্থাৎ এতে
 $\Obj Q_q(\num{m},\num{k})$ ও $\Obj S_\sigma(\num{m},\num{k})$ উভয়ই

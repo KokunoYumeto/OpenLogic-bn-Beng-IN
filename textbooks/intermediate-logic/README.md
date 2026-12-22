@@ -6,13 +6,13 @@ _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate
 Intermediate Logic পাঠক্রমের জন্য ওপেন লজিক প্রকল্পের (Open Logic Project) উপর ভিত্তি করে তৈরি।
 
 এই অনুবাদ কৃত্রিম বুদ্ধিমত্তার করা; কোনো মানুষ এটি পর্যালোচনা করেননি। এই বইয়ের নিজস্ব পাঠ
-(প্রারম্ভিক অধ্যায় “এই বই সম্পর্কে”, সারাংশ ১৫ ও ১৮, তার্স্কি ও ল্যোবের উপপাদ্যের বিভাগ, এবং ভাগ ও অধ্যায়ের
+(প্রারম্ভিক অধ্যায় “এই বই সম্পর্কে”, সারাংশ 15 ও 18, তার্স্কি ও ল্যোবের উপপাদ্যের বিভাগ, এবং ভাগ ও অধ্যায়ের
 শিরোনাম) অনুবাদ করেছে Claude Opus 5.6 (Anthropic), max প্রয়াস স্তরে; এর মধ্যে প্রারম্ভিক অধ্যায়, শিরোনাম
-ও সারাংশ ১৫ অনূদিত হয়েছে Gemini 4 Neon (Google)-এর অতিরিক্ত উচ্চ প্রয়াস স্তরে (extra high effort) করা
+ও সারাংশ 15 অনূদিত হয়েছে Gemini 4 Neon (Google)-এর অতিরিক্ত উচ্চ প্রয়াস স্তরে (extra high effort) করা
 একটি খসড়া থেকে।
-অধ্যায়ের সারাংশ ১, ২, ৩, ৪, ৬, ৭, ৮, ১০, ১১ ও ১২ হলো _সেট, যুক্তি, গণনা_ (Sets, Logic, Computation)
+অধ্যায়ের সারাংশ 1, 2, 3, 4, 6, 7, 8, 10, 11 ও 12 হলো _সেট, যুক্তি, গণনা_ (Sets, Logic, Computation)
 বইটির সারাংশ, যেগুলি অনুবাদ করেছে GPT-6.1 Sol (OpenAI), ultra যুক্তিপ্রয়াস স্তরে (reasoning effort), আর পরে
-সম্পাদনা করেছে GPT-6.3 Astra (OpenAI), max যুক্তিপ্রয়াস স্তরে; সারাংশ ১৪, ১৬, ১৭ ও ১৯ এবং পাটিগাণিতিক তত্ত্বে নিষ্পাদনের পরিশিষ্টটি নেওয়া হয়েছে _অসম্পূর্ণতা ও গণনাযোগ্যতা_
+সম্পাদনা করেছে GPT-6.3 Astra (OpenAI), max যুক্তিপ্রয়াস স্তরে; সারাংশ 14, 16, 17 ও 19 এবং পাটিগাণিতিক তত্ত্বে নিষ্পাদনের পরিশিষ্টটি নেওয়া হয়েছে _অসম্পূর্ণতা ও গণনাযোগ্যতা_
 (Incompleteness and Computability) থেকে, যেগুলি অনুবাদ করেছে Claude Opus 5.6 (Anthropic), max প্রয়াস স্তরে,
 Gemini 4 Neon (Google)-এর খসড়া থেকে। অধ্যায়গুলি নেওয়া হয়েছে
 [ওপেন লজিক প্রকল্পের বাংলা অনুবাদ](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN)
@@ -52,7 +52,7 @@ latexmk -r ../../latexmkrc il-screen.tex
 [মাইকেল হ্যালেট](https://www.mcgill.ca/philosophy/michael-frank-hallett) ও
 [রিচার্ড জাখের](https://richardzach.org/)
 _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate-logic/)_ বইটি
-[ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক লাইসেন্সের](https://creativecommons.org/licenses/by/4.0/deed.bn)
+[ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন 4.0 আন্তর্জাতিক লাইসেন্সের](https://creativecommons.org/licenses/by/4.0/deed.bn)
 অধীনে প্রকাশিত; এই অনুবাদও একই লাইসেন্সের অধীন।
 
 ---

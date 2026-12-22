@@ -51,11 +51,11 @@ latexmk -r ../../../latexmkrc completeness
 - ইংরেজি পাঠের সঙ্গে মিলিয়ে দেখা এবং আমাদের নিজস্ব সংশোধন ও সংযোজন বাদ দেওয়া, যাতে অনুবাদ কেবল ইংরেজি পাঠকে অনুসরণ করে: Claude Opus 5.6 (Anthropic, effort high)
 - *Sets, Logic, Computation*-এর নিজস্ব পাঠ: OpenAI Codex (GPT-6.1 Sol ও GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), বর্তমান ইংরেজি পাঠের সঙ্গে মিলিয়ে দেখেছে Claude Opus 5.6 (Anthropic, effort high); অন্য ছয়টি পাঠ্যবইয়ের নিজস্ব পাঠ: Claude Opus 5.6 (Anthropic, effort max), আংশিকভাবে Gemini 4 Neon-এর (Google, effort extra high) খসড়া থেকে
 - বর্তমান বিন্যাস, সংকলন ও পরীক্ষা: Claude Opus 5.6 (Anthropic, effort max)
-- ২০২৬ সালের ২১ ডিসেম্বরের আগের প্রকাশনা: Gemini 4 Neon (Google, effort extra high)
+- 2026 সালের 21 ডিসেম্বরের আগের প্রকাশনা: Gemini 4 Neon (Google, effort extra high)
 - সমন্বয়: Floris Alderliefste
 
 আগের সংস্করণ, তার টীকা ও নথি আছে [archive/codex-layout-2026-12-21](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/tree/archive/codex-layout-2026-12-21) ও [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/tree/archive/edition-2026-12) শাখায় এবং [প্রকাশনাগুলিতে](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases)।
 
-এই পাঠ [ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক লাইসেন্স](https://creativecommons.org/licenses/by/4.0/deed.bn)-এর অধীন। [আলোকচিত্রগুলির](https://github.com/OpenLogicProject/photos) নিজস্ব শর্ত আছে; বইয়ের শেষে ছবির স্বীকৃতিতে সেগুলি দেওয়া আছে। ফন্টগুলি SIL Open Font License-এর অধীন (`fonts/NOTO-LICENSE.txt`)।
+এই পাঠ [ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন 4.0 আন্তর্জাতিক লাইসেন্স](https://creativecommons.org/licenses/by/4.0/deed.bn)-এর অধীন। [আলোকচিত্রগুলির](https://github.com/OpenLogicProject/photos) নিজস্ব শর্ত আছে; বইয়ের শেষে ছবির স্বীকৃতিতে সেগুলি দেওয়া আছে। ফন্টগুলি SIL Open Font License-এর অধীন (`fonts/NOTO-LICENSE.txt`)।
 
 [অন্যান্য অনুবাদ](https://kokunoyumeto.github.io/OpenLogic-translations/)

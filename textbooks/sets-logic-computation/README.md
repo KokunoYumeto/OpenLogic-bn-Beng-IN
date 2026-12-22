@@ -63,7 +63,7 @@ latexmk -r ../../latexmkrc slc-screen.tex
 
 [Richard Zach](https://richardzach.org/)-এর
 _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_
-[ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক
+[ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন 4.0 আন্তর্জাতিক
 লাইসেন্সের](https://creativecommons.org/licenses/by/4.0/deed.bn) অধীনে পাওয়া যায়;
 অনুবাদটিও একই লাইসেন্সের অধীনে। প্রচ্ছদ ও অলংকরণের রেখাচিত্রগুলি ম্যাথিউ
 লেডবিটারের আঁকা, CC BY-NC 4.0 লাইসেন্সের অধীনে; আলোকচিত্রগুলির নিজস্ব শর্ত আছে,

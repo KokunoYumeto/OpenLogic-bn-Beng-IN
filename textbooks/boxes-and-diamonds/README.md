@@ -44,7 +44,7 @@ latexmk -r ../../latexmkrc bd-screen.tex
 
 [রিচার্ড জাখের](https://richardzach.org/)
 _[Boxes and Diamonds](https://bd.openlogicproject.org/)_ বইটি
-[ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন ৪.০ আন্তর্জাতিক লাইসেন্সের](https://creativecommons.org/licenses/by/4.0/deed.bn)
+[ক্রিয়েটিভ কমন্স অ্যাট্রিবিউশন 4.0 আন্তর্জাতিক লাইসেন্সের](https://creativecommons.org/licenses/by/4.0/deed.bn)
 অধীনে প্রকাশিত; এই অনুবাদও একই লাইসেন্সের অধীন।
 
 ---

@@ -65,7 +65,7 @@
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{অথবা, বিকল্পভাবে,}
   \fn{Add}' & \ident \lambd[{a}{b}][{a}\, \fn{Succ} \, {b}].
-\intertext{প্রথম যোগ-পদটি এইভাবে কাজ করে: $\fn{Add}$ প্রথমে দুটি
+\intertext{প্রথম যোগটি এইভাবে কাজ করে: $\fn{Add}$ প্রথমে দুটি
   সংখ্যা ${a}$ ও~${b}$ গ্রহণ করে। ফলটি এমন একটি অপেক্ষক যা $f$ ও~$x$
   গ্রহণ করে এবং $af(bfx)$ ফেরত দেয়। $a$ ও~$b$ যদি চার্চ সংখ্যাপদ
   $\num{n}$ ও~$\num{m}$ হয়, তবে এটি $f^{n+m}(x)$-এ হ্রাস পায়, যা
@@ -74,7 +74,7 @@
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
   & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
   & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
-\intertext{যোগের দ্বিতীয় উপস্থাপন $\fn{Add'}$ অন্যভাবে কাজ করে। দুটি
+\intertext{যোগের দ্বিতীয় উপস্থাপন $\fn{Add'}$ অন্যভাবে কাজ করে: দুটি
   চার্চ সংখ্যাপদ $\num{n}$ ও~$\num{m}$-এর উপর প্রয়োগ করলে,}
 \fn{Add}' \num n \,\num m
 & \redone \num{n}\, \fn{Succ}\, \num{m}.
@@ -115,7 +115,7 @@
 \end{editorial}
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
-গুণ ও ঘাতের অপেক্ষককে নিচের পদগুলি !!{lambda define} করে:
+গুণ ও ঘাতকে নিচের পদগুলি দিয়ে !!{lambda define} করা যায়:
 \begin{align*}
   \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ এবং}\\
   \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].

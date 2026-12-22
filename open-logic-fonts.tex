@@ -25,3 +25,11 @@
   ItalicFont=OLPBengaliSerif-Regular.ttf,ItalicFeatures={FakeSlant=.15},
   BoldItalicFont=OLPBengaliSerif-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLPBengaliSerif-Regular.ttf}
 }
+% ö, ü, é প্রভৃতি: তৈরি অক্ষর হিসেবে দিলে বাংলা লিপির বিন্যাসে চিহ্নটি অক্ষরের পাশে সরে যায়;
+% অক্ষর ও চিহ্ন আলাদা দিলে ঠিক জায়গায় বসে।
+\makeatletter
+\def\olp@accent#1{\@tfor\olp@letter:=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\do{%
+    \expandafter\let\csname\expandafter\string\csname TU\endcsname\string#1-\olp@letter\endcsname\relax}%
+  \expandafter\def\csname\expandafter\string\csname TU\endcsname\string#1-\string\i\endcsname{#1i}}
+\@tfor\olp@letters:=\`\'\^\~\"\=\.\u\v\H\r\c\d\k\do{\expandafter\olp@accent\olp@letters}
+\makeatother

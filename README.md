@@ -54,6 +54,7 @@ latexmk -r ../../../latexmkrc completeness
 - সমগ্র অনুবাদ শুরু থেকে শেষ পর্যন্ত ইংরেজি পাঠের সঙ্গে মিলিয়ে পড়া ও সংশোধন (23 ডিসেম্বর 2026): Claude Opus 5.6 (Anthropic, effort high); পরিভাষার একরূপতা: Claude Opus 5.6 (Anthropic, effort max)
 - ভূমিকা, ইতিহাস, অধ্যায়ের সূচনা ও পাঠকের উদ্দেশে লেখা মন্তব্যগুলি লেখকের কথা বলার ধরনের দিক থেকে আবার পড়া ও সংশোধন (23 ডিসেম্বর 2026): Claude Opus 5.6 (Anthropic, effort high)
 - *Sets, Logic, Computation*-এর নিজস্ব পাঠ: OpenAI Codex (GPT-6.1 Sol ও GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), বর্তমান ইংরেজি পাঠের সঙ্গে মিলিয়ে দেখেছে Claude Opus 5.6 (Anthropic, effort high); অন্য ছয়টি পাঠ্যবইয়ের নিজস্ব পাঠ: Claude Opus 5.6 (Anthropic, effort max), আংশিকভাবে Gemini 4 Neon-এর (Google, effort extra high) খসড়া থেকে
+- ইংরেজি পাঠের 23 ডিসেম্বর 2026 পর্যন্ত পরিবর্তনগুলি (সংস্করণ `1e06e297`) অনুবাদে আনা: Claude Opus 5.6 (Anthropic, effort max)
 - বর্তমান বিন্যাস, সংকলন ও পরীক্ষা: Claude Opus 5.6 (Anthropic, effort max)
 - 2026 সালের 21 ডিসেম্বরের আগের প্রকাশনা: Gemini 4 Neon (Google, effort extra high)
 - সমন্বয়: Floris Alderliefste

@@ -16,7 +16,7 @@ $\Gamma \Proves !A \lif !B$।
 \end{thm}
 
 \begin{proof}
-$\Gamma \cup \{!A\}$ থেকে~$!B$-এর !!{derivation}-এর দৈর্ঘ্যের ওপর
+$\Gamma \cup \{!A\}$ থেকে~$!B$-এর !!{derivation}ের দৈর্ঘ্যের ওপর
 আবার আরোহ প্রয়োগ করি।
 
 আরোহের ভিত্তির প্রমাণটি \olref[ded]{thm:deduction-thm}-এর প্রমাণের
@@ -27,7 +27,7 @@ $\Gamma \cup \{!A\}$ থেকে~$!B$-এর !!{derivation}-এর দৈর্
 সমর্থিত। অনুমানবিধিটি মোডাস পোনেন্স হলে
 \olref[ded]{thm:deduction-thm}-এর প্রমাণের মতোই এগোই। বিধিটি~\QR{} হলে
 জানি, $!B \ident !C \lif \lforall[x][!D(x)]$ এবং $!C \lif !D(a)$
-রূপের কোনো !!a{formula} !!{derivation}-এ আগে এসেছে, যেখানে
+রূপের কোনো !!a{formula} !!{derivation}ে আগে এসেছে, যেখানে
 $!C$, $!A$ বা~$\Gamma$-তে $a$ আসে না। তাই আমাদের আছে
 \begin{align*}
   \Gamma \cup \{!A\} & \Proves !C \lif !D(a),\\
@@ -37,7 +37,7 @@ $!C$, $!A$ বা~$\Gamma$-তে $a$ আসে না। তাই আমাদ
   & \Proves (!A \lif (!C \lif !D(a))) \lif ((!A \land !C) \lif !D(a))\\
   \intertext{এবং মোডাস পোনেন্স থেকে পাই}
   \Gamma & \Proves (!A \land !C) \lif !D(a).\\
-  \intertext{আইগেনচল-শর্তটি এখনও প্রযোজ্য বলে এই !!{derivation}-এ \QR{} দিয়ে সমর্থিত একটি ধাপ যোগ করে পাই}
+  \intertext{আইগেনচল-শর্তটি এখনও প্রযোজ্য বলে এই !!{derivation}ে \QR{} দিয়ে সমর্থিত একটি ধাপ যোগ করে পাই}
     \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
     \intertext{আবার আমাদের আছে}
     & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),\\

@@ -21,7 +21,7 @@
 \item প্রত্যেক !!{derivable}~$!A$ \iftag{FOL}{বৈধ}{স্বতঃসত্য};
 \item কোনো !!a{sentence} অন্য কয়েকটি থেকে !!{derivable} হলে সেটি
   তাদের অনুসৃতিও;
-\item !!{sentence}s-এর কোনো সেট অসঙ্গত হলে সেটি অপরিতৃপ্তিযোগ্য।
+\item !!{sentence}sের কোনো সেট অসঙ্গত হলে সেটি অপরিতৃপ্তিযোগ্য।
 \end{enumerate}
 এগুলি কোনো !!a{derivation} পদ্ধতির গুরুত্বপূর্ণ ধর্ম। এগুলির কোনো একটি সত্য না হলেই !!{derivation} পদ্ধতিটি ত্রুটিপূর্ণ---সেটি অতিরিক্ত জিনিস
 !!{derive} করতে পারবে। তাই কোনো !!{derivation} পদ্ধতির বিশুদ্ধতা
@@ -64,7 +64,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
 
 অনুমানের সংখ্যা~0-র বেশি হলে সবচেয়ে নিচের অনুমানের ধরন অনুসারে ক্ষেত্রবিচার
 করি। আরোহের প্রকল্প অনুসারে সেই অনুমানের হেতুবাক্যগুলি বৈধ ধরে নিতে
-পারি, কারণ যেকোনো হেতুবাক্যের !!{derivation}-এ অনুমানের সংখ্যা~$n$-এর
+পারি, কারণ যেকোনো হেতুবাক্যের !!{derivation}ে অনুমানের সংখ্যা~$n$-এর
 চেয়ে কম।
 
 প্রথমে একটিমাত্র হেতুবাক্যযুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি।
@@ -72,7 +72,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
 \item শেষ অনুমানটি দুর্বলীকরণ। তখন $\Theta \Sequent \Xi$ হয়
   $!A, \Gamma \Sequent \Delta$ (শেষ অনুমান \LeftR{\Weakening} হলে),
   নয়তো $\Gamma \Sequent \Delta, !A$ (শেষ অনুমান
-  \RightR{\Weakening} হলে); এবং !!{derivation}-টি নিচের কোনো একটিতে শেষ হয়:
+  \RightR{\Weakening} হলে); এবং !!{derivation}টি নিচের কোনো একটিতে শেষ হয়:
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta$
@@ -99,7 +99,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\Theta \Sequent \Xi$ বৈধ।
 \item শেষ অনুমানটি \LeftR{\lnot}। তখন শেষ অনুমানের হেতুবাক্য হলো
   $\Gamma \Sequent \Delta, !A$ এবং সিদ্ধান্ত হলো
-  $\lnot !A, \Gamma \Sequent \Delta$; অর্থাৎ !!{derivation}-টি শেষ হয়
+  $\lnot !A, \Gamma \Sequent \Delta$; অর্থাৎ !!{derivation}টি শেষ হয়
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$

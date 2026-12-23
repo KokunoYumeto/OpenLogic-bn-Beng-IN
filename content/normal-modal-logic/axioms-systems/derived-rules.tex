@@ -14,7 +14,7 @@
 \[
 (!A \lif !B) \lif ((!B \lif !C) \lif (!A \lif !C))
 \]
-তারপর \MP{} দুবার প্রয়োগ করতে হয়। অনেক সময় কোনো উপ-!!{formula}-এর জায়গায় তার সমতুল্য বলে জানা সূত্র বসাতে চাই; যেমন \iftag{prvDiamond}{$\Diamond
+তারপর \MP{} দুবার প্রয়োগ করতে হয়। অনেক সময় কোনো উপ-!!{formula}ের জায়গায় তার সমতুল্য বলে জানা সূত্র বসাতে চাই; যেমন \iftag{prvDiamond}{$\Diamond
   !A$-এর জায়গায় $\lnot\Box\lnot !A$}{$\Box !A$-এর জায়গায় $\lnot\Diamond\lnot !A$}, অথবা $\lnot\lnot !A$-এর জায়গায় $!A$। তাই প্রকৃত !!{derivation} সম্পূর্ণ না লিখে মধ্যবর্তী ধাপগুলি কেন !!{derivable}, তা লিখলেই সুবিধা। এই উদ্দেশ্যে !!{derivability} সম্পর্কে কয়েকটি তথ্য সংগ্রহ করি।
 
 \begin{prop}
@@ -68,7 +68,7 @@
   \olref[nml][prf][der]{prop:rewriting} প্রমাণ করো। এর জন্য $!C$-এর জটিলতার উপর আরোহে দেখাও যে $\Log{K} \Proves !A \liff !B$ হলে $\Log{K} \Proves \Subst{!C}{!A}{q} \liff \Subst{!C}{!B}{q}$।
 \end{prob}
 
-বিশেষত $\Diamond$-কে $\Box$-এ (বা বিপরীতক্রমে) রূপান্তর করতে অথবা !!a{formula}-এর ভিতর থেকে দ্বিনিষেধ সরাতে এই প্রস্তাব কাজে লাগে। এরপর যখনই !!a{formula}~$!C(!B)$ লিখব~$!C(!A)$-এর জায়গায়, তখন \olref{prop:rewriting}-এর প্রয়োগকে ``$!B$-এর বদলে $!A$'' বলে নির্দেশ করব। অন্য কথায়, ``$!B$-এর বদলে $!A$'' হলো নিচের সংক্ষিপ্ত রূপ:
+বিশেষত $\Diamond$-কে $\Box$-এ (বা বিপরীতক্রমে) রূপান্তর করতে অথবা !!a{formula}ের ভিতর থেকে দ্বিনিষেধ সরাতে এই প্রস্তাব কাজে লাগে। এরপর যখনই !!a{formula}~$!C(!B)$ লিখব~$!C(!A)$-এর জায়গায়, তখন \olref{prop:rewriting}-এর প্রয়োগকে ``$!B$-এর বদলে $!A$'' বলে নির্দেশ করব। অন্য কথায়, ``$!B$-এর বদলে $!A$'' হলো নিচের সংক্ষিপ্ত রূপ:
   \begin{derivation}
     & $\Proves !C(!A)$ \\
     & $\Proves !A \liff !B$\\
@@ -96,7 +96,7 @@
   $1$ নম্বর পংক্তির সূত্রটি $\lnot q \lif \lnot q$-এর একটি দৃষ্টান্ত; এখানে~$q$-এর জায়গায় $\Box\lnot\lnot p$ বসানো হয়েছে। $\Diamond\lnot p$ এবং $\lnot\Box\lnot\lnot p$ অভিন্ন, কারণ $\Diamond$-এর সংজ্ঞা~$\lnot\Box\lnot$।}
 \end{proof}
 
-উপরের !!{derivation}-এ শেষ ধাপ ``$\lnot\lnot p$-এর বদলে $p$'' হলো নিচের সংক্ষিপ্ত রূপ:
+উপরের !!{derivation}ে শেষ ধাপ ``$\lnot\lnot p$-এর বদলে $p$'' হলো নিচের সংক্ষিপ্ত রূপ:
   \begin{derivation}
     & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot
     p$\\
@@ -105,16 +105,16 @@
   \end{derivation}
 \olref{prop:rewriting}-এ $!C(q)$, $!A$ ও $!B$-এর ভূমিকা এখানে যথাক্রমে $\lnot \Box q \lif \Diamond \lnot p$, $\lnot\lnot p$ এবং~$p$ পালন করছে।
 
-কোনো !!a{formula}-এ উপ-!!{formula} $\lnot\Diamond !A$ থাকলে \olref{prop:rewriting} ব্যবহার করে তার জায়গায় $\Box\lnot !A$ বসাতে পারি, কারণ $\Log{K} \Proves \lnot\Diamond !A \liff \Box\lnot !A$। এই এবং অনুরূপ প্রতিস্থাপনকে সংক্ষেপে ``$\lnot\Diamond$-এর বদলে $\Box\lnot$'' বলে নির্দেশ করব।
+কোনো !!a{formula}ে উপ-!!{formula} $\lnot\Diamond !A$ থাকলে \olref{prop:rewriting} ব্যবহার করে তার জায়গায় $\Box\lnot !A$ বসাতে পারি, কারণ $\Log{K} \Proves \lnot\Diamond !A \liff \Box\lnot !A$। এই এবং অনুরূপ প্রতিস্থাপনকে সংক্ষেপে ``$\lnot\Diamond$-এর বদলে $\Box\lnot$'' বলে নির্দেশ করব।
 
-পরের প্রস্তাবটি নিশ্চিত করে যে !!{derivability}-এর ফলগুলি ছক আকারেও প্রতিষ্ঠা করা যায়। যেমন, আগের প্রস্তাব শুধু $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$-ই প্রতিষ্ঠা করে না; যেকোনো~$!A$-এর জন্য $\Log{K} \Proves \lnot\Box !A \lif \Diamond \lnot !A$-ও প্রতিষ্ঠা করে।
+পরের প্রস্তাবটি নিশ্চিত করে যে !!{derivability}র ফলগুলি ছক আকারেও প্রতিষ্ঠা করা যায়। যেমন, আগের প্রস্তাব শুধু $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$-ই প্রতিষ্ঠা করে না; যেকোনো~$!A$-এর জন্য $\Log{K} \Proves \lnot\Box !A \lif \Diamond \lnot !A$-ও প্রতিষ্ঠা করে।
 
 \begin{prop}
   $!A$ যদি $!B$-এর প্রতিস্থাপনজাত দৃষ্টান্ত হয় এবং $\Log{K} \Proves !B$ হয়, তবে $\Log{K} \Proves !A$।
 \end{prop}
 
 \begin{proof}
-  যাচাইটি ক্লান্তিকর হলেও নিয়মিত পদ্ধতিতে ($!B$-এর !!{derivation}-এর দৈর্ঘ্যের উপর আরোহে) দেখানো যায় যে সম্পূর্ণ !!{derivation}-এ একই প্রতিস্থাপন প্রয়োগ করলেও সঠিক !!{derivation} পাওয়া যায়। নির্দিষ্টভাবে, স্বতঃসত্য সূত্রের দৃষ্টান্তের প্রতিস্থাপনজাত দৃষ্টান্তও স্বতঃসত্য সূত্রের দৃষ্টান্ত; \iftag{prvDiamond}{\Dual{} ও~}{}\Ax{K}-এর দৃষ্টান্তগুলির প্রতিস্থাপনজাত দৃষ্টান্তও \iftag{prvDiamond}{\Dual{} ও~}{}\Ax{K}-এর দৃষ্টান্ত; আর হেতুবাক্য ও সিদ্ধান্তে !!{propositional variable}s-এর জায়গায় !!{formula}s বসালেও \MP{} ও~\Nec{}-এর প্রয়োগ সঠিক থাকে।
+  যাচাইটি ক্লান্তিকর হলেও নিয়মিত পদ্ধতিতে ($!B$-এর !!{derivation}ের দৈর্ঘ্যের উপর আরোহে) দেখানো যায় যে সম্পূর্ণ !!{derivation}ে একই প্রতিস্থাপন প্রয়োগ করলেও সঠিক !!{derivation} পাওয়া যায়। নির্দিষ্টভাবে, স্বতঃসত্য সূত্রের দৃষ্টান্তের প্রতিস্থাপনজাত দৃষ্টান্তও স্বতঃসত্য সূত্রের দৃষ্টান্ত; \iftag{prvDiamond}{\Dual{} ও~}{}\Ax{K}-এর দৃষ্টান্তগুলির প্রতিস্থাপনজাত দৃষ্টান্তও \iftag{prvDiamond}{\Dual{} ও~}{}\Ax{K}-এর দৃষ্টান্ত; আর হেতুবাক্য ও সিদ্ধান্তে !!{propositional variable}sের জায়গায় !!{formula}s বসালেও \MP{} ও~\Nec{}-এর প্রয়োগ সঠিক থাকে।
 \end{proof}
 
 

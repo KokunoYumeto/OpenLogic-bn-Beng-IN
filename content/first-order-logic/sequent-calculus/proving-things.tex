@@ -10,12 +10,12 @@
       {\olfileid[bn]{fol}{seq}{pro}}
       {\olfileid[bn]{pl}{seq}{pro}}
 
-\olsection{\usetoken{P}{derivation}-এর উদাহরণ}
+\olsection{\usetoken{P}{derivation}ের উদাহরণ}
 
 \begin{ex}
 $!A \land !B \Sequent !A$ সিকোয়েন্টটির একটি $\Log{LK}$-!!{derivation} দাও।
 
-!!{derivation}-টির নিচে কাঙ্ক্ষিত অন্তিম সিকোয়েন্টটি লিখে শুরু করি।
+!!{derivation}টির নিচে কাঙ্ক্ষিত অন্তিম সিকোয়েন্টটি লিখে শুরু করি।
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$!A\land !B \fCenter !A$
@@ -47,14 +47,14 @@ $\Log{LK}$-!!{derivation} পাওয়া গেল।
 $\lnot !A \lor !B \Sequent !A \lif !B$ সিকোয়েন্টটির একটি
 $\Log{LK}$-!!{derivation} দাও।
 
-!!{derivation}-টির নিচে কাঙ্ক্ষিত অন্তিম সিকোয়েন্টটি লিখে শুরু করো।
+!!{derivation}টির নিচে কাঙ্ক্ষিত অন্তিম সিকোয়েন্টটি লিখে শুরু করো।
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$\lnot !A \lor !B \fCenter !A \lif !B$
 \end{prooftree}
 এই অন্তিম সিকোয়েন্ট দিতে পারে এমন কোনো যৌক্তিক বিধি খুঁজতে এর যৌক্তিক
 সংযোজকগুলি দেখি: $\lnot$, $\lor$ ও~$\lif$। আপাতত শুধু $\lor$ ও~$\lif$
-প্রাসঙ্গিক, কারণ তারাই অন্তিম সিকোয়েন্টের !!{sentence}s-এর
+প্রাসঙ্গিক, কারণ তারাই অন্তিম সিকোয়েন্টের !!{sentence}sের
 !!{main operator}s; $\lnot$ অন্য সংযোজকের পরিধির ভিতরে আছে, তাই সেটির ব্যবস্থা
 পরে করব। সুতরাং শেষ অনুমানের যৌক্তিক বিধি হতে পারে \LeftR{\lor} অথবা
 \RightR{\lif}। যেকোনোটিই নেওয়া যায়; আমরা \RightR{\lif} নিই---অন্তত
@@ -100,8 +100,8 @@ $\lnot !A \lor !B$-কে পূর্বগের একেবারে বা�
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
 \end{prooftree}
 
-এবার বাঁ শাখাটি দেখি। কোনো !!{sentence}-এ একমাত্র যৌক্তিক সংযোজক
-হলো পূর্বগের !!{sentence}s-এ থাকা~$\lnot$; তাই এখানে \LeftR{\lnot}
+এবার বাঁ শাখাটি দেখি। কোনো !!{sentence}ে একমাত্র যৌক্তিক সংযোজক
+হলো পূর্বগের !!{sentence}sে থাকা~$\lnot$; তাই এখানে \LeftR{\lnot}
 বিধির একটি প্রয়োগ চাই।
 \begin{prooftree}
 \AxiomC{}
@@ -153,7 +153,7 @@ $\lnot !A \lor \lnot !B \Sequent \lnot (!A \land !B)$ সিকোয়েন�
 \AxiomC{}
 \UnaryInf$ \lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B) $
 \end{prooftree}
-অন্তিম সিকোয়েন্টের !!{sentence}s-এর যে মুখ্য সংযোজকগুলি ব্যবহার করা
+অন্তিম সিকোয়েন্টের !!{sentence}sের যে মুখ্য সংযোজকগুলি ব্যবহার করা
 যায়, সেগুলি হলো $\lor$ ও~$\lnot$। এখানে \LeftR{\lor} বা
 \RightR{\lnot}---দুটির যেকোনোটি প্রয়োগ করা যায়। আমরা \RightR{\lnot}
 দিয়ে শুরু করি, কারণ তাতে আরও কিছুক্ষণ দুই শাখায় ভাগ করা এড়ানো যায়:
@@ -167,7 +167,7 @@ $\lnot !A \lor \lnot !B \Sequent \lnot (!A \land !B)$ সিকোয়েন�
 \LeftR{\land} প্রয়োগ করলে কী হয় দেখা যাক: শুরুতে হয়
 $!A, \lnot !A \lor !B \Sequent \quad$, নয়তো
 $!B, \lnot !A \lor !B \Sequent \quad$ নেওয়া যায়।
-!!{derivation}-টি $!A$ ও~$!B$-এর বিনিময়ে প্রতিসম, তাই প্রথমটি নিই:
+!!{derivation}টি $!A$ ও~$!B$-এর বিনিময়ে প্রতিসম, তাই প্রথমটি নিই:
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$!A, \lnot !A \lor \lnot !B \fCenter $
@@ -176,7 +176,7 @@ $!B, \lnot !A \lor !B \Sequent \quad$ নেওয়া যায়।
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
-!!{derivation}-টি পূরণ করতে থাকলে দেখা যায় একটি সমস্যা হচ্ছে:
+!!{derivation}টি পূরণ করতে থাকলে দেখা যায় একটি সমস্যা হচ্ছে:
 \begin{prooftree}
 \Axiom$!A \fCenter !A$
 \RightLabel{\LeftR{\lnot}}
@@ -242,7 +242,7 @@ $!B, \lnot !A \lor !B \Sequent \quad$ নেওয়া যায়।
 এ পর্যন্ত সংকোচন-বিধি ব্যবহার করিনি, কিন্তু কখনো এটি দরকার হয়। এমন একটি
 উদাহরণ দেখা যাক। ধরা যাক, $\quad \Sequent !A \lor \lnot !A$ প্রমাণ
 করতে চাই। নিচ থেকে উপর দিকে $\RightR{\lor}$ প্রয়োগ করলে নিচের দুটি
-!!{derivation}s-এর কোনো একটি পাওয়া যাবে:
+!!{derivation}sের কোনো একটি পাওয়া যাবে:
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ \fCenter !A$
@@ -257,7 +257,7 @@ $!B, \lnot !A \lor !B \Sequent \quad$ নেওয়া যায়।
 \UnaryInf$ \fCenter !A \lor \lnot !A$
 \end{prooftree}
 অবশ্য এর কোনোটিই কোনো প্রারম্ভিক সিকোয়েন্টে শেষ হয় না। কৌশলটি হলো
-বুঝতে পারা যে সংকোচন-বিধি কোনো !!a{sentence}-এর দুটি প্রতিলিপিকে
+বুঝতে পারা যে সংকোচন-বিধি কোনো !!a{sentence}ের দুটি প্রতিলিপিকে
 একটিতে মেলাতে দেয়---আর যখন নিচ থেকে উপর দিকে প্রমাণ খুঁজি, তখন হেতুবাক্যে
 $!A \lor \lnot !A$-এর একটি প্রতিলিপি রেখে দিতে পারি; যেমন,
 \begin{prooftree}
@@ -269,7 +269,7 @@ $!A \lor \lnot !A$-এর একটি প্রতিলিপি রেখে 
 \UnaryInf$ \fCenter !A \lor \lnot !A$
 \end{prooftree}
 এবার দ্বিতীয়বার $\RightR{\lor}$ প্রয়োগ করে~$\lnot !A$-ও পাওয়া যায়,
-যা একটি সম্পূর্ণ !!{derivation}-এ নিয়ে যায়।
+যা একটি সম্পূর্ণ !!{derivation}ে নিয়ে যায়।
 \begin{prooftree}
 \Axiom$!A \fCenter !A$
 \RightLabel{\RightR{\lnot}}

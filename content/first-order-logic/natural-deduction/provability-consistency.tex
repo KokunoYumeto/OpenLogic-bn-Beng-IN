@@ -22,8 +22,8 @@
 \end{prop}
 
 \begin{proof}
-$\Gamma$ থেকে~$!A$-এর !!{derivation}-টিকে~$\delta_1$ এবং
-$\Gamma \cup \{!A\}$ থেকে~$\lfalse$-এর !!{derivation}-টিকে
+$\Gamma$ থেকে~$!A$-এর !!{derivation}টিকে~$\delta_1$ এবং
+$\Gamma \cup \{!A\}$ থেকে~$\lfalse$-এর !!{derivation}টিকে
 $\delta_2$ ধরি। তখন নিচেরটি !!{derive} করা যায়:
 \begin{prooftree}
 \AxiomC{$\Gamma, \Discharge{!A}{1}$}
@@ -37,7 +37,7 @@ $\delta_2$ ধরি। তখন নিচেরটি !!{derive} করা য
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-নতুন !!{derivation}-এ প্রকল্প~$!A$ !!{discharged}; তাই এটি
+নতুন !!{derivation}ে প্রকল্প~$!A$ !!{discharged}; তাই এটি
 $\Gamma$ থেকে একটি !!a{derivation}।
 \end{proof}
 
@@ -59,7 +59,7 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
 
-এবার ধরা যাক $\Gamma \cup \{\lnot !A\}$ অসঙ্গত, এবং~$\Gamma \cup \{\lnot !A\}$-র অন্তর্গত !!{undischarged} প্রকল্প থেকে~$\lfalse$-এর সংশ্লিষ্ট !!{derivation}-টিকে~$\delta_1$ ধরি। শুধু~$\Gamma$ থেকে~$!A$-এর একটি !!a{derivation} পেতে~$\FalseCl$ ব্যবহার করি:
+এবার ধরা যাক $\Gamma \cup \{\lnot !A\}$ অসঙ্গত, এবং~$\Gamma \cup \{\lnot !A\}$-র অন্তর্গত !!{undischarged} প্রকল্প থেকে~$\lfalse$-এর সংশ্লিষ্ট !!{derivation}টিকে~$\delta_1$ ধরি। শুধু~$\Gamma$ থেকে~$!A$-এর একটি !!a{derivation} পেতে~$\FalseCl$ ব্যবহার করি:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
   \RightLabel{$\delta_1$}

@@ -35,7 +35,7 @@
 $!A \Sequent !B$-র \Log{G3c}-!!a{proof} থেকে তা পাওয়া যায়।
 
 $\Lang L(!A)$ দ্বারা $!A$-তে থাকা !!{constant}s ও
-!!{predicate}s-এর সেট বোঝাই; আর
+!!{predicate}sের সেট বোঝাই; আর
 $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
 \Gamma}$। এই পুরো অনুচ্ছেদে ধরে নিচ্ছি, আমরা !!{function}s-বিহীন
 !!{formula}s নিয়ে কাজ করছি।
@@ -50,7 +50,7 @@ $\Log{G3c} \Proves !A \Sequent !C$ ও
 $\Log{G3c} \Proves !C \Sequent !B$।
 \end{thm}
 
-\Log{G3c}-তে !!{proof}s-এর গঠন কাজে লাগাতে ইন্টারপোলেশন
+\Log{G3c}-তে !!{proof}sের গঠন কাজে লাগাতে ইন্টারপোলেশন
 উপপাদ্যের একটি সাধারণীকরণ প্রমাণ করি। সেজন্য প্রতিটি
 সিকোয়েন্টের পূর্বগ ও অনুগ---প্রত্যেকটিকে দুটি ভাগে
 বিভক্ত ভাবি। $\maeh{\Gamma_1}{\Gamma_2} \Sequent
@@ -161,7 +161,7 @@ $\Log{G3c} \Proves !C \Sequent !B$।
     L(\Gamma_2, \Delta_2)$।
 
     দ্বিতীয় ক্ষেত্রে $\lnot !A$ দ্বিতীয় ভাগে থাকায়
-    পরিস্থিতি কিছুটা আলাদা। হেতুবাক্যের সক্রিয় !!{formula}-ও
+    পরিস্থিতি কিছুটা আলাদা। হেতুবাক্যের সক্রিয় !!{formula}ও
     দ্বিতীয় ভাগে রেখে আরোহের প্রকল্প প্রয়োগ করি:
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{এবং} &
@@ -199,8 +199,8 @@ $\Log{G3c} \Proves !C \Sequent !B$।
       \maeh{\Delta_1}{\Delta_2, !A \lif !B}$
     \DisplayProof
     \]
-    এখানেও হেতুবাক্যের সক্রিয় !!{formula}s-কে সিদ্ধান্তের
-    প্রধান !!{formula}-এর একই ভাগে রেখেছি। প্রথম ক্ষেত্রে
+    এখানেও হেতুবাক্যের সক্রিয় !!{formula}sকে সিদ্ধান্তের
+    প্রধান !!{formula}ের একই ভাগে রেখেছি। প্রথম ক্ষেত্রে
     আরোহের প্রকল্প প্রয়োগে এই !!{proof}s পাই:
     \begin{align*}
     !A, \Gamma_1 & \Sequent \Delta_1, !B, !C_1 &&\text{এবং} & !C_1, \Gamma_2 & \Sequent \Delta_2
@@ -431,7 +431,7 @@ $\RightR{\lor}$ প্রয়োগে পাই
     \]
     উপরের সিকোয়েন্টগুলির !!{proof}s আরোহের প্রকল্প থেকে আসে
     (দ্বিতীয়টিতে পূর্বগে $\lforall[y][!C_1'(y)]$ যোগ করতে
-    দুর্বলীকরণের অনুমোদনযোগ্যতা প্রয়োগ করি)। প্রথম !!{proof}-এ
+    দুর্বলীকরণের অনুমোদনযোগ্যতা প্রয়োগ করি)। প্রথম !!{proof}ে
     \RightR{\lforall}-এর আইগেনচল-শর্ত পূরণ হয়, কারণ
     $b \notin \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)])$ এবং সংজ্ঞামতে $!C_1'$-এ~$b$ নেই।
@@ -459,7 +459,7 @@ $\RightR{\lor}$ প্রয়োগে পাই
     \UnaryInf$\lexists[y][!C_1'(y)], \Gamma_2 \fCenter \Delta_2$
     \DisplayProof
     \]
-    দ্বিতীয় !!{proof}-এ \LeftR{\lexists}-এর
+    দ্বিতীয় !!{proof}ে \LeftR{\lexists}-এর
     আইগেনচল-শর্ত পূরণ হয়, কারণ
     $b \notin \Lang L(\Gamma_2, \Delta_2)$ এবং সংজ্ঞামতে
     $!C_1'$-এ~$b$ নেই।
@@ -498,7 +498,7 @@ $\RightR{\lor}$ প্রয়োগে পাই
 \end{proof}
 
 ধরি, $\Gamma$ হলো !!a{language}~$\Lang L$-এর একটি তত্ত্ব
-(!!{sentence}s-এর সেট), যাতে $n$-স্থানীয় বিধেয়~$R$
+(!!{sentence}sের সেট), যাতে $n$-স্থানীয় বিধেয়~$R$
 আছে। $\Gamma$~$R$-কে \emph{অন্তর্নিহিতভাবে সংজ্ঞায়িত করে}
 বলব, যদি এবং কেবল যদি
 \begin{align*}
@@ -542,7 +542,7 @@ R'(x_1, \dots, x_n))]],
   \intertext{দুটিরই !!{proof}s আছে। যেহেতু $\Lang L(!A) = \Lang L_1 \cap
   \Lang L_2 = \Lang L(\Gamma) \setminus \{R\}$, তাই $!A$-তে~$R$ থাকে না।
   দ্বিতীয় সিকোয়েন্টের
-  !!{proof}-এ সব জায়গায় $R'$-এর বদলে~$R$ বসিয়ে এর !!a{proof} পাই:}
+  !!{proof}ে সব জায়গায় $R'$-এর বদলে~$R$ বসিয়ে এর !!a{proof} পাই:}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
   \end{align*}
   \RightR{\lif} ও \RightR{\lforall} প্রয়োগ করে এর !!a{proof} পাই:

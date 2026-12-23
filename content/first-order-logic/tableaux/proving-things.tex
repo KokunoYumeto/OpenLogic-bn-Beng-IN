@@ -10,21 +10,21 @@
       {\olfileid[bn]{fol}{tab}{pro}}
       {\olfileid[bn]{pl}{tab}{pro}}
 
-\olsection{\usetoken{P}{tableau}-এর উদাহরণ}
+\olsection{\usetoken{P}{tableau}র উদাহরণ}
 
 \begin{ex}
 !!{sentence}~$(!A \land !B) \lif !A$-এর জন্য একটি বদ্ধ
 !!{tableau} খুঁজি।
 
-শুরুতে সংশ্লিষ্ট প্রকল্পটি !!{tableau}-এর একেবারে ওপরে লিখি।
+শুরুতে সংশ্লিষ্ট প্রকল্পটি !!{tableau}র একেবারে ওপরে লিখি।
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
     just = \TAss]
 \end{oltableau}
 
-এখানে একটিই প্রকল্প, তাই বিধি প্রয়োগের উপযোগী !!{signed formula}-ও
-একটি। (প্রতিটি !!{signed formula}-এ সর্বাধিক একটি বিধিই প্রয়োগ করা
-যায়: সেটি হলো !!{sentence}-টির সংশ্লিষ্ট চিহ্ন ও !!{main operator}-এর
+এখানে একটিই প্রকল্প, তাই বিধি প্রয়োগের উপযোগী !!{signed formula}ও
+একটি। (প্রতিটি !!{signed formula}ে সর্বাধিক একটি বিধিই প্রয়োগ করা
+যায়: সেটি হলো !!{sentence}টির সংশ্লিষ্ট চিহ্ন ও !!{main operator}ের
 বিধি।) এখানে তাই $\TRule{\False}{\lif}$ প্রয়োগ করতেই হবে।
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
@@ -35,9 +35,9 @@
     ]
   ]
 \end{oltableau}
-কোন কোন !!{signed formula}s-এ সংশ্লিষ্ট বিধি প্রয়োগ করেছি তা মনে
+কোন কোন !!{signed formula}sে সংশ্লিষ্ট বিধি প্রয়োগ করেছি তা মনে
 রাখতে বাক্যের পাশে টিকচিহ্ন দিই। তবে \emph{কেবল} তখনই টিকচিহ্ন দেবে, যখন বিধিটি সব উন্মুক্ত শাখায়
-প্রয়োগ করা হয়েছে। কোনো !!a{signed formula}-এ
+প্রয়োগ করা হয়েছে। কোনো !!a{signed formula}ে
 প্রতিটি উন্মুক্ত শাখায় সংশ্লিষ্ট বিধি প্রয়োগ করা হয়ে গেলে আর ফিরে এসে
 সেখানে বিধিটি প্রয়োগ করতে হবে না। এখানে একটি শাখাই আছে, তাই বিধিটি
 মাত্র একবার প্রয়োগ করতে হয়েছে। (লক্ষ করো, টিকচিহ্ন কেবল ট্যাবলো নির্মাণের
@@ -61,7 +61,7 @@ $\sFmla{\True}{!A \land !B}$। $\TRule{\True}{\land}$ বিধি প্রয
 \end{oltableau}
 শাখাটিতে এখন পংক্তি~$4$-এর $\sFmla{\True}{!A}$ এবং পংক্তি~$3$-এর
 $\sFmla{\False}{!A}$ উভয়ই আছে বলে শাখাটি বদ্ধ। এটিই একমাত্র শাখা,
-তাই !!{tableau}-টিও বদ্ধ। ফলে $(!A \land !B) \lif !A$-এর জন্য
+তাই !!{tableau}টিও বদ্ধ। ফলে $(!A \land !B) \lif !A$-এর জন্য
 একটি বদ্ধ !!{tableau} পাওয়া গেল।
 \end{ex}
 
@@ -74,7 +74,7 @@ $\sFmla{\False}{!A}$ উভয়ই আছে বলে শাখাটি ব�
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss]
 \end{oltableau}
-এই !!{tableau}-এর একমাত্র !!{signed formula}-টির
+এই !!{tableau}র একমাত্র !!{signed formula}টির
 !!{main operator}~$\lif$ এবং চিহ্ন~$\False$; তাই এতে
 $\TRule{\False}{\lif}$ বিধি প্রয়োগ করে পাই:
 \begin{oltableau}
@@ -90,9 +90,9 @@ $\TRule{\False}{\lif}$ বিধি প্রয়োগ করে পাই:
 \end{oltableau}
 এখন পংক্তি~$2$-এ $\TRule{\True}{\lor}$ প্রয়োগ করব, নাকি
 পংক্তি~$3$-এ $\TRule{\False}{\lif}$ প্রয়োগ করব, তা বেছে নেওয়া যায়।
-প্রতিটি !!{signed formula}-এ তার বিধি প্রত্যেক শাখায় প্রয়োগ করা হলে
+প্রতিটি !!{signed formula}ে তার বিধি প্রত্যেক শাখায় প্রয়োগ করা হলে
 ক্রমটি আসলে গুরুত্বপূর্ণ নয়। তাই প্রথমটিই নিই। $\TRule{\True}{\lor}$
-বিধি !!{tableau}-কে শাখায় ভাগ করতে দেয়; বিধিটির দুটি সিদ্ধান্ত দুই
+বিধি !!{tableau}কে শাখায় ভাগ করতে দেয়; বিধিটির দুটি সিদ্ধান্ত দুই
 নতুন শাখায় যোগ হওয়া নতুন !!{signed formula}s হবে। ফলে পাই:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
@@ -109,11 +109,11 @@ $\TRule{\False}{\lif}$ বিধি প্রয়োগ করে পাই:
 \end{oltableau}
 পংক্তি~$3$-এ এখনও $\TRule{\False}{\lif}$ বিধি প্রয়োগ করা হয়নি;
 এবার তা করি। সময় বাঁচাতে দুই শাখাতেই প্রয়োগ করি।
-স্মরণ করো, কোনো !!a{signed formula}-এর পাশে তখনই টিকচিহ্ন দিই, যখন
+স্মরণ করো, কোনো !!a{signed formula}ের পাশে তখনই টিকচিহ্ন দিই, যখন
 প্রতিটি উন্মুক্ত শাখায় সংশ্লিষ্ট বিধিটি প্রয়োগ করা হয়েছে। তাই বিধিটি
-যে !!{signed formula}-এ প্রযোজ্য, সেটি-সম্বলিত প্রত্যেক শাখার শেষে
+যে !!{signed formula}ে প্রযোজ্য, সেটি-সম্বলিত প্রত্যেক শাখার শেষে
 বিধিটি প্রয়োগ করা ভালো। তাহলে নানা শাখার আরও নিচে গিয়ে সেই
-!!{signed formula}-টিতে আবার ফিরতে হবে না।
+!!{signed formula}টিতে আবার ফিরতে হবে না।
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -166,9 +166,9 @@ $\sFmla{\False}{!A}$ পাওয়া যায় এবং বাঁ শা�
 \end{ex}
 
 \begin{ex}
-যেকোনো সংখ্যক !!{signed formula}s-কে প্রকল্প ধরে !!{tableau}s দেওয়া
+যেকোনো সংখ্যক !!{signed formula}sকে প্রকল্প ধরে !!{tableau}s দেওয়া
 যায়। অনেক সময় একাধিক শাখা-বিভাজক বিধি প্রয়োগ করাও দরকার; সাধারণভাবে
-!!a{tableau}-তে যেকোনো সংখ্যক শাখা থাকতে পারে। যেমন,
+!!a{tableau}তে যেকোনো সংখ্যক শাখা থাকতে পারে। যেমন,
 $\{\sFmla{\True}{!A \lor (!B \land !C)}, \sFmla{\False}{(!A \lor !B) \land (!A
   \lor !C)}\}$-এর জন্য !!a{tableau} বিবেচনা করো। প্রথম প্রকল্পে
 $\TRule{\True}{\lor}$ প্রয়োগ করে শুরু করি:

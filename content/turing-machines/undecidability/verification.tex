@@ -42,7 +42,7 @@ $\Entails !T(M,w)\lif !E(M,w)$।
 বিপরীত দিকটির কৌশল খুব আলাদা। এখানে আমরা ধরি
 $\Entails !T(M,w)\lif !E(M,w)$ এবং প্রমাণ করতে হবে যে $M$ ইনপুট~$w$-তে
 থামে। প্রকল্প থেকে পাই $!T(M,w)\Entails !E(M,w)$; অর্থাৎ যেসব
-!!{structure}-এ $!T(M,w)$ সত্য, তাদের প্রতিটিতে $!E(M,w)$ সত্য। তাই আমরা
+!!{structure}ে $!T(M,w)$ সত্য, তাদের প্রতিটিতে $!E(M,w)$ সত্য। তাই আমরা
 এমন একটি !!a{structure}~$\Struct{M}$ বর্ণনা করব যেখানে $!T(M,w)$ সত্য।
 এর আধার হবে~$\Nat$, আর $M$-কে ইনপুট~$w$-তে চালানোর সময়কার
 কনফিগারেশনগুলি দিয়ে সব $\Obj Q_q$ ও $\Obj S_\sigma$-এর ব্যাখ্যা দেওয়া
@@ -141,7 +141,7 @@ $!T(M,w)\Entails !C(M,w,n+1)$।
   y') \land \Obj S_{\sigma'}(x, y') \land !A(x, y)))
 \intertext{হলো $!T(M,w)$-এর একটি সংযোগী। সার্বিক দৃষ্টান্তায়নে
   $x$-এর জায়গায় $\num{m}$ ও $y$-এর জায়গায় $\num{n}$ বসিয়ে এটি
-  থেকে নিচের !!{sentence}-টি অনুসৃত হয়:}
+  থেকে নিচের !!{sentence}টি অনুসৃত হয়:}
 & (\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
 \num{n})) \lif {}\\
 & \qquad (\Obj Q_{q'}(\num{m}', \num{n}') \land
@@ -179,7 +179,7 @@ $!C(M,w,n+1)$।
 দেখেছে, আর সেটিই এখন দেখা সবচেয়ে ডানের ঘর। তাই $!C(M,w,n+1)$-এ নতুন
 সংযোগী $\Obj S_\TMblank(\num{k}',\num{n}')$ থাকে, এবং শেষ সংযোগীটি হয়
 $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$। এই দুটি
-!!{sentence}s-ও যে অনুসৃত হয়, তা যাচাই করতে হবে।
+!!{sentence}sও যে অনুসৃত হয়, তা যাচাই করতে হবে।
 
 আমরা ইতিমধ্যে পেয়েছি
 $\lforall[x][(\num{k}<x\lif\Obj S_\TMblank(x,\num{n}'))]$। বিশেষত এর
@@ -205,13 +205,13 @@ $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$। (এটির
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{হলো $!T(M,w)$-এর একটি সংযোগী। $m>0$ হলে $l=m-1$
-  (অর্থাৎ $m=l+1$) ধরি। উপরের !!{sentence}-টির প্রথম সংযোগীটি থেকে অনুসৃত হয়:}
+  (অর্থাৎ $m=l+1$) ধরি। উপরের !!{sentence}টির প্রথম সংযোগীটি থেকে অনুসৃত হয়:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
 \num{n}') \land !A(\num{l}, \num{n}))
 \intertext{অন্যথায় $l=m=0$ ধরি এবং দ্বিতীয়
-  সংযোগীটি থেকে যে নিচের !!{sentence}-টি অনুসৃত হয় তা বিবেচনা করি:}
+  সংযোগীটি থেকে যে নিচের !!{sentence}টি অনুসৃত হয় তা বিবেচনা করি:}
 & ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
 & \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n})))

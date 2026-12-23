@@ -14,7 +14,7 @@
 যখন আমরা কোনো স্বাভাবিক মোডাল যুক্তিবিদ্যা~$\Sigma$-র পূর্ণ $\Sigma$-সঙ্গত সেট~$\Delta$-গুলিকে জগৎ ধরে একটি মডেল~$\mModel{M^\Sigma}$ গড়ি, তখন ওই ``জগৎ''গুলির মধ্যে একটি অভিগম্যতা-সম্পর্ক~$R^\Sigma$-ও সংজ্ঞায়িত করতে হয়। আমরা চাই, অভিগম্যতা-সম্পর্ক (এবং সত্যমান-আরোপ $V^\Sigma$) এমনভাবে সংজ্ঞায়িত হোক যাতে $\mSat{M^\Sigma}{!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $!A \in
 \Delta$। কীভাবে তা করা যায়?
 
-অভিগম্যতা-সম্পর্ক সংজ্ঞায়িত হয়ে গেলে, কোনো জগতে সত্যতার সংজ্ঞা নিশ্চিত করে যে \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন সব $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন অন্তত একটি $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}। $\mSat{M^\Sigma}{!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $!A \in \Delta$---এটি প্রমাণ করতে হলে বিশেষত মোডাল অপারেটর দিয়ে শুরু হওয়া !!{formula}s-এর জন্যও এটি সত্য হতে হবে; অর্থাৎ \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $\Box !A
+অভিগম্যতা-সম্পর্ক সংজ্ঞায়িত হয়ে গেলে, কোনো জগতে সত্যতার সংজ্ঞা নিশ্চিত করে যে \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন সব $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $R^\Sigma\Delta\Delta'$ এমন অন্তত একটি $\Delta'$-তে $\mSat{M^\Sigma}{!A}[\Delta']$}। $\mSat{M^\Sigma}{!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $!A \in \Delta$---এটি প্রমাণ করতে হলে বিশেষত মোডাল অপারেটর দিয়ে শুরু হওয়া !!{formula}sের জন্যও এটি সত্য হতে হবে; অর্থাৎ \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $\Box !A
   \in \Delta$}{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ তখনই এবং কেবল তখনই, যখন $\Diamond !A
   \in \Delta$}। এই দাবিকে \iftag{prvBox}{$\Box !A$}{$\Diamond !A$}-এর জন্য কোনো জগতে সত্যতার সংজ্ঞার সঙ্গে মেলালে পাই:
 \[
@@ -34,7 +34,7 @@
 \end{explain}
 
 \begin{defn}
-  $\Gamma$ যদি !!{formula}s-এর একটি সেট হয়, তবে ধরি
+  $\Gamma$ যদি !!{formula}sের একটি সেট হয়, তবে ধরি
   \begin{align*}
     \Box\Gamma & = \Setabs{\Box !B}{!B \in \Gamma}\\
     \Diamond\Gamma & = \Setabs{\Diamond !B}{!B \in \Gamma}\\
@@ -44,13 +44,13 @@
   \end{align*}
 \end{defn}
 
-অন্যভাবে বললে, $\Box\Gamma$ হলো $\Gamma$, যেখানে~$\Gamma$-র প্রতিটি !!{formula}-এর আগে $\Box$ বসানো; আর $\Box^{-1}\Gamma$-তে আছে $\Gamma$-র $\Box$-দিয়ে শুরু হওয়া সব !!{formula}s, যেগুলির শুরুর $\Box$ সরানো হয়েছে। এই সংজ্ঞা নিজে খুব গুরুত্বপূর্ণ নয়, কিন্তু সংকেতলিপিকে অনেক সরল করবে।
+অন্যভাবে বললে, $\Box\Gamma$ হলো $\Gamma$, যেখানে~$\Gamma$-র প্রতিটি !!{formula}ের আগে $\Box$ বসানো; আর $\Box^{-1}\Gamma$-তে আছে $\Gamma$-র $\Box$-দিয়ে শুরু হওয়া সব !!{formula}s, যেগুলির শুরুর $\Box$ সরানো হয়েছে। এই সংজ্ঞা নিজে খুব গুরুত্বপূর্ণ নয়, কিন্তু সংকেতলিপিকে অনেক সরল করবে।
 
 লক্ষ করো, $\Box\Box^{-1}\Gamma \subseteq \Gamma$:
 \[
 \Box\Box^{-1}\Gamma = \Setabs{\Box!B}{\Box!B \in \Gamma}
 \]
-অর্থাৎ এটি $\Gamma$-র কেবল সেই !!{formula}s-এর সেট যেগুলি~$\Box$ দিয়ে শুরু।
+অর্থাৎ এটি $\Gamma$-র কেবল সেই !!{formula}sের সেট যেগুলি~$\Box$ দিয়ে শুরু।
 
 \begin{lem}\ollabel{lem:box1}
   $\Gamma \Proves[\Sigma] !A$ হলে $\Box\Gamma \Proves[\Sigma] \Box

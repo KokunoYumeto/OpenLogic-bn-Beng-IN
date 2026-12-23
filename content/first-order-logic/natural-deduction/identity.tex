@@ -10,7 +10,7 @@
 
 \olsection{\usetoken{S}{identity}-সহ \usetoken{P}{derivation}}
 
-!!{identity}-সহ !!^{derivation}s-এর জন্য অতিরিক্ত অনুমানবিধি দরকার।
+!!{identity}-সহ !!^{derivation}sের জন্য অতিরিক্ত অনুমানবিধি দরকার।
 
 \begin{defish}
 \AxiomC{}
@@ -56,13 +56,13 @@ $\lforall[x][\lforall[y][(\eq[x][y] \lif
 \end{prob}
 
 \begin{ex}
-আমরা !!{sentence}-টি !!{derive} করি:
+আমরা !!{sentence}টি !!{derive} করি:
 \begin{align*}
 & \lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]
 \intertext{নিচের !!{sentence} থেকে}
 & \lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
 \end{align*}
-!!{derivation}-টি পিছন দিক থেকে গড়ি:
+!!{derivation}টি পিছন দিক থেকে গড়ি:
 \begin{prooftree}
 \AxiomC{$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
 \quad \Discharge{!A(a) \land !A(b)}{1}$}
@@ -91,9 +91,9 @@ $\lforall[x][\lforall[y][(\eq[x][y] \lif
 \RightLabel{\Intro{\lforall}}
 \UnaryInfC{$\lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]$}
 \end{prooftree}
-ওপরের ডানদিকের উপ-!!{derivation}-টি তার প্রকল্পগুলি ব্যবহার করে
+ওপরের ডানদিকের উপ-!!{derivation}টি তার প্রকল্পগুলি ব্যবহার করে
 $\eq[a][c]$ ও $\eq[b][c]$ দেখিয়ে সম্পূর্ণ করতে হবে। এর জন্য দুটি
-আলাদা !!{derivation}s দরকার। $\eq[a][c]$-এর !!{derivation}-টি হলো:
+আলাদা !!{derivation}s দরকার। $\eq[a][c]$-এর !!{derivation}টি হলো:
 \begin{prooftree}
 \AxiomC{$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$}
 \RightLabel{\Elim{\lforall}}
@@ -109,7 +109,7 @@ $\eq[a][c]$ ও $\eq[b][c]$ থেকে \Elim{\eq} দিয়ে $\eq[a][b]$
 \end{ex}
 
 \begin{prob}
-নিচের !!{formula}s-এর !!{derivation}s দাও:
+নিচের !!{formula}sের !!{derivation}s দাও:
 \begin{enumerate}
 \item $\lforall[x][\lforall[y][((\eq[x][y] \land !A(x)) \lif !A(y))]]$
 \item $\lexists[x][!A(x)] \land \lforall[y][\lforall[z][((!A(y) \land

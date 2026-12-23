@@ -14,11 +14,10 @@
 ব্যাপ্তিগততা, যাকে কখনও প্রাসঙ্গিকতাও বলা হয়, অনানুষ্ঠানিকভাবে এভাবে
 প্রকাশ করা যায়: !!a{structure}~$\Struct M$-এ !!a{variable} আরোপ~$s$-এর
 সাপেক্ষে !!{formula}~$!A$-এর পরিতৃপ্তির উপর প্রভাব ফেলে শুধু
-!!{domain}-এর আকার এবং $!A$-তে বাস্তবে দেখা দেওয়া ভাষার উপাদানগুলিকে
-$\Struct M$ ও~$s$ যে আরোপ দেয়।
+!!{domain}-এর আকার এবং ভাষার যে উপাদানগুলি $!A$-তে আসলেই আছে, সেগুলিকে $\Struct M$ ও~$s$ যে আরোপ দেয়।
 
 ব্যাপ্তিগততার একটি তাৎক্ষণিক ফল হলো: দুটি !!{structure}s~$\Struct M$
-ও~$\Struct M'$ যদি বাক্য~$!A$-তে দেখা দেওয়া ভাষার সব উপাদানে একমত হয়
+ও~$\Struct M'$ যদি বাক্য~$!A$-তে থাকা ভাষার সব উপাদানে একমত হয়
 এবং তাদের আধার একই হয়, তবে $!A$ সত্য কি না সে বিষয়েও
 $\Struct M$ ও~$\Struct M'$-কে একমত হতে হবে।
 \end{explain}
@@ -27,8 +26,7 @@ $\Struct M$ ও~$\Struct M'$-কে একমত হতে হবে।
   \ollabel{prop:extensionality}
   ধরি $!A$ একটি !!a{formula}; $\Struct M_1$ ও $\Struct M_2$ এমন দুটি
   !!{structure}s যাতে $\Domain{M_1} = \Domain{M_2}$; আর $s$ হলো
-  $\Domain{M_1} = \Domain{M_2}$-এর উপর একটি চলরাশি-আরোপ। $!A$-তে
-  সংঘটিত প্রত্যেক !!{constant}~$c$, সম্পর্ক সংকেত~$R$ এবং
+  $\Domain{M_1} = \Domain{M_2}$-এর উপর একটি চলরাশি-আরোপ। $!A$-তে থাকা প্রত্যেক !!{constant}~$c$, সম্পর্ক প্রতীক~$R$ এবং
   !!{function}~$f$-এর জন্য যদি $\Assign{c}{M_1} = \Assign{c}{M_2}$,
   $\Assign{R}{M_1}=\Assign{R}{M_2}$ এবং
   $\Assign{f}{M_1} = \Assign{f}{M_2}$ হয়, তাহলে $\Sat{M_1}{!A}[s]$ ঠিক তখনই, যখন $\Sat{M_2}{!A}[s]$।
@@ -48,8 +46,7 @@ $\Struct M$ ও~$\Struct M'$-কে একমত হতে হবে।
 
 \begin{cor}[!!^{sentence}s-এর জন্য ব্যাপ্তিগততা]
   \ollabel{cor:extensionality-sent}
-  ধরি $!A$ একটি !!a{sentence} এবং $\Struct{M_1}$, $\Struct{M_2}$
-  \olref{prop:extensionality}-এর মতো। তাহলে $\Sat{M_1}{!A}$ ঠিক তখনই, যখন $\Sat{M_2}{!A}$।
+  ধরি $!A$ একটি !!a{sentence} এবং $\Struct{M_1}$, $\Struct{M_2}$ হলো \olref{prop:extensionality}-এ যেমন আছে তেমন। তাহলে $\Sat{M_1}{!A}$ ঠিক তখনই, যখন $\Sat{M_2}{!A}$।
 \end{cor}
 
 \begin{proof}
@@ -73,7 +70,7 @@ $t$-এর উপর আরোহ করে।
   এবং $\Value{c}{M}[s] = \Assign{c}{M} =
   \Value{c}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$।
 
-\item $t$,~$x$ ছাড়া অন্য চলরাশি হলে, ধরি $t \ident y$। তখন
+\item $t$ যদি~$x$ ছাড়া অন্য কোনো চলরাশি হয়, ধরি $t \ident y$। তখন
   $\Subst{t}{t'}{x} = y$, এবং
   $\varAssign{s}{\Subst{s}{\Value{t'}{M}[s]}{x}}{x}$ বলে
   $\Value{y}{M}[s] =

@@ -22,7 +22,7 @@
 \end{prop}
 
 \begin{proof}
-এমন সসীম $\Gamma_0$ ও~$\Gamma_1 \subseteq \Gamma$ আছে, যেন
+এমন সসীম $\Gamma_0$ ও~$\Gamma_1 \subseteq \Gamma$ আছে, যাতে
 $\Log{LK}$ যথাক্রমে $\Gamma_0 \Sequent !A$ এবং $!A, \Gamma_1
 \Sequent \quad$ !!{derive}s করে। $\Gamma_0 \Sequent !A$-এর
 $\Log{LK}$-!!{derivation}-টিকে~$\pi_0$ এবং $\Gamma_1, !A
@@ -51,13 +51,12 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
 \begin{proof}
 প্রথমে ধরা যাক $\Gamma \Proves !A$; অর্থাৎ $\Gamma \Sequent !A$-এর
 কোনো !!a{derivation}~$\pi_0$ আছে। একটি $\LeftR{\lnot}$ বিধি যোগ করলে
-$\lnot !A, \Gamma \Sequent \quad$-এর কোনো !!a{derivation} পাই;
+$\lnot !A, \Gamma \Sequent \quad$-এর একটি !!a{derivation} পাই;
 অর্থাৎ $\Gamma \cup \{\lnot !A\}$ অসঙ্গত।
 
 $\Gamma \cup \{\lnot !A\}$ অসঙ্গত হলে $\lnot !A, \Gamma
 \Sequent \quad$-এর কোনো !!a{derivation}~$\pi_1$ আছে। নিচেরটি
-$\Gamma \Sequent !A$-এর কোনো !!a{derivation}:
-\begin{prooftree}
+$\Gamma \Sequent !A$-এর একটি !!a{derivation}: \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$

@@ -49,8 +49,7 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
 \begin{proof}
 প্রথমে ধরা যাক $\Gamma \Proves !A$; অর্থাৎ !!{undischarged}
 অনুমিতি~$\Gamma$ থেকে~$!A$-এর কোনো !!a{derivation}~$\delta_0$ আছে।
-নিচের মতো করে $\Gamma \cup \{\lnot !A\}$ থেকে~$\lfalse$-এর কোনো
-!!a{derivation} পাই:
+নিচের মতো করে $\Gamma \cup \{\lnot !A\}$ থেকে~$\lfalse$-এর একটি !!a{derivation} পাই:
 \begin{prooftree}
   \AxiomC{$\lnot !A$}
   \AxiomC{$\Gamma$}
@@ -60,10 +59,7 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
 
-এবার ধরা যাক $\Gamma \cup \{\lnot !A\}$ অসঙ্গত, এবং তার অনুরূপ
-!!{undischarged} অনুমিতি~$\Gamma \cup \{\lnot !A\}$ থেকে~$\lfalse$-এর
-!!{derivation}-টিকে~$\delta_1$ ধরি। শুধু~$\Gamma$ থেকে~$!A$-এর কোনো
-!!a{derivation} পেতে~$\FalseCl$ ব্যবহার করি:
+এবার ধরা যাক $\Gamma \cup \{\lnot !A\}$ অসঙ্গত, এবং~$\Gamma \cup \{\lnot !A\}$-র অন্তর্গত !!{undischarged} অনুমিতি থেকে~$\lfalse$-এর সংশ্লিষ্ট !!{derivation}-টিকে~$\delta_1$ ধরি। শুধু~$\Gamma$ থেকে~$!A$-এর একটি !!a{derivation} পেতে~$\FalseCl$ ব্যবহার করি:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
   \RightLabel{$\delta_1$}
@@ -122,8 +118,7 @@ $\delta_2$ আছে। তখন নিচেরটি !!{derive} করা য
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-অনুমিতি $!A$ ও $\lnot !A$ !!{discharged} বলে এটি শুধু~$\Gamma$
-থেকে~$\lfalse$-এর কোনো !!a{derivation}। অতএব $\Gamma$ অসঙ্গত।
+অনুমিতি $!A$ ও $\lnot !A$ !!{discharged} বলে এটি শুধু~$\Gamma$ থেকে~$\lfalse$-এর একটি !!a{derivation}। অতএব $\Gamma$ অসঙ্গত।
 \end{proof}
 
 \end{document}

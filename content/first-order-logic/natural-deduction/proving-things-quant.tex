@@ -18,7 +18,7 @@
 
 !!{formula}~$\lexists[x][\lnot !A(x)] \lif \lnot
 \lforall[x][!A(x)]$-এর একটি !!a{derivation} কীভাবে দেব দেখা যাক।
-আগের মতো শুরু করে লিখি
+যথারীতি শুরু করে লিখি
 \begin{prooftree}
 \AxiomC{}
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
@@ -46,8 +46,7 @@ $\lnot \lforall[x][!A(x)]$-এ প্রয়োগ করার মতো ক�
 \UnaryInfC{$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
 $\lnot \lforall[x][!A(x)]$ নিষ্পন্ন করতে \Intro{\lnot} বিধি
-ব্যবহারের চেষ্টা করব। তার জন্য একটি স্ববিরোধ নিষ্পন্ন করতে হবে, সম্ভবত
-$\lforall[x][!A(x)]$-কে অতিরিক্ত অনুমিতি হিসেবে নিয়ে। অবশ্য এই
+ব্যবহারের চেষ্টা করব। তার জন্য একটি স্ববিরোধ নিষ্পন্ন করতে হবে, হয়তো $\lforall[x][!A(x)]$-কে অতিরিক্ত অনুমিতি হিসেবে নিয়ে। অবশ্য এই
 স্ববিরোধে সেই অনুমিতি~$\lnot !A(a)$ ব্যবহৃত হতে পারে, যেটি
 \Elim{\lexists} অনুমান অবমুক্ত করবে। এভাবে সাজাতে পারি:
 \begin{prooftree}
@@ -83,8 +82,7 @@ $\lforall[x][!A(x)]$-কে অতিরিক্ত অনুমিতি হ�
 
 বিশেষত পরিমাণসূচকের ক্ষেত্রে, এই পর্যায়ে আইগেনচল-শর্ত লঙ্ঘিত হয়েছে
 কি না আর একবার পরীক্ষা করা জরুরি। আমাদের প্রয়োগ করা বিধিগুলির মধ্যে
-শুধু \Elim{\exists} আইগেনচল-শর্তাধীন, আর আইগেনচল~$a$ তার নির্ভর করা
-কোনো অনুমিতিতে আসে না। তাই এটি একটি সঠিক !!{derivation}।
+শুধু \Elim{\exists} আইগেনচল-শর্তাধীন, আর সেটি যেসব অনুমিতির ওপর নির্ভর করে তাদের কোনোটিতেই আইগেনচল~$a$ আসে না। তাই এটি একটি সঠিক !!{derivation}।
 \end{ex}
 
 \begin{ex}
@@ -95,7 +93,7 @@ $\lforall[x][!A(x)]$-কে অতিরিক্ত অনুমিতি হ�
 অনুমিতি $\lexists[x][(!A(x) \land !B(x))]$ ও
 $\lforall[x][(!B(x) \lif !C(x,b))]$ থেকে !!{formula}
 $\lexists[x][!C(x,b)]$-এর একটি !!a{derivation} কীভাবে দেব দেখা যাক।
-আগের মতো সিদ্ধান্তটি নিচে লিখি।
+যথারীতি সিদ্ধান্তটি নিচে লিখি।
 \begin{prooftree}
 \AxiomC{}
 \UnaryInfC{$\lexists[x][!C(x,b)]$}
@@ -113,7 +111,7 @@ $\lexists[x][!C(x, b)]$-এর কোনো !!a{derivation} খুঁজতে
 \DischargeRule{\Elim{\lexists}}{1}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-আমাদের দুই অনুমিতিতে~$!B$ সাধারণ। এই পর্যায়ে~$!B(a)$-কে আলাদা করতে
+যে দুটি অনুমিতি নিয়ে কাজ করছি, তাদের দুটিতেই~$!B$ আছে। এই পর্যায়ে~$!B(a)$-কে আলাদা করতে
 \Elim{\land} প্রয়োগ করা কাজে লাগতে পারে।
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x)])$}
@@ -127,9 +125,7 @@ $\lexists[x][!C(x, b)]$-এর কোনো !!a{derivation} খুঁজতে
 \end{prooftree}
 
 কাজের দ্বিতীয় অনুমিতিটি হলো~$\lforall[x][(!B(x) \lif
-  !C(x,b))]$। কোনো আইগেনচল-শর্ত নেই বলে \Elim{\lforall} ব্যবহার করে
-!!{constant}~$a$ দিয়ে~$x$-কে নিদর্শিত করে $!B(a) \lif !C(a, b)$
-পাই। এখন $!B(a) \lif !C(a,b)$ ও $!B(a)$---দুটিই আছে। পরের পদক্ষেপ
+  !C(x,b))]$। কোনো আইগেনচল-শর্ত নেই বলে \Elim{\lforall} ব্যবহার করে~$x$-এর জায়গায় !!{constant}~$a$ বসিয়ে $!B(a) \lif !C(a, b)$ পাই। এখন $!B(a) \lif !C(a,b)$ ও $!B(a)$---দুটিই আছে। পরের পদক্ষেপ
 হওয়া উচিত \Elim{\lif} বিধির সরল প্রয়োগ।
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
@@ -173,7 +169,7 @@ $\lexists[x][!C(x, b)]$-এর কোনো !!a{derivation} খুঁজতে
 \begin{ex}
 অনুমিতি $\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$ এবং
 $\lnot\lexists[y][!B(y)]$ থেকে !!{formula}
-$\lnot\lforall[x][!A(x)]$-এর একটি !!a{derivation} দাও। আগের মতো
+$\lnot\lforall[x][!A(x)]$-এর একটি !!a{derivation} দাও। যথারীতি
 লক্ষ্য !!{formula}-টি নিচে লিখি।
 \begin{prooftree}
 \AxiomC{}

@@ -27,8 +27,7 @@
 \LeftR{\lforall}-এ $t$ একটি বদ্ধ পদ (অর্থাৎ চলরাশিবিহীন পদ)।
 \RightR{\lforall}-এ $a$ এমন একটি !!a{constant}, যা
 \RightR{\lforall} বিধির নিচের সিকোয়েন্টের কোথাও থাকতে পারবে না।
-\RightR{\forall} অনুমানে $a$-কে \emph{আইগেনচল} বলা হয়।
-\footnote{উপরের বিধিতে $a$ একটি !!a{constant} হলেও আমরা ``আইগেনচল''
+\RightR{\forall} অনুমানে $a$-কে \emph{আইগেনচল} বলা হয়।\footnote{উপরের বিধিতে $a$ একটি !!a{constant} হলেও আমরা ``আইগেনচল''
 শব্দটি ব্যবহার করি। এর কারণ ঐতিহাসিক।}
 
 \subsection{$\lexists$-এর বিধি}
@@ -53,7 +52,7 @@
 আইগেনচল না থাকার শর্তটিকে \emph{আইগেনচল-শর্ত} বলা হয়।
 
 \begin{explain}
-মনে করো, $!A$ কোনো !!a{formula} এবং তাতে !!{variable}~$x$ মুক্ত হলে
+রীতিটি স্মরণ করো: $!A$ কোনো !!a{formula} এবং তাতে !!{variable}~$x$ মুক্ত হলে
 আমরা~$!A(x)$ লিখে তা বোঝাই। একই প্রসঙ্গে $!A(t)$ হলো
 সংক্ষেপে~$\Subst{!A}{t}{x}$। তাই \RightR{\lexists} বিধিটি এভাবেও
 লেখা যায়:
@@ -69,10 +68,7 @@ $\Atom{\Obj P}{t,x}$। অতএব~$\Gamma \Sequent \Delta,
 \RightR{\lexists}-এর সঠিক প্রয়োগ---পূর্বধারণায় $t$-এর এক বা একাধিক,
 কিন্তু আবশ্যিকভাবে সব নয়, এমন সংঘটনকে বদ্ধ !!{variable}~$x$ দিয়ে
 ``প্রতিস্থাপন'' করা যায়। কিন্তু \RightR{\lforall} ও~\LeftR{\lexists}-এর
-আইগেনচল-শর্ত অনুযায়ী~$!A$-তে !!{constant}~$a$ থাকতে পারে না। তাই
-$\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$ থেকে
-$\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$
-$\RightR{\lforall}$ ব্যবহার করে সঠিকভাবে অনুমান করা যায় না।
+আইগেনচল-শর্ত অনুযায়ী~$!A$-তে !!{constant}~$a$ থাকতে পারে না। তাই $\RightR{\lforall}$ ব্যবহার করে $\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$ থেকে $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$ সঠিকভাবে অনুমান করা যায় না।
 \end{explain}
 
 \begin{explain}

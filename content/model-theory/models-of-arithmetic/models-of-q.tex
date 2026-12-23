@@ -13,7 +13,7 @@
 আমরা জানি, এমন অমানক !!{structure}s আছে, যেগুলি $\Struct{N}$-এর মতো
 একই !!{sentence}s সত্য করে; অর্থাৎ সেগুলি $\Th{TA}$-র মডেল। যেহেতু
 $\Sat{N}{\Th{Q}}$, তাই $\Th{TA}$-র যেকোনো মডেল $\Th{Q}$-এরও মডেল।
-$\Th{Q}$, $\Th{TA}$-র চেয়ে অনেক দুর্বল; যেমন,
+$\Th{TA}$-র চেয়ে $\Th{Q}$ অনেক দুর্বল; যেমন,
 $\Th{Q} \Proves/ \lforall[x][\lforall[y][\eq[(x +
       y)][(y+x)]]]$। দুর্বলতর তত্ত্বকে পরিতৃপ্ত করা সহজতর: তাদের মডেল
 বেশি। যেমন, $\Th{Q}$-এর এমন মডেল আছে, যা
@@ -103,8 +103,7 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]}$ একটু
 \intertext{কারণ মানক সংখ্যায় $\nsplus$ ও~$^\nssucc$ যথাক্রমে $+$
   ও~$\prime$-এর সঙ্গে মিলে যায়। এবার $x \in \Domain{K}$ ধরা যাক। তখন}
 (x \nsplus a^\nssucc) & = (x \nsplus a) = a = a^\nssucc = (x \nsplus a)^\nssucc
-\intertext{পূর্ণতার জন্য এবার $y \in \Domain{K}$ কিন্তু $x=a$ ধরি।
-  $y=n$ মানক, না $y=b$---এই দুই ক্ষেত্র আলাদা করতে হবে:}
+\intertext{বাকি থাকে সেই ক্ষেত্র, যেখানে $y \in \Domain{K}$ কিন্তু $x=a$। এখানেও $y=n$ মানক, না $y=b$---এই দুই ক্ষেত্র আলাদা করতে হবে:}
 (a \nsplus n^\nssucc) & = (a \nsplus (n+1)) = a = a^\nssucc = (a \nsplus n)^\nssucc\\
 (a \nsplus a^\nssucc) & = (a \nsplus a) = a = a^\nssucc = (a \nsplus a)^\nssucc
 \end{align*}
@@ -112,7 +111,7 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]}$ একটু
 হোক $a \nsplus z=a$ বলে সরাসরি $a \nsplus a^\nssucc=a$ সিদ্ধান্ত করা
 যায়। বাকি স্বতঃসিদ্ধগুলিও একইভাবে যাচাই করা যায়।
 
-অতএব $\Struct{K}$, $\Th{Q}$-এর একটি মডেল। তার ``যোগ''~$\nsplus$
+অতএব $\Struct{K}$ হলো $\Th{Q}$-এর একটি মডেল। তার ``যোগ''~$\nsplus$
 বিনিমেয়ও। কিন্তু $\Struct{N}$-এ সত্য অথচ $\Struct{K}$-এ মিথ্যা, এবং
 উল্টোটিও, এমন অন্য বাক্য আছে। যেমন, $a \nsless a$; তাই
 $\Sat{K}{\lexists[x][x < x]}$ এবং
@@ -121,14 +120,13 @@ $\Th{Q} \Proves/ \lforall[x][\lnot x < x]$।
 \end{ex}
 
 \begin{prob}
-প্রমাণ করো, \olref[mod][mar][mdq]{ex:model-K-of-Q}-এর $\Struct{K}$,
-$\Th{Q}$-এর অবশিষ্ট স্বতঃসিদ্ধগুলি পরিতৃপ্ত করে:
+প্রমাণ করো, \olref[mod][mar][mdq]{ex:model-K-of-Q}-এর $\Struct{K}$ গঠনটি $\Th{Q}$-এর অবশিষ্ট স্বতঃসিদ্ধগুলি পরিতৃপ্ত করে:
 \begin{align*}
   & \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]] \tag{$!Q_6$}\\
   & \lforall[x][\lforall[y][\eq[(x \times y')][((x \times y) + x)]]] \tag{$!Q_7$}\\
   & \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y]])]] \tag{$!Q_8$}
 \end{align*}
-শুধু~$\prime$-সম্পৃক্ত এমন কোনো !!a{sentence} খুঁজে বার করো, যা
+শুধু~$\prime$ আছে এমন কোনো !!a{sentence} খুঁজে বার করো, যা
 $\Struct{N}$-এ সত্য কিন্তু $\Struct{K}$-এ মিথ্যা।
 \end{prob}
 
@@ -195,7 +193,7 @@ $a^\nssucc=a$ এবং $b^\nssucc=b$। $\Th{Q}$-এর এমন কোনো 
 \begin{explain}
 আমরা স্পষ্টভাবে $\Th{Q}$-এর এমন মডেল নির্মাণ করেছি, যেখানে অমানক
 !!{element}s-গুলি মানক উপাদানগুলির ``পরে'' থাকে। বস্তুত স্বতঃসিদ্ধগুলি
-অন্তত এটুকু দাবি করে। কোনো অমানক !!{element}~$x$, ${} \nsless 0$ হতে
+অন্তত এটুকু দাবি করে। কোনো অমানক !!{element}~$x$ ${} \nsless 0$ হতে
 পারে না, কারণ $\Th{Q} \Proves \lforall[x][\lnot x<0]$
 (\olref[inc][req][min]{lem:less-zero} দেখো)। আবার প্রত্যেক $n$-এর জন্য
 $\Th{Q} \Proves \lforall[x][(x < \num{n}' \lif

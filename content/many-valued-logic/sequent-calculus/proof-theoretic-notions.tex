@@ -11,8 +11,7 @@
 \olsection{প্রমাণতাত্ত্বিক ধারণা}
 
 \begin{explain}
-যেভাবে আমরা কয়েকটি গুরুত্বপূর্ণ অর্থগত ধারণা (বৈধতা,
-অনুসিদ্ধান্ত, পরিতৃপ্তিযোগ্যতা) সংজ্ঞায়িত করেছি, এবার তেমনি তাদের
+যেভাবে আমরা কয়েকটি গুরুত্বপূর্ণ অর্থগত ধারণা (বৈধতা, অনুসৃতি, পরিতৃপ্তিযোগ্যতা) সংজ্ঞায়িত করেছি, এবার তেমনি তাদের
 অনুরূপ \emph{প্রমাণতাত্ত্বিক ধারণা} সংজ্ঞায়িত করি। এগুলি কোনো
 !!{structure}s-তে !!{sentence}s-এর পরিতৃপ্তির সাহায্যে সংজ্ঞায়িত নয়;
 বরং কয়েকটি সিকোয়েন্টের !!{derivability} বা !!{nonderivability}-র
@@ -32,7 +31,7 @@ $\quad \Sequent !A$ সিকোয়েন্টটির $\Log{LK}$-তে �
 কোনো !!^a{sentence}~$!A$ ঠিক তখনই !!{sentence}s-এর সেট~$\Gamma$
 \emph{থেকে !!{derivable}}, অর্থাৎ $\Gamma \Proves !A$, যখন একটি
 সসীম উপসেট~$\Gamma_0 \subseteq \Gamma$ এবং $\Gamma_0$-র
-!!{sentence}s-এর একটি অনুক্রম~$\Gamma_0'$ আছে, যেন $\Log{LK}$
+!!{sentence}s-এর একটি অনুক্রম~$\Gamma_0'$ আছে, যাতে $\Log{LK}$
 $\Gamma_0' \Sequent !A$ !!{derive}s করে। $!A$ যদি $\Gamma$ থেকে
 !!{derivable} না হয়, তবে $\Gamma \Proves/ !A$ লিখি।
 \end{defn}
@@ -59,11 +58,11 @@ $\Gamma_0' = \tuple{!B, !B, !C}$ এবং $\Gamma_0'' =
 এখন থেকে~$\Gamma_0$ যদি !!{sentence}s-এর একটি সসীম সেট হয়, তবে
 $\Gamma_0 \Sequent !A$ দিয়ে এমন যেকোনো সিকোয়েন্ট বোঝাব যার পূর্বপক্ষ
 হলো~$\Gamma_0$-র !!{sentence}s-এর একটি অনুক্রম; দরকার হলে সংকোচন,
-অদলবদল ও দুর্বলীকরণ নিঃশব্দে অন্তর্ভুক্ত বলে ধরব।
+অদলবদল ও দুর্বলীকরণ অনুক্তভাবে অন্তর্ভুক্ত বলে ধরব।
 
 \begin{defn}[সঙ্গতি]
 বাক্যের কোনো সেট~$\Gamma$ ঠিক তখনই \emph{অসঙ্গত}, যখন এমন একটি সসীম
-উপসেট~$\Gamma_0 \subseteq \Gamma$ আছে যেন $\Log{LK}$
+উপসেট~$\Gamma_0 \subseteq \Gamma$ আছে যাতে $\Log{LK}$
 $\Gamma_0 \Sequent \quad$ !!{derive}s করে। $\Gamma$ অসঙ্গত না হলে,
 অর্থাৎ প্রত্যেক সসীম~$\Gamma_0 \subseteq \Gamma$-র জন্য $\Log{LK}$
 $\Gamma_0 \Sequent \quad$ !!{derive} না করে, তবে সেটিকে \emph{সঙ্গত}
@@ -80,7 +79,7 @@ $!A \in \Gamma$ হলে $\Gamma \Proves !A$।
 $\{!A\} \subseteq \Gamma$।
 \end{proof}
 
-\begin{prop}[একঘেয়েতা]
+\begin{prop}[একদিষ্টতা]
 \ollabel{prop:monotonicity}
 $\Gamma \subseteq \Delta$ এবং $\Gamma \Proves !A$ হলে
 $\Delta \Proves !A$।
@@ -88,7 +87,7 @@ $\Delta \Proves !A$।
 
 \begin{proof}
 ধরা যাক $\Gamma \Proves !A$; অর্থাৎ এমন একটি সসীম $\Gamma_0
-\subseteq \Gamma$ আছে, যেন $\Gamma_0 \Sequent !A$ !!{derivable}।
+\subseteq \Gamma$ আছে, যাতে $\Gamma_0 \Sequent !A$ !!{derivable}।
 $\Gamma \subseteq \Delta$ বলে $\Gamma_0$-ও~$\Delta$-র একটি সসীম
 উপসেট। সুতরাং $\Gamma_0 \Sequent !A$-এর !!{derivation}-টি $\Delta \Proves !A$-ও দেখায়।
 \end{proof}
@@ -120,8 +119,7 @@ $\Gamma \cup \Delta \Proves !B$ দেখায়।
 \end{proof}
 
 লক্ষ করো, এর বিশেষ ক্ষেত্র হিসেবে $\Gamma \Proves !A$ এবং
-$!A \Proves !B$ হলে $\Gamma \Proves !B$। আবার, $!A_1,
-\dots, !A_n \Proves !B$ এবং প্রত্যেক~$i$-এর জন্য $\Gamma \Proves !A_i$
+$!A \Proves !B$ হলে $\Gamma \Proves !B$। এ থেকে আরও পাওয়া যায়: $!A_1, \dots, !A_n \Proves !B$ এবং প্রত্যেক~$i$-এর জন্য $\Gamma \Proves !A_i$
 হলে $\Gamma \Proves !B$।
 
 \begin{prop}
@@ -142,7 +140,7 @@ $\Gamma \Proves {!A}$।
   \ollabel{prop:proves-compact}
   \begin{enumerate}
   \item $\Gamma \Proves !A$ হলে এমন একটি সসীম উপসেট $\Gamma_0
-    \subseteq \Gamma$ আছে যেন $\Gamma_0 \Proves !A$।
+    \subseteq \Gamma$ আছে যাতে $\Gamma_0 \Proves !A$।
   \item $\Gamma$-র প্রত্যেক সসীম উপসেট সঙ্গত হলে $\Gamma$ সঙ্গত।
   \end{enumerate}
 \end{prop}
@@ -150,11 +148,11 @@ $\Gamma \Proves {!A}$।
 \begin{proof}
   \begin{enumerate}
     \item $\Gamma \Proves !A$ হলে এমন একটি সসীম উপসেট
-      $\Gamma_0 \subseteq \Gamma$ আছে, যেন $\Gamma_0
+      $\Gamma_0 \subseteq \Gamma$ আছে, যাতে $\Gamma_0
       \Sequent !A$ সিকোয়েন্টটির কোনো !!a{derivation} আছে। ফলে
       $\Gamma_0 \Proves !A$।
     \item $\Gamma$ অসঙ্গত হলে এমন একটি সসীম উপসেট
-      $\Gamma_0 \subseteq \Gamma$ আছে, যেন $\Log{LK}$
+      $\Gamma_0 \subseteq \Gamma$ আছে, যাতে $\Log{LK}$
       $\Gamma_0 \Sequent \quad$ !!{derive}s করে। কিন্তু তখন~$\Gamma_0$
       হলো~$\Gamma$-র একটি অসঙ্গত সসীম উপসেট।
   \end{enumerate}

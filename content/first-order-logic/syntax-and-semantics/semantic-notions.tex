@@ -14,11 +14,11 @@
 মৌলিক অর্থগত ধর্ম এবং বাক্যগুলির মধ্যেকার সম্পর্ক সংজ্ঞায়িত করতে পারি।
 এর মধ্যে সবচেয়ে সরল হলো বাক্যের \emph{বৈধতা}। কোনো বাক্য প্রত্যেক
 !!{structure}-এ পরিতৃপ্ত হলে সেটি বৈধ। বৈধ বাক্য তার যুক্তিবহির্ভূত
-সংকেতগুলিকে যেভাবেই ব্যাখ্যা করা হোক না কেন পরিতৃপ্ত হয়। তাই বৈধ
+প্রতীকগুলিকে যেভাবেই ব্যাখ্যা করা হোক না কেন পরিতৃপ্ত হয়। তাই বৈধ
 বাক্যকে \emph{যৌক্তিক সত্য}-ও বলা হয়---সেগুলি যেকোনো !!{structure}-এ
 সত্য, অর্থাৎ পরিতৃপ্ত; ফলে তাদের সত্যতা শুধু তাদের মধ্যে সংঘটিত যৌক্তিক
-সংকেত এবং তাদের সংকেতবিন্যাসগত !!{structure}-এর উপর নির্ভর করে,
-যুক্তিবহির্ভূত সংকেত বা তার ব্যাখ্যার উপর নয়।
+প্রতীক এবং তাদের সংকেতবিন্যাসগত !!{structure}-এর উপর নির্ভর করে,
+যুক্তিবহির্ভূত প্রতীক বা তার ব্যাখ্যার উপর নয়।
 \end{explain}
 
 \begin{defn}[বৈধতা]
@@ -26,9 +26,9 @@
 !!{structure}~$\Struct M$-এর জন্য $\Sat{M}{!A}$।
 \end{defn}
 
-\begin{defn}[অনুসিদ্ধান্ত]
+\begin{defn}[অনুসৃতি]
 বাক্যের সেট~$\Gamma$ থেকে বাক্য~$!A$ \emph{অনুসৃত হয়},
-$\Gamma \Entails !A$, যদি এবং কেবল যদি $\Sat{M}{\Gamma}$ এমন প্রত্যেক
+$\Gamma \Entails !A$, যদি এবং কেবল যদি $\Sat{M}{\Gamma}$ হয় এমন প্রত্যেক
 !!{structure}~$\Struct M$-এর জন্য $\Sat{M}{!A}$।
 \end{defn}
 
@@ -63,8 +63,7 @@ $\Gamma \Entails !A$ ঠিক তখনই, যখন $\Gamma \cup \{\lnot !A\}
 \end{prop}
 
 \begin{proof}
-সম্মুখ দিকের জন্য ধরি $\Gamma \Entails !A$ এবং বিপরীতটি পূর্বধারণা হিসেবে নিই যে,
-এমন !!a{structure}~$\Struct M$ আছে যাতে $\Sat{M}{\Gamma
+সম্মুখ দিকের জন্য ধরি $\Gamma \Entails !A$ এবং, এর বিপরীতে, ধরি এমন !!a{structure}~$\Struct M$ আছে যাতে $\Sat{M}{\Gamma
   \cup \{ \lnot !A \}}$। যেহেতু $\Sat{M}{\Gamma}$ এবং
 $\Gamma \Entails !A$, তাই $\Sat{M}{!A}$। আবার
 $\Sat{M}{\Gamma\cup \{ \lnot !A \}}$ বলে $\Sat{M}{\lnot !A}$;
@@ -74,7 +73,7 @@ $\Gamma \cup \{ \lnot !A \}$ অপরিতৃপ্তিযোগ্য।
 
 বিপরীত দিকের জন্য ধরি $\Gamma \cup \{ \lnot !A \}$
 অপরিতৃপ্তিযোগ্য। তাই প্রত্যেক !!{structure}~$\Struct M$-এর জন্য হয়
-$\Sat/{M}{\Gamma}$, নয়তো $\Sat{M}{!A}$। অতএব $\Sat{M}{\Gamma}$ এমন
+$\Sat/{M}{\Gamma}$, নয়তো $\Sat{M}{!A}$। অতএব $\Sat{M}{\Gamma}$ হয় এমন
 প্রত্যেক !!{structure}~$\Struct M$-এর জন্য $\Sat{M}{!A}$; তাই
 $\Gamma \Entails !A$।
 \end{proof}
@@ -84,7 +83,7 @@ $\Gamma \Entails !A$।
 \item দেখাও, $\Gamma \Entails \bot$ ঠিক তখনই, যখন $\Gamma$ অপরিতৃপ্তিযোগ্য।
 \item দেখাও, $\Gamma \cup \{!A\} \Entails \bot$ ঠিক তখনই, যখন
   $\Gamma \Entails \lnot !A$।
-\item ধরি $c$,~$!A$ বা $\Gamma$-তে সংঘটিত হয় না। দেখাও,
+\item ধরি $!A$ বা $\Gamma$-তে $c$ সংঘটিত হয় না। দেখাও,
   $\Gamma \Entails \lforall[x][!A]$ ঠিক তখনই, যখন $\Gamma \Entails
   \Subst{!A}{c}{x}$।
 \end{enumerate}
@@ -104,7 +103,7 @@ $\Gamma' \Entails !A$।
 \end{proof}
 
 
-\begin{thm}[অর্থগত নিঃসরণ উপপাদ্য]
+\begin{thm}[অর্থগত নিষ্পাদন উপপাদ্য]
 \ollabel{thm:sem-deduction}
 $\Gamma \cup \{!A\} \Entails !B$ ঠিক তখনই, যখন $\Gamma \Entails !A \lif !B$।
 \end{thm}

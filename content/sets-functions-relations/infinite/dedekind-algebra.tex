@@ -9,7 +9,7 @@
 \olfileid[bn]{sfr}{infinite}{dedekind}
 \olsection{ডেডেকিন্ড বীজগঠন}
 
-আমরা শুধু স্বাভাবিক সংখ্যাগুলিকে অসীম চাই না; তাদের কয়েকটি (বীজগাণিতিক) ধর্মও চাই: যোগ, গুণ ইত্যাদির অধীনে তাদের যথাযথ আচরণ করতে হবে।
+আমরা স্বাভাবিক সংখ্যাগুলিকে শুধু অসীম চাই না; তাদের কয়েকটি (বীজগাণিতিক) ধর্মও চাই: যোগ, গুণ ইত্যাদির অধীনে তাদের যথাযথ আচরণ করতে হবে।
 
 ডেডেকিন্ডের ধারণা ছিল \emph{উত্তরসূরি অপেক্ষক}-এর ধারণাটিকে মৌলিক ধরে নেওয়া এবং তারপর নিচের ধর্মবিশিষ্ট বস্তুগুলিকেই সংখ্যা হিসেবে চিহ্নিত করা:
 \begin{enumerate}
@@ -21,7 +21,7 @@
 	\\অর্থাৎ, $\forall x \forall y (s(x) = s(y) \lif x = y)$
 	\item\ollabel{repeatedapplication} প্রত্যেকটি সংখ্যা $0$-র উপর উত্তরসূরি অপেক্ষকটি বারবার প্রয়োগ করে পাওয়া যায়।
 \end{enumerate}
-প্রথম দুটি শর্তকে প্রথম-ক্রমের যুক্তিবিদ্যা দিয়ে সহজেই সামলানো যায় (উপরে দেখো)। কিন্তু শুধু প্রথম-ক্রমের যুক্তিবিদ্যা ব্যবহার করে \olref{repeatedapplication} সামলানো যায় না। ডেডেকিন্ডের যুগান্তকারী পদক্ষেপ ছিল শর্ত \olref{repeatedapplication}-কে সেটতাত্ত্বিক ভাষায় নিচের মতো পুনর্বিন্যস্ত করা:
+প্রথম দুটি শর্তকে প্রথম-ক্রমের যুক্তিবিদ্যা দিয়ে সহজেই সামলানো যায় (উপরে দেখো)। কিন্তু শুধু প্রথম-ক্রমের যুক্তিবিদ্যা ব্যবহার করে \olref{repeatedapplication} সামলানো যায় না। ডেডেকিন্ডের যুগান্তকারী পদক্ষেপ ছিল শর্ত \olref{repeatedapplication}-কে সেটতাত্ত্বিক ভাষায় নতুন করে নিচের মতো সূত্রবদ্ধ করা:
 \begin{enumerate}
 	\item[3$'$.] স্বাভাবিক সংখ্যাগুলি হলো \emph{উত্তরসূরি অপেক্ষকের অধীনে বদ্ধ} ক্ষুদ্রতম সেট: অর্থাৎ, সেটটির যেকোনো !!{element}-এর উপর $s$ প্রয়োগ করলে সেটটিরই আরেকটি !!{element} পাওয়া যায়।
 \end{enumerate}
@@ -33,7 +33,7 @@
 \text{ হলো $f$-বদ্ধ}}$$
 \end{defn}
 
-তাহলে $\closureofunder{f}{o}$ হলো সেই সব $f$-বদ্ধ সেটের ছেদ, যেগুলির !!a{element} হলো $o$। তাই স্বজ্ঞাতভাবে $\closureofunder{f}{o}$ হলো $o$-কে !!a{element} হিসেবে ধারণকারী \emph{ক্ষুদ্রতম} $f$-বদ্ধ সেট। পরের ফলটি এই স্বজ্ঞাত ধারণাকে নির্ভুল করে:
+তাহলে $\closureofunder{f}{o}$ হলো সেই সব $f$-বদ্ধ সেটের ছেদ, যেগুলির !!a{element} হলো $o$। তাই স্বজ্ঞাগতভাবে $\closureofunder{f}{o}$ হলো $o$-কে !!a{element} হিসেবে ধারণকারী \emph{ক্ষুদ্রতম} $f$-বদ্ধ সেট। পরের ফলটি এই স্বজ্ঞাগত ধারণাকে নির্ভুল করে:
 \begin{lem}\ollabel{closureproperties}
 	যেকোনো অপেক্ষক $f$ এবং যেকোনো $o \in A$-এর জন্য:
 	\begin{enumerate}
@@ -51,7 +51,7 @@
 
 \olref{closurehaselem} সম্পর্কে: অভীষ্ট আবরণটি যে সেটগুলির ছেদ, তাদের প্রত্যেকটিরই !!a{element} হলো $o$; তাই $o \in \closureofunder{f}{o}$।
 
-\olref{closureclosed} সম্পর্কে: ধরি $x \in \closureofunder{f}{o}$। তাই $o \in X$ এবং $X$ $f$-বদ্ধ হলে $x \in X$; আর $X$ $f$-বদ্ধ বলে তখন $f(x) \in X$। অতএব $f(x) \in \closureofunder{f}{o}$।
+\olref{closureclosed} সম্পর্কে: ধরি $x \in \closureofunder{f}{o}$। তাই $o \in X$ এবং $X$ সেটটি $f$-বদ্ধ হলে $x \in X$; আর $X$ সেটটি $f$-বদ্ধ বলে তখন $f(x) \in X$। অতএব $f(x) \in \closureofunder{f}{o}$।
 
 \olref{closuresmallest} সম্পর্কে: একেবারে সাধারণভাবে, $X
 \in C$ হলে $\bigcap C \subseteq X$।
@@ -87,7 +87,7 @@ D$ এবং একটি উপাদান $o  \in D \setminus \ran{g}$ আছ
 \olref{ded:injection} সম্পর্কে: $g$ হলো $D$-এর উপর একটি একৈক অপেক্ষক; তাই $f
 \subseteq g$-ও অবশ্যই একৈক অপেক্ষক।
 
-\olref{ded:closure} সম্পর্কে: \olref{closureproperties} অনুসারে $A$ হলো $g$-বদ্ধ; বিশেষত $A$ হলো $f$-বদ্ধ। তাই \olref{closureproperties} অনুসারে $\closureofunder{f}{o} \subseteq A$। আবার $\closureofunder{f}{o}$ হলো $f$-বদ্ধ এবং $f = \funrestrictionto{g}{A}$ বলে $\closureofunder{f}{o}$ যে $g$-বদ্ধ, তা অনুসৃত হয়। তাই \olref{closureproperties} অনুসারে $A \subseteq \closureofunder{f}{o}$।
+\olref{ded:closure} সম্পর্কে: \olref{closureproperties} অনুসারে $A$ হলো $g$-বদ্ধ; তাহলে $A$ অবশ্যই $f$-বদ্ধও। তাই \olref{closureproperties} অনুসারে $\closureofunder{f}{o} \subseteq A$। আবার $\closureofunder{f}{o}$ হলো $f$-বদ্ধ এবং $f = \funrestrictionto{g}{A}$ বলে $\closureofunder{f}{o}$ যে $g$-বদ্ধ, তা অনুসৃত হয়। তাই \olref{closureproperties} অনুসারে $A \subseteq \closureofunder{f}{o}$।
 \end{proof}
 
 \end{document}

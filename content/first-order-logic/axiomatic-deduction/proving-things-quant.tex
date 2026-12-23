@@ -12,19 +12,19 @@
 
 \begin{ex}
 $(\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
-\lforall[x][(!A(x) \land !B(x))]$-এর কোনো !!a{derivation} দিই।
+\lforall[x][(!A(x) \land !B(x))]$-এর একটি !!a{derivation} দিই।
 
 প্রথমে লক্ষ করো,
 \begin{align*}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][!A(x)]\\
-  \intertext{হলো \olref[prp]{ax:land1}-এর একটি রূপ, এবং}
+  \intertext{হলো \olref[prp]{ax:land1}-এর একটি দৃষ্টান্ত, এবং}
   \lforall[x][!A(x)] & \lif !A(a) \\
-  \intertext{হলো \olref[qua]{ax:q1}-এর একটি রূপ। তাই \olref[pro]{prop:chain} থেকে জানি,}
+  \intertext{হলো \olref[qua]{ax:q1}-এর একটি দৃষ্টান্ত। তাই \olref[pro]{prop:chain} থেকে জানি,}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !A(a) \\
   \intertext{!!{derivable}। একইভাবে, যেহেতু}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[y][!B(y)] \qquad\text{এবং}\\
     \lforall[y][!B(y)] & \lif !B(a)\\
-    \intertext{যথাক্রমে \olref[prp]{ax:land2} ও \olref[qua]{ax:q1}-এর রূপ, তাই}
+    \intertext{যথাক্রমে \olref[prp]{ax:land2} ও \olref[qua]{ax:q1}-এর দৃষ্টান্ত, তাই}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
     \intertext{\olref[pro]{prop:chain} অনুসারে নিষ্পাদনযোগ্য। \olref[prp]{ax:land3}-এর উপযুক্ত একটি দৃষ্টান্ত ও~\MP-এর দুটি প্রয়োগ ব্যবহার করে আমরা দেখি যে,}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\

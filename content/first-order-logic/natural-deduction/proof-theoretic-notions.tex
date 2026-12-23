@@ -13,13 +13,12 @@
 \olsection{প্রমাণতাত্ত্বিক ধারণা}
 
 \begin{editorial}
-এই অংশে স্বাভাবিক নিষ্পাদনের প্রমাণযোগ্যতা-সম্পর্ক ও সঙ্গতির সংজ্ঞাগুলি
+এই অনুচ্ছেদে স্বাভাবিক নিষ্পাদনের প্রমাণযোগ্যতা-সম্পর্ক ও সঙ্গতির সংজ্ঞাগুলি
 একত্র করা হয়েছে।
 \end{editorial}
 
 \begin{explain}
-যেভাবে আমরা কয়েকটি গুরুত্বপূর্ণ অর্থগত ধারণা (বৈধতা,
-অনুসিদ্ধান্ত, পরিতৃপ্তিযোগ্যতা) সংজ্ঞায়িত করেছি, এবার তেমনি তাদের
+যেভাবে আমরা কয়েকটি গুরুত্বপূর্ণ অর্থগত ধারণা (বৈধতা, অনুসৃতি, পরিতৃপ্তিযোগ্যতা) সংজ্ঞায়িত করেছি, এবার তেমনি তাদের
 অনুরূপ \emph{প্রমাণতাত্ত্বিক ধারণা} সংজ্ঞায়িত করি। এগুলি কোনো
 !!{structure}s-তে !!{sentence}s-এর পরিতৃপ্তির সাহায্যে সংজ্ঞায়িত নয়;
 বরং অন্যগুলি থেকে কয়েকটি !!{sentence}s-এর !!{derivability} বা
@@ -61,7 +60,7 @@ $!A \in \Gamma$ হলে $\Gamma \Proves !A$।
 \end{proof}
 
 
-\begin{prop}[একঘেয়েতা]
+\begin{prop}[একদিষ্টতা]
 \ollabel{prop:monotonicity}
 $\Gamma \subseteq \Delta$ এবং $\Gamma \Proves !A$ হলে $\Delta
 \Proves !A$।
@@ -79,10 +78,7 @@ $\Gamma \Proves !A$ এবং $\{!A\} \cup \Delta \Proves
 \end{prop}
 
 \begin{proof}
-$\Gamma \Proves !A$ হলে~$\Gamma$-তে সব !!{undischarged} অনুমিতি-যুক্ত
-$!A$-এর কোনো !!a{derivation}~$\delta_0$ আছে। $\{!A\} \cup
-\Delta \Proves !B$ হলে~$\{!A\} \cup \Delta$-তে সব !!{undischarged}
-অনুমিতি-যুক্ত~$!B$-এর কোনো !!a{derivation}~$\delta_1$ আছে। এবার
+$\Gamma \Proves !A$ হলে $!A$-এর এমন একটি !!a{derivation}~$\delta_0$ আছে, যার সব !!{undischarged} অনুমিতি~$\Gamma$-র অন্তর্গত। $\{!A\} \cup \Delta \Proves !B$ হলে~$!B$-এর এমন একটি !!a{derivation}~$\delta_1$ আছে, যার সব !!{undischarged} অনুমিতি~$\{!A\} \cup \Delta$-র অন্তর্গত। এবার
 বিবেচনা করো:
 \begin{prooftree}
   \AxiomC{$\Delta, \Discharge{!A}{1}$}
@@ -101,7 +97,7 @@ $!A$-এর কোনো !!a{derivation}~$\delta_0$ আছে। $\{!A\} \cup
 \end{proof}
 
 $\Gamma = \{!A_1, !A_2, \ldots, !A_k\}$ একটি সসীম সেট হলে $\Gamma
-\Proves !B$-এর জন্য সরলীকৃত সংকেত $!A_1,!A_2,\ldots,!A_k \Proves
+\Proves !B$-এর জন্য সরলীকৃত সংকেতলিপি $!A_1,!A_2,\ldots,!A_k \Proves
 !B$ ব্যবহার করতে পারি। বিশেষত $!A \Proves !B$ মানে
 $\{!A\} \Proves !B$।
 
@@ -140,7 +136,7 @@ $\{!A\} \Proves !B$।
   \ollabel{prop:proves-compact}
   \begin{enumerate}
   \item $\Gamma \Proves !A$ হলে এমন একটি সসীম উপসেট $\Gamma_0
-    \subseteq \Gamma$ আছে যেন $\Gamma_0 \Proves !A$।
+    \subseteq \Gamma$ আছে যাতে $\Gamma_0 \Proves !A$।
   \item $\Gamma$-র প্রত্যেক সসীম উপসেট সঙ্গত হলে $\Gamma$ সঙ্গত।
   \end{enumerate}
 \end{prop}

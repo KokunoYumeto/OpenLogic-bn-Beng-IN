@@ -49,6 +49,7 @@ latexmk -r ../../../latexmkrc completeness
 - বানান সম্পাদনা ও পৃষ্ঠাবিন্যাস: OpenAI Codex (GPT-6 Astra, reasoning effort ultra) এবং GPT-6 Astra (ChatGPT Pro)
 - ইংরেজি পাঠের `0c87d6b9` সংস্করণ অনুযায়ী অনুবাদ, সম্পাদনা ও অক্ষরবিন্যাস: OpenAI Codex (GPT-6.3 Astra, reasoning effort max)
 - ইংরেজি পাঠের সঙ্গে মিলিয়ে দেখা এবং আমাদের নিজস্ব সংশোধন ও সংযোজন বাদ দেওয়া, যাতে অনুবাদ কেবল ইংরেজি পাঠকে অনুসরণ করে: Claude Opus 5.6 (Anthropic, effort high)
+- সমগ্র অনুবাদ শুরু থেকে শেষ পর্যন্ত ইংরেজি পাঠের সঙ্গে মিলিয়ে পড়া ও সংশোধন (23 ডিসেম্বর 2026): Claude Opus 5.6 (Anthropic, effort high); পরিভাষার একরূপতা: Claude Opus 5.6 (Anthropic, effort max)
 - *Sets, Logic, Computation*-এর নিজস্ব পাঠ: OpenAI Codex (GPT-6.1 Sol ও GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), বর্তমান ইংরেজি পাঠের সঙ্গে মিলিয়ে দেখেছে Claude Opus 5.6 (Anthropic, effort high); অন্য ছয়টি পাঠ্যবইয়ের নিজস্ব পাঠ: Claude Opus 5.6 (Anthropic, effort max), আংশিকভাবে Gemini 4 Neon-এর (Google, effort extra high) খসড়া থেকে
 - বর্তমান বিন্যাস, সংকলন ও পরীক্ষা: Claude Opus 5.6 (Anthropic, effort max)
 - 2026 সালের 21 ডিসেম্বরের আগের প্রকাশনা: Gemini 4 Neon (Google, effort extra high)

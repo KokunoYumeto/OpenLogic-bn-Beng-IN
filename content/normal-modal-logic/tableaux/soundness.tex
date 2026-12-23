@@ -12,8 +12,8 @@
 
 \begin{editorial}
   এই বিশুদ্ধতার প্রমাণটি ধ্রুপদি বচনমূলক যুক্তিবিদ্যার বিশুদ্ধতার
-  প্রমাণের পদ্ধতি পুনর্ব্যবহার করে; অর্থাৎ সবকিছু শুরু থেকে প্রমাণ
-  করে। স্বয়ংসম্পূর্ণ প্রমাণ চাইলে এটি উপযোগী, তবে সাধারণ ট্যাবলোর
+  প্রমাণটিই পুনর্ব্যবহার করে; অর্থাৎ সবকিছু শুরু থেকে প্রমাণ
+  করে। স্বয়ংসম্পূর্ণ প্রমাণ চাইলে তাতে অসুবিধা নেই, তবে সাধারণ ট্যাবলোর
   বিশুদ্ধতা আগে পড়ে থাকলে পুনরুক্তি মনে হবে। পরে স্বয়ংসম্পূর্ণ
   সংস্করণ এবং অ-মোডাল ক্ষেত্রের প্রমাণের উপর প্রতিষ্ঠিত সংস্করণ
   দুটির মধ্যে নির্বাচন করার ব্যবস্থা করার পরিকল্পনা আছে।
@@ -52,10 +52,10 @@
   \begin{enumerate}
   \item $\mModel{M}$, $\sFmla{\True}{!A}[\sigma]$-কে পরিতৃপ্ত করে
     তখনই এবং কেবল তখনই, যখন
-    $\mSat{M}{!A}[f(\sigma)]$.
+    $\mSat{M}{!A}[f(\sigma)]$।
   \item $\mModel{M}$, $\sFmla{\False}{!A}[\sigma]$-কে পরিতৃপ্ত করে
     তখনই এবং কেবল তখনই, যখন
-    $\mSat/{M}{!A}[f(\sigma)]$.
+    $\mSat/{M}{!A}[f(\sigma)]$।
   \end{enumerate}
 \end{defn}
 
@@ -125,10 +125,10 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\mSat{M}{\Gamma}[f]$; বিশেষত,
   $\mSat{M}{\lnot !B}[f(\sigma)]$। তাই
   $\mSat/{M}{!B}[f(\sigma)]$; অর্থাৎ $\mModel{M}$,
-  $f$ সাপেক্ষে $\sFmla{\False}{!B}[\sigma]$ পরিতৃপ্ত করে।
+  $f$ সাপেক্ষে $\sFmla{\False}{!B}[\sigma]$-কে পরিতৃপ্ত করে।
 \item $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\lnot}$ প্রয়োগে শাখাটি প্রসারিত হয়:
-  অনুশীলন।
+  অনুশীলনী।
 \item $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\land}$ প্রয়োগ করলে শাখায় দুটি নতুন
   !!{signed formula}s পাওয়া যায়:
@@ -138,10 +138,10 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\mSat{M}{!B}[f(\sigma)]$ ও
   $\mSat{M}{!C}[f(\sigma)]$। অর্থাৎ $\mModel{M}$,
   $f$ সাপেক্ষে $\sFmla{\True}{!B}[\sigma]$ ও
-  $\sFmla{\True}{!C}[\sigma]$ উভয়ই পরিতৃপ্ত করে।
+  $\sFmla{\True}{!C}[\sigma]$ উভয়কেই পরিতৃপ্ত করে।
 \item $\sFmla{\False}{!B \lor !C} \in \Gamma$-তে
   $\TRule{\False}{\lor}$ প্রয়োগে শাখাটি প্রসারিত হয়:
-  অনুশীলন।
+  অনুশীলনী।
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\lif}$ প্রয়োগ করলে শাখায় দুটি নতুন
   !!{signed formula}s পাওয়া যায়:
@@ -153,12 +153,12 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\mSat/{M}{!C}[f(\sigma)]$। অর্থাৎ
   $\mModel{M}, f$,
   $\sFmla{\True}{!B}[\sigma]$ ও
-  $\sFmla{\False}{!C}[\sigma]$ উভয়ই পরিতৃপ্ত করে।
+  $\sFmla{\False}{!C}[\sigma]$ উভয়কেই পরিতৃপ্ত করে।
 
 \iftag{prvBox}{%
 \item $\sFmla{\True}{\Box !B}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\Box}$ প্রয়োগ করে শাখাটি প্রসারিত হয়:
-  \iftag{probBox}{অনুশীলন।}{শাখায় নতুন
+  \iftag{probBox}{অনুশীলনী।}{শাখায় নতুন
     !!{signed
       formula}~$\sFmla{\True}{!B}[\sigma.n]$ পাওয়া যায়,
     যেখানে $\sigma.n \in P(\Gamma)$ (কারণ $\sigma.n$ ব্যবহৃত
@@ -167,11 +167,11 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
     $\sigma$, $\sigma.n \in P(\Gamma)$ হওয়ায়
     $Rf(\sigma)f(\sigma.n)$। তাই
     $\mSat{M}{!B}[f(\sigma.n)]$; অর্থাৎ
-    $\mModel{M}, f$, $\sFmla{\True}{!B}[\sigma.n]$ পরিতৃপ্ত করে।}
+    $\mModel{M}, f$, $\sFmla{\True}{!B}[\sigma.n]$-কে পরিতৃপ্ত করে।}
 
 \item $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\Box}$ প্রয়োগ করে শাখাটি প্রসারিত হয়:
-  \iftag{probBox}{অনুশীলন।}{এতে নতুন
+  \iftag{probBox}{অনুশীলনী।}{এতে নতুন
     !!{signed
       formula}~$\sFmla{\False}{!A}[\sigma.n]$ পাওয়া যায়;
     $\sigma.n$ শাখায় নতুন পূর্বসূচি, অর্থাৎ
@@ -192,14 +192,14 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\mSat/{M}{!B}[f'(\sigma.n)]$। সব
   $\sigma' \in P(\Gamma)$-এ $f(\sigma') = f'(\sigma')$
   হওয়ায় $\mSat{M}{\Gamma}[f']$। তাই $\mModel{M}, f'$,
-  $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.n]\}$-কে
   পরিতৃপ্ত করে।}
   }{}
 
 \iftag{prvDiamond}{%
 \item $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\Diamond}$ প্রয়োগ করে শাখাটি প্রসারিত হয়:
-  \iftag{probDiamond}{অনুশীলন।}{এতে নতুন
+  \iftag{probDiamond}{অনুশীলনী।}{এতে নতুন
     !!{signed
       formula}~$\sFmla{\True}{!A}[\sigma.n]$ পাওয়া যায়;
     $\sigma.n$ শাখায় নতুন পূর্বসূচি, অর্থাৎ
@@ -220,11 +220,11 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\mSat{M}{!B}[f'(\sigma.n)]$। সব
   $\sigma' \in P(\Gamma)$-এ $f(\sigma') = f'(\sigma')$
   হওয়ায় $\mSat{M}{\Gamma}[f']$। তাই $\mModel{M}, f'$,
-  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n]\}$-কে
   পরিতৃপ্ত করে।}
 \item $\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\Diamond}$ প্রয়োগ করে শাখাটি প্রসারিত হয়:
-  \iftag{probDiamond}{অনুশীলন।}{শাখায় নতুন
+  \iftag{probDiamond}{অনুশীলনী।}{শাখায় নতুন
     !!{signed
       formula}~$\sFmla{\False}{!B}[\sigma.n]$ পাওয়া যায়,
     যেখানে $\sigma.n \in P(\Gamma)$ (কারণ $\sigma.n$ ব্যবহৃত
@@ -233,7 +233,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
     এবং $\sigma$, $\sigma.n \in P(\Gamma)$ হওয়ায়
     $Rf(\sigma)f(\sigma.n)$। তাই
     $\mSat/{M}{!B}[f(\sigma.n)]$; অর্থাৎ
-    $\mModel{M}, f$, $\sFmla{\False}{!B}[\sigma.n]$ পরিতৃপ্ত করে।}
+    $\mModel{M}, f$, $\sFmla{\False}{!B}[\sigma.n]$-কে পরিতৃপ্ত করে।}
   }{}
 \end{enumerate}
 এবার দুটি পূর্বধারণাবিশিষ্ট সম্ভাব্য অনুমানগুলি বিবেচনা করি।
@@ -246,17 +246,17 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\mSat/{M}{!B \land !C}[f(\sigma)]$। তাহলে
   $\mSat/{M}{!B}[f(\sigma)]$ অথবা
   $\mSat/{M}{!C}[f(\sigma)]$। প্রথম ক্ষেত্রে
-  $\mModel{M}, f$, $\sFmla{\False}{!B}[\sigma]$
+  $\mModel{M}, f$, $\sFmla{\False}{!B}[\sigma]$-কে
   পরিতৃপ্ত করে, অর্থাৎ বাম শাখাটি পরিতৃপ্তিযোগ্য।
   দ্বিতীয় ক্ষেত্রে $\mModel{M}, f$,
-  $\sFmla{\False}{!C}[\sigma]$ পরিতৃপ্ত করে, অর্থাৎ
+  $\sFmla{\False}{!C}[\sigma]$-কে পরিতৃপ্ত করে, অর্থাৎ
   ডান শাখাটি পরিতৃপ্তিযোগ্য।
 \item $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\lor}$ প্রয়োগে শাখাটি প্রসারিত হয়:
-  অনুশীলন।
+  অনুশীলনী।
 \item $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\lif}$ প্রয়োগে শাখাটি প্রসারিত হয়:
-  অনুশীলন।
+  অনুশীলনী।
 \end{enumerate}
 \end{proof}
 
@@ -279,10 +279,10 @@ $\Gamma \Proves !A$ হলে $\Gamma \Entails !A$।
   $\mSat{M}{!B_i}[w]$, কিন্তু $\mSat/{M}{!A}[w]$।
   $f(1) = w$ নিই; তাহলে $f$ হলো $\mModel{M}$-এ
   $P(\Delta)$-এর একটি ব্যাখ্যা এবং $\mModel{M}$,
-  $f$ সাপেক্ষে~$\Delta$ পরিতৃপ্ত করে। কিন্তু
+  $f$ সাপেক্ষে~$\Delta$-কে পরিতৃপ্ত করে। কিন্তু
   \olref{thm:tableau-soundness} অনুসারে বদ্ধ !!{tableau}
-  থাকায় $\Delta$ অপরিতৃপ্তিযোগ্য---স্ববিরোধ। অতএব
-  $\Gamma \Proves !A$।
+  থাকায় $\Delta$ অপরিতৃপ্তিযোগ্য---স্ববিরোধ। অতএব আসলে
+  $\Gamma \Proves !A$ হতেই হবে।
 \end{proof}
 
 \begin{cor}

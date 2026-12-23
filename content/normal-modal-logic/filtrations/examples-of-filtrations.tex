@@ -10,7 +10,7 @@
 
 \olsection{ফিল্ট্রেশনের উদাহরণ}
 
-এখনও দেখাইনি যে কোনো ফিল্ট্রেশন আছে। বাস্তবে যেকোনো মডেল $\mModel{M}$-এর জন্য $\Gamma$-র মধ্য দিয়ে $\mModel{M}$-এর বহু ফিল্ট্রেশন আছে। আমরা বিশেষত দুটি চিহ্নিত করব: সবচেয়ে সূক্ষ্ম ও সবচেয়ে স্থূল ফিল্ট্রেশন। একই মডেলের ফিল্ট্রেশনগুলির পার্থক্য তাদের অভিগম্যতা-সম্পর্কে (\olref[fil]{defn:filtration}-তে $W^*$ ও~$V^*$ সরাসরি নির্দিষ্ট)। সবচেয়ে সূক্ষ্ম ফিল্ট্রেশনে সম্পর্কিত জগৎ-জোড়া যথাসম্ভব কম, আর সবচেয়ে স্থূল ফিল্ট্রেশনে যথাসম্ভব বেশি।
+এখনও দেখাইনি যে কোনো ফিল্ট্রেশন আছে। বাস্তবে যেকোনো মডেল $\mModel{M}$-এর জন্য $\Gamma$-র মধ্য দিয়ে $\mModel{M}$-এর বহু ফিল্ট্রেশন আছে। আমরা বিশেষত দুটি চিহ্নিত করব: সবচেয়ে সূক্ষ্ম ও সবচেয়ে স্থূল ফিল্ট্রেশন। একই মডেলের ফিল্ট্রেশনগুলির পার্থক্য তাদের অভিগম্যতা-সম্পর্কে (কারণ $W^*$ ও~$V^*$ কী হবে, \olref[fil]{defn:filtration}-তেই তা সরাসরি স্থির করা আছে)। সবচেয়ে সূক্ষ্ম ফিল্ট্রেশনে সম্পর্কিত জগৎ-জোড়া যথাসম্ভব কম, আর সবচেয়ে স্থূল ফিল্ট্রেশনে যথাসম্ভব বেশি।
 
 \begin{defn}
   $\Gamma$ উপসূত্রের অধীনে বদ্ধ হলে, মডেল $\mModel{M}$-এর \emph{সবচেয়ে সূক্ষ্ম} ফিল্ট্রেশন $\mModel{M^*}$ এভাবে সংজ্ঞায়িত:
@@ -44,10 +44,10 @@
   \begin{tagenumerate}{prvBox,prvDiamond}
   \tagitem{prvBox}{\ollabel{defn:coarsest-Box}$\Box!A \in \Gamma$
     এবং $\mSat{M}{\Box!A}[u]$ হলে
-    $\mSat{M}{!A}[v]$\iftag{prvDiamond}{;}{.}}{}
+    $\mSat{M}{!A}[v]$\iftag{prvDiamond}{;}{।}}{}
   \tagitem{prvDiamond}{\ollabel{defn:coarsest-Diamond}$\Diamond!A
     \in \Gamma$ এবং $\mSat{M}{!A}[v]$ হলে
-    $\mSat{M}{\Diamond!A}[u]$.}{}
+    $\mSat{M}{\Diamond!A}[u]$।}{}
   \end{tagenumerate}
 \end{defn}
 
@@ -56,13 +56,13 @@
 \end{prop}
 
 \begin{proof}
-  $R^*$-এর সংজ্ঞা অনুযায়ী শুধু $Ruv$ থেকে $R^*[u][v]$-র অনুসৃতি যাচাই করা বাকি। তাই ধরি $Ruv$। \iftag{prvBox}{ধরি $\Box!A \in \Gamma$ এবং $\mSat{M}{\Box!A}[u]$; স্পষ্টত $\mSat{M}{!A}[v]$\iftag{prvDiamond}{, তাই \olref{defn:coarsest-Box} পূরণ হয়। }{।}}{}\iftag{prvDiamond}{ধরি $\Diamond!A \in
+  $R^*$-এর সংজ্ঞা অনুযায়ী শুধু $Ruv$ হলে $R^*[u][v]$ হয়, এই শর্তটি যাচাই করা বাকি। তাই ধরি $Ruv$। \iftag{prvBox}{ধরি $\Box!A \in \Gamma$ এবং $\mSat{M}{\Box!A}[u]$; স্পষ্টত $\mSat{M}{!A}[v]$\iftag{prvDiamond}{, তাই \olref{defn:coarsest-Box} পূরণ হয়। }{।}}{}\iftag{prvDiamond}{ধরি $\Diamond!A \in
     \Gamma$ এবং $\mSat{M}{!A}[v]$। $Ruv$ বলে $\mSat{M}{\Diamond!A}[u]$\iftag{prvBox}{, তাই \olref{defn:coarsest-Diamond} পূরণ হয়}{}।}{}
 \end{proof}
 
 \begin{ex}
   ধরা যাক $W = \PosInt$, $Rnm$ তখনই এবং কেবল তখনই, যখন $m = n + 1$, এবং $V(p) = \Setabs{2n}{n \in
-    \Nat}$। \olref{fig:ex-filtration}-এ মডেল $\mModel{M} = \tuple{W, R, V}$ দেখানো হয়েছে। জগৎগুলি $1$, $2$ ইত্যাদি; প্রতিটি জগৎ ঠিক একটি অন্য জগতে---তার পরবর্তী জগতে---অভিগম্য, এবং $p$ সব এবং কেবল জোড় সংখ্যাগুলিতেই সত্য।
+    \Nat}$। \olref{fig:ex-filtration}-এ মডেল $\mModel{M} = \tuple{W, R, V}$ দেখানো হয়েছে। জগৎগুলি $1$, $2$ ইত্যাদি; প্রতিটি জগৎ থেকে ঠিক একটি অন্য জগৎ---তার উত্তরসূরি---অভিগম্য, এবং $p$ সব এবং কেবল জোড় সংখ্যাগুলিতেই সত্য।
 
   \begin{figure}
     \centering
@@ -111,7 +111,7 @@
 
 \begin{prob}
   নিচের মডেল $\mModel{M} = \tuple{W, R, V}$ বিবেচনা করো, যেখানে $W
-  = \Setabs{0\sigma}{\sigma \in \Bin^*}$ হলো~$0$ দিয়ে শুরু $0$ ও~$1$-এর অনুক্রমসেট; $R\sigma\sigma'$ তখনই এবং কেবল তখনই, যখন $\sigma' =
+  = \Setabs{0\sigma}{\sigma \in \Bin^*}$ হলো~$0$ দিয়ে শুরু $0$ ও~$1$-এর অনুক্রমগুলির সেট; $R\sigma\sigma'$ তখনই এবং কেবল তখনই, যখন $\sigma' =
   \sigma 0$ অথবা $\sigma' = \sigma 1$; আর $V(p) = \Setabs{\sigma
     0}{\sigma \in \Bin^*}$ ও $V(q) = \Setabs{\sigma 1}{\sigma \in
     \Bin^* \setminus \{1\}}$। ছবিতে দেখা যাচ্ছে:

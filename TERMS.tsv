@@ -8,9 +8,9 @@ subformula	উপসূত্র
 sentence	বাক্য
 variable	চলরাশি
 propositional variable	বচনচল
-constant symbol	ধ্রুবক সংকেত
-predicate symbol	বিধেয় সংকেত
-function symbol	অপেক্ষক সংকেত
+constant symbol	ধ্রুবক প্রতীক
+predicate symbol	বিধেয় প্রতীক
+function symbol	অপেক্ষক প্রতীক
 logical operator	যৌক্তিক অপারেটর
 main operator	প্রধান অপারেটর
 free for	মুক্তভাবে প্রতিস্থাপনযোগ্য
@@ -127,7 +127,7 @@ apply a rule backwards	বিধি উল্টো দিকে প্রয়
 approximation	আসন্নমান
 arbitrarily large finite models	ইচ্ছামতো বড় সসীম মডেল
 arbitrary intersection	যেকোনো সংগ্রহের ছেদ
-arbitrary union	নির্বিচার সংযোগ
+arbitrary union	যেকোনো সংযোগ
 argument (function)	আর্গুমেন্ট
 argument (logical)	যুক্তি
 arithmetic product	গুণফল
@@ -255,11 +255,11 @@ closed under subformulas	উপসূত্রের অধীনে বদ্�
 closed/open branch	বদ্ধ শাখা/উন্মুক্ত শাখা
 closest possible world	নিকটতম সম্ভাব্য জগৎ
 closure	আবরণ
-closure under entailment	অনুগমনের অধীনে আবদ্ধ
+closure under entailment	অনুসৃতির অধীনে বদ্ধতা
 closure under primitive recursion	আদিম পুনরাবৃত্তির অধীনে বদ্ধতা
 coarsest filtration	সবচেয়ে স্থূল ফিল্ট্রেশন
-code	সংকেত
-code set	সংকেতের সেট
+code	কোড
+code set	কোডের সেট
 codomain	সহসংজ্ঞাক্ষেত্র
 cofinal	সহশেষী
 cofinal with a set	সেটের সঙ্গে সহশেষী
@@ -303,7 +303,7 @@ computable relation	গণনাযোগ্য সম্পর্ক
 computable separation	গণনাযোগ্য পৃথকীকরণ
 computable set	গণনাযোগ্য সেট
 computably inseparable	গণনাযোগ্যভাবে অপৃথকযোগ্য
-computation code	গণনার সংকেত
+computation code	গণনার কোড
 computation record	গণনার নথি
 computation sequence	গণনা-অনুক্রম
 computational complexity	গণনামূলক জটিলতা
@@ -388,13 +388,13 @@ de bruijn term	দ্য ব্রুইন পদ
 decidability	নির্ণেয়তা
 decidable relation	নির্ণেয় সম্পর্ক
 decision problem	সিদ্ধান্ত সমস্যা
-decode	সংকেতোদ্ধার
+decode	ডিকোড করা
 dedekind algebra	ডেডেকিন্ড বীজগঠন
 dedekind cut	ডেডেকিন্ড কর্তন
 dedekind infinite	ডেডেকিন্ড-অসীম
 dedekind-infinite	ডেডেকিন্ড-অসীম
 dedekind-infinite set	ডেডেকিন্ড-অসীম সেট
-deduction theorem	নিঃসরণ উপপাদ্য
+deduction theorem	নিষ্পাদন উপপাদ্য
 deductive closure	নিষ্পাদনের অধীনে বদ্ধতা
 deductive system	নিষ্পাদন পদ্ধতি
 deductively closed	নিষ্পাদনের অধীনে বদ্ধ
@@ -404,7 +404,7 @@ definability	সংজ্ঞেয়তা
 definable	সংজ্ঞেয়
 definable subset	সংজ্ঞেয় উপসেট
 defined	সংজ্ঞায়িত
-defined symbol	সংজ্ঞায়িত সংকেত
+defined symbol	সংজ্ঞায়িত প্রতীক
 definiendum	সংজ্ঞেয় পদ
 definiens	সংজ্ঞাদায়ী অংশ
 definition	সংজ্ঞা
@@ -476,13 +476,13 @@ empty	শূন্য
 empty relation	শূন্য সম্পর্ক
 empty sequence	শূন্য অনুক্রম
 empty type	শূন্য টাইপ
-encode	সংকেতায়ন
-encode/code/decode	সংকেতায়ন/সংকেত/সংকেতোদ্ধার
+encode	কোড করা
+encode/code/decode	কোড করা/কোড/ডিকোড করা
 end marker	শেষ-চিহ্ন
 end-formula	অন্তিম সূত্র
 end-sequent	অন্তিম সিকোয়েন্ট
 endpoint	অন্তবিন্দু
-entailment	অনুসিদ্ধান্ত
+entailment	অনুসৃতি
 enumerable model	গণনীয় মডেল
 enumerable/countable	তালিকায়নযোগ্য/গণনীয়
 enumerate turing machines	টুরিং যন্ত্র তালিকায়িত করে
@@ -710,8 +710,8 @@ integer	পূর্ণসংখ্যা
 integer division	পূর্ণসংখ্যা ভাগ
 intended semantics	অভিপ্রেত অর্থতত্ত্ব
 intended structure	অভিপ্রেত গঠন
-intensional logic	অভিপ্রায়গত যুক্তিবিদ্যা
-intensional/extensional logic	অভিপ্রায়গত যুক্তিবিদ্যা/ব্যাপ্তিগত যুক্তিবিদ্যা
+intensional logic	জাত্যর্থগত যুক্তিবিদ্যা
+intensional/extensional logic	জাত্যর্থগত যুক্তিবিদ্যা/ব্যাপ্তিগত যুক্তিবিদ্যা
 interior	অভ্যন্তর
 interpolant	ইন্টারপোল্যান্ট
 interpretation	ব্যাখ্যা
@@ -752,7 +752,7 @@ lambda definability	ল্যাম্বডা-সংজ্ঞেয়তা
 lambda definable	ল্যাম্বডা-সংজ্ঞেয়
 lambda define	ল্যাম্বডা-সংজ্ঞায়িত
 lambda defined	ল্যাম্বডা-সংজ্ঞায়িত
-lambda notation	ল্যাম্বডা-লিপি
+lambda notation	ল্যাম্বডা-সংকেতলিপি
 lambda term	ল্যাম্বডা পদ
 lambda-term	ল্যাম্বডা পদ
 last rule	শেষ বিধি
@@ -787,7 +787,7 @@ logic of nonsense	অর্থহীনতার যুক্তিবিদ্�
 logic of paradox	কূটাভাসের যুক্তিবিদ্যা
 logical connective	যৌক্তিক সংযোজক
 logical rule	যৌক্তিক বিধি
-logicism	যুক্তিবাদ
+logicism	যুক্তিবিদ্যাবাদ
 loop forever	চিরকাল চক্রাকারে চলে
 lower sequent	নিচের সিকোয়েন্ট
 löb theorem	ল্যোবের উপপাদ্য
@@ -839,10 +839,10 @@ model	মডেল
 model theory	মডেল তত্ত্ব
 modus ponens	মোডাস পোনেন্স
 monadic second-order quantification	একপদী দ্বিতীয়-ক্রমের পরিমাণায়ন
-monotone decreasing	একঘেয়ে হ্রাসমান
-monotone increasing/decreasing	একঘেয়ে বর্ধমান/একঘেয়ে হ্রাসমান
-monotonic	একঘেয়ে
-monotonicity	একঘেয়েতা
+monotone decreasing	একদিষ্ট হ্রাসমান
+monotone increasing/decreasing	একদিষ্ট বর্ধমান/একদিষ্ট হ্রাসমান
+monotonic	একদিষ্ট
+monotonicity	একদিষ্টতা
 mover machine	স্থানান্তরক যন্ত্র
 multi-agent epistemic logic	বহু-কর্তা জ্ঞানতাত্ত্বিক যুক্তিবিদ্যা
 multiple abstraction	একাধিক চলরাশির উপর বিমূর্তন
@@ -852,8 +852,8 @@ multiplicity	পুনরাবৃত্তি-সংখ্যা
 multiset	বহুসেট
 n-sided initial sequent	$n$-পাশবিশিষ্ট প্রারম্ভিক সিকোয়েন্ট
 n-sided sequent calculus	$n$-পাশবিশিষ্ট সিকোয়েন্ট কলন
-naive comprehension scheme	অনানুষ্ঠানিক ধর্মনির্দেশে সেট-গঠন ছক
-naive set theory	অনানুষ্ঠানিক সেটতত্ত্ব
+naive comprehension scheme	সরল ধর্মনির্দেশে সেট গঠনের ছক
+naive set theory	সরল সেটতত্ত্ব
 natural deduction	স্বাভাবিক নিষ্পাদন
 natural strategy	স্বাভাবিক কৌশল
 necessarily true	আবশ্যিকভাবে সত্য
@@ -886,9 +886,9 @@ nondeterministic	অনির্ধারণবাদী
 nondeterministic turing machine	অনির্ধারণবাদী টুরিং যন্ত্র
 nonenumerable	অতালিকায়নযোগ্য
 nonenumerable structure	অতালিকায়নযোগ্য গঠন
-nonlogical symbol	যুক্তিবহির্ভূত সংকেত
+nonlogical symbol	যুক্তিবহির্ভূত প্রতীক
 nonmeasurable	অপরিমাপযোগ্য
-nonmonotonic logic	অ-একঘেয়ে যুক্তিবিদ্যা
+nonmonotonic logic	অ-একদিষ্ট যুক্তিবিদ্যা
 nonstandard	অমানক
 nonstandard element	অমানক উপাদান
 nonstandard model	অমানক মডেল
@@ -904,7 +904,7 @@ normal proof	স্বাভাবিক প্রমাণ
 normalization	স্বাভাবিকীকরণ
 normalization property	স্বাভাবিকীকরণ ধর্ম
 normalization theorem	স্বাভাবিকীকরণ উপপাদ্য
-notational convention	সাংকেতিক প্রথা
+notational convention	সংকেতলিপির রীতি
 numeral	সংখ্যাপদ
 object variable	বস্তু-চলরাশি
 occurrence	সংঘটন
@@ -995,8 +995,8 @@ primitive recursive definition	আদিম পুনরাবৃত্তির
 primitive recursive function	আদিম পুনরাবৃত্ত অপেক্ষক
 primitive recursive notation	আদিম পুনরাবৃত্ত সংকেতলিপি
 primitive recursive relation	আদিম পুনরাবৃত্ত সম্পর্ক
-primitive symbol	মৌলিক সংকেত
-primitive/defined symbol	মৌলিক সংকেত/সংজ্ঞায়িত সংকেত
+primitive symbol	মৌলিক প্রতীক
+primitive/defined symbol	মৌলিক প্রতীক/সংজ্ঞায়িত প্রতীক
 principal formula	প্রধান সূত্র
 principle of explosion	বিস্ফোরণ নীতি
 probabilistic logic	সম্ভাবনামূলক যুক্তিবিদ্যা
@@ -1164,8 +1164,8 @@ self-halting set	স্ব-থামা সেট
 self-membered	নিজের উপাদান
 self-reference	আত্মউল্লেখ
 semantic	অর্থগত
-semantic deduction theorem	অর্থগত নিঃসরণ উপপাদ্য
-semantic entailment	অর্থগত অনুসিদ্ধান্ত
+semantic deduction theorem	অর্থগত নিষ্পাদন উপপাদ্য
+semantic entailment	অর্থগত অনুসৃতি
 semantics	অর্থতত্ত্ব
 semi-decidable	অর্ধ-নির্ণেয়
 separation	পৃথকীকরণ
@@ -1173,7 +1173,7 @@ separation instance	পৃথকীকরণ-দৃষ্টান্ত
 separation principle	পৃথকীকরণ নীতি
 separation scheme	পৃথকীকরণ ছক
 sequence	অনুক্রম
-sequence code	অনুক্রমের সংকেত
+sequence code	অনুক্রমের কোড
 sequence concatenation	অনুক্রমের সংযুক্তি
 sequent	সিকোয়েন্ট
 sequent calculus	সিকোয়েন্ট কলন
@@ -1267,13 +1267,13 @@ sunzi theorem	সুন্ৎসির উপপাদ্য
 supernice term	অতিসুগঠিত পদ
 surjective/surjection	সমাপতিত/সমাপতিত অপেক্ষক
 surrogate for the natural numbers	স্বাভাবিক সংখ্যার প্রতিস্থাপক
-symbol code	প্রতীক-সংকেত
+symbol code	প্রতীক-কোড
 symmetric	প্রতিসম
 symmetry	প্রতিসাম্য
 symmetry and transitivity	প্রতিসাম্য ও পরিযায়িতা
 syntactic	সংকেতবিন্যাসগত
 syntactic counterpart	সংকেতবিন্যাসগত প্রতিরূপ
-syntactic deduction theorem	নিঃসরণ উপপাদ্য
+syntactic deduction theorem	নিষ্পাদন উপপাদ্য
 syntactic identity	সংকেতবিন্যাসগত অভিন্নতা
 syntactical	সংকেতবিন্যাসগত
 syntax	সংকেতবিন্যাস
@@ -1445,4 +1445,9 @@ Stages-keep-going	পর্যায়গুলি চলতে থাকে
 Stages-hit-infinity	পর্যায়গুলি অসীমতায় পৌঁছয়
 Stages-are-inexhaustible	পর্যায়গুলি নিঃশেষ করা যায় না
 Stages-are-super-cofinal	সেট দ্বারা সূচিত প্রতিটি পর্যায়-পরিবারের পরে একটি পর্যায় আছে
-exercise.	অনুশীলন।
+exercise.	অনুশীলনী।
+notation	সংকেতলিপি
+symbol	প্রতীক
+coding	কোডিং
+consequence	অনুসৃতি
+intuitive	স্বজ্ঞাগত

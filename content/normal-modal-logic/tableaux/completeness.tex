@@ -29,18 +29,18 @@
 \end{explain}
 
 \begin{defn}
-  !!a{tableau}-র একটি শাখাকে পূর্ণ বলি, যদি প্রযোজ্য বিধির
+  !!a{tableau}-র একটি শাখাকে পূর্ণ বলি, যদি কোনো বিধি প্রয়োগ করা যায় এমন
   পূর্বসূচিযুক্ত !!{formula} $\sFmla{S}{!A}[\sigma]$
-  শাখায় থাকলে
+  শাখায় থাকলেই
   নিম্নলিখিত সূত্রগুলিও শাখায় থাকে:
   \begin{enumerate}
     \item বচনমূলক স্তূপীকরণ-বিধির ক্ষেত্রে সংশ্লিষ্ট
       সিদ্ধান্তের সব পূর্বসূচিযুক্ত !!{formula}s;
     \item বচনমূলক শাখা-বিভাজন বিধির ক্ষেত্রে সংশ্লিষ্ট
       সিদ্ধান্তের !!{formula}s-এর একটি;
-    \item নতুন পূর্বসূচি-প্রয়োজনীয় মোডাল বিধির ক্ষেত্রে অন্তত
+    \item নতুন পূর্বসূচি প্রয়োজন হয় এমন মোডাল বিধির ক্ষেত্রে অন্তত
       একটি সম্ভাব্য সিদ্ধান্ত;
-    \item ব্যবহৃত পূর্বসূচি-প্রয়োজনীয় মোডাল বিধির ক্ষেত্রে
+    \item ব্যবহৃত পূর্বসূচি প্রয়োজন হয় এমন মোডাল বিধির ক্ষেত্রে
       শাখায় উপস্থিত প্রত্যেক পূর্বসূচির জন্য
       সংশ্লিষ্ট সিদ্ধান্ত।
   \end{enumerate}
@@ -101,7 +101,7 @@ $\sFmla{\True}{!C}[\sigma]$ অন্তত একটি থাকে।
 আর তাতে উপস্থিত পূর্বসূচিগুলির সেট $P(\Delta)$ ধরি।
 
 $\mModel{M(\Delta)} = \tuple{P(\Delta), R, V}$ মডেলটি
-নির্ধারণ করি। এর জগৎগুলি $\Delta$-তে উপস্থিত পূর্বসূচি;
+সংজ্ঞায়িত করি। এর জগৎগুলি $\Delta$-তে উপস্থিত পূর্বসূচি;
 অভিগম্যতা-সম্পর্কটি:
 \[
 R\sigma\sigma' \quad \text{যদি এবং কেবল যদি} \quad
@@ -111,7 +111,7 @@ R\sigma\sigma' \quad \text{যদি এবং কেবল যদি} \quad
 \[
 V(p) = \Setabs{\sigma}{\sFmla{\True}{p}[\sigma] \in \Delta}.
 \]
-$!A$-এর গঠনের উপর আরোহের সাহায্যে দেখাব,
+$!A$-এর উপর আরোহের সাহায্যে দেখাব,
 $\sFmla{\True}{!A}[\sigma] \in \Delta$ হলে
 $\mSat{M(\Delta)}{!A}[\sigma]$, আর
 $\sFmla{\False}{!A}[\sigma] \in \Delta$ হলে
@@ -120,30 +120,30 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
 \begin{enumerate}
   \item \indcase{!A}{p}{$\sFmla{\True}{\indfrm}[\sigma] \in \Delta$
     হলে $V$-এর সংজ্ঞা অনুসারে $\sigma \in V(p)$; তাই
-    $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
+    $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
     $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
     $\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$,
     নইলে শাখাটি বদ্ধ হতো। অতএব $\sigma \notin V(p)$ এবং
     $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
-  \item \indcase{!A}{\lnot !B}{\iftag{probNot}{অনুশীলন।}{
+  \item \indcase{!A}{\lnot !B}{\iftag{probNot}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\False}{!B}[\sigma] \in \Delta$।
       আরোহের অনুমানে $\mSat/{M(\Delta)}{!B}[\sigma]$; তাই
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$।
       আরোহের অনুমানে $\mSat{M(\Delta)}{!B}[\sigma]$; তাই
-      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{অনুশীলন।}{
+      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
+  \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$
       এবং $\sFmla{\True}{!C}[\sigma] \in \Delta$।
       আরোহের অনুমানে
       $\mSat{M(\Delta)}{!B}[\sigma]$ এবং
       $\mSat{M(\Delta)}{!C}[\sigma]$। তাই
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে
@@ -151,14 +151,14 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sFmla{\False}{!C}[\sigma] \in \Delta$। আরোহের অনুমানে
       $\mSat/{M(\Delta)}{!B}[\sigma]$ অথবা
       $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
-      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{অনুশীলন।}{
+      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
+  \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$
       অথবা $\sFmla{\True}{!C}[\sigma] \in \Delta$।
       আরোহের অনুমানে $\mSat{M(\Delta)}{!B}[\sigma]$
       অথবা $\mSat{M(\Delta)}{!C}[\sigma]$। তাই
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\False}{!B}[\sigma] \in \Delta$
@@ -166,14 +166,14 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       আরোহের অনুমানে $\mSat/{M(\Delta)}{!B}[\sigma]$
       এবং
       $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
-      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{অনুশীলন।}{
+      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
+  \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\False}{!B}[\sigma] \in \Delta$
       অথবা $\sFmla{\True}{!C}[\sigma] \in \Delta$।
       আরোহের অনুমানে $\mSat/{M(\Delta)}{!B}[\sigma]$
       অথবা $\mSat{M(\Delta)}{!C}[\sigma]$। তাই
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$
@@ -181,8 +181,8 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       আরোহের অনুমানে $\mSat{M(\Delta)}{!B}[\sigma]$
       এবং
       $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
-      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{\Box !B}{\iftag{probBox}{অনুশীলন।}{
+      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
+  \item \indcase{!A}{\Box !B}{\iftag{probBox}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে শাখায় ব্যবহৃত প্রত্যেক $\sigma.n$-এর
       জন্য $\sFmla{\True}{!B}[\sigma.n] \in \Delta$।
@@ -190,7 +190,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sigma' \in P(\Delta)$-র জন্যও তাই।
       আরোহের অনুমানে $R\sigma\sigma'$ মেনে চলা প্রত্যেক $\sigma'$-তে
       $\mSat{M(\Delta)}{!B}[\sigma']$। অতএব
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে কোনো $\sigma.n$-এর জন্য
@@ -199,8 +199,8 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       যেহেতু $R\sigma(\sigma.n)$, এমন একটি
       $\sigma'$ আছে যার জন্য
       $\mSat/{M(\Delta)}{!B}[\sigma']$। তাই
-      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{অনুশীলন।}{
+      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
+  \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে কোনো $\sigma.n$-এর জন্য
       $\sFmla{\True}{!B}[\sigma.n] \in \Delta$।
@@ -208,7 +208,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       যেহেতু $R\sigma(\sigma.n)$, এমন একটি
       $\sigma'$ আছে যার জন্য
       $\mSat{M(\Delta)}{!B}[\sigma']$। তাই
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে শাখায় ব্যবহৃত প্রত্যেক $\sigma.n$-এর
@@ -217,7 +217,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sigma' \in P(\Delta)$-র জন্যও তাই।
       আরোহের অনুমানে $R\sigma\sigma'$ মেনে চলা প্রত্যেক $\sigma'$-তে
       $\mSat/{M(\Delta)}{!B}[\sigma']$। অতএব
-      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
+      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
 \end{enumerate}
 যেহেতু $\Gamma \subseteq \Delta$, তাই $\mSat{M(\Delta)}{\Gamma}$।
 \end{proof}

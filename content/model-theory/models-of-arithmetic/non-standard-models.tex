@@ -10,14 +10,12 @@
 \section{অমানক মডেল}
 
 \begin{explain}
-$\Lang{L_A}$-এর কোনো !!a{structure}, $\Struct{N}$-এর সমরূপ হলে তাকে
-মানক বলি। কোনো !!a{structure}, $\Struct{N}$-এর সমরূপ না হলে তাকে
+$\Lang{L_A}$-এর কোনো !!a{structure} $\Struct{N}$-এর সমরূপ হলে তাকে মানক বলি। কোনো !!a{structure} $\Struct{N}$-এর সমরূপ না হলে তাকে
 অমানক বলা হয়।
 \end{explain}
 
 \begin{defn}
-$\Lang{L_A}$-এর কোনো !!{structure}~$\Struct{M}$, $\Struct{N}$-এর
-সমরূপ না হলে \emph{অমানক}। যেসব !!{element}s~$x \in \Domain{M}$ কোনো
+$\Lang{L_A}$-এর কোনো !!{structure}~$\Struct{M}$ যদি $\Struct{N}$-এর সমরূপ না হয়, তবে সেটি \emph{অমানক}। যেসব !!{element}s~$x \in \Domain{M}$ কোনো
 $n \in \Nat$-এর জন্য $\Value{\num{n}}{M}$-এর সমান, তাদের
 $\Struct{M}$-এর \emph{মানক সংখ্যা}; আর যেগুলি তা নয়, তাদের
 \emph{অমানক সংখ্যা} বলা হয়।
@@ -39,14 +37,13 @@ $\Lang{L_A}$-এর কোনো !!a{structure}~$\Struct{M}$-এ অমানক
 ধরা যাক তা নয়; অর্থাৎ $\Struct{M}$ মানক, অথচ তাতে একটি অমানক
 সংখ্যা~$x$ আছে। $g\colon \Nat \to \Domain{M}$ একটি সমরূপতা হোক।
 $n$-এর উপর আরোহ দিয়ে সহজেই দেখা যায়,
-$g(\Value{\num{n}}{N})=\Value{\num{n}}{M}$। অন্য কথায়, $g$,
-$\Struct{N}$-এর মানক সংখ্যাগুলিকে $\Struct{M}$-এর মানক সংখ্যায় পাঠায়।
+$g(\Value{\num{n}}{N})=\Value{\num{n}}{M}$। অন্য কথায়, $\Struct{N}$-এর মানক সংখ্যাগুলিকে $g$ পাঠায় $\Struct{M}$-এর মানক সংখ্যায়।
 $\Struct{M}$-এ কোনো অমানক সংখ্যা থাকলে $g$ !!{surjective} হতে পারে না;
 এটি পূর্বধারণার বিরোধী।
 \end{proof}
 
 \begin{prob}
-মনে করো, $\Th{Q}$-তে নিচের স্বতঃসিদ্ধগুলি আছে:
+স্মরণ করো, $\Th{Q}$-তে নিচের স্বতঃসিদ্ধগুলি আছে:
 \begin{align*}
 & \lforall[x][\lforall[y][(\eq[x'][y'] \lif \eq[x][y])]] \tag{$!Q_1$}\\
 & \lforall[x][\eq/[\Obj 0][x']] \tag{$!Q_2$}\\
@@ -65,7 +62,7 @@ $\Assign{\prime}{M_i}$ নির্দিষ্ট করতে হবে।
 
 \begin{explain}
 $\Lang{L_A}$-এর অমানক !!{structure}s নির্দিষ্ট করা যথেষ্ট সহজ। যেমন,
-!!{domain}~$\Int$-সহ গঠনটি নিয়ে সব যুক্তিবহির্ভূত সংকেতকে প্রচলিত উপায়ে
+!!{domain}~$\Int$-সহ গঠনটি নিয়ে সব যুক্তিবহির্ভূত প্রতীককে প্রচলিত উপায়ে
 ব্যাখ্যা করো। ঋণাত্মক সংখ্যাগুলি কোনো~$n$-এর জন্য $\num{n}$-এর মান নয়
 বলে এই গঠন অমানক। অবশ্য এটি এই অর্থে পাটিগণিতের \emph{মডেল} হবে না যে,
 $\Struct{N}$-এর মতো একই বাক্যগুলি সত্য করে। যেমন,
@@ -74,7 +71,7 @@ $\lforall[x][\eq/[x'][\Obj{0}]]$ মিথ্যা। তবু সংহতি
 \end{explain}
 
 \begin{prop}
-$\Th{TA}=\Setabs{!A}{\Sat{N}{!A}}$, $\Struct{N}$-এর তত্ত্ব হোক।
+ধরি, $\Th{TA}=\Setabs{!A}{\Sat{N}{!A}}$ হলো $\Struct{N}$-এর তত্ত্ব।
 $\Th{TA}$-র একটি !!a{enumerable} অমানক মডেল আছে।
 \end{prop}
 
@@ -85,8 +82,7 @@ $\Th{TA}$-র একটি !!a{enumerable} অমানক মডেল আছ�
 \Gamma = \Th{TA} \cup \{\eq/[c][\num{0}], \eq/[c][\num{1}],
 \eq/[c][\num{2}], \dots\}
 \]
-$\Gamma$-র যেকোনো মডেল~$\Struct{M^c}$-এ $x=\Assign{c}{M}$ এমন একটি
-!!a{element} হবে, যা অমানক; কারণ সব $n \in \Nat$-এর জন্য
+$\Gamma$-র যেকোনো মডেল~$\Struct{M^c}$-এ এমন একটি !!a{element} $x=\Assign{c}{M}$ থাকবে, যা অমানক; কারণ সব $n \in \Nat$-এর জন্য
 $x \neq \Value{\num{n}}{M}$। আবার স্পষ্টতই
 $\Sat{M^c}{\Th{TA}}$, কারণ $\Th{TA} \subseteq \Gamma$। কেবল~$c$-কে
 ভুলে গিয়ে $\Struct{M^c}$-কে $\Lang{L_A}$-এর !!a{structure}

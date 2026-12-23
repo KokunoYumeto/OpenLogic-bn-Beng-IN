@@ -20,11 +20,10 @@
 \begin{enumerate}
 \item প্রত্যেক !!{derivable}~$!A$ \iftag{FOL}{বৈধ}{সর্বতঃসত্য};
 \item কোনো !!a{sentence} অন্য কয়েকটি থেকে !!{derivable} হলে সেটি
-  তাদের অনুসিদ্ধান্তও;
+  তাদের অনুসৃতিও;
 \item !!{sentence}s-এর কোনো সেট অসঙ্গত হলে সেটি অপরিতৃপ্তিযোগ্য।
 \end{enumerate}
-এগুলি কোনো !!a{derivation} পদ্ধতির গুরুত্বপূর্ণ ধর্ম। এগুলির একটিও সত্য
-না হলে !!{derivation} পদ্ধতিটি ত্রুটিপূর্ণ---সেটি অতিরিক্ত জিনিস
+এগুলি কোনো !!a{derivation} পদ্ধতির গুরুত্বপূর্ণ ধর্ম। এগুলির কোনো একটি সত্য না হলেই !!{derivation} পদ্ধতিটি ত্রুটিপূর্ণ---সেটি অতিরিক্ত জিনিস
 !!{derive} করতে পারবে। তাই কোনো !!{derivation} পদ্ধতির বিশুদ্ধতা
 প্রতিষ্ঠা করা অত্যন্ত জরুরি।
 
@@ -87,9 +86,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   \end{prooftree}
   আরোহের অনুমান অনুসারে $\Gamma \Sequent \Delta$ বৈধ। অর্থাৎ প্রত্যেক
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}-এর
-  জন্য হয় এমন কোনো $!C \in \Gamma$ আছে যেন
+  জন্য হয় এমন কোনো $!C \in \Gamma$ আছে যাতে
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, নয়তো এমন কোনো $!C \in
-  \Delta$ আছে যেন $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$।
+  \Delta$ আছে যাতে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$।
 
   কোনো $!C \in \Gamma$-র জন্য $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$
   হলে $!C \in \Theta$-ও বটে, কারণ $\Theta = !A, \Gamma$; তাই কোনো
@@ -117,13 +116,13 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। আমরা দেখাতে চাই $\Theta
   \Sequent \Xi$-ও বৈধ। কোনো \iftag{FOL}{$\Struct{M}$ নামের
     !!a{structure}}{$\pAssign{v}$ নামের !!a{valuation}} নিই। (a) সত্য
-  হলে এমন $!C \in \Gamma$ আছে যেন
+  হলে এমন $!C \in \Gamma$ আছে যাতে
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$; আবার $!C \in \Theta$-ও।
-  (b) সত্য হলে এমন $!C \in \Delta$ আছে যেন
+  (b) সত্য হলে এমন $!C \in \Delta$ আছে যাতে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$; আবার $!C \in \Xi$-ও। শেষে,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ হলে
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$। যেহেতু
-  $\lnot !A \in \Theta$, তাই এমন $!C \in \Theta$ আছে যেন
+  $\lnot !A \in \Theta$, তাই এমন $!C \in \Theta$ আছে যাতে
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$। অতএব $\Theta
   \Sequent \Xi$ বৈধ।
 \item শেষ অনুমানটি \RightR{\lnot}: অনুশীলনী।
@@ -145,10 +144,10 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   নয়তো (c) কোনো $!C \in \Delta$-র জন্য
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$। (a)-তে
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \land !B}$, তাই এমন
-  $!C \in \Theta$ (অর্থাৎ $!A \land !B$) আছে যেন
+  $!C \in \Theta$ (অর্থাৎ $!A \land !B$) আছে যাতে
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$। (b)-তে এমন
-  $!C \in \Gamma$ আছে যেন $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$,
-  আর $!C \in \Theta$-ও। (c)-তে এমন $!C \in \Delta$ আছে যেন
+  $!C \in \Gamma$ আছে যাতে $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$,
+  আর $!C \in \Theta$-ও। (c)-তে এমন $!C \in \Delta$ আছে যাতে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, আর $\Xi = \Delta$ বলে
   $!C \in \Xi$-ও। ফলে প্রত্যেক ক্ষেত্রেই
   \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} সিকোয়েন্ট
@@ -174,8 +173,8 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   নয়তো (c) কোনো $!C \in \Delta$-র জন্য
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$। (a)-তে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$। (b)-তে এমন
-  $!C \in \Gamma$ আছে যেন $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$।
-  (c)-তে এমন $!C \in \Delta$ আছে যেন
+  $!C \in \Gamma$ আছে যাতে $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$।
+  (c)-তে এমন $!C \in \Delta$ আছে যাতে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$। ফলে প্রত্যেক ক্ষেত্রেই
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} সিকোয়েন্ট
   $\Gamma \Sequent \Delta, !A \lor !B$, অর্থাৎ $\Theta \Sequent \Xi$,
@@ -189,8 +188,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\Gamma \fCenter \Delta, !A \lif !B$
   \end{prooftree}
-  দিয়ে। আবার আরোহের অনুমান বলে পূর্বধারণাটি বৈধ; সিদ্ধান্তটিও বৈধ তা
-  দেখাতে হবে। কোনো যথেচ্ছ
+  দিয়ে। আবারও আরোহের অনুমান অনুসারে পূর্বধারণাটি বৈধ; সিদ্ধান্তটিও যে বৈধ, তা দেখাতে চাই। কোনো যথেচ্ছ
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} নিই। $!A, \Gamma
   \Sequent \Delta, !B$ বৈধ বলে নিচের অন্তত একটি ক্ষেত্র ঘটে: (a)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, (b)
@@ -198,16 +196,15 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   জন্য $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, অথবা (d) কোনো
   $!C \in \Delta$-র জন্য $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$।
   (a) ও (b)-তে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$; তাই
-  এমন $!C \in \Delta, !A \lif !B$ আছে যেন
+  এমন $!C \in \Delta, !A \lif !B$ আছে যাতে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$। (c)-তে কোনো $!C \in
   \Gamma$-র জন্য $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$। (d)-তে
   কোনো $!C \in \Delta$-র জন্য $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$।
-  প্রত্যেক ক্ষেত্রেই \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
-  $\Gamma \Sequent \Delta, !A \lif !B$, অর্থাৎ $\Theta \Sequent \Xi$, পরিতৃপ্ত করে। যেহেতু
+  প্রত্যেক ক্ষেত্রেই \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} সিকোয়েন্ট $\Gamma \Sequent \Delta, !A \lif !B$, অর্থাৎ $\Theta \Sequent \Xi$, পরিতৃপ্ত করে। যেহেতু
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} যথেচ্ছ ছিল,
   $\Theta \Sequent \Xi$ বৈধ। \iftag{FOL}{%
 \item শেষ অনুমানটি \LeftR{\lforall}। তখন এমন কোনো !!a{formula}~$!A(x)$
-  এবং বদ্ধ পদ~$t$ আছে, যেন~$\pi$ শেষ হয়
+  এবং বদ্ধ পদ~$t$ আছে, যাতে~$\pi$ শেষ হয়
   \begin{prooftree}
     \AxiomC{}
     \Deduce$!A(t), \Gamma \fCenter \Delta$
@@ -227,7 +224,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, অর্থাৎ $\Theta \Sequent \Xi$, বৈধ।
 \item শেষ অনুমানটি \RightR{\lexists}: অনুশীলনী।
 \item শেষ অনুমানটি \RightR{\lforall}। তখন এমন কোনো
-  !!a{formula}~$!A(x)$ এবং কোনো !!a{constant}~$a$ আছে, যেন~$\pi$ শেষ হয়
+  !!a{formula}~$!A(x)$ এবং কোনো !!a{constant}~$a$ আছে, যাতে~$\pi$ শেষ হয়
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A(a)$
@@ -251,18 +248,15 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   যথেষ্ট। তাই কোনো যথেচ্ছ চলরাশি-আরোপ~$s$ নিই। এমন একটি
   গঠন~$\Struct{M'}$ বিবেচনা করি যা~$\Struct{M}$-এর মতোই, শুধু
   $\Assign{a}{M'} = s(x)$। \olref[syn][ext]{cor:extensionality-sent}
-  অনুসারে যেকোনো $!C \in \Gamma$-র জন্য $\Sat{M'}{!C}$, কারণ~$a$
-  $\Gamma$-তে নেই; আর যেকোনো $!C \in \Delta$-র জন্য
+  অনুসারে যেকোনো $!C \in \Gamma$-র জন্য $\Sat{M'}{!C}$, কারণ $\Gamma$-তে~$a$ নেই; আর যেকোনো $!C \in \Delta$-র জন্য
   $\Sat/{M'}{!C}$। কিন্তু পূর্বধারণাটি বৈধ, তাই $\Sat{M'}{!A(a)}$।
   \olref[syn][ass]{prop:sentence-sat-true} অনুসারে
-  $\Sat{M'}{!A(a)}[s]$, কারণ $!A(a)$ একটি বাক্য। এখন
-  $s(x) = \Value{a}{M'}[s]$, কারণ $\Struct{M'}$-কে এভাবেই সংজ্ঞায়িত
-  করেছি; সুতরাং $\varAssign{s}{s}{x}$। তাই
+  $\Sat{M'}{!A(a)}[s]$, কারণ $!A(a)$ একটি বাক্য। এখন $\varAssign{s}{s}{x}$ এবং $s(x) = \Value{a}{M'}[s]$, কারণ $\Struct{M'}$-কে এভাবেই সংজ্ঞায়িত করেছি। তাই
   \olref[syn][ext]{prop:ext-formulas} প্রযোজ্য এবং পাই
   $\Sat{M'}{!A(x)}[s]$। যেহেতু~$a$ ধ্রুবকটি~$!A(x)$-এ নেই,
   \olref[syn][ext]{prop:extensionality} থেকে $\Sat{M}{!A(x)}[s]$।
   $s$ যথেচ্ছ ছিল বলে প্রত্যেক চলরাশি-আরোপের জন্য
-  $\Sat{M}{!A(x)}[s]$ প্রমাণ সম্পূর্ণ হলো।
+  $\Sat{M}{!A(x)}[s]$-এর প্রমাণ সম্পূর্ণ হলো।
 \item শেষ অনুমানটি \LeftR{\lexists}: অনুশীলনী।
 }{}
 \end{enumerate}
@@ -317,16 +311,13 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   \end{prooftree}
   দিয়ে। আবার কোনো
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-  নিই এবং ধরি \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
-  $\Gamma, \Pi \Sequent \Delta, \Lambda$ পরিতৃপ্ত করে না। দেখাতে হবে
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$। যেহেতু
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma, \Pi \Sequent
-  \Delta, \Lambda$ পরিতৃপ্ত করে না, তাই সেটি $\Gamma \Sequent
+  নিই এবং ধরি \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} সিকোয়েন্ট $\Gamma, \Pi \Sequent \Delta, \Lambda$ পরিতৃপ্ত করে না। দেখাতে হবে
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$। যেহেতু \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} সিকোয়েন্ট $\Gamma, \Pi \Sequent \Delta, \Lambda$ পরিতৃপ্ত করে না, তাই সেটি $\Gamma \Sequent
   \Delta$ বা $\Pi \Sequent \Lambda$---কোনোটিই পরিতৃপ্ত করে না। আবার
   $\Gamma \Sequent \Delta, !A$ বৈধ, তাই
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। $!B, \Pi \Sequent \Lambda$
   বৈধ, তাই $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$। অতএব
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$, যা-ই দেখাতে চেয়েছিলাম।
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$, আর এটিই দেখাতে চেয়েছিলাম।
 \end{enumerate}
 \end{proof}
 
@@ -368,16 +359,14 @@ $\Gamma$ পরিতৃপ্তিযোগ্য হলে সেটি স�
 \end{cor}
 
 \begin{proof}
-প্রতিবিপরীত বক্তব্য প্রমাণ করি। ধরা যাক $\Gamma$ সঙ্গত নয়। তখন একটি
+প্রতিবিপরীত রূপটি প্রমাণ করি। ধরা যাক $\Gamma$ সঙ্গত নয়। তখন একটি
 সসীম $\Gamma_0 \subseteq \Gamma$ এবং $\Gamma_0 \Sequent \quad$-এর
 কোনো !!a{derivation} আছে। \olref{thm:sequent-soundness} অনুসারে
 $\Gamma_0 \Sequent \quad$ বৈধ। অর্থাৎ প্রত্যেক
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}-এর
-জন্য এমন $!C \in \Gamma_0$ আছে যেন
+জন্য এমন $!C \in \Gamma_0$ আছে যাতে
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$; আর $\Gamma_0
-\subseteq \Gamma$ বলে সেই~$!C$-ও~$\Gamma$-তে আছে। তাই কোনো
-\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}~$\Gamma$-কে পরিতৃপ্ত করে না,
-এবং $\Gamma$ পরিতৃপ্তিযোগ্য নয়।
+\subseteq \Gamma$ বলে সেই~$!C$-ও~$\Gamma$-তে আছে। তাই $\Gamma$-কে কোনো \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}-ই পরিতৃপ্ত করে না, এবং $\Gamma$ পরিতৃপ্তিযোগ্য নয়।
 \end{proof}
 
 \end{document}

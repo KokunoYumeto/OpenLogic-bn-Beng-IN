@@ -17,8 +17,7 @@
   $\eq$-বিহীন !!{sentence}s-এর কোনো সঙ্গত সেট~$\Gamma$ পরিতৃপ্তিযোগ্য।
   প্রথমে~$\Gamma$-কে একটি সঙ্গত, !!{complete} ও সম্পৃক্ত
   সেট~$\Gamma^*$-তে প্রসারিত করি। এক্ষেত্রে মডেল~$\Struct{M(\Gamma^*)}$-এর
-  সংজ্ঞা সরল: $\Lang{L'}$-এর বদ্ধ পদগুলির সেটকে আধার নিই। প্রতিটি
-  !!{constant}-কে নিজেকেই দিই, এবং আরও সাধারণভাবে নিশ্চিত করি যে প্রতিটি
+  সংজ্ঞা সরল: $\Lang{L'}$-এর বদ্ধ পদগুলির সেটকে আধার নিই। প্রতিটি !!{constant}-এর ব্যাখ্যা হিসেবে সেটিকেই নিই, এবং আরও সাধারণভাবে নিশ্চিত করি যে প্রতিটি
   বদ্ধ পদ~$t$-এর জন্য $\Value{t}{M(\Gamma^*)} = t$।
   !!{predicate}s-কে এমনভাবে বিস্তার দিই যাতে কোনো পরমাণু !!{sentence},
   $\Struct{M(\Gamma^*)}$-তে সত্য হয় যদি এবং কেবল যদি সেটি~$\Gamma^*$-তে
@@ -41,7 +40,7 @@ M(\Gamma^*)$ নিচের মতো সংজ্ঞায়িত !!{structu
 \begin{enumerate}
 \item !!{domain}~$\Domain{M(\Gamma^*)}$ হলো~$\Lang L$-এর সব বদ্ধ পদের
   সেট।
-\item কোনো !!a{constant}~$c$-এর ব্যাখ্যা নিজেই $c$:
+\item কোনো !!a{constant}~$c$-এর ব্যাখ্যা $c$ নিজেই:
   $\Assign{c}{M(\Gamma^*)} = c$।
 \item !!{function}~$f$-কে এমন অপেক্ষকটি দেওয়া হয়, যা আর্গুমেন্ট হিসেবে
   বদ্ধ পদ $t_1$, \dots, $t_n$ পেলে বদ্ধ পদ $f(t_1, \dots, t_n)$-কে মান
@@ -60,7 +59,7 @@ M(\Gamma^*)$ নিচের মতো সংজ্ঞায়িত !!{structu
 }{%
 \begin{defn}
 \ollabel{defn:termmodel}
-ধরা যাক $\Gamma^*$ হলো !!{formula}s-এর একটি পূর্ণ সঙ্গত সেট। তখন রাখি
+ধরা যাক $\Gamma^*$ হলো !!{formula}s-এর একটি পূর্ণ সঙ্গত সেট। তখন ধরি
 \[
 \pAssign v(\Gamma^*)(p) = \begin{cases}
   \True & \text{$p \in \Gamma^*$ হলে}\\
@@ -103,8 +102,7 @@ $\Value{t}{M(\Gamma^*)} = t$।
   \iftag{prvAll}{কোনো !!^a{structure}~$\Struct{M}$ সার্বিকভাবে পরিমাণিত
     !!{sentence}~$\lforall[x][!A(x)]$-এর সব দৃষ্টান্ত~$!A(t)$-কে সত্য করতে
     পারে, কিন্তু~$\lforall[x][!A(x)]$-কে সত্য না-ও করতে পারে।}{} কারণ
-  সাধারণভাবে~$\Domain{M}$-এর প্রতিটি !!{element} কোনো বদ্ধ পদের মান নয়
-  ($\Struct{M}$ আচ্ছাদিত না-ও হতে পারে)। এই কারণেই পরিতৃপ্তি-সম্পর্ককে
+  সাধারণভাবে~$\Domain{M}$-এর প্রতিটি !!{element}-ই যে কোনো না কোনো বদ্ধ পদের মান হবে, এমন নয় ($\Struct{M}$ আচ্ছাদিত না-ও হতে পারে)। এই কারণেই পরিতৃপ্তি-সম্পর্ককে
   চলরাশি-আরোপের সাহায্যে সংজ্ঞায়িত করা হয়। কিন্তু আমাদের
   পদ-মডেল~$\Struct{M(\Gamma^*)}$-এর ক্ষেত্রে তার দরকার হতো না---কারণ সেটি
   আচ্ছাদিত। পরের ফলটি ঠিক এই কথাই বলে।
@@ -128,7 +126,7 @@ $\Struct M(\Gamma^*)$-কে \olref{defn:termmodel}-এর পদ-মডেল �
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ যদি এবং কেবল যদি অন্তত একটি
     চলরাশি-আরোপ~$s$-এর জন্য $\Sat{M(\Gamma^*)}{!A(x)}[s]$। যেহেতু
     $\Domain{M(\Gamma^*)}$, $\Lang{L}$-এর বদ্ধ পদগুলি নিয়ে গঠিত, তাই
-    এটি সত্য যদি এবং কেবল যদি অন্তত একটি বদ্ধ পদ~$t$ আছে যাতে $s(x) = t$
+    এটি সত্য যদি এবং কেবল যদি এমন অন্তত একটি বদ্ধ পদ~$t$ থাকে যাতে $s(x) = t$
     এবং $\Sat{M(\Gamma^*)}{!A(x)}[s]$।
     \olref[fol][syn][ext]{prop:ext-formulas} অনুসারে, $s(x) = t$ হলে
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ যদি এবং কেবল যদি
@@ -138,8 +136,7 @@ $\Struct M(\Gamma^*)$-কে \olref{defn:termmodel}-এর পদ-মডেল �
 \tagitem{prvAll}{%
   \iftag{probAll}{অনুশীলনী।}{\olref[syn][ass]{prop:sat-quant} অনুসারে
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ যদি এবং কেবল যদি প্রতিটি
-    চলরাশি-আরোপ~$s$-এর জন্য $\Sat{M(\Gamma^*)}{!A(x)}[s]$। মনে রাখি,
-    $\Domain{M(\Gamma^*)}$, $\Lang{L}$-এর বদ্ধ পদগুলি নিয়ে গঠিত। তাই
+    চলরাশি-আরোপ~$s$-এর জন্য $\Sat{M(\Gamma^*)}{!A(x)}[s]$। স্মরণ করো, $\Domain{M(\Gamma^*)}$, $\Lang{L}$-এর বদ্ধ পদগুলি নিয়ে গঠিত। তাই
     প্রতিটি বদ্ধ পদ~$t$-এর জন্য $s(x) = t$ এমন একটি চলরাশি-আরোপ, এবং
     যেকোনো চলরাশি-আরোপের ক্ষেত্রে $s(x)$ কোনো বদ্ধ পদ~$t$।
     \olref[fol][syn][ext]{prop:ext-formulas} অনুসারে, $s(x) = t$ হলে
@@ -245,9 +242,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
       এবং কেবল যদি সব পদ~$t$-এর জন্য
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel})। আরোহের
       অনুমান অনুসারে এটি সত্য যদি এবং কেবল যদি সব পদ~$t$-এর
-      জন্য $!B(t) \in \Gamma^*$; আর \olref[hen]{prop:saturated-instances}
-      অনুসারে এটি সত্য যদি এবং কেবল যদি $\lforall[x][!A(x)] \in
-      \Gamma^*$।}}}{}
+      জন্য $!B(t) \in \Gamma^*$; আর \olref[hen]{prop:saturated-instances} অনুসারে এটি আবার সত্য যদি এবং কেবল যদি $\lforall[x][!A(x)] \in \Gamma^*$।}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
@@ -257,8 +252,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel})। আরোহের
       অনুমান অনুসারে এটি সত্য যদি এবং কেবল যদি অন্তত একটি
       পদ~$t$-এর জন্য $!B(t) \in \Gamma^*$।
-      \olref[hen]{prop:saturated-instances} অনুসারে এটি সত্য যদি এবং কেবল
-      যদি $\lexists[x][!B(x)] \in \Gamma^*$।}}}{}
+      \olref[hen]{prop:saturated-instances} অনুসারে এটি আবার সত্য যদি এবং কেবল যদি $\lexists[x][!B(x)] \in \Gamma^*$।}}}{}
 }{}
 \end{enumerate}
 \end{proof}

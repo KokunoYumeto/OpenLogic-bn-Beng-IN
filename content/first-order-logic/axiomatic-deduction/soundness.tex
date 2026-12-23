@@ -21,7 +21,7 @@
 \begin{enumerate}
 \item প্রত্যেক !!{derivable}~$!A$ বৈধ;
 \item $!A$ অন্য কয়েকটি~$\Gamma$ থেকে !!{derivable} হলে সেটি তাদের
-  অনুসিদ্ধান্তও;
+  অনুসৃতিও;
 \item !!{formula}s-এর কোনো সেট~$\Gamma$ অসঙ্গত হলে সেটি
   অপরিতৃপ্তিযোগ্য।
 \end{enumerate}
@@ -39,9 +39,9 @@
 \end{prop}
 
 \begin{proof}
-\iftag{FOL}{সব স্বতঃসিদ্ধ বৈধ কি না তা যাচাই করতে হবে। যেমন,
-  \olref[qua]{ax:q1}-এর ক্ষেত্রটি দেখি: ধরা যাক $t$, $!A$-তে
-  $x$-এর জন্য !!{free for}, এবং $\Sat{M}{\lforall[x][!A]}[s]$।
+\iftag{FOL}{সব স্বতঃসিদ্ধ যে বৈধ, তা যাচাই করতে হবে। যেমন,
+  \olref[qua]{ax:q1}-এর ক্ষেত্রটি দেখি: ধরা যাক $!A$-তে
+  $x$-এর জন্য $t$ !!{free for}, এবং $\Sat{M}{\lforall[x][!A]}[s]$।
   তাহলে পরিতৃপ্তির সংজ্ঞা অনুসারে প্রত্যেক $\varAssign{s'}{s}{x}$-এর
   জন্য $\Sat{M}{!A}[s']$; বিশেষত $s'(x) = \Value{t}{M}[s]$ হলেও এটি
   সত্য। \olref[syn][ext]{prop:ext-formulas} অনুসারে
@@ -76,7 +76,7 @@ $!A$-এর !!{derivation}-এর শেষ ধাপটি মোডাস প�
 
 \iftag{FOL}{এবার ধরা যাক, শেষ ধাপটি~\QR{} দিয়ে সমর্থিত। তাহলে ধাপটির
 রূপ $!C \lif \lforall[x][!B(x)]$ এবং তার আগে $!C \lif !B(c)$ ধাপটি
-আছে, যেখানে $c$, $\Gamma$, $!C$ বা~$\lforall[x][!B(x)]$-এ নেই।
+আছে, যেখানে $\Gamma$, $!C$ বা~$\lforall[x][!B(x)]$-এ $c$ নেই।
 আরোহের অনুমান অনুসারে $\Gamma \Entails !C \lif !B(c)$।
 \olref[syn][sem]{thm:sem-deduction} থেকে $\Gamma \cup \{!C\}
 \Entails !B(c)$।
@@ -89,15 +89,15 @@ $\lforall[x][!B(x)]$ একটি !!a{sentence}, তার মানে প্�
 দিয়ে গঠিত বলে \olref[syn][ass]{defn:sat} এবং \olref[syn][ass]{defn:satisfaction} অনুসারে প্রত্যেক
 $!D \in \Gamma$-র জন্য $\Sat{M}{!D}[s]$। $\Struct{M'}$-কে
 $\Struct{M}$-এর মতোই ধরি, শুধু $\Assign{c}{M'} = s(x)$। যেহেতু
-$c$, $\Gamma$ বা~$!C$-তে আসে না,
+$\Gamma$ বা~$!C$-তে $c$ আসে না,
 \olref[syn][ext]{cor:extensionality-sent} অনুসারে $\Sat{M'}{\Gamma
 \cup \{!C\}}$। $\Gamma \cup \{!C\} \Entails !B(c)$ বলে
 $\Sat{M'}{!B(c)}$। যেহেতু $!B(c)$ একটি !!a{sentence}, তাই
 \olref[syn][ass]{prop:sentence-sat-true} অনুসারে
 $\Sat{M'}{!B(c)}[s]$। \olref[syn][ext]{prop:ext-formulas} অনুসারে
-$\Sat{M'}{!B(x)}[s]$ যদি এবং কেবল যদি $\Sat{M'}{!B(c)}[s]$ (মনে
-করো, $!B(c)$ কেবল $\Subst{!B(x)}{c}{x}$)। তাই
-$\Sat{M'}{!B(x)}[s]$। $c$, $!B(x)$-এ আসে না বলে
+$\Sat{M'}{!B(x)}[s]$ যদি এবং কেবল যদি $\Sat{M'}{!B(c)}[s]$ (স্মরণ
+করো, $!B(c)$ আসলে $\Subst{!B(x)}{c}{x}$-ই)। তাই
+$\Sat{M'}{!B(x)}[s]$। $!B(x)$-এ $c$ আসে না বলে
 \olref[syn][ext]{prop:extensionality} অনুসারে
 $\Sat{M}{!B(x)}[s]$। কিন্তু~$s$ ছিল যেকোনো চলরাশি-আরোপ; অতএব
 $\Sat{M}{\lforall[x][!B(x)]}$। তাই $\Gamma \cup \{!C\} \Entails

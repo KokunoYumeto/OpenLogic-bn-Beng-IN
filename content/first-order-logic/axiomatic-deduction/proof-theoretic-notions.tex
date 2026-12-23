@@ -14,7 +14,7 @@
 
 \begin{explain}
 যেভাবে আমরা কয়েকটি গুরুত্বপূর্ণ অর্থগত ধারণা
-(\iftag{FOL}{বৈধতা}{সর্বতঃসত্যতা}, অনুসিদ্ধান্ত, পরিতৃপ্তিযোগ্যতা)
+(\iftag{FOL}{বৈধতা}{সর্বতঃসত্যতা}, অনুসৃতি, পরিতৃপ্তিযোগ্যতা)
 সংজ্ঞায়িত করেছি, এবার তেমনি তাদের অনুরূপ \emph{প্রমাণতাত্ত্বিক
 ধারণা} সংজ্ঞায়িত করি। এগুলি কোনো !!{structure}s-তে !!{sentence}s-এর
 পরিতৃপ্তির সাহায্যে নয়, বরং কয়েকটি সূত্রের !!{derivability} বা
@@ -45,10 +45,10 @@ $!A \in \Gamma$ হলে $\Gamma \Proves !A$।
 \end{prop}
 
 \begin{proof}
-  শুধু !!{formula}~$!A$-ই $\Gamma$ থেকে~$!A$-এর কোনো !!a{derivation}।
+  শুধু !!{formula}~$!A$-ই $\Gamma$ থেকে~$!A$-এর একটি !!a{derivation}।
 \end{proof}
 
-\begin{prop}[একঘেয়েতা]
+\begin{prop}[একদিষ্টতা]
 \ollabel{prop:monotonicity}
 $\Gamma \subseteq \Delta$ এবং $\Gamma \Proves !A$ হলে $\Delta
 \Proves !A$।
@@ -125,7 +125,7 @@ $\Gamma$ ঠিক তখনই অসঙ্গত, যখন প্রত্য
       কোনো !!a{element}, নয়তো আগের !!{formula}s থেকে মোডাস পোনেন্স
       অনুসারে অনুসৃত। যেসব $!A_i$~$\Gamma$-তে আছে,
       সেগুলিকে নিয়ে~$\Gamma_0$ গঠন করি। তাহলে একই !!{derivation}
-      $\Gamma_0$ থেকেও কোনো !!a{derivation}; তাই $\Gamma_0 \Proves !A$।
+      $\Gamma_0$ থেকেও একটি !!a{derivation}; তাই $\Gamma_0 \Proves !A$।
     \item এটি (1)-এর বিশেষ ক্ষেত্র $!A \ident \lfalse$-এর
       প্রতিবিপরীত রূপ।
 \end{enumerate}

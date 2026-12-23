@@ -45,12 +45,11 @@ $s$ ও $t$ বদ্ধ পদ হলে $!A(s), \eq[s][t] \Proves !A(t)$:
 \RightLabel{$\Elim{\eq}$}
 \BinaryInfC{$!A(t)$}
 \end{prooftree}
-এটি ``অভিন্নগুলির প্রতিস্থাপনযোগ্যতার নীতি'' বা লাইবনিজের সূত্র নামে
-পরিচিত হতে পারে।
+এটি হয়তো তোমার কাছে ``অভিন্ন বস্তুর প্রতিস্থাপনযোগ্যতার নীতি'' বা লাইবনিজের সূত্র নামে পরিচিত।
 \end{ex}
 
 \begin{prob}
-প্রমাণ করো যে $=$ প্রতিসম ও পরিযায়ী---অর্থাৎ
+প্রমাণ করো যে $=$ প্রতিসম ও পরিযায়ী, দুটিই---অর্থাৎ
 $\lforall[x][\lforall[y][(\eq[x][y] \lif
     \eq[y][x])]]$ এবং $\lforall[x][\lforall[y][\lforall[z]((\eq[x][y]
     \land \eq[y][z]) \lif \eq[x][z])]]$-এর !!{derivation}s দাও।
@@ -75,8 +74,7 @@ $\lforall[x][\lforall[y][(\eq[x][y] \lif
 \RightLabel{\Intro{\lforall}}
 \UnaryInfC{$\lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]$}
 \end{prooftree}
-এবার মুখ্য অনুমিতিটি ব্যবহার করতে হবে। সেটি একটি অস্তিত্বসূচক
-!!{formula} বলে মধ্যবর্তী সিদ্ধান্ত~$\eq[a][b]$ !!{derive} করতে
+এবার মুখ্য অনুমিতিটি ব্যবহার করতে হবে। সেটি একটি অস্তিত্বমূলক !!{formula} বলে মধ্যবর্তী সিদ্ধান্ত~$\eq[a][b]$ !!{derive} করতে
 \Elim{\lexists} ব্যবহার করি।
 \begin{prooftree}
 \AxiomC{$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]$}

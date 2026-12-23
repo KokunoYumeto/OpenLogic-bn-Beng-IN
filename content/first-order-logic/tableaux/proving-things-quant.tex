@@ -19,7 +19,7 @@
 
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$
 !!{sentence}-টির জন্য কীভাবে !!a{tableau} দেব তা দেখি।
-প্রচলিতভাবে সংশ্লিষ্ট অনুমিতি লিখে শুরু করি:
+যথারীতি সংশ্লিষ্ট অনুমিতি লিখে শুরু করি:
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss]
@@ -99,7 +99,7 @@ $\TRule{\True}{\lforall}$ প্রয়োগ করে একটি বদ্
 \sFmla{\True}{\lexists[x][(!A(x) \land !B(x))]},
 \sFmla{\True}{\lforall[x][(!B(x) \lif !C(x,b))]}.
 \]
-প্রচলিতভাবে অনুমিতিগুলি দিয়ে শুরু করি:
+যথারীতি অনুমিতিগুলি দিয়ে শুরু করি:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -215,7 +215,7 @@ $\TRule{\True}{\land}$ প্রয়োগ করি:
 \sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)]
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
 \]
-প্রচলিতভাবে অনুমিতিগুলি লিখে শুরু করি:
+যথারীতি অনুমিতিগুলি লিখে শুরু করি:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -279,7 +279,7 @@ $\TRule{\True}{\lif}$ ব্যবহার করি।
 শাখাগুলি বদ্ধ করতে পংক্তি~$1$ ও~$3$-এর !!{signed formula}s ব্যবহার
 করতে হবে। সংশ্লিষ্ট বিধি (\TRule{\True}{\lforall} ও
 \TRule{\False}{\lexists})-তে আইগেনচল-শর্ত নেই, তাই উপযুক্ত যেকোনো
-পদ নেওয়া যায়। এখানে যথাক্রমে $b$ ও~$c$ নিতে হবে।
+পদ নেওয়া যায়। এখানে সেগুলি হলো যথাক্রমে $b$ ও~$c$।
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif

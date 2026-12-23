@@ -11,7 +11,7 @@
 \olsection{হেনকিন সম্প্রসারণ}
 
 \begin{explain}
-পূর্ণতা উপপাদ্য প্রমাণের একটি সমস্যা হলো, কোনো পূর্ণ সঙ্গত
+পূর্ণতা উপপাদ্য প্রমাণের কঠিনতার একটি দিক হলো, কোনো পূর্ণ সঙ্গত
 সেট~$\Gamma$ থেকে আমরা যে মডেল নির্মাণ করি সেটিকে~$\Gamma$-র সব পরিমাণিত
 !!{formula}s-কে সত্য করতে হবে। এটি নিশ্চিত করতে আমরা লিয়ন হেনকিনের একটি
 কৌশল ব্যবহার করি। মূলত, কৌশলটি হলো অসীমসংখ্যক !!{constant}s যোগ করে ভাষা
@@ -76,8 +76,7 @@ $!A_0(x_0)$-তে আসে না, তাকে $c_0$ ধরি। $!D_0$, \do
 \begin{proof}
 কোনো ভাষা~$\Lang{L}$-এর বাক্যের সঙ্গত সেট~$\Gamma$ দেওয়া আছে। নতুন
 !!{constant}s-এর একটি !!a{denumerable} সেট যোগ করে ভাষাটিকে~$\Lang{L'}$
-করি। \olref{prop:lang-exp} অনুসারে সমৃদ্ধতর ভাষাতেও $\Gamma$ সঙ্গত। আরও
-ধরি, $!D_i$ হলো \olref{defn:henkin-exp}-এর মতো। রাখি
+করি। \olref{prop:lang-exp} অনুসারে সমৃদ্ধতর ভাষাতেও $\Gamma$ সঙ্গতই থাকে। আরও ধরি, $!D_i$ হলো \olref{defn:henkin-exp}-এর মতো। ধরা যাক
 \begin{align*}
 \Gamma_0 & = \Gamma \\
 \Gamma_{n+1} & = \Gamma_n \cup \{!D_n \}
@@ -91,15 +90,13 @@ $\Gamma'$ অসঙ্গত হলে কোনো একটি $n$-এর জ�
 
 আরোহের ভিত্তি হলো কেবল $\Gamma_0 = \Gamma$-র সঙ্গতির দাবি, যা উপপাদ্যের
 পূর্বধারণা। আরোহের ধাপের জন্য ধরা যাক $\Gamma_{n}$ সঙ্গত, কিন্তু
-$\Gamma_{n+1} = \Gamma_n \cup \{!D_n\}$ অসঙ্গত। মনে করি,
-$!D_n$~হলো
+$\Gamma_{n+1} = \Gamma_n \cup \{!D_n\}$ অসঙ্গত। স্মরণ করো, $!D_n$~হলো
 \iftag{prvEx}
 {$\lexists[x_{n}][!A_{n}(x_n)] \lif !A_{n}(c_{n})$}
 {$\lnot\lforall[x_{n}][!A_{n}(x_n)] \lif \lnot !A_{n}(c_{n})$},
 যেখানে $!A_n(x_n)$ হলো $\Lang{L'}$-এর এমন একটি !!a{formula}, যার
 একমাত্র মুক্ত চলরাশি~$x_n$। $c_n$-কে যেভাবে বেছে নিয়েছি
-(\olref{defn:henkin-exp} দেখো), তাতে $c_n$~$!A_n(x_n)$ বা~$\Gamma_n$---
-কোনোটিতেই আসে না।
+(\olref{defn:henkin-exp} দেখো), তাতে $!A_n(x_n)$ বা~$\Gamma_n$---কোনোটিতেই $c_n$ আসে না।
 
 $\Gamma_n \cup \{!D_n\}$ অসঙ্গত হলে $\Gamma_n \Proves \lnot !D_n$;
 ফলে নিচের দুটি কথাই সত্য:
@@ -114,7 +111,7 @@ $\Gamma_n \cup \{!D_n\}$ অসঙ্গত হলে $\Gamma_n \Proves \lnot !D
 \qquad
 \Gamma_n \Proves !A_n(c_n)
 \]}
-যেহেতু $c_n$, $\Gamma_n$ বা~$!A_n(x_n)$-এ আসে না, তাই
+যেহেতু $\Gamma_n$ বা~$!A_n(x_n)$-এ $c_n$ আসে না, তাই
 \tagrefs{prfAX/{fol:axd:qpr:thm:strong-generalization},prfSC/{fol:seq:qpr:thm:strong-generalization},prfND/{fol:ntd:qpr:thm:strong-generalization},prfTab/{fol:tab:qpr:thm:strong-generalization}}
 প্রয়োগ করা যায়। \iftag{prvEx}
 {$\Gamma_n \Proves \lnot !A_n(c_n)$}

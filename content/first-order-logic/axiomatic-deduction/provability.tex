@@ -14,7 +14,7 @@
 
 \olsection{\usetoken{S}{derivability}-র ধর্ম}
 
-\begin{prop}[একঘেয়েতা] $\Gamma \subseteq \Delta$ এবং $\Gamma \Proves !A$
+\begin{prop}[একদিষ্টতা] $\Gamma \subseteq \Delta$ এবং $\Gamma \Proves !A$
 হলে $\Delta \Proves !A$-ও হয়। \end{prop}
 
 \begin{proof} যেকোনো সসীম $\Gamma_0 \subseteq \Gamma$, $\Delta$-রও
@@ -76,7 +76,7 @@ $\Gamma \Proves !B$।}{}
 
 \begin{derivation}
 1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & পূর্বধারণা \\
-2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & নিঃসরণ উপপাদ্য \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & নিষ্পাদন উপপাদ্য \\
 3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0 \\
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
@@ -86,7 +86,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 
 \begin{derivation}
 1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & পূর্বধারণা \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & নিঃসরণ উপপাদ্য \\
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & নিষ্পাদন উপপাদ্য \\
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & পূর্বধারণা \\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
 5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4 \\
@@ -185,7 +185,7 @@ $\Gamma \Proves \lforall[x][!A]$। এবার ধরি, $\Gamma \Proves !B$
 
 \begin{thm}\ollabel{thm:WeakGen} (\emph{ধ্রুবকের ওপর দুর্বল সাধারণীকরণ})
 $\Gamma \Proves !A$ এবং $\Gamma$-তে আসে না এমন !!a{constant}~$c$ থাকলে
-এমন একটি চলরাশি $x$ আছে যা $!A$-তে আসে না, অথচ $\Gamma
+এমন একটি চলরাশি $x$ আছে যা $!A$-তে আসে না এবং যার জন্য $\Gamma
 \Proves \lforall[x][\Subst{!A}{x}{c}]$; এই প্রমাণে $c$ আসে না।
 \end{thm}
 
@@ -196,25 +196,25 @@ $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$
 এটি $\Gamma$ থেকে $\Subst{!A}{x}{c}$-এর একটি প্রমাণ। বস্তুত,
 প্রত্যেক $i=1,\ldots,n$-এর জন্য:
 \begin{itemize} \item $!A$ স্বতঃসিদ্ধ হলে $\Subst{!A_i}{x}{c}$-ও
-স্বতঃসিদ্ধ; \item $!A_i \in \Gamma$ হলে $c$, $\Gamma$-তে আসে না বলে
-$\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item $!A_i$, $!A_j$
-ও $!A_j \lif !A_i$ থেকে পাওয়া গেলে $\Subst{!A_i}{x}{c}$
+স্বতঃসিদ্ধ; \item $!A_i \in \Gamma$ হলে $\Gamma$-তে $c$ আসে না বলে
+$\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item $!A_j$
+ও $!A_j \lif !A_i$ থেকে $!A_i$ পাওয়া গেলে $\Subst{!A_i}{x}{c}$
 পাওয়া যায় $\Subst{!A_j}{x}{c}$ এবং $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ থেকে MP প্রয়োগে।
 \end{itemize} স্পষ্টতই নতুন অনুক্রমে !!{constant}~$c$ আর নেই। এখন
 $\Gamma'$-তে $\Gamma$-র সেই !!{formula}s নিই যেগুলি
-$\Subst{!A}{x}{c}$-এর !!{derivation}-এ ব্যবহৃত হয়েছে। তাহলে
+$\Subst{!A}{x}{c}$-এর !!{derivation}-এ আসে। তাহলে
 $\Gamma'$-র কোনো !!{formula}-তে $x$ মুক্ত নয় এবং
 $\Gamma' \Proves \Subst{!A}{x}{c}$। সাধারণীকরণ
 (\olref{thm:Generalization}) থেকে $\Gamma'
-\Proves \lforall[x][\Subst{!A}{x}{c}]$; একঘেয়েতা থেকে অতএব কাঙ্ক্ষিত
+\Proves \lforall[x][\Subst{!A}{x}{c}]$; অতএব একদিষ্টতা অনুসারে কাঙ্ক্ষিত
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।
 \end{proof}
 
 \begin{explain}
 \olref{thm:WeakGen}-এ $x$ একেবারেই $!A$-তে আসবে না---এই শর্তের বদলে
 দুটি অপেক্ষাকৃত দুর্বল শর্ত আনতে চাই: $!A$-তে $x$ মুক্ত নয় এবং
-$!A$-তে $c$-র জন্য তা !!{free for}। স্পষ্টতই আবদ্ধ !!{variable} বদলালে এটি করা যায়; তাই প্রথমে সেই বদলটি প্রমাণ করব।
+$!A$-তে $c$-র জন্য তা !!{free for}। স্পষ্টতই বদ্ধ !!{variable} বদলালে এটি করা যায়; তাই প্রথমে সেই বদলটি প্রমাণ করব।
 \end{explain}
 
 \begin{lem}
@@ -249,11 +249,11 @@ $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$; অতএব
 \[
 \Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c},
 \]
-এবং নিঃসরণ উপপাদ্য অনুসারে $\lforall[x][\Subst{!A}{x}{c}] \Proves
+এবং নিষ্পাদন উপপাদ্য অনুসারে $\lforall[x][\Subst{!A}{x}{c}] \Proves
 \Subst{!A}{y}{c}$। যেহেতু $!A$-তে $y$ মুক্ত নয়, তাই
 $\lforall[x][\Subst{!A}{x}{c}]$-এও তা মুক্ত নয়। সাধারণীকরণ থেকে
 $\lforall[x][\Subst{!A}{x}{c}] \Proves \lforall[y][\Subst{!A}{y}{c}]$,
-আর নিঃসরণ উপপাদ্য আবার প্রয়োগ করে $\Proves
+আর নিষ্পাদন উপপাদ্য আবার প্রয়োগ করে $\Proves
 \lforall[x][\Subst{!A}{x}{c}] \lif \lforall[y][\Subst{!A}{y}{c}]$।
 $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 [\Subst{!A}{x}{c}]$-এর প্রমাণ পুরোপুরি প্রতিসম; তাই Taut থেকে সিদ্ধান্তটি
@@ -268,12 +268,12 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।
 \end{thm}
 
 \begin{proof}
-$\Gamma \Proves !A$ এবং $c$, $\Gamma$-তে আসে না বলে দুর্বল
+$\Gamma \Proves !A$ এবং $\Gamma$-তে $c$ আসে না বলে দুর্বল
 সাধারণীকরণ থেকে $!A$-তে আসে না এমন !!a{variable}~$y$ পাই যেন
 $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$। যেহেতু $y$
 $!A$-তে একেবারেই আসে না, তাই $!A$-তে তা মুক্তও নয় এবং $!A$-তে $c$-র জন্য
 !!{free for}। পূর্বধারণা অনুসারে $x$-ও $!A$-তে মুক্ত নয় এবং $!A$-তে $c$-র জন্য
-!!{free for}; ফলে আবদ্ধ !!{variable} পরিবর্তনের সব শর্ত পূরণ হয়। তাই
+!!{free for}; ফলে বদ্ধ !!{variable} পরিবর্তনের সব শর্ত পূরণ হয়। তাই
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$, এবং সেখান থেকে
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।

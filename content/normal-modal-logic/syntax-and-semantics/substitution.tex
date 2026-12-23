@@ -13,15 +13,16 @@
 !!a{formula}~$!A$-এর !!a{propositional variable}-এর সব সংঘটন
 অন্য কোনো !!{formula} দিয়ে বদলে যে ফল পাওয়া যায়, তা $!A$-এর
 একটি \emph{দৃষ্টান্ত}। বৈধতা ও !!{derivability} আলোচনায় !!{formula}s-এর
-দৃষ্টান্ত বারবার আসবে। তাই ধারণাটি নির্ভুলভাবে সংজ্ঞায়িত করা দরকার।
+দৃষ্টান্ত বারবার আসবে। তাই ধারণাটি নির্ভুলভাবে সংজ্ঞায়িত করে নেওয়া সুবিধাজনক।
 
 \begin{defn}\ollabel{def:subst-inst}
   ধরা যাক, $!A$ একটি মোডাল !!{formula}, যার সব !!{propositional
     variable}s $p_1$, \dots, $p_n$-এর মধ্যে রয়েছে, এবং $!D_1$,
-  \dots, $!D_n$-ও মোডাল !!{formula}s। তাহলে $!A$-তে প্রতিটি
-  $p_i$-এর স্থানে যুগপৎ $!D_i$ প্রতিস্থাপন করে পাওয়া ফলকে
-  $\SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ দিয়ে
-  সংজ্ঞায়িত করি। আনুষ্ঠানিকভাবে এটি $!A$-এর ওপর আরোহের সংজ্ঞা:
+  \dots, $!D_n$-ও মোডাল !!{formula}s। তাহলে
+  $\SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$-কে
+  এভাবে সংজ্ঞায়িত করি: এটি হলো $!A$-তে প্রতিটি
+  $p_i$-এর স্থানে যুগপৎ $!D_i$ প্রতিস্থাপনের ফল।
+  আনুষ্ঠানিকভাবে এটি $!A$-এর ওপর আরোহ দিয়ে দেওয়া একটি সংজ্ঞা:
   \begin{enumerate}
     \tagitem{prvFalse}{\indcase{!A}{\lfalse}{%
         $\SSubst{\indfrm}{\subst{!D_1}{p_1}, \dots,
@@ -68,7 +69,7 @@
   \end{enumerate}
   !!{formula} $\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
     \subst{!D_n}{p_n}}$-কে $!A$-এর একটি \emph{প্রতিস্থাপনজাত
-    উদাহরণ} বলে।
+    দৃষ্টান্ত} বলে।
 \end{defn}
 
 \begin{ex}
@@ -81,7 +82,7 @@
     \intertext{অন্যদিকে $\SSubst{!A}{\subst{!D_2}{p_1}, \subst{!D_1}{p_2}}$ হলো}
     \lnot\Box p_1 &
     \lif \Box(\lnot\Box p_1 \land \Diamond(p_2 \lif p_3))
-    \intertext{লক্ষ করো, যুগপৎ প্রতিস্থাপন সাধারণত পর্যায়ক্রমিক প্রতিস্থাপনের
+    \intertext{লক্ষ করো, যুগপৎ প্রতিস্থাপন সাধারণভাবে পর্যায়ক্রমিক প্রতিস্থাপনের
       সমান নয়। যেমন, উপরের $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$-এর
       সঙ্গে $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$ তুলনা করো, যা হলো:}
     \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ অর্থাৎ,}\\

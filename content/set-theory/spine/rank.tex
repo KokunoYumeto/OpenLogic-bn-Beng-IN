@@ -12,7 +12,7 @@
 পর্যায়গুলিকে $V_\alpha$-রূপে সংজ্ঞায়িত করেছি;
 এখন জানি, প্রত্যেক সেট কোনো পর্যায়ের উপসেট।
 তাই একটি সেটের \emph{স্তরাঙ্ক} সংজ্ঞায়িত করতে
-পারি। স্বজ্ঞায়, $A$-র স্তরাঙ্ক হলো প্রথম যে
+পারি। স্বজ্ঞাগতভাবে, $A$-র স্তরাঙ্ক হলো প্রথম যে
 মুহূর্তে $A$ গঠিত হয়। আরও নির্দিষ্টভাবে:
 
 \begin{defn}\ollabel{defnsetrank}
@@ -25,7 +25,7 @@ $A
 	যেকোনো $A$-এর জন্য $\setrank{A}$ বিদ্যমান।
 \end{prop}
 \begin{proof}
-	প্রমাণটি অনুশীলন হিসেবে রাখা হলো।
+	প্রমাণটি অনুশীলনী হিসেবে রাখা হলো।
 \end{proof}
 \begin{prob}
 	\olref[sth][spine][rank]{ranksexist} প্রমাণ করো।
@@ -123,8 +123,7 @@ $\setrank{\alpha} = \alpha$।
 
 \begin{proof}
 ট্রান্সফাইনাইট আরোহের জন্য ধরি,
-প্রত্যেক $\beta \in \alpha$-তে
-$\setrank{\beta} = \beta$। তাহলে
+প্রত্যেক $\beta \in \alpha$-র জন্য $\setrank{\beta} = \beta$। তাহলে
 \olref{ranksupstrict} অনুযায়ী
 $\setrank{\alpha} = \supstrict_{\beta \in
 \alpha}\setrank{\beta} = \supstrict_{\beta \in \alpha}\beta = \alpha$।
@@ -146,13 +145,9 @@ $\setrank{\alpha} = \supstrict_{\beta \in
 \end{proof}
 
 সবশেষে \olref[foundation]{sec}-এর শেষে
-প্রতিশ্রুত ফলটি দ্রুত প্রমাণ করি: $\ZFminus$
-থেকে শর্তবচন
-$\emph{নিয়মিততা} \Rightarrow \emph{ভিত্তি}$
-অনুসৃত। (লক্ষ করো, এই প্রমাণে ``স্তরাঙ্ক''-এর ধারণা ও
+প্রতিশ্রুত ফলটি দ্রুত প্রমাণ করি: $\ZFminus$-এ শর্তবচন $\emph{নিয়মিততা} \Rightarrow \emph{ভিত্তি}$ প্রমাণ করা যায়। (লক্ষ করো, এই প্রমাণে ``স্তরাঙ্ক''-এর ধারণা ও
 \olref{rankmemberslower} ব্যবহার করা যায়,
-কারণ বিভাগের শুরুতে যেমন বলেছি, এগুলিকে
-$\ZFminus + \text{নিয়মিততা}$-র মধ্যেও দেওয়া যায়।)
+কারণ এই অনুচ্ছেদের শুরুতে যেমন বলেছি, এগুলিকে $\ZFminus + \text{নিয়মিততা}$ ব্যবহার করে উপস্থাপন করা যায়।)
 
 \begin{prop}[$\ZFminus + \text{নিয়মিততা}$-এ কাজ করছি]\ollabel{zfminusregularityfoundation}
 ভিত্তি সত্য।

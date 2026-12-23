@@ -23,9 +23,9 @@ $\Mod(L){!E} = \Mod(L){!D}$।
 
 \begin{proof} 
 যে $n$-এর জন্য যেকোনো দুটি $n$-সমতুল্য !!{structure}s
-$\Struct{M}$ ও $\Struct{N}$-এ $!E$-র সত্য-মিথ্যার মান এক হয়, সেটি নিই। \olref[bas][pis]{prop:qr-finite} মনে করো: সসীম
+$\Struct{M}$ ও $\Struct{N}$-এ $!E$-র সত্য-মিথ্যার মান এক হয়, সেটি নিই। \olref[bas][pis]{prop:qr-finite} স্মরণ করো: সসীম
 !!{language}-এ পরিমাণসূচক-ক্রমাঙ্ক $n$-এর বেশি নয় এমন প্রথম-ক্রমের
-!!{sentence}s, যৌক্তিক সমতুল্যতা পর্যন্ত, সসীম সংখ্যক। অতএব প্রতিটি
+!!{sentence}s, যৌক্তিক সমতুল্যতা পর্যন্ত, কেবল সসীম সংখ্যক। এবার প্রতিটি
 স্থির !!{structure}~$\Struct{M}$-এর জন্য $!D_{\Struct{M}}$-কে
 $\Struct{M}$-এ সত্য এমন প্রথম-ক্রমের !!{sentence}s~$!E$-এর মধ্যে যাদের $\QuantRank{!E} \le n$, তাদের সবগুলির সংযোজন ধরি (এই সংযোজন সসীম), যাতে
 $\Struct{N} \models !D_{\Struct{M}}$ ঠিক তখনই যখন
@@ -34,11 +34,11 @@ $!D = \textstyle\bigvee
 \Setabs{!D_{\Struct{M}}}{\Struct{M} \models_L !E}$ ধরি; এই
 বিয়োজনটিও (যৌক্তিক সমতুল্যতা পর্যন্ত) সসীম।
 
-এতেই $\Mod(L){!E} = \Mod(L){!D}$ সিদ্ধান্তটি অনুসরণ করে। বস্তুত,
+এতেই $\Mod(L){!E} = \Mod(L){!D}$ সিদ্ধান্তটি পাওয়া যায়। বস্তুত,
 $\Struct{N} \models_L !D$ হলে কোনো $\Struct{M} \models_L !E$-এর জন্য
 $\Struct{N} \models !D_{\Struct{M}}$ হবে, ফলে সহায়ক উপপাদ্যের পূর্বধারণা অনুযায়ী
 $\Struct{N} \models_L !E$। বিপরীতে, $\Struct{N} \models_L !E$ হলে
-$!D_\Struct{N}$, $!D$-এর একটি বিয়োজন-সদস্য; এবং
+$!D$-এর একটি বিয়োজিত অংশ হলো $!D_\Struct{N}$; এবং
 $\Struct{N} \models !D_\Struct{N}$ হওয়ায়
 $\Struct{N} \models_L !D$।
 \end{proof}
@@ -55,8 +55,8 @@ $\Struct{N} \models_L !D$।
 $!E \in L(\Lang{L})$-এর জন্য, যেখানে $\Lang{L}$ সসীম, এমন একটি
 $n \in \Nat$ আছে যাতে যেকোনো দুটি !!{structure}s $\Struct{M}$ ও
 $\Struct{N}$: $\Struct{M} \equiv_n \Struct{N}$ হলে $!E$-র ব্যাপারে
-$\Struct{M}$ ও $\Struct{N}$ একমত হয়। তাহলেই $!E$ একটি প্রথম-ক্রমের !!{sentence}-এর সমতুল্য,
-যেখান থেকে $\tuple{L, \models_L} \le \tuple{F, \models}$ অনুসরণ করে।
+$\Struct{M}$ ও $\Struct{N}$ একমত হয়। কারণ তাহলে $!E$ একটি প্রথম-ক্রমের !!{sentence}-এর সমতুল্য,
+যেখান থেকে $\tuple{L, \models_L} \le \tuple{F, \models}$ অনুসৃত হয়।
 আমরা যেহেতু একটি সসীম, বিশুদ্ধ সম্পর্কমূলক !!{language}-এ কাজ করছি,
 তাই \olref[bas][pis]{thm:b-n-f} অনুসারে
 $\Struct{M} \equiv_n \Struct{N}$ বলার বদলে সংশ্লিষ্ট বীজগাণিতিক
@@ -80,9 +80,7 @@ $\Struct{M}$-এর !!{domain}-কে $\Domain{M} \cup \Domain{M}^{<\omega}$-এ
 একইভাবে $\Struct{N}_n$, $\Struct{N}$ ও $\Struct{N}^*$ সংজ্ঞায়িত করি।
 এখন $\Struct{M}$ নামে এমন একটি !!{structure} নিই যার !!{domain}-এ
 $\Struct{M}^*$ ও $\Struct{N}^*$-এর !!{domain}s, এবং স্বাভাবিক
-সংখ্যা~$\Nat$ ও তাদের স্বাভাবিক ক্রম~$\le$ আছে; !!{language}-এ অতিরিক্ত
-বিধেয় হিসেবে $\Domain{M}$ ও $\Domain{N}$,
-$\Domain{M}^{<\omega}$ ও $\Domain{N}^{<\omega}$-এর !!{domain}s নির্দেশকারী প্রতীক, এবং নিচের অর্থে $\Struct{M}_n$ ও $\Struct{N}_n$-এর আধার কোড করা বিধেয়ও আছে:
+সংখ্যা~$\Nat$ ও তাদের স্বাভাবিক ক্রম~$\le$ আছে; !!{language}-এ $\Domain{M}$, $\Domain{N}$, $\Domain{M}^{<\omega}$ ও $\Domain{N}^{<\omega}$---এই !!{domain}s নির্দেশকারী অতিরিক্ত বিধেয় আছে, এবং নিচের অর্থে $\Struct{M}_n$ ও $\Struct{N}_n$-এর আধার কোড করা বিধেয়ও আছে:
 \begin{align*}
   \Domain{M_n} & = \Setabs{a \in \Domain{M}}{R(a, n)}; & 
   \Domain{N_n} & = \Setabs{a \in \Domain{N}}{S(a,n)}; \\
@@ -93,8 +91,7 @@ $\Domain{M}^{<\omega}$ ও $\Domain{N}^{<\omega}$-এর !!{domain}s নির�
 যাতে $J(n, \mathbf{a}, \mathbf{b})$ সত্য ঠিক তখনই যখন
 $I_n(\mathbf{a}, \mathbf{b})$ সত্য।
 
-এখন !!{language}~$\Lang{L}$-কে $R$, $S$, $J$ ইত্যাদি দিয়ে প্রসারিত
-করে এমন একটি !!a{sentence}~$!D$ আছে যা বলে যে $\le$ একটি প্রথম উপাদানযুক্ত
+এখন $R$, $S$, $J$ ইত্যাদি যোগ করে সম্প্রসারিত !!{language}~$\Lang{L}$-এ এমন একটি !!a{sentence}~$!D$ আছে যা বলে যে $\le$ একটি প্রথম উপাদানযুক্ত
 কিন্তু শেষ উপাদানহীন বিচ্ছিন্ন রৈখিক ক্রম, এবং যাতে
 $\Struct{M}_n \models !E$, $\Struct{N}_n \not\models !E$,
 আর ক্রমের প্রত্যেক $n$-এর জন্য $J(n, \mathbf{a}, \mathbf{b})$
@@ -104,16 +101,14 @@ $\Struct{M}_n \models !E$, $\Struct{N}_n \not\models !E$,
 $\Struct{M}^*$ পাই যাতে ক্রমে একটি অমানক উপাদান~$n^*$ আছে। বিশেষত,
 $\Struct{M^*}$-এ এমন উপ!!{structure}s $\Struct{M_{n^*}}$ ও
 $\Struct{N_{n^*}}$ থাকবে যাতে $\Struct{M_{n^*}}
-\models_L !E$ এবং $\Struct{N_{n^*}} \not\models_L !E$। এখন
-$\Domain{M_{n^*}}$ ও $\Domain{N_{n^*}}$ থেকে $k$-টিউপলের জোড়ার একটি
-সেট $\mathcal{I}$ সংজ্ঞায়িত করি: $\tuple{\mathbf{a}, \mathbf{b}}
+\models_L !E$ এবং $\Struct{N_{n^*}} \not\models_L !E$। কিন্তু এখন $\Domain{M_{n^*}}$ ও $\Domain{N_{n^*}}$ থেকে $k$-টিউপলের জোড়ার একটি
+সেট $\mathcal{I}$ সংজ্ঞায়িত করতে পারি: $\tuple{\mathbf{a}, \mathbf{b}}
 \in \mathcal{I}$ ঠিক তখনই যখন $J(n^*-k, \mathbf{a}, \mathbf{b})$,
 যেখানে $k$ হলো $\mathbf{a}$ ও $\mathbf{b}$-এর দৈর্ঘ্য। $n^*$ অমানক
 হওয়ায় প্রতিটি মানক $k$-এর জন্য $n^* - k >0$, এবং
 $\mathcal{I}$ সাক্ষ্য দেয় যে $\Struct{M_{n^*}} \simeq_p
 \Struct{N_{n^*}}$। কিন্তু \olref[lsp]{thm:abstract-p-isom}-এর কারণে
-$\Struct{M_{n^*}}$, $\Struct{N_{n^*}}$-এর সঙ্গে $L$-সমতুল্য; এটি
-স্ববিরোধ।
+$\Struct{M_{n^*}}$ ও $\Struct{N_{n^*}}$ পরস্পর $L$-সমতুল্য; এটি স্ববিরোধ।
 \end{proof}
 
 \end{document}

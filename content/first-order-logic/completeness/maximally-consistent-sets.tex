@@ -77,8 +77,7 @@ $\Gamma^*$-এর সব !!{sentence}s-কে (এবং তাই $\Gamma$-র 
 
 ধরা যাক $\Gamma \Proves !A$। বিপরীতভাবে ধরি $!A
 \notin \Gamma$। $\Gamma$ সর্বাধিক সঙ্গত বলে $\Gamma
-\cup \{!A\}$ অসঙ্গত; অর্থাৎ $\Gamma \cup \{!A\} \Proves
-\lfalse$।
+\cup \{!A\}$ অসঙ্গত; তাই $\Gamma \cup \{!A\} \Proves \lfalse$।
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-contr},prfND/{fol:ntd:prv:prop:provability-contr}}
 অনুসারে $\Gamma$ অসঙ্গত। এটি $\Gamma$-র সঙ্গতির অনুমিতির বিরোধী।
 অতএব $!A \notin \Gamma$ হতে পারে না; তাই $!A \in \Gamma$।
@@ -118,7 +117,7 @@ $\Gamma \Proves !A \land !B$।
 $(!A \lor !B) \in \Gamma$ যদি এবং কেবল যদি $!A \in \Gamma$ অথবা
 $!B \in \Gamma$।
 
-সামনের অভিমুখের প্রতিবিপরীতকরণের জন্য ধরি, $!A
+সামনের অভিমুখের প্রতিবিপরীত রূপটির জন্য ধরি, $!A
 \notin \Gamma$ এবং $!B \notin \Gamma$। দেখাতে চাই $(!A \lor
 !B) \notin \Gamma$। $\Gamma$ সর্বাধিক সঙ্গত বলে $\Gamma
 \cup \{!A\} \Proves \lfalse$ এবং $\Gamma \cup \{!B\} \Proves \lfalse$।
@@ -141,8 +140,7 @@ $(!A \lif !B) \in \Gamma$ যদি এবং কেবল যদি $!A \notin 
 ধরি $!A \in \Gamma$ এবং $!B \notin \Gamma$। এই অনুমিতিগুলি থেকে
 $\Gamma \Proves !A \lif !B$ এবং $\Gamma \Proves !A$।
 \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}}
-অনুসারে $\Gamma \Proves !B$। কিন্তু \olref{prop:mcs-prov-in}
-অনুসারে $!B \in \Gamma$, যা $!B \notin \Gamma$-র বিরোধী।
+অনুসারে $\Gamma \Proves !B$। কিন্তু তখন \olref{prop:mcs-prov-in} অনুসারে $!B \in \Gamma$, যা $!B \notin \Gamma$ অনুমিতির বিরোধী।
 
 উল্টো অভিমুখে প্রথমে $!A \notin \Gamma$ ক্ষেত্রটি বিবেচনা করি।
 \olref{prop:mcs-either-or} অনুসারে $\lnot !A \in \Gamma$ এবং

@@ -15,19 +15,18 @@
 
 \begin{explain}
   পূর্ণতা উপপাদ্যের জন্য আরও দরকার যে স্বাভাবিক নিষ্পাদনের বিধিগুলি
-  এই অংশে প্রতিষ্ঠিত~$\Proves$-সংক্রান্ত তথ্যগুলি দেয়।
+  এই অনুচ্ছেদে প্রতিষ্ঠিত~$\Proves$-সংক্রান্ত তথ্যগুলি দেয়।
 \end{explain}
 
 \begin{thm}
-\ollabel{thm:strong-generalization} $c$ যদি~$\Gamma$ বা $!A(x)$-এ
-না-আসা কোনো ধ্রুবক হয় এবং $\Gamma \Proves !A(c)$ হয়, তবে $\Gamma
+\ollabel{thm:strong-generalization} $c$ যদি এমন কোনো ধ্রুবক হয় যা~$\Gamma$ বা $!A(x)$-এ আসে না, এবং $\Gamma \Proves !A(c)$ হয়, তবে $\Gamma
 \Proves \lforall[x][!A(x)]$।
 \end{thm}
 
 \begin{proof}
 $\Gamma$ থেকে~$!A(c)$-এর !!a{derivation}~$\delta$ ধরি। একটি
 \Intro{\lforall} অনুমান যোগ করে $\lforall[x][!A(x)]$-এর
-!!a{derivation} পাই। $c$~$\Gamma$ বা $!A(x)$-এ আসে না বলে
+!!a{derivation} পাই। $\Gamma$ বা $!A(x)$-এ $c$ আসে না বলে
 আইগেনচল-শর্ত পূরণ হয়।
 \end{proof}
 
@@ -42,16 +41,14 @@ $\Gamma$ থেকে~$!A(c)$-এর !!a{derivation}~$\delta$ ধরি। এ�
 
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{নিচেরটি~$!A(t)$ থেকে~$\lexists[x][!A(x)]$-এর কোনো
-!!a{derivation}:
+\tagitem{prvEx}{নিচেরটি~$!A(t)$ থেকে~$\lexists[x][!A(x)]$-এর একটি !!a{derivation}:
 \begin{prooftree}
 \AxiomC{$!A(t)$}
 \RightLabel{\Intro{\lexists}}
 \UnaryInfC{$\lexists[x][!A(x)]$}
 \end{prooftree}}{}
 
-\tagitem{prvAll}{নিচেরটি~$\lforall[x][!A(x)]$ থেকে~$!A(t)$-এর কোনো
-!!a{derivation}:
+\tagitem{prvAll}{নিচেরটি~$\lforall[x][!A(x)]$ থেকে~$!A(t)$-এর একটি !!a{derivation}:
 \begin{prooftree}
 \AxiomC{$\lforall[x][!A(x)]$}
 \RightLabel{\Elim{\lforall}}

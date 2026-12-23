@@ -18,7 +18,7 @@
   দিয়ে বদ্ধ !!{tableau} থাকলে $!B_1, \dots, !B_n \Entails !A$।
   এর প্রতিবিপরীত রূপ প্রমাণ করা সহজ: কোনো মডেল~$\mModel{M}$
   ও জগৎ~$w$-তে সব $i=1$, \dots,~$n$-এর জন্য
-  $\mSat{M}{!B_i}[w]$ হলে কিন্তু
+  $\mSat{M}{!B_i}[w]$ অথচ
   $\mSat/{M}{!A}[w]$ হলে, কোনো !!{tableau} বদ্ধ হতে পারে না।
   এমন প্রতিমডেল দেখায় যে !!{tableau}-র প্রাথমিক
   অনুমিতিগুলি পরিতৃপ্তিযোগ্য। প্রমাণের কৌশল: !!a{tableau}-র
@@ -118,7 +118,7 @@
 সেই শাখার !!{signed formula}s-এর সেট $\Gamma$ ধরি এবং
 যার ওপর বিধিটি প্রয়োগ করা হয় সেই !!{signed formula}-কে
 $\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
-বিভক্ত না হলে, নতুন সিদ্ধান্তগুলি-সহ $\Gamma$ যে পরিতৃপ্তিযোগ্য
+বিভক্ত না হলে, প্রসারিত শাখাটি, অর্থাৎ বিধিটির সিদ্ধান্তগুলি-সহ $\Gamma$, যে তখনও পরিতৃপ্তিযোগ্য
 থাকে, তা দেখাতে হবে। শাখা বিভক্ত হলে দেখাতে হবে, ফলে
 পাওয়া দুটি শাখার অন্তত একটি পরিতৃপ্তিযোগ্য।
 \begin{enumerate}
@@ -134,7 +134,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
   পরিতৃপ্ত করে।
 \item $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\lnot}$ প্রয়োগে শাখা প্রসারিত হলে:
-  অনুশীলন।
+  অনুশীলনী।
 \item $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\land}$ প্রয়োগে শাখায় দুটি নতুন
   !!{signed formula}s যোগ হয়:
@@ -149,7 +149,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
   পরিতৃপ্ত করে।
 \item $\sFmla{\False}{!B \lor !C} \in \Gamma$-তে
   $\TRule{\False}{\lor}$ প্রয়োগে শাখা প্রসারিত হলে:
-  অনুশীলন।
+  অনুশীলনী।
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\lif}$ প্রয়োগে শাখায় দুটি নতুন
   !!{signed formula}s যোগ হয়:
@@ -197,10 +197,10 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
   ডান শাখা পরিতৃপ্তিযোগ্য।
 \item $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\lor}$ প্রয়োগে শাখা প্রসারিত হলে:
-  অনুশীলন।
+  অনুশীলনী।
 \item $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\lif}$ প্রয়োগে শাখা প্রসারিত হলে:
-  অনুশীলন।
+  অনুশীলনী।
 \end{enumerate}
 \end{proof}
 
@@ -227,7 +227,7 @@ $\Gamma \Proves !A$ হলে $\Gamma \Entails !A$।
   $\mModel{M}$, $\Delta$-কে $f$-এর সাপেক্ষে পরিতৃপ্ত করে।
   কিন্তু \olref{thm:tableau-soundness} অনুযায়ী
   বদ্ধ !!{tableau} থাকায় $\Delta$ অপরিতৃপ্তিযোগ্য---স্ববিরোধ।
-  সুতরাং শেষ পর্যন্ত $\Gamma \Proves !A$ হতেই হবে।
+  সুতরাং আসলে $\Gamma \Proves !A$ হতেই হবে।
 \end{proof}
 
 \begin{cor}

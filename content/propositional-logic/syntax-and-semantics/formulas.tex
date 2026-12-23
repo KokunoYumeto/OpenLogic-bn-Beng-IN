@@ -24,9 +24,9 @@
 \tagitem{prvTrue}{!!{truth}-এর বচনধ্রুবক~$\ltrue$।}{}
 \item যৌক্তিক সংযোজকগুলি:
   \startycommalist
-  \iftag{prvNot}{\ycomma $\lnot$ (নঞর্থকরণ)}{}%
-  \iftag{prvAnd}{\ycomma $\land$ (সংযোজন)}{}%
-  \iftag{prvOr}{\ycomma $\lor$ (বিয়োজন)}{}%
+  \iftag{prvNot}{\ycomma $\lnot$ (নিষেধ)}{}%
+  \iftag{prvAnd}{\ycomma $\land$ (সংযৌগিক)}{}%
+  \iftag{prvOr}{\ycomma $\lor$ (বৈকল্পিক)}{}%
   \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}%
 \item যতিচিহ্ন: (, ), এবং কমা।
@@ -38,9 +38,9 @@
 উপরে প্রবর্তিত মৌলিক সংযোজকগুলির পাশাপাশি আমরা নিচের
 \emph{সংজ্ঞায়িত} প্রতীকগুলিও ব্যবহার করি:
 \startycommalist
-  \iftag{defNot}{\ycomma $\lnot$ (নঞর্থকরণ)}{}%
-  \iftag{defAnd}{\ycomma $\land$ (সংযোজন)}{}%
-  \iftag{defOr}{\ycomma $\lor$ (বিয়োজন)}{}%
+  \iftag{defNot}{\ycomma $\lnot$ (নিষেধ)}{}%
+  \iftag{defAnd}{\ycomma $\land$ (সংযৌগিক)}{}%
+  \iftag{defOr}{\ycomma $\lor$ (বৈকল্পিক)}{}%
   \iftag{defIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{defIff}{\ycomma $\liff$ (!!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
@@ -61,11 +61,11 @@
 
 \begin{intro}
 উপরে ব্যবহৃত পরিভাষা ও প্রতীকগুলির বদলে অন্য পরিভাষা ও প্রতীকের সঙ্গে তোমার
-পরিচয় থাকতে পারে। যুক্তিবিদ্যার বইগুলি (এবং শিক্ষকরা) ``নঞর্থকরণ''-এর জন্য
-সাধারণত $\sim$, $\neg$ ও~!\ এবং ``সংযোজন''-এর জন্য $\wedge$, $\cdot$ ও $\&$
-ব্যবহার করেন। ``শর্তবচন'' বা ``নিহিতকরণ''-এর প্রচলিত প্রতীক হলো
+পরিচয় থাকতে পারে। যুক্তিবিদ্যার বইগুলি (এবং শিক্ষকরা) ``নিষেধ''-এর জন্য
+সাধারণত $\sim$, $\neg$ ও~!\ এবং ``সংযৌগিক''-এর জন্য $\wedge$, $\cdot$ ও $\&$
+ব্যবহার করেন। ``প্রাকল্পিক'' বা ``প্রতিপত্তি''-এর প্রচলিত প্রতীক হলো
 $\rightarrow$, $\Rightarrow$ ও $\supset$।
-\iftag{prvIff,defIff}{``দ্বিশর্তবচন'', ``দ্বিমুখী নিহিতকরণ'' বা ``(বস্তুগত)
+\iftag{prvIff,defIff}{``দ্বিপ্রাকল্পিক'', ``দ্বিপ্রতিপত্তি'' বা ``(বস্তুগত)
   সমতুল্যতা''-র প্রতীক হলো $\leftrightarrow$,
   $\Leftrightarrow$ ও $\equiv$।}{}
 \iftag{prvFalse,defFalse}{$\lfalse$ প্রতীকটিকে নানা ক্ষেত্রে

@@ -13,7 +13,7 @@
       {\olfileid[bn]{fol}{axd}{ded}}
       {\olfileid[bn]{pl}{axd}{ded}}
 
-\olsection{নিষ্পাদন উপপাদ্য}
+\olsection{অবরোহ উপপাদ্য}
 
 আমরা দেখেছি, কোনো স্বতঃসিদ্ধমূলক পদ্ধতিতে !!{derivation}s দেওয়া
 কষ্টসাধ্য এবং !!{derivation}s খুঁজে পাওয়াও কঠিন হতে পারে।
@@ -42,10 +42,10 @@ $!A \Proves !B$ হলে $\Gamma \Proves !B$। এখানে আরেকট
   \olref[ptn]{prop:transitivity} অনুসারে $\Gamma \Proves !B$।
 \end{proof}
 
-এই প্রসঙ্গে আমাদের ব্যবহারের সবচেয়ে গুরুত্বপূর্ণ ফলটি হলো নিষ্পাদন
+এই প্রসঙ্গে আমাদের ব্যবহারের সবচেয়ে গুরুত্বপূর্ণ ফলটি হলো অবরোহ
 উপপাদ্য:
 
-\begin{thm}[নিষ্পাদন উপপাদ্য]
+\begin{thm}[অবরোহ উপপাদ্য]
 \ollabel{thm:deduction-thm} $\Gamma \cup \{!A\} \Proves !B$ যদি এবং
 কেবল যদি $\Gamma \Proves !A \lif !B$।
 \end{thm}
@@ -78,7 +78,7 @@ $!B \ident !A$, অথবা $!B$ কোনো স্বতঃসিদ্ধ; �
 যুক্তি চলে।) তাহলে কোনো !!{formula}~$!C$-এর জন্য !!{derivation}-এর
 আগের কয়েকটি ধাপ হলো $!C \lif !B$ ও~$!C$; অর্থাৎ $\Gamma \cup
 \{!A\} \Proves !C \lif !B$ এবং $\Gamma \cup \{!A\} \Proves !C$।
-সংশ্লিষ্ট !!{derivation}s অপেক্ষাকৃত ছোট বলে তাদের ওপর আরোহের অনুমান
+সংশ্লিষ্ট !!{derivation}s অপেক্ষাকৃত ছোট বলে তাদের ওপর আরোহের প্রকল্প
 প্রযোজ্য। তাই আমরা দুটিই পাই:
 \begin{align*}
   & \Gamma \Proves !A \lif (!C \lif !B); \\
@@ -94,7 +94,7 @@ $!B \ident !A$, অথবা $!B$ কোনো স্বতঃসিদ্ধ; �
 \end{proof}
 
 লক্ষ করো, \olref[prp]{ax:lif1} ও~\olref[prp]{ax:lif2} ঠিক এমনভাবে
-বেছে নেওয়া হয়েছে যেন নিষ্পাদন উপপাদ্যটি সত্য হয়।
+বেছে নেওয়া হয়েছে যেন অবরোহ উপপাদ্যটি সত্য হয়।
 
 নিচে !!{derivability}-র কয়েকটি উপযোগী তথ্য দেওয়া হলো; সেগুলির
 প্রমাণ অনুশীলনী হিসেবে থাকল।
@@ -110,7 +110,7 @@ $!B \ident !A$, অথবা $!B$ কোনো স্বতঃসিদ্ধ; �
 \item  $\{ !A, \lnot!A\} \Proves
     !B$ (এক্স ফালসো কুওদলিবেত, বিস্ফোরণ); \ollabel{derivfacts:c}
 \item  $\{ \lnot\lnot!A\} \Proves
-  !A$ (দ্বৈত নঞর্থকরণ অপসারণ);\ollabel{derivfacts:d}
+  !A$ (দ্বিনিষেধ অপসারণ);\ollabel{derivfacts:d}
 \item $\Gamma \Proves \lnot\lnot!A$ হলে $\Gamma \Proves
   !A$;\ollabel{derivfacts:e}
 \end{enumerate}

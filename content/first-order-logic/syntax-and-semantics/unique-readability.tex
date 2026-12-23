@@ -82,20 +82,20 @@ $l(!A)$ দিয়ে $!A$-তে বাঁ বন্ধনীর সংখ্
 \item \indcase{!A}{\eq[t_1][t_2]}{$l(\indfrm) = l(t_1) + l(t_2) =
   r(t_1) + r(t_2) = r(\indfrm)$।}
 
-\tagitem{prvNot}{\indcase{!A}{\lnot !B}{আরোহের অনুমান থেকে
+\tagitem{prvNot}{\indcase{!A}{\lnot !B}{আরোহের প্রকল্প থেকে
     $l(!B) = r(!B)$। তাই $l(\indfrm) = l(!B) = r(!B) =
     r(\indfrm)$।}}{}
 
-\item \indcase{!A}{(!B \ast !C)}{আরোহের অনুমান থেকে $l(!B) =
+\item \indcase{!A}{(!B \ast !C)}{আরোহের প্রকল্প থেকে $l(!B) =
   r(!B)$ এবং $l(!C) = r(!C)$। তাই $l(\indfrm) = 1 + l(!B) + l(!C) =
   1 + r(!B) + r(!C) = r(\indfrm)$।}
 
-\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{আরোহের অনুমান থেকে
+\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{আরোহের প্রকল্প থেকে
     $l(!B) = r(!B)$। তাই $l(\indfrm) = l(!B) = r(!B) =
     r(\indfrm)$।}}{}
 
 % Print case for \lexists if prvEx and not prvAll
-\tagitem{prvAll,notprvEx}{}{\indcase{!A}{\lexists[x][!B]}{আরোহের অনুমান
+\tagitem{prvAll,notprvEx}{}{\indcase{!A}{\lexists[x][!B]}{আরোহের প্রকল্প
     থেকে $l(!B) = r(!B)$। তাই $l(\indfrm) = l(!B) = r(!B) =
     r(\indfrm)$।}}
 

@@ -1,1453 +1,248 @@
-english	translation
-height	উচ্চতা
-hp	hp
-depth	গভীরতা
-language	ভাষা
-formula	সূত্র
-subformula	উপসূত্র
-sentence	বাক্য
-variable	চলরাশি
-propositional variable	বচনচল
-constant symbol	ধ্রুবক প্রতীক
-predicate symbol	বিধেয় প্রতীক
-function symbol	অপেক্ষক প্রতীক
-logical operator	যৌক্তিক অপারেটর
-main operator	প্রধান অপারেটর
-free for	মুক্তভাবে প্রতিস্থাপনযোগ্য
-identity predicate	অভিন্নতার বিধেয়
-conditional	শর্তবচন
-biconditional	দ্বিশর্তবচন
-falsity	মিথ্যাত্ব
-truth	সত্যত্ব
-structure	গঠন
-valuation	সত্যমান-আরোপ
-domain	আধার
-value	মান
-relational model	সম্পর্কমূলক মডেল
-derivation	নিষ্পাদন
-derive	নিষ্পাদন
-derivable	নিষ্পাদনযোগ্য
-derivability	নিষ্পাদনযোগ্যতা
-non-derivability	অনিষ্পাদনযোগ্যতা
-derivation	প্রমাণ
-derive	প্রমাণ
-deriving	প্রমাণ
-derivable	প্রমাণযোগ্য
-introduction	প্রবর্তন
-elimination	অপসারণ
-tableau	ট্যাবলো
-signed formula	চিহ্নিত সূত্র
-complete	পূর্ণ
-axiomatizable	স্বতঃসিদ্ধযোগ্য
-axiomatized	স্বতঃসিদ্ধায়িত
-axiomatizability	স্বতঃসিদ্ধযোগ্যতা
-represents	উপস্থাপন করে
-discharge	অবমুক্ত করা
-discharged	অবমুক্ত
-undischarged	অনবমুক্ত
-enumerable	তালিকায়নযোগ্য
-non-enumerable	অতালিকায়নযোগ্য
-denumerable	অসীম গণনীয়
-element	উপাদান
-injective	একৈক
-injection	একৈক অপেক্ষক
-surjective	সমাপতিত
-surjection	সমাপতিত অপেক্ষক
-bijective	একৈক সমাপতিত
-bijection	একৈক সমাপতিত অপেক্ষক
-decidable	নির্ণেয়
-computably enumerable	গণনাযোগ্যভাবে তালিকায়নযোগ্য
-c.e.\@	c.e.
-parameter	পরামিতি
-$\lambd$-define	ল্যাম্বডা-সংজ্ঞায়িত
-$\lambd$-defined	ল্যাম্বডা-সংজ্ঞায়িত
-$\lambd$-definable	ল্যাম্বডা-সংজ্ঞেয়
-red	লাল
-blue	নীল
-green	সবুজ
-main	প্রধান
-propositional	বচনমূলক
-sentences	বাক্যগুলি
-set	সেট
-member	সদস্য
-empty set	শূন্য সেট
-subset	উপসেট
-proper subset	প্রকৃত উপসেট
-power set	ঘাত সেট
-extensionality	সদস্যভিত্তিক সমতার নীতি
-natural number	স্বাভাবিক সংখ্যা
-proposition (logic)	বচন
-quantifier	পরিমাণসূচক
-universal quantifier	সার্বিক পরিমাণসূচক
-existential quantifier	অস্তিত্বমূলক পরিমাণসূচক
-if and only if	যদি এবং কেবল যদি
-ordered pair	ক্রমযুগল
-Cartesian product	কার্তেসীয় গুণফল
-actual infinity	বাস্তবায়িত অসীম
-computability theory	গণনাযোগ্যতা তত্ত্ব
-unbounded search	সীমাহীন অনুসন্ধান
-hypersequent	হাইপারসিকোয়েন্ট
-abbreviated term	সংক্ষিপ্ত পদ
-absolute infinity	পরম অসীমতা
-absoluteness	নিরপেক্ষতা
-absorption	শোষণ
-abstract logic	বিমূর্ত যুক্তিবিদ্যা
-abstract-logic elementary equivalence	মৌলিক সমতুল্যতা
-abstraction	বিমূর্তন
-abstraction term	বিমূর্তন-পদ
-accept	গ্রহণ করে
-accept an input	ইনপুট গ্রহণ করে
-accessibility	অভিগম্যতা
-accessibility relation	অভিগম্যতা সম্পর্ক
-ackermann--péter function	অ্যাকারমান--পেতের অপেক্ষক
-active formula	সক্রিয় সূত্র
-adaptation	অভিযোজন
-addition machine	যোগ-যন্ত্র
-additive inverse	যোগাত্মক বিপরীত
-admissible	অনুমোদনযোগ্য
-admissible rule	অনুমোদনযোগ্য বিধি
-agent	কর্তা
-aleph	আলেফ
-alpha-conversion	$\alpha$-রূপান্তর
-alpha-equivalence	$\alpha$-সমতুল্যতা
-alpha-equivalence class	$\alpha$-তুল্যতা শ্রেণি
-alphabet	বর্ণমালা
-alphabetizer	বর্ণানুক্রমে সাজানোর যন্ত্র
-an infinite set	অসীম সেট
-analytic (Kantian judgement)	বিশ্লেষক
-ancestor	পূর্বপুরুষ
-antecedent	পূর্বপক্ষ
-antecedent (conditional)	পূর্বপক্ষ
-antecedent (sequent)	পূর্বপক্ষ
-antecedent strengthening	পূর্বপক্ষ শক্তিশালীকরণ
-antisymmetric	বিপ্রতিসম
-application	প্রয়োগ
-application term	প্রয়োগ-পদ
-apply a rule backwards	বিধি উল্টো দিকে প্রয়োগ
-approximation	আসন্নমান
-arbitrarily large finite models	ইচ্ছামতো বড় সসীম মডেল
-arbitrary intersection	যেকোনো সংগ্রহের ছেদ
-arbitrary union	যেকোনো সংযোগ
-argument (function)	আর্গুমেন্ট
-argument (logical)	যুক্তি
-arithmetic product	গুণফল
-arithmetical function	পাটিগাণিতিক অপেক্ষক
-arithmetical hierarchy	পাটিগাণিতিক স্তরক্রম
-arithmetization as set-theoretic construction of number systems	সেটতাত্ত্বিক সংখ্যা-নির্মাণ
-arithmetization of syntax	সংকেতবিন্যাসের পাটিগণিতায়ন
-arity	স্থানসংখ্যা
-ascending chain condition	ঊর্ধ্বগামী শৃঙ্খল শর্ত
-assignment	চলরাশি-আরোপ
-associative law	সংযোগ ধর্ম
-associative/commutative/identity/additive inverse/distributive laws	সংযোগ ধর্ম/বিনিময় ধর্ম/অভেদ ধর্ম/যোগাত্মক বিপরীতের ধর্ম/বণ্টন ধর্ম
-associativity	সংযোগ ধর্ম
-assumption	অনুমিতি
-assumption/hypothesis	অনুমিতি/পূর্বধারণা
-asymmetric	একমুখী
-at least as expressive	অন্তত ততটাই প্রকাশক্ষম
-atomic	পরমাণু
-atomic formula	পরমাণু সূত্র
-automorphism	স্বসমরূপতা
-axiom	স্বতঃসিদ্ধ
-axiom instance	স্বতঃসিদ্ধের দৃষ্টান্ত
-axiom of choice	নির্বাচন স্বতঃসিদ্ধ
-axiom of extensionality	সদস্যভিত্তিক সমতার স্বতঃসিদ্ধ
-axiom of foundation	ভিত্তি-স্বতঃসিদ্ধ
-axiom schema	স্বতঃসিদ্ধ-ছক
-axiom schema of induction	আরোহের স্বতঃসিদ্ধ-ছক
-axiom schema/system	স্বতঃসিদ্ধ-ছক/স্বতঃসিদ্ধ পদ্ধতি
-axiom system	স্বতঃসিদ্ধ-পদ্ধতি
-axiomatic	স্বতঃসিদ্ধমূলক
-axiomatic derivation	স্বতঃসিদ্ধমূলক নিষ্পাদন
-axiomatic method	স্বতঃসিদ্ধমূলক পদ্ধতি
-axiomatic theory	স্বতঃসিদ্ধমূলক তত্ত্ব
-axiomatized by	স্বতঃসিদ্ধায়িত
-axiomatized theory	স্বতঃসিদ্ধায়িত তত্ত্ব
-back	পশ্চাৎ
-back-and-forth	আগ-পিছু
-back-and-forth property	আগ-পিছু ধর্ম
-balanced	সুষম
-banach–tarski paradox	বানাখ--তার্স্কি কূটাভাস
-based on a frame	কাঠামোর উপর প্রতিষ্ঠিত
-basic law v	পঞ্চম মৌলিক বিধি
-basic primitive recursive functions	মৌলিক আদিম পুনরাবৃত্ত অপেক্ষক
-basics	মূল বিষয়
-belief	বিশ্বাস
-belief revision	বিশ্বাস-সংশোধন
-beta function	বিটা অপেক্ষক
-beta-complete development	$\beta$-পূর্ণ বিকাশ
-beta-contraction	$\beta$-সংকোচন
-beta-equivalence	$\beta$-সমতুল্যতা
-beta-equivalent	$\beta$-সমতুল্য
-beta-eta complete development	$\beta\eta$-পূর্ণ বিকাশ
-beta-eta reduction	$\beta\eta$-হ্রাস
-beta-irreducible	$\beta$-অহ্রাস্য
-beta-normal	$\beta$-স্বাভাবিক
-beta-reduction	$\beta$-হ্রাস
-beth	বেথ
-beth definability theorem	বেথের সংজ্ঞেয়তা উপপাদ্য
-bhk interpretation	BHK ব্যাখ্যা
-biconditional/material equivalence	দ্বিশর্তবচন/বস্তুগত সমতুল্যতা
-bijective/bijection	একৈক সমাপতিত/একৈক সমাপতিত অপেক্ষক
-binary	দ্বি-স্থানীয়
-binary relation	দ্বিপদ সম্পর্ক
-binary representation	দ্বিমিক উপস্থাপনা
-bisimilar	দ্বি-অনুকৃতিসম
-bisimulation	দ্বি-অনুকৃতি
-black box	ব্ল্যাক বক্স
-boolean combination	বুলীয় সমন্বয়
-boolean operation	বুলীয় ক্রিয়া
-boolean property	বুলীয় ধর্ম
-bound (estimate)	সীমা
-bound (variable)	বদ্ধ
-bound variable occurrence	বদ্ধ চলরাশির সংঘটন
-bounded existential quantifier	সীমাবদ্ধ অস্তিত্বমূলক পরিমাণসূচক
-bounded minimization	সীমাবদ্ধ ন্যূনীকরণ
-bounded quantification	সীমাবদ্ধ পরিমাণায়ন
-bounded resources	সীমাবদ্ধ সম্পদ
-bounded universal formula	সীমাবদ্ধ সার্বিক সূত্র
-bounded universal quantifier	সীমাবদ্ধ সার্বিক পরিমাণসূচক
-bracketless term	বন্ধনীহীন পদ
-branch	শাখা
-branch-splitting rule	শাখা-বিভাজক বিধি
-c.e.	c.e.
-cancellation law	যোগের কর্তন-বিধি
-canonical	প্রামাণিক
-canonical completeness	প্রামাণিক মডেল দিয়ে পূর্ণতা
-canonical model	প্রামাণিক মডেল
-canonical ordering	মানক ক্রম
-canonical undecidable set	আদর্শ অনির্ণেয় সেট
-cantor's principle	কান্টরের নীতি
-cantor's theorem	কান্টরের উপপাদ্য
-cardinal	অঙ্কবাচক সংখ্যা
-cardinal arithmetic	অঙ্কবাচক সংখ্যার পাটিগণিত
-cardinal exponent	অঙ্কবাচক ঘাত
-cardinal number	অঙ্কবাচক সংখ্যা
-cardinal ordering	অঙ্কবাচক সংখ্যার ক্রম
-cardinal sum/product/exponent	অঙ্কবাচক যোগ/অঙ্কবাচক গুণ/অঙ্কবাচক ঘাত
-cardinality	অঙ্কবাচকতা
-cardinality of the continuum	সতত সমষ্টির অঙ্কবাচকতা
-categorical description	সমরূপতা-অবধি একক বর্ণনা
-cauchy sequence	কোশি অনুক্রম
-causal logic	কারণমূলক যুক্তিবিদ্যা
-ceiling function	ঊর্ধ্ব পূর্ণাংশ অপেক্ষক
-chain	শৃঙ্খল
-change of bound variable	বদ্ধ চলরাশির পরিবর্তন
-characteristic formula	চরিত্রসূচক সূত্র
-characteristic function	চরিত্রসূচক অপেক্ষক
-check off with a check mark	টিকচিহ্ন দেওয়া
-choice	নির্বাচন
-choice function	নির্বাচন অপেক্ষক
-choice set	নির্বাচন সেট
-church numeral	চার্চ সংখ্যাপদ
-church's thesis	চার্চের থিসিস
-church--rosser property	চার্চ--রসার ধর্ম
-church--turing thesis	চার্চ--টুরিং থিসিস
-clean	পরিচ্ছন্ন
-clean eigenvariable inference	পরিচ্ছন্ন আইগেনচল-বিধি
-clean/dirty eigenvariable inference	পরিচ্ছন্ন আইগেনচল-বিধি/অপরিচ্ছন্ন আইগেনচল-বিধি
-closed	বদ্ধ
-closed assumption	অবমুক্ত অনুমিতি
-closed branch	বদ্ধ শাখা
-closed term	বদ্ধ পদ
-closed under a function	অপেক্ষকের অধীনে বদ্ধ
-closed under subformulas	উপসূত্রের অধীনে বদ্ধ
-closed/open branch	বদ্ধ শাখা/উন্মুক্ত শাখা
-closest possible world	নিকটতম সম্ভাব্য জগৎ
-closure	আবরণ
-closure under entailment	অনুসৃতির অধীনে বদ্ধতা
-closure under primitive recursion	আদিম পুনরাবৃত্তির অধীনে বদ্ধতা
-coarsest filtration	সবচেয়ে স্থূল ফিল্ট্রেশন
-code	কোড
-code set	কোডের সেট
-codomain	সহসংজ্ঞাক্ষেত্র
-cofinal	সহশেষী
-cofinal with a set	সেটের সঙ্গে সহশেষী
-cofinality	সহশেষতা
-cofinite	সহসসীম
-colorc	লাল
-colord	নীল
-colore	সবুজ
-combinator	সমাবেশক
-combinatorial	সমাবেশতাত্ত্বিক
-combinatorial arguments	সমাবেশতাত্ত্বিক যুক্তি
-combine turing machines	টুরিং যন্ত্রের সংযোজন
-combined machine	মিলিত যন্ত্র
-common knowledge	সর্বস্তরে পারস্পরিক জ্ঞান
-commutative law	বিনিময় ধর্ম
-commutative ring	বিনিমেয় বলয়
-commutativity	বিনিময় ধর্ম
-compactness	সংহতি
-compactness property	সংহতি ধর্ম
-comparability	তুলনীয়তা
-comparable	তুলনীয়
-compatible	সামঞ্জস্যশীল
-compatible relation	সামঞ্জস্যশীল সম্পর্ক
-complete computably enumerable set	পূর্ণ গণনাযোগ্যভাবে তালিকায়নযোগ্য সেট
-complete ordered field	পূর্ণ ক্রমিত ক্ষেত্র
-complete parallel reduction	পূর্ণ সমান্তরাল হ্রাস
-complete set of sentences	বাক্যের পূর্ণ সেট
-complete theory	পূর্ণ তত্ত্ব
-completeness	পূর্ণতা
-completeness property	পূর্ণতা ধর্ম
-composition	মিশ্রণ
-comprehension	ধর্মনির্দেশে সেট গঠন
-comprehension principle	ধর্মনির্দেশে সেট-গঠন নীতি
-comprehension schema	ধর্মনির্দেশ-ছক
-computability	গণনাযোগ্যতা
-computable	গণনাযোগ্য
-computable axiom set	গণনাযোগ্য স্বতঃসিদ্ধের সেট
-computable function	গণনাযোগ্য অপেক্ষক
-computable procedure	গণনাযোগ্য পদ্ধতি
-computable relation	গণনাযোগ্য সম্পর্ক
-computable separation	গণনাযোগ্য পৃথকীকরণ
-computable set	গণনাযোগ্য সেট
-computably inseparable	গণনাযোগ্যভাবে অপৃথকযোগ্য
-computation code	গণনার কোড
-computation record	গণনার নথি
-computation sequence	গণনা-অনুক্রম
-computational complexity	গণনামূলক জটিলতা
-computational model	গণনামূলক মডেল
-computational path	গণনাপথ
-concatenation	সংযুক্তি
-conclusion	সিদ্ধান্ত
-conditional function	শর্তাধীন অপেক্ষক
-conditional probability	শর্তাধীন সম্ভাবনা
-conditional proof	শর্তাধীন প্রমাণ
-conditional/implication	শর্তবচন/নিহিতকরণ
-configuration	কনফিগারেশন
-confluence	সমাভিগম্যতা
-confluent	সমাভিগম্য
-congruent modulo	মডুলো অনুসারে সর্বসম
-conjunct	সংযোজিত সূত্র
-conjunction	সংযোজন
-conjunction elimination	সংযোজন অপসারণ
-connected (relation)	সংযুক্ত
-connective	সংযোজক
-consequent	অনুপক্ষ
-consistency	সঙ্গতি
-consistency statement	সঙ্গতি-বাক্য
-consistency/inconsistency	সঙ্গতি/অসঙ্গতি
-consistent	সঙ্গত
-constant	ধ্রুবক
-constant function	ধ্রুবক অপেক্ষক
-construction	নির্মাণ
-constructive	নির্মাণমূলক
-constructive proof	নির্মাণমূলক প্রমাণ
-constructive reasoning	নির্মাণমূলক যুক্তিবিচার
-constructor	নির্মাতা
-context	প্রসঙ্গ
-context or side formula	প্রসঙ্গ বা পার্শ্ব সূত্র
-context-sharing cut	অভিন্ন-প্রসঙ্গ কর্তন
-contingent	আপতিক
-contingent counterfactual	আপতিক প্রতিবাস্তব শর্তবচন
-continuous	অবিচ্ছিন্ন
-continuous everywhere	সর্বত্র অবিচ্ছিন্ন
-continuum	সতত সমষ্টি
-continuum hypothesis	সতত সমষ্টি অনুমান
-contraction	সংকোচন
-contractum	সংকুচিত রূপ
-contradiction	স্ববিরোধ
-contraposition	প্রতিবিপরীতকরণ
-contrapositive	প্রতিবিপরীত রূপ
-converse well-founded	বিপরীতক্রমে সুপ্রতিষ্ঠিত
-cook reducibility	কুক হ্রাসযোগ্যতা
-copier machine	অনুলিপিকারী যন্ত্র
-corollary	অনুসিদ্ধান্ত
-correspondence theory	অনুরূপতা তত্ত্ব
-corresponding occurrence	অনুরূপ সংঘটন
-countable	গণনীয়
-countable choice	গণনীয় নির্বাচন
-countable model	গণনীয় মডেল
-countably infinite	অসীম গণনীয়
-counterexample	প্রতিদৃষ্টান্ত
-counterfactual conditional	প্রতিবাস্তব শর্তবচন
-countermodel	প্রতিমডেল
-countermodel extraction	প্রতিমডেল নির্মাণ
-course-of-values recursion	পূর্বমান-ভিত্তিক পুনরাবৃত্তি
-covered	আচ্ছাদিত
-covered structure	আচ্ছাদিত গঠন
-craig interpolation	ক্রেগের ইন্টারপোলেশন
-cumulative	সঞ্চয়ী
-cumulative-iterative approach	সঞ্চয়ী-পর্যায়ক্রমিক পদ্ধতি
-current head position	বর্তমান হেডের অবস্থান
-current state	বর্তমান দশা
-curry's combinator	কারির সমাবেশক
-curry--howard isomorphism	কারি--হাওয়ার্ড সমরূপতা
-currying	কারিকরণ
-curve	বক্ররেখা
-cut	কর্তন
-cut elimination	কর্তন-বর্জন
-cut formula	কর্তনসূত্র
-cut height	কর্তন-উচ্চতা
-cut length	কর্তনদৈর্ঘ্য
-cut rank	কর্তনমাত্রা
-cut segment	কর্তনখণ্ড
-de bruijn index	দ্য ব্রুইন সূচক
-de bruijn term	দ্য ব্রুইন পদ
-decidability	নির্ণেয়তা
-decidable relation	নির্ণেয় সম্পর্ক
-decision problem	সিদ্ধান্ত সমস্যা
-decode	ডিকোড করা
-dedekind algebra	ডেডেকিন্ড বীজগঠন
-dedekind cut	ডেডেকিন্ড কর্তন
-dedekind infinite	ডেডেকিন্ড-অসীম
-dedekind-infinite	ডেডেকিন্ড-অসীম
-dedekind-infinite set	ডেডেকিন্ড-অসীম সেট
-deduction theorem	নিষ্পাদন উপপাদ্য
-deductive closure	নিষ্পাদনের অধীনে বদ্ধতা
-deductive system	নিষ্পাদন পদ্ধতি
-deductively closed	নিষ্পাদনের অধীনে বদ্ধ
-default logic	ডিফল্ট যুক্তিবিদ্যা
-defeasible reasoning	প্রত্যাহারযোগ্য যুক্তিবিচার
-definability	সংজ্ঞেয়তা
-definable	সংজ্ঞেয়
-definable subset	সংজ্ঞেয় উপসেট
-defined	সংজ্ঞায়িত
-defined symbol	সংজ্ঞায়িত প্রতীক
-definiendum	সংজ্ঞেয় পদ
-definiens	সংজ্ঞাদায়ী অংশ
-definition	সংজ্ঞা
-definition by cases	ক্ষেত্রভিত্তিক সংজ্ঞা
-denotation	নির্দেশিত মান
-dense	ঘন
-dense linear order without endpoints	অন্তবিন্দুহীন ঘন রৈখিক ক্রম
-dense order	ঘন রৈখিক ক্রম
-depth of a term	পদের গভীরতা
-derivability conditions	নিষ্পাদনযোগ্যতা শর্ত
-derivability from a set	সেট থেকে নিষ্পাদনযোগ্যতা
-derivability relation	নিষ্পাদনযোগ্যতা সম্পর্ক
-derivable rule	নিষ্পাদনযোগ্য বিধি
-derivation code	নিষ্পাদনের কোড
-derivation system	নিষ্পাদন পদ্ধতি
-descending chain condition	নিম্নগামী শৃঙ্খল শর্ত
-designated halting state	নির্দিষ্ট থামা-দশা
-designated truth value	মনোনীত সত্যমান
-destructor	বিনাশক
-determinateness operator	নির্ধারিততা অপারেটর
-detour	ঘুরপথ
-diagonal function	কর্ণ অপেক্ষক
-diagonal method	কর্ণ পদ্ধতি
-diagonalization	কর্ণীকরণ
-diagonalization argument	কর্ণীকরণ যুক্তি
-difference	অন্তর
-differentiable	অবকলনযোগ্য
-differentiable nowhere	কোথাও অবকলনযোগ্য নয়
-differentiation	অবকলন
-directed graph	নির্দেশিত গ্রাফ
-direction of movement	চলনের দিক
-dirty	অপরিচ্ছন্ন
-dirty eigenvariable inference	অপরিচ্ছন্ন আইগেনচল-বিধি
-discharge an assumption	অনুমিতি অবমুক্ত করা
-discharge label	অবমুক্তি-চিহ্ন
-discharge/undischarged assumption	অনুমিতি অবমুক্ত করা/অনবমুক্ত অনুমিতি
-disciplined machine	শৃঙ্খলাবদ্ধ যন্ত্র
-discrete linear order	বিচ্ছিন্ন রৈখিক ক্রম
-disjoint	বিচ্ছিন্ন
-disjoint sum	বিযুক্ত যোগফল
-disjoint union	বিযুক্ত সংযোগ
-disjunct	বিয়োজিত সূত্র
-disjunction	বিয়োজন
-distributive law	বণ্টন ধর্ম
-distributivity	বণ্টন ধর্ম
-divides	নিঃশেষে ভাগ করা
-divides/divisibility	নিঃশেষে ভাগ করা/বিভাজ্যতা
-divisibility	বিভাজ্যতা
-domain (function)	সংজ্ঞাক্ষেত্র
-domain (relation)	সংজ্ঞাক্ষেত্র
-domain (structure)	আধার
-double-negation translation	দ্বিনঞর্থকতা অনুবাদ
-doubler	দ্বিগুণকারী
-downward löwenheim–skolem theorem	লোয়েনহাইম--স্কোলেম উপপাদ্য
-dual	দ্বৈত
-dummy variable	সহায়ক চলরাশি
-dynamic epistemic logic	গতিশীল জ্ঞানতাত্ত্বিক যুক্তিবিদ্যা
-edge	প্রান্ত
-effective enumeration	কার্যকর তালিকায়ন
-effective procedure	কার্যকর পদ্ধতি
-effectively decide a yes/no question	হ্যাঁ/না প্রশ্ন কার্যকরভাবে নির্ণয় করে
-eigenvariable	আইগেনচল
-eigenvariable condition	আইগেনচল-শর্ত
-eigenvariable/eigenvariable condition	আইগেনচল/আইগেনচল-শর্ত
-elementarily equivalent	মৌলিকভাবে সমতুল্য
-elementary equivalence	মৌলিক সমতুল্যতা
-elimination rule	অপসারণ-বিধি
-empty	শূন্য
-empty relation	শূন্য সম্পর্ক
-empty sequence	শূন্য অনুক্রম
-empty type	শূন্য টাইপ
-encode	কোড করা
-encode/code/decode	কোড করা/কোড/ডিকোড করা
-end marker	শেষ-চিহ্ন
-end-formula	অন্তিম সূত্র
-end-sequent	অন্তিম সিকোয়েন্ট
-endpoint	অন্তবিন্দু
-entailment	অনুসৃতি
-enumerable model	গণনীয় মডেল
-enumerable/countable	তালিকায়নযোগ্য/গণনীয়
-enumerate turing machines	টুরিং যন্ত্র তালিকায়িত করে
-enumeration	তালিকায়ন
-environment	পরিবেশ
-epistemic accessibility relation	জ্ঞানতাত্ত্বিক অভিগম্যতা-সম্পর্ক
-epistemic logic	জ্ঞানতাত্ত্বিক যুক্তিবিদ্যা
-epistemic possibility	জ্ঞানগত সম্ভাবনা
-epistemic proposition	জ্ঞানতাত্ত্বিক বচন
-equation	সমীকরণ
-equinumerosity	সমসংখ্যকতা
-equinumerous	সমসংখ্যক
-equinumerous/equinumerosity	সমসংখ্যক/সমসংখ্যকতা
-equivalence class	তুল্যতা শ্রেণি
-equivalence relation	তুল্যতা সম্পর্ক
-equivalent	সমতুল্য
-eta-equivalence	$\eta$-সমতুল্যতা
-euclidean	ইউক্লিডীয়
-evaluation function	মূল্যায়ন অপেক্ষক
-even machine	জোড়-যন্ত্র
-evenly spaced truth values	সমান ব্যবধানে অবস্থিত সত্যমান
-everybody knows	সবাই জানে
-exchange	অদলবদল
-excluded middle	বর্জিত-মধ্যম নীতি
-expansion	সম্প্রসারণ
-expansion property	সম্প্রসারণ ধর্ম
-explicit definition	প্রকাশ্য সংজ্ঞা
-exponentiation function	ঘাতের অপেক্ষক
-expression	অভিব্যক্তি
-expression/string	অভিব্যক্তি/প্রতীকক্রম
-expressive power	প্রকাশক্ষমতা
-extension	বর্ধিত গঠন
-extension of a concept	ধারণার বিস্তার
-extensional logic	ব্যাপ্তিগত যুক্তিবিদ্যা
-extensionality (functions)	মানভিত্তিক সমতার নীতি
-extensionality (lambda calculus)	ব্যাপ্তিগততা
-extensionality (satisfaction)	ব্যাপ্তিগততা
-extensionality (sets)	সদস্যভিত্তিক সমতার নীতি
-extensionality for functions	মানভিত্তিক সমতার নীতি
-extensionality rule	ব্যাপ্তিগততার বিধি
-extensionally equivalent	ব্যাপ্তিগতভাবে সমতুল্য
-external negation	বহিঃস্থ নঞর্থকরণ
-extrinsic justification	বাহ্যিক ন্যায্যতা
-factorial function	ক্রমগুণিতক অপেক্ষক
-failure branch	ব্যর্থতা-শাখা
-fairness	ন্যায্যতা
-false	মিথ্যা
-field	ক্ষেত্র
-filtration	ফিল্ট্রেশন
-finest filtration	সবচেয়ে সূক্ষ্ম ফিল্ট্রেশন
-finitary consistency proof	সসীমতাবাদী সঙ্গতি-প্রমাণ
-finite	সসীম
-finite axiomatizability	সসীম স্বতঃসিদ্ধযোগ্যতা
-finite countermodel	সসীম প্রতিমডেল
-finite model	সসীম মডেল
-finite model property	সসীম মডেল ধর্ম
-finite product	সসীম গুণফল
-finite satisfiability	সসীম পরিতৃপ্তিযোগ্যতা
-finite sequence	সসীম অনুক্রম
-finite structure	সসীম গঠন
-finite sum	সসীম যোগফল
-finite validity	সসীম বৈধতা
-finite/infinite	সসীম/অসীম
-finite/infinite structure	সসীম গঠন/অসীম গঠন
-finitely branching	সসীম শাখায়িত
-finitely satisfiable	সসীমভাবে পরিতৃপ্তিযোগ্য
-first incompleteness theorem	প্রথম অসম্পূর্ণতা উপপাদ্য
-first-order	প্রথম-ক্রমের
-first-order definable	প্রথম-ক্রমে সংজ্ঞেয়
-first-order language	প্রথম-ক্রমের ভাষা
-first-order logic	প্রথম-ক্রমের যুক্তিবিদ্যা
-first-order logic for arithmetic	পাটিগণিতের ভাষার প্রথম-ক্রমের যুক্তিবিদ্যা
-fixed enumeration	স্থির তালিকায়ন
-fixed inputs	আগে থেকে স্থির ইনপুট
-fixed-point combinator	স্থির-বিন্দু সমাবেশক
-fixed-point equation	স্থির-বিন্দু সমীকরণ
-fixed-point lemma	স্থির-বিন্দু সহায়ক উপপাদ্য
-fixed-point theorem	স্থির-বিন্দু উপপাদ্য
-fixpoint	স্থির-বিন্দু
-forcing relation	বাধ্যকরণ সম্পর্ক
-formal language	বিধিবদ্ধ ভাষা
-formation	গঠন
-formation rule	গঠনের নিয়ম
-formation sequence	গঠন-অনুক্রম
-formula induction	সূত্রের উপর আরোহ
-formula-building function	সূত্র-গঠনকারী অপেক্ষক
-formulas as types	টাইপ হিসেবে সূত্র
-formulas-as-types	টাইপ হিসেবে সূত্র
-forth	অগ্র
-foundations of mathematics	গণিতের ভিত্তি
-fraktur alphabet	ফ্রাক্টুর বর্ণমালা
-frame	কাঠামো
-frame completeness	কাঠামোর সাপেক্ষে পূর্ণতা
-frame condition	কাঠামোর শর্ত
-frame condition (machine computation)	অপরিবর্তনশীলতার শর্ত
-frame condition (modal logic)	কাঠামোর শর্ত
-frame definability	কাঠামোর সংজ্ঞেয়তা
-free	মুক্ত
-free and bound occurrence	মুক্ত ও বদ্ধ সংঘটন
-free for substitution	মুক্তভাবে প্রতিস্থাপনযোগ্য
-free group	মুক্ত দল
-free logic	মুক্ত যুক্তিবিদ্যা
-free occurrence	মুক্ত সংঘটন
-free variable	মুক্ত চলরাশি
-free variable occurrence	মুক্ত চলরাশির সংঘটন
-free/bound variable occurrence	মুক্ত চলরাশির সংঘটন/বদ্ধ চলরাশির সংঘটন
-fresh constant	নতুন ধ্রুবক
-fresh prefix	নতুন পূর্বসূচি
-full second-order semantics	পূর্ণ দ্বিতীয়-ক্রমের অর্থতত্ত্ব
-full/weak second-order semantics	পূর্ণ দ্বিতীয়-ক্রমের অর্থতত্ত্ব/দুর্বল দ্বিতীয়-ক্রমের অর্থতত্ত্ব
-function	অপেক্ষক
-function argument	আর্গুমেন্ট
-function domain	সংজ্ঞাক্ষেত্র
-function type	অপেক্ষক-টাইপ
-function variable	অপেক্ষক-চলরাশি
-functional	অপেক্ষকধর্মী
-functional (adjective)	অপেক্ষকধর্মী
-functional (higher-type object)	ফাংশনাল
-functional relation	অপেক্ষকধর্মী সম্পর্ক
-fusion	সংযোজন
-future contingent	ভবিষ্যৎ-সম্পর্কিত আপতিক বচন
-future contingent (adjectival)	ভবিষ্যৎ-সম্পর্কিত আপতিক
-fuzzy logic	ফাজি যুক্তিবিদ্যা
-general conditional proof	সাধারণ শর্তাধীন প্রমাণ
-general recursive function	সাধারণ পুনরাবৃত্ত অপেক্ষক
-generalized continuum hypothesis	সাধারণীকৃত সতত সমষ্টি অনুমান
-gentzen's hauptsatz	গেৎসেনের মূল উপপাদ্য
-grafting proofs	প্রমাণ কলম-স্থাপন
-graph	গ্রাফ
-greatest common divisor	গরিষ্ঠ সাধারণ গুণনীয়ক
-greatest lower bound	গরিষ্ঠ নিম্নসীমা
-greek alphabet	গ্রিক বর্ণমালা
-group knowledge	গোষ্ঠীর সকলের জানা
-group theory	গোষ্ঠীর তত্ত্ব
-gödel number	গ্যোডেল সংখ্যা
-gödel number of a formula	সূত্রের গ্যোডেল সংখ্যা
-gödel number of a term	পদের গ্যোডেল সংখ্যা
-gödel numbering	গ্যোডেল সংখ্যায়ন
-gödel sentence	গ্যোডেল বাক্য
-halt	থামে
-halting configuration	থামার কনফিগারেশন
-halting function	থামা-অপেক্ষক
-halting problem	থামার সমস্যা
-halting relation	থামার সম্পর্ক
-halting set	থামা-সেট
-halting state	থামা-দশা
-hartogs' lemma	হার্টগসের সহায়ক উপপাদ্য
-hauptsatz	মূল উপপাদ্য
-head position	হেডের অবস্থান
-height-preserving	উচ্চতা-সংরক্ষণকারী
-henkin expansion	হেনকিন সম্প্রসারণ
-herbrand disjunction	এরব্রাঁ-বিয়োজন
-hereditarily finite sets	বংশগতভাবে সসীম সেট
-hierarchy stage	স্তরক্রমের পর্যায়
-higher-order logic	উচ্চতর-ক্রমের যুক্তিবিদ্যা
-higher-order reasoning	উচ্চতর-ক্রমের যুক্তিবিচার
-hilbert's hotel	হিলবার্টের হোটেল
-historical background	ঐতিহাসিক পটভূমি
-hume's principle	হিউমের নীতি
-hypothesis	পূর্বধারণা
-identical	অভিন্ন
-identity	অভিন্নতা
-identity element	অভেদ উপাদান
-identity function	অভেদ অপেক্ষক
-identity mapping	অভেদ অপেক্ষক
-identity relation	অভিন্নতার সম্পর্ক
-identity rules	অভিন্নতার বিধি
-identity/equality rules	অভিন্নতার বিধি/সমতার বিধি
-iff	যদি এবং কেবল যদি
-image	প্রতিবিম্ব
-image/value	প্রতিবিম্ব/মান
-immediate subderivation	অব্যবহিত উপনিষ্পাদন
-immediate subformula	অব্যবহিত উপসূত্র
-immediate subtree	অব্যবহিত উপবৃক্ষ
-implementation	রূপায়ণ
-implication	নিহিতকরণ
-impredicative	ইমপ্রেডিকেটিভ
-impredicative/predicative comprehension	ইমপ্রেডিকেটিভ ধর্মনির্দেশ/প্রেডিকেটিভ ধর্মনির্দেশ
-improper part	অযথার্থ অংশ
-incomparable	অতুলনীয়
-incompleteness and provability	অসম্পূর্ণতা ও প্রমাণযোগ্যতা
-incompleteness theorem	অসম্পূর্ণতা উপপাদ্য
-inconsistency	অসঙ্গতি
-inconsistent	অসঙ্গত
-independence	স্বাধীনতা
-independent	স্বাধীন
-independent sentence	স্বাধীন বাক্য
-index	সূচক
-indicative conditional	নির্দেশক শর্তবচন
-indirect proof	পরোক্ষ প্রমাণ
-induction	আরোহ
-induction axiom	আরোহের স্বতঃসিদ্ধ
-induction basis	আরোহের ভিত্তি
-induction hypothesis	আরোহের অনুমান
-induction schema	আরোহ-ছক
-induction step	আরোহের ধাপ
-inductive definition	আরোহী সংজ্ঞা
-inductive hypothesis	আরোহের অনুমান
-inference	অনুমান
-inference line	অনুমান-রেখা
-inference rule	অনুমানবিধি
-infinite	অসীম
-infinite binary tree	অসীম দ্বিমিক বৃক্ষ
-infinite loop	অসীম চক্র
-infinite model	অসীম মডেল
-infinite set	অসীম সেট
-infinite stage	অসীম পর্যায়
-infinite structure	অসীম গঠন
-infinite-valued logic	অসীমমানী যুক্তিবিদ্যা
-infinitely many sets	অসীমসংখ্যক সেট
-infinitesimal	অতিক্ষুদ্র রাশি
-infinity	অসীমতা
-informational state	তথ্যাবস্থা
-initial configuration	আরম্ভিক কনফিগারেশন
-initial segment	প্রারম্ভিক খণ্ড
-initial sequent	প্রারম্ভিক সিকোয়েন্ট
-initial state	আরম্ভিক দশা
-injective/injection	একৈক/একৈক অপেক্ষক
-input	ইনপুট
-inseparable	অপৃথকযোগ্য
-instance	দৃষ্টান্ত
-instant	মুহূর্ত
-instruction set	নির্দেশ-সেট
-integer	পূর্ণসংখ্যা
-integer division	পূর্ণসংখ্যা ভাগ
-intended semantics	অভিপ্রেত অর্থতত্ত্ব
-intended structure	অভিপ্রেত গঠন
-intensional logic	জাত্যর্থগত যুক্তিবিদ্যা
-intensional/extensional logic	জাত্যর্থগত যুক্তিবিদ্যা/ব্যাপ্তিগত যুক্তিবিদ্যা
-interior	অভ্যন্তর
-interpolant	ইন্টারপোল্যান্ট
-interpretation	ব্যাখ্যা
-interpretation/denotation	ব্যাখ্যা/নির্দেশিত মান
-intersection	ছেদ
-intrinsic justification	অন্তর্নিহিত ন্যায্যতা
-introduction rule	প্রবর্তন-বিধি
-introduction/elimination rule	প্রবর্তন-বিধি/অপসারণ-বিধি
-intuitionistic logic	স্বজ্ঞাবাদী যুক্তিবিদ্যা
-intuitionistic natural deduction	স্বজ্ঞাবাদী স্বাভাবিক নিষ্পাদন
-invariance	অপরিবর্তিতা
-inverse	বিপরীত
-inverse function	বিপরীত অপেক্ষক
-inverse relation	বিপরীত সম্পর্ক
-invertible	উল্টানোযোগ্য
-invoke the thesis	থিসিস আহ্বান করে
-irrational number	অমূলদ সংখ্যা
-irreflexive	আত্মসম্পর্কহীন
-isolated vertex	বিচ্ছিন্ন শীর্ষ
-isomorphic	সমরূপ
-isomorphic structures	সমরূপ গঠন
-isomorphism	সমরূপতা
-isomorphism property	সমরূপতা ধর্ম
-iterated substitution	পর্যায়ক্রমিক প্রতিস্থাপন
-iterative conception of set	সেটের পর্যায়ক্রমিক ধারণা
-iterator	পুনরাবর্তক
-karp reducibility	কার্প হ্রাসযোগ্যতা
-kk principle	KK-নীতি
-kleene normal-form route	ক্লিনির স্বাভাবিক রূপ উপপাদ্য
-kleene's normal form theorem	ক্লিনির স্বাভাবিক রূপের উপপাদ্য
-knowledge	জ্ঞান
-kripke semantics	ক্রিপকে অর্থতত্ত্ব
-kripke structure	ক্রিপকে গঠন
-könig's lemma	ক্যোনিগের সহায়ক উপপাদ্য
-lambda abstraction	ল্যাম্বডা বিমূর্তন
-lambda calculus	ল্যাম্বডা ক্যালকুলাস
-lambda definability	ল্যাম্বডা-সংজ্ঞেয়তা
-lambda definable	ল্যাম্বডা-সংজ্ঞেয়
-lambda define	ল্যাম্বডা-সংজ্ঞায়িত
-lambda defined	ল্যাম্বডা-সংজ্ঞায়িত
-lambda notation	ল্যাম্বডা-সংকেতলিপি
-lambda term	ল্যাম্বডা পদ
-lambda-term	ল্যাম্বডা পদ
-last rule	শেষ বিধি
-leaf node	পত্র-শীর্ষ
-least element	ক্ষুদ্রতম উপাদান
-least ordinal	ক্ষুদ্রতম ক্রমসংখ্যা
-least rank	ক্ষুদ্রতম স্তরাঙ্ক
-least strict upper bound	ক্ষুদ্রতম কঠোর ঊর্ধ্বসীমা
-least upper bound	লঘিষ্ঠ ঊর্ধ্বসীমা
-left and right projections	বাঁ ও ডান অভিক্ষেপ
-left inverse	বাম বিপরীত
-left rule	বাম বিধি
-left side	বাঁ দিক
-left-most redex	সর্ববাঁয়ের রিডেক্স
-left/right side	বাঁপাশ/ডানপাশ
-leibniz's law	লাইবনিজের সূত্র
-lemma	সহায়ক উপপাদ্য
-length	দৈর্ঘ্য
-level theory	স্তরতত্ত্ব
-limit ordinal	সীমা ক্রমসংখ্যা
-limitation-of-size	আকার-সীমার নীতি
-lindenbaum lemma	লিন্ডেনবাউমের সহায়ক উপপাদ্য
-lindenbaum's lemma	লিন্ডেনবাউমের সহায়ক উপপাদ্য
-lindström theorem	লিন্ডস্ট্রমের উপপাদ্য
-linear	রৈখিক
-linear order	রৈখিক ক্রম
-lk derivation/end-sequent	LK-নিষ্পাদন/অন্তিম সিকোয়েন্ট
-local determination	স্থানীয় নির্ধারণ
-loeb formula	ল্যোবের সূত্র
-logic (discipline)	যুক্তিবিদ্যা
-logic of nonsense	অর্থহীনতার যুক্তিবিদ্যা
-logic of paradox	কূটাভাসের যুক্তিবিদ্যা
-logical connective	যৌক্তিক সংযোজক
-logical rule	যৌক্তিক বিধি
-logicism	যুক্তিবিদ্যাবাদ
-loop forever	চিরকাল চক্রাকারে চলে
-lower sequent	নিচের সিকোয়েন্ট
-löb theorem	ল্যোবের উপপাদ্য
-machine description	যন্ত্রের বর্ণনা
-machine state	যন্ত্রের দশা
-machine table	যন্ত্র-সারণি
-maehara's lemma	মায়েহারার সহায়ক উপপাদ্য
-main branch	প্রধান শাখা
-major premise	প্রধান পূর্বধারণা
-many-one equivalent	বহু-এক সমতুল্য
-many-one reducible	বহু-এক হ্রাসযোগ্য
-many-one reduction	বহু-এক হ্রাসকরণ
-many-sorted logic	বহুজাতীয় যুক্তিবিদ্যা
-many-valued logic	বহুমানী যুক্তিবিদ্যা
-mapping	চিত্রণ
-matching quantifier	সংশ্লিষ্ট পরিমাণসূচক
-material conditional	বস্তুগত শর্তবচন
-mathematical induction	গাণিতিক আরোহ
-mathematical logic	গাণিতিক যুক্তিবিদ্যা
-mathematical proposition heading	প্রস্তাব
-matrix	ম্যাট্রিক্স
-maximal consistency	সর্বাধিক সঙ্গতি
-maximally consistent	সর্বাধিক সঙ্গত
-maximally inseparable pair	সর্বাধিক অপৃথকযোগ্য জোড়া
-maximum element	গরিষ্ঠ উপাদান
-measurable	পরিমাপযোগ্য
-measure	পরিমাপ
-mechanization	যান্ত্রিক প্রয়োগ
-mechanization/implementation	যান্ত্রিক প্রয়োগ/রূপায়ণ
-member	উপাদান
-membership	সদস্যতা
-memory requirement	স্মৃতির চাহিদা
-mereological sum	অংশতাত্ত্বিক যোগ
-mereology	অংশতত্ত্ব
-metaphysical identity	অধিবিদ্যাগত অভিন্নতা
-metatheory	অধিতত্ত্ব
-metavariable	অধিচলরাশি
-midpoint	গড়
-midsequent	মধ্যবর্তী সিকোয়েন্ট
-minimal formation sequence	ন্যূনতম গঠন-অনুক্রম
-minor premise	গৌণ পূর্বধারণা
-modal logic	মোডাল যুক্তিবিদ্যা
-modal schema	মোডাল ছক
-modal system	মোডাল পদ্ধতি
-modal-free	মোডাল অপারেটরবিহীন
-modal-free formula	মোডাল অপারেটরবিহীন সূত্র
-modally closed	মোডালভাবে বদ্ধ
-model	মডেল
-model theory	মডেল তত্ত্ব
-modus ponens	মোডাস পোনেন্স
-monadic second-order quantification	একপদী দ্বিতীয়-ক্রমের পরিমাণায়ন
-monotone decreasing	একদিষ্ট হ্রাসমান
-monotone increasing/decreasing	একদিষ্ট বর্ধমান/একদিষ্ট হ্রাসমান
-monotonic	একদিষ্ট
-monotonicity	একদিষ্টতা
-mover machine	স্থানান্তরক যন্ত্র
-multi-agent epistemic logic	বহু-কর্তা জ্ঞানতাত্ত্বিক যুক্তিবিদ্যা
-multiple abstraction	একাধিক চলরাশির উপর বিমূর্তন
-multiple tapes	একাধিক ফিতা
-multiplicative inverse	গুণাত্মক বিপরীত
-multiplicity	পুনরাবৃত্তি-সংখ্যা
-multiset	বহুসেট
-n-sided initial sequent	$n$-পাশবিশিষ্ট প্রারম্ভিক সিকোয়েন্ট
-n-sided sequent calculus	$n$-পাশবিশিষ্ট সিকোয়েন্ট কলন
-naive comprehension scheme	সরল ধর্মনির্দেশে সেট গঠনের ছক
-naive set theory	সরল সেটতত্ত্ব
-natural deduction	স্বাভাবিক নিষ্পাদন
-natural strategy	স্বাভাবিক কৌশল
-necessarily true	আবশ্যিকভাবে সত্য
-necessitation	আবশ্যকীকরণ
-necessity	আবশ্যিকতা
-necessity/possibility	আবশ্যিকতা/সম্ভাব্যতা
-negation	নঞর্থকরণ
-negative integer	ঋণাত্মক পূর্ণসংখ্যা
-negative introspection	নেতিবাচক অন্তর্দর্শন
-neither computable nor complete	গণনাযোগ্যও নয়, পূর্ণও নয়
-nested spheres	পরস্পর-অন্তর্ভুক্ত গোলক
-nice term	সুগঠিত পদ
-no added computing power	গণনক্ষমতা বাড়ে না
-no endpoints	অন্তবিন্দুহীন
-no larger than	আকারে বড় নয়
-node	শীর্ষ
-noetherian	নোয়েটারীয়
-noetherian induction	নোয়েটারীয় আরোহ
-noetherian ring	নোয়েটারীয় বলয়
-non-constructive	অনির্মাণমূলক
-non-deterministic	অনির্ধারণবাদী
-non-enumerable/uncountable	অতালিকায়নযোগ্য/অগণনীয়
-non-primitive-recursive function	আদিম পুনরাবৃত্ত নয় এমন অপেক্ষক
-non-standard	অমানক
-non-strict	অকঠোর
-non-strict subset	উপসেট
-non-vacuously true	অশূন্যতাবশে সত্য
-nonderivability	অনিষ্পাদনযোগ্যতা
-nondeterministic	অনির্ধারণবাদী
-nondeterministic turing machine	অনির্ধারণবাদী টুরিং যন্ত্র
-nonenumerable	অতালিকায়নযোগ্য
-nonenumerable structure	অতালিকায়নযোগ্য গঠন
-nonlogical symbol	যুক্তিবহির্ভূত প্রতীক
-nonmeasurable	অপরিমাপযোগ্য
-nonmonotonic logic	অ-একদিষ্ট যুক্তিবিদ্যা
-nonstandard	অমানক
-nonstandard element	অমানক উপাদান
-nonstandard model	অমানক মডেল
-nonstandard number	অমানক সংখ্যা
-nonstandard part	অমানক খণ্ড
-nontrivial index set	অ-তুচ্ছ সূচক-সেট
-nonzero denominator	অশূন্য হর
-normal	স্বাভাবিক
-normal abstract logic	স্বাভাবিক বিমূর্ত যুক্তিবিদ্যা
-normal form	স্বাভাবিক রূপ
-normal modal logic	স্বাভাবিক মোডাল যুক্তিবিদ্যা
-normal proof	স্বাভাবিক প্রমাণ
-normalization	স্বাভাবিকীকরণ
-normalization property	স্বাভাবিকীকরণ ধর্ম
-normalization theorem	স্বাভাবিকীকরণ উপপাদ্য
-notational convention	সংকেতলিপির রীতি
-numeral	সংখ্যাপদ
-object variable	বস্তু-চলরাশি
-occurrence	সংঘটন
-omega-consistency	$\omega$-সঙ্গতি
-omega-inconsistent theory	$\omega$-অসঙ্গত তত্ত্ব
-one-one reducible	এক-এক হ্রাসযোগ্য
-one-to-one correspondence	একৈক সমাপতিত অপেক্ষক
-one-way infinite list	একদিকে অসীম তালিকা
-one-way infinite tape	একমুখী অসীম ফিতা
-open	উন্মুক্ত
-open assumption	খোলা অনুমিতি
-open branch	উন্মুক্ত শাখা
-open future	উন্মুক্ত ভবিষ্যৎ
-open set	উন্মুক্ত সেট
-operator	যৌক্তিক অপারেটর
-oracle	ওরাকল
-order	ক্রম
-order relation	ক্রমসম্পর্ক
-order type	ক্রমপ্রকার
-order-isomorphic	ক্রমসমরূপ
-order-isomorphism	ক্রমসমরূপতা
-ordered field	ক্রমিত ক্ষেত্র
-ordered ring	ক্রমিত বলয়
-ordered-pair state	ক্রমযুগল
-ordinal	ক্রমসংখ্যা
-ordinal addition	ক্রমসংখ্যার যোগ
-ordinal arithmetic	ক্রমসংখ্যার পাটিগণিত
-ordinal exponentiation	ক্রমসংখ্যার ঘাত
-ordinal multiplication	ক্রমসংখ্যার গুণ
-ordinary consistency	সাধারণ সঙ্গতি
-outgoing arrow	বহির্মুখী তির
-output	আউটপুট
-overspill	ওভারস্পিল
-pair axiom	যুগলের স্বতঃসিদ্ধ
-pairing function	যুগলায়ন অপেক্ষক
-paraconsistent	পরাসঙ্গত
-paradox	কূটাভাস
-parallel beta-eta reduction	সমান্তরাল $\beta\eta$-হ্রাস
-parallel beta-reduction	সমান্তরাল $\beta$-হ্রাস
-parallel evaluation	সমান্তরালে মূল্যায়ন
-parent node	জনক শীর্ষ
-parsing	গঠনবিশ্লেষণ
-parthood	অংশ-সম্পর্ক
-parthood structure	অংশ-গঠন
-partial	আংশিক
-partial computable function	আংশিক গণনাযোগ্য অপেক্ষক
-partial function	আংশিক অপেক্ষক
-partial isomorphism	আংশিক সমরূপতা
-partial order	আংশিক ক্রম
-partial recursive function	আংশিক পুনরাবৃত্ত অপেক্ষক
-partially functional	আংশিক অপেক্ষকধর্মী
-partially isomorphic	আংশিকভাবে সমরূপ
-partition	বিভাজন
-peano arithmetic	পেয়ানো পাটিগণিত
-permutation conversion	বিন্যাস-রূপান্তর
-placeholder	স্থানধারক
-pointwise limit	বিন্দুতে বিন্দুতে সীমা
-positive integer	ধনাত্মক পূর্ণসংখ্যা
-positive introspection	ইতিবাচক অন্তর্দর্শন
-positive/negative integer	ধনাত্মক পূর্ণসংখ্যা/ঋণাত্মক পূর্ণসংখ্যা
-possibility	সম্ভাব্যতা
-possible histories model	সম্ভাব্য ইতিহাসের মডেল
-possible history	সম্ভাব্য ইতিহাস
-possible world	সম্ভাব্য জগৎ
-potent	উপসেট-অধোবদ্ধ
-potent set	উপসেট-অধোবদ্ধ সেট
-power-set axiom	ঘাত সেটের স্বতঃসিদ্ধ
-precedence relation	পূর্ববর্তিতা-সম্পর্ক
-predecessor	পূর্বসূরি
-predecessor relation	পূর্বসূরি সম্পর্ক
-predicate	বিধেয়
-predicate logic	বিধেয় যুক্তিবিদ্যা
-predicate position	বিধেয়ের স্থান
-predicative	প্রেডিকেটিভ
-predicative comprehension	প্রেডিকেটিভ ধর্মনির্দেশ
-prefixed tableau	পূর্বসূচিযুক্ত ট্যাবলো
-premise	পূর্বধারণা
-prenex	অগ্র-পরিমাণসূচক
-prenex form	অগ্র-পরিমাণসূচক রূপ
-preorder	প্রাক্‌ক্রম
-presburger arithmetic	প্রেসবুর্গার পাটিগণিত
-prime number	মৌলিক সংখ্যা
-prime set	প্রাইম সেট
-primitive connective	মৌলিক সংযোজক
-primitive recursion	আদিম পুনরাবৃত্তি
-primitive recursive bound	আদিম পুনরাবৃত্ত সীমা
-primitive recursive definition	আদিম পুনরাবৃত্তির মাধ্যমে সংজ্ঞা
-primitive recursive function	আদিম পুনরাবৃত্ত অপেক্ষক
-primitive recursive notation	আদিম পুনরাবৃত্ত সংকেতলিপি
-primitive recursive relation	আদিম পুনরাবৃত্ত সম্পর্ক
-primitive symbol	মৌলিক প্রতীক
-primitive/defined symbol	মৌলিক প্রতীক/সংজ্ঞায়িত প্রতীক
-principal formula	প্রধান সূত্র
-principle of explosion	বিস্ফোরণ নীতি
-probabilistic logic	সম্ভাবনামূলক যুক্তিবিদ্যা
-product logic	গুণন যুক্তিবিদ্যা
-product type	গুণফল-টাইপ
-program behavior	প্রোগ্রামের আচরণ
-progress	অগ্রগতি
-projection	অভিক্ষেপ
-proof	প্রমাণ
-proof by cases	ক্ষেত্রবিচারে প্রমাণ
-proof height	প্রমাণের উচ্চতা
-proof search	প্রমাণ-অন্বেষণ
-proof search algorithm	প্রমাণ-অন্বেষণ অ্যালগরিদম
-proof term	প্রমাণপদ
-proof-theoretic semantics	প্রমাণতাত্ত্বিক অর্থতত্ত্ব
-proofs as programs	প্রোগ্রাম হিসেবে প্রমাণ
-proofs-as-programs	প্রোগ্রাম হিসেবে প্রমাণ
-proper initial part	প্রকৃত পূর্বাংশ
-proper initial segment	প্রকৃত প্রারম্ভিক খণ্ড
-proper part	যথার্থ অংশ
-proper prefix	প্রকৃত পূর্বাংশ
-proper subformula	প্রকৃত উপসূত্র
-proper/improper part	যথার্থ অংশ/অযথার্থ অংশ
-property	ধর্ম
-proposition	বচন
-proposition (logical content)	বচন
-proposition (statement heading)	প্রস্তাব
-propositional connective	বচনসংযোজক
-propositional constant	বচনমূলক ধ্রুবক
-propositional language	বচনমূলক ভাষা
-propositional logic	বচনমূলক যুক্তিবিদ্যা
-propositional/logical connective	বচনসংযোজক/যৌক্তিক সংযোজক
-propositions as types	টাইপ হিসেবে বচন
-propositions-as-types	টাইপ হিসেবে বচন
-provability	প্রমাণযোগ্যতা
-provability logic	প্রমাণযোগ্যতা-যুক্তিবিদ্যা
-provability relation	প্রমাণযোগ্যতা-সম্পর্ক
-provability/derivability relation	প্রমাণযোগ্যতা-সম্পর্ক/নিষ্পাদনযোগ্যতা-সম্পর্ক
-provability/epistemic/temporal logic	প্রমাণযোগ্যতার যুক্তিবিদ্যা/জ্ঞানতাত্ত্বিক যুক্তিবিদ্যা/কালগত যুক্তিবিদ্যা
-provable	প্রমাণযোগ্য
-prove	প্রমাণ
-proving	প্রমাণ
-pseudo-code	ছদ্ম-কোড
-public announcement	প্রকাশ্য ঘোষণা
-pure lambda calculus	বিশুদ্ধ ল্যাম্বডা ক্যালকুলাস
-pure laws of thought	চিন্তার বিশুদ্ধ বিধি
-pure logic	বিশুদ্ধ যুক্তিবিদ্যা
-pure set	বিশুদ্ধ সেট
-pure set theory	বিশুদ্ধ সেটতত্ত্ব
-purely logical sentence	বিশুদ্ধ যৌক্তিক বাক্য
-purely syntactic method	সম্পূর্ণ সংকেতবিন্যাসগত পদ্ধতি
-quantificational logic	পরিমাণসূচকীয় যুক্তিবিদ্যা
-quantifier property	পরিমাণসূচক ধর্ম
-quantifier rank	পরিমাণসূচক-ক্রমাঙ্ক
-quantifier rule	পরিমাণসূচকের বিধি
-quantifier scope	পরিমাণসূচকের পরিসর
-quotient set	ভাগসেট
-r.e.	r.e.
-range	বিস্তৃতি
-rank	স্তরাঙ্ক
-rational approximation	মূলদ আসন্নমান
-rational number	মূলদ সংখ্যা
-read-write head	পাঠ-লেখ হেড
-real line	বাস্তব সংখ্যারেখা
-recursion theory	পুনরাবৃত্তি তত্ত্ব
-recursive	পুনরাবৃত্ত
-recursive definition	পুনরাবৃত্ত সংজ্ঞা
-recursive function	পুনরাবৃত্ত অপেক্ষক
-recursive term schema	পুনরাবৃত্তি ছক
-recursive/total recursive function	পুনরাবৃত্ত অপেক্ষক/সর্বত্র সংজ্ঞায়িত পুনরাবৃত্ত অপেক্ষক
-recursively enumerable	পুনরাবৃত্তভাবে তালিকায়নযোগ্য
-redex	রিডেক্স
-reduce the halting problem	থামার সমস্যাকে হ্রাস করে
-reduct	হ্রাসিত গঠন
-reductio ad absurdum	স্ববিরোধের মাধ্যমে প্রমাণ
-reduction (of one enumeration problem to another)	হ্রাসকরণ
-reduction conversion	হ্রাস-রূপান্তর
-reference section	সহায়িকা
-reflection principle	প্রতিফলন নীতি
-reflection schema	প্রতিফলন ছক
-reflexive	প্রতিবিম্বী
-reflexive closure	প্রতিবিম্বী আবরণ
-reflexive transitive closure	প্রতিবিম্বী পরিযায়ী আবরণ
-reflexivity	প্রতিবিম্বধর্ম
-refutation	খণ্ডন
-regular function	নিয়মিত অপেক্ষক
-regular minimization	নিয়মিত ন্যূনীকরণ
-regular proof	নিয়মিত প্রমাণ
-regularity	নিয়মিততা
-reject	বর্জন করে
-reject state	বর্জন-দশা
-relation	সম্পর্ক
-relation variable	সম্পর্ক-চলরাশি
-relative computability	আপেক্ষিক গণনাযোগ্যতা
-relative product	আপেক্ষিক গুণফল
-relatively prime	পরস্পর সহমৌলিক
-relativization	আপেক্ষিকীকরণ
-relativization property	আপেক্ষিকীকরণ ধর্ম
-relevance	প্রাসঙ্গিকতা
-remainder	ভাগশেষ
-remaining arguments	অবশিষ্ট আর্গুমেন্ট
-renaming property	নামান্তর ধর্ম
-representability	উপস্থাপনযোগ্যতা
-representable	উপস্থাপনযোগ্য
-representation	উপস্থাপন
-representative	প্রতিনিধি
-representing formula	উপস্থাপক সূত্র
-resolution method	রেজোলিউশন পদ্ধতি
-resolution refutation	রেজোলিউশন খণ্ডন
-restricted model	সীমাবদ্ধ মডেল
-restriction	সীমাবদ্ধন
-reverse direction	বিপরীত দিক
-reverse lexicographic	বিপরীত অভিধানিক
-reverse lexicographic ordering	বিপরীত অভিধানিক ক্রম
-rice's theorem	রাইসের উপপাদ্য
-right fold	ডান দিক থেকে ভাঁজ
-right inverse	ডান বিপরীত
-right rule	ডান বিধি
-right side	ডান দিক
-rigid motion	অনমনীয় গতি
-robinson q	রবিনসনের Q
-robinson's joint consistency theorem	রবিনসনের যৌথ সঙ্গতি উপপাদ্য
-root	মূল
-rosser provability	রসার-প্রমাণযোগ্যতা
-rosser theorem	রসারের উপপাদ্য
-rotation group	ঘূর্ণন-দল
-rule of inference	অনুমানবিধি
-rule-applicable signed formula	বিধি প্রয়োগের উপযোগী চিহ্নিত সূত্র
-run	চালনা
-russell's paradox	রাসেলের কূটাভাস
-s4	S4
-s4/s5	S4/S5
-s5	S5
-satisfaction	পরিতৃপ্তি
-satisfaction relation	পরিতৃপ্তি-সম্পর্ক
-satisfiability	পরিতৃপ্তিযোগ্যতা
-satisfiable	পরিতৃপ্তিযোগ্য
-satisfiable branch	পরিতৃপ্তিযোগ্য শাখা
-satisfiable set	পরিতৃপ্তিযোগ্য সেট
-satisfiable set/branch/tableau	পরিতৃপ্তিযোগ্য সেট/পরিতৃপ্তিযোগ্য শাখা/পরিতৃপ্তিযোগ্য ট্যাবলো
-satisfiable tableau	পরিতৃপ্তিযোগ্য ট্যাবলো
-satisfiable/unsatisfiable	পরিতৃপ্তিযোগ্য/অপরিতৃপ্তিযোগ্য
-satisfies	পরিতৃপ্ত করে
-satisfy	পরিতৃপ্ত করা
-satisfy a sequent	সিকোয়েন্ট পরিতৃপ্ত করা
-saturated	সম্পৃক্ত
-saturated set	সম্পৃক্ত সেট
-schema	ছক
-schematic proof	ছকভিত্তিক প্রমাণ
-scheme	ছক
-scheme of replacement	প্রতিস্থাপন ছক
-scope	পরিসর
-second incompleteness theorem	দ্বিতীয় অসম্পূর্ণতা উপপাদ্য
-second-order	দ্বিতীয়-ক্রমের
-second-order definable	দ্বিতীয়-ক্রমে সংজ্ঞেয়
-second-order formula	দ্বিতীয়-ক্রমের সূত্র
-second-order logic	দ্বিতীয়-ক্রমের যুক্তিবিদ্যা
-second-order logic and set theory	দ্বিতীয়-ক্রমের যুক্তিবিদ্যা ও সেটতত্ত্ব
-second-order metatheory	দ্বিতীয়-ক্রমের যুক্তিবিদ্যার অধিতত্ত্ব
-second-order peano arithmetic	দ্বিতীয়-ক্রমের পেয়ানো পাটিগণিত
-second-order term	দ্বিতীয়-ক্রমের পদ
-second-order variable assignment	দ্বিতীয়-ক্রমের চলরাশি-আরোপ
-selector	নির্বাচক
-self-halting set	স্ব-থামা সেট
-self-membered	নিজের উপাদান
-self-reference	আত্মউল্লেখ
-semantic	অর্থগত
-semantic deduction theorem	অর্থগত নিষ্পাদন উপপাদ্য
-semantic entailment	অর্থগত অনুসৃতি
-semantics	অর্থতত্ত্ব
-semi-decidable	অর্ধ-নির্ণেয়
-separation	পৃথকীকরণ
-separation instance	পৃথকীকরণ-দৃষ্টান্ত
-separation principle	পৃথকীকরণ নীতি
-separation scheme	পৃথকীকরণ ছক
-sequence	অনুক্রম
-sequence code	অনুক্রমের কোড
-sequence concatenation	অনুক্রমের সংযুক্তি
-sequent	সিকোয়েন্ট
-sequent calculus	সিকোয়েন্ট কলন
-serial	সিরিয়াল
-set difference	সেটের অন্তর
-set extensionality	সেটের সদস্যভিত্তিক সমতা
-set of all sets	সব সেটের সেট
-set of labelled formulas	চিহ্নযুক্ত সূত্রের সেট
-set rank	স্তরাঙ্ক
-set theory	সেটতত্ত্ব
-set-theoretic property	সেটতাত্ত্বিক ধর্ম
-set-theoretic reductionism	সেটতত্ত্বে পর্যবসনবাদ
-side value	পার্শ্ব-মান
-side value/parameter	পার্শ্ব-মান/পরামিতি
-simple induction	সরল আরোহ
-simple theory of types	সরল টাইপতত্ত্ব
-simple transfinite induction	সরল ট্রান্সফাইনাইট আরোহ
-simulate	অনুকরণ করে
-simulation	অনুকরণ
-simultaneous recursion	যুগপৎ পুনরাবৃত্তি
-simultaneous substitution	যুগপৎ প্রতিস্থাপন
-since	যখন থেকে
-singular term	একবস্তুনির্দেশক পদ
-size of sets	সেটের আকার
-skolem normal form	স্কোলেম স্বাভাবিক রূপ
-skolem's paradox	স্কোলেমের কূটাভাস
-sort	জাতি
-sound	বিশুদ্ধ
-sound and complete proof system	বিশুদ্ধ ও পূর্ণ প্রমাণপদ্ধতি
-soundness	বিশুদ্ধতা
-space-filling curve	স্থানপূরণকারী বক্ররেখা
-sphere model	গোলক মডেল
-split into branches	শাখায় ভাগ
-stage	পর্যায়
-standard	মানক
-standard arithmetic model	পাটিগণিতের মানক মডেল
-standard machine	মানক যন্ত্র
-standard model	মানক মডেল
-standard model of arithmetic	পাটিগণিতের মানক মডেল
-standard number	মানক সংখ্যা
-standard numeral	মানক সংখ্যাপদ
-standard part	মানক খণ্ড
-standard semantics	মানক অর্থতত্ত্ব
-standard translation	মানক অনুবাদ
-state	দশা
-state diagram	দশা-চিত্র
-state node	দশা-শীর্ষ
-strategy	কৌশল
-strict	কঠোর
-strict conditional	কঠোর শর্তবচন
-strict linear-order theory	কঠোর রৈখিক ক্রমের তত্ত্ব
-strict order	কঠোর ক্রম
-strict total order	কঠোর রৈখিক ক্রম
-strictly smaller cardinality	আকারে ছোট
-string	প্রতীকক্রম
-string/substring/concatenation	প্রতীকক্রম/উপপ্রতীকক্রম/সংযুক্তি
-stroke block	দাগের খণ্ড
-stroke symbol	দাগ-প্রতীক
-strong generalization	প্রবল সাধারণীকরণ
-strong induction	প্রবল আরোহ
-strong kleene logic	শক্তিশালী ক্লিনি যুক্তিবিদ্যা
-strong normalization	শক্তিশালী স্বাভাবিকীকরণ
-structural	গঠনগত
-structural induction	গঠনগত আরোহ
-structural rule	গঠনগত বিধি
-structuralist	গঠনবাদী
-structure domain	আধার
-subderivation	উপনিষ্পাদন
-subderivation/subproof	উপনিষ্পাদন/উপপ্রমাণ
-subjunctive conditional	সম্ভাবক-ভাবের শর্তবচন
-sublogic	উপযুক্তিবিদ্যা
-subproof	উপপ্রমাণ
-subsequence	উপ-অনুক্রম
-substitutability of identicals	অভিন্ন বস্তুর প্রতিস্থাপনযোগ্যতা
-substitution	প্রতিস্থাপন
-substitution instance	প্রতিস্থাপনজাত দৃষ্টান্ত
-substring	উপপ্রতীকক্রম
-substructure	উপগঠন
-subterm	উপপদ
-subtree	উপবৃক্ষ
-succedent	উত্তরপক্ষ
-successor	উত্তরসূরি
-successor function	উত্তরসূরি অপেক্ষক
-successor ordinal	উত্তরসূরি ক্রমসংখ্যা
-successor relation	উত্তরসূরি সম্পর্ক
-successor stage	উত্তরসূরি পর্যায়
-successor/predecessor relation	উত্তরসূরি সম্পর্ক/পূর্বসূরি সম্পর্ক
-sum	যোগফল
-sum type	যোগফল-টাইপ
-sunzi theorem	সুন্ৎসির উপপাদ্য
-supernice term	অতিসুগঠিত পদ
-surjective/surjection	সমাপতিত/সমাপতিত অপেক্ষক
-surrogate for the natural numbers	স্বাভাবিক সংখ্যার প্রতিস্থাপক
-symbol code	প্রতীক-কোড
-symmetric	প্রতিসম
-symmetry	প্রতিসাম্য
-symmetry and transitivity	প্রতিসাম্য ও পরিযায়িতা
-syntactic	সংকেতবিন্যাসগত
-syntactic counterpart	সংকেতবিন্যাসগত প্রতিরূপ
-syntactic deduction theorem	নিষ্পাদন উপপাদ্য
-syntactic identity	সংকেতবিন্যাসগত অভিন্নতা
-syntactical	সংকেতবিন্যাসগত
-syntax	সংকেতবিন্যাস
-synthetic (Kantian judgement)	সংশ্লেষক
-synthetic definition	সংশ্লেষমূলক সংজ্ঞা
-system of spheres	গোলকব্যবস্থা
-tableau calculus	ট্যাবলো কলন
-tableau soundness	ট্যাবলোর বিশুদ্ধতা
-tableau/truth tree	ট্যাবলো/সত্য-বৃক্ষ
-tape	ফিতা
-tape alphabet	ফিতার বর্ণমালা
-tape square	ফিতার ঘর
-tape symbol	ফিতা-প্রতীক
-tarski–scott trick	তার্স্কি--স্কট কৌশল
-tautological instance	সর্বতঃসত্য সূত্রের দৃষ্টান্ত
-tautology	সর্বতঃসত্য
-temporal frame	কালগত কাঠামো
-temporal logic	কালগত যুক্তিবিদ্যা
-tends to zero	শূন্যের দিকে যায়
-tennenbaum theorem	টেনেনবাউমের উপপাদ্য
-tense logic	কালরূপের যুক্তিবিদ্যা
-term	পদ
-term induction principle	পদের উপর আরোহের নীতি
-term model	পদ-মডেল
-term value	পদের মান
-theorem	উপপাদ্য
-theoremhood	উপপাদ্য হওয়া
-theories and computability	তত্ত্ব ও গণনাযোগ্যতা
-theory	তত্ত্ব
-third-order	তৃতীয়-ক্রমের
-three halting problem	তিন-থামা সমস্যা
-three-valued logic	ত্রিমানী যুক্তিবিদ্যা
-three-valued r-mingle logic	3-মানী R-Mingle যুক্তিবিদ্যা
-topological model	টপোলজিক্যাল মডেল
-topological space	টপোলজিক্যাল স্থান
-topology	টপোলজি
-total (function)	সর্বত্র সংজ্ঞায়িত
-total function	সর্বত্র সংজ্ঞায়িত অপেক্ষক
-total order	রৈখিক ক্রম
-totality	সর্বত্র সংজ্ঞায়িততা
-trakhtenbrot's theorem	ট্রাখতেনব্রোটের উপপাদ্য
-transfinite	ট্রান্সফাইনাইট
-transfinite induction	ট্রান্সফাইনাইট আরোহ
-transfinite ordinal	ট্রান্সফাইনাইট ক্রমসংখ্যা
-transfinite recursion	ট্রান্সফাইনাইট পুনরাবৃত্তি
-transition	অবস্থান্তর
-transition function	অবস্থান্তর অপেক্ষক
-transition relation	অবস্থান্তর সম্পর্ক
-transitive	পরিযায়ী
-transitive closure	পরিযায়ী আবরণ
-transitivity	পরিযায়িতা
-tree	বৃক্ষ
-triangular number	ত্রিভুজসংখ্যা
-trichotomy	ত্রিবিভাজন
-true	সত্য
-true arithmetic	সত্য পাটিগণিত
-truncated subtraction	ছাঁটা বিয়োগ
-truth at a world	জগতে সত্যতা
-truth definition	সত্যতার সংজ্ঞা
-truth function	সত্যমান-অপেক্ষক
-truth functional	সত্যমান-অপেক্ষকধর্মী
-truth in a model	মডেলে সত্যতা
-truth lemma	সত্যতা-সহায়ক উপপাদ্য
-truth predicate	সত্যতা-বিধেয়
-truth table	সত্যসারণি
-truth table/truth function	সত্যসারণি/সত্যমান-অপেক্ষক
-truth tree	সত্য-বৃক্ষ
-truth value	সত্যমান
-truth-functional	সত্যমান-অপেক্ষকধর্মী
-truth-functional completeness	সত্যমান-অপেক্ষক পূর্ণতা
-truth-functionally complete	সত্যমান-অপেক্ষকধর্মীভাবে পূর্ণ
-truth-value sign	সত্যমান-চিহ্ন
-tuple	টিউপল
-turing machine	টুরিং যন্ত্র
-turing reducibility	টুরিং হ্রাসযোগ্যতা
-turing's combinator	টুরিংয়ের সমাবেশক
-two-valued logic	দ্বিমানী যুক্তিবিদ্যা
-two-way infinite tape	দ্বিমুখী অসীম ফিতা
-type	টাইপ
-type preservation	টাইপ সংরক্ষণ
-typed	টাইপযুক্ত
-typed lambda calculus	টাইপযুক্ত ল্যাম্বডা ক্যালকুলাস
-unary	এক-স্থানীয়
-unary computable relation	এক-স্থানীয় গণনাযোগ্য সম্পর্ক
-unary representation	এককীয় উপস্থাপনা
-unbounded search operator	সীমাহীন অনুসন্ধান অপারেটর
-uncomputable function	অগণনাযোগ্য অপেক্ষক
-uncountable	অগণনীয়
-undecidability	অনির্ণেয়তা
-undecidability of a theory	অনির্ণেয়তা
-undecidability of the halting problem	থামার সমস্যার অনির্ণেয়তা
-undecidable	অনির্ণেয়
-undefined	অসংজ্ঞায়িত
-undischarged assumption	অনবমুক্ত অনুমিতি
-uniform substitution	সমরূপ প্রতিস্থাপন
-union	সংযোগ
-union axiom	সংযোগের স্বতঃসিদ্ধ
-unique formation	একক গঠনপ্রণালী
-unique readability	একক পাঠযোগ্যতা
-uniquely readable	এককভাবে পাঠযোগ্য
-universal (computability)	সার্বজনীন
-universal (quantifier)	সার্বিক
-universal (relation or frame)	সার্বিক
-universal computable relation	সার্বজনীন গণনাযোগ্য সম্পর্ক
-universal frame	সার্বিক কাঠামো
-universal instantiation	সার্বিক দৃষ্টান্তায়ন
-universal model	সার্বিক মডেল
-universal partial computable function	সার্বজনীন আংশিক গণনাযোগ্য অপেক্ষক
-universal relation	সার্বিক সম্পর্ক
-universal turing machine	সার্বজনীন টুরিং যন্ত্র
-universality (relation)	সার্বিকতা
-unsatisfiable	অপরিতৃপ্তিযোগ্য
-unsolvability	অসমাধানযোগ্যতা
-until temporal operators	যতক্ষণ না
-untyped	টাইপবিহীন
-untyped lambda calculus	টাইপবিহীন ল্যাম্বডা ক্যালকুলাস
-upper bound	ঊর্ধ্বসীমা
-upper sequent	উপরের সিকোয়েন্ট
-upper/lower sequent	উপরের সিকোয়েন্ট/নিচের সিকোয়েন্ট
-urelement	উর-উপাদান
-used prefix	ব্যবহৃত পূর্বসূচি
-vacuous quantification	শূন্যক্ষেত্রে সত্য পরিমাণায়ন
-vacuous truth	শূন্যতাবশে সত্য
-vacuous truth of knowledge	শূন্যতাবশে সত্য
-vacuously true	শূন্যতাবশে সত্য
-valid	বৈধ
-valid in a class	শ্রেণিতে বৈধ
-valid sequent	বৈধ সিকোয়েন্ট
-validity	বৈধতা
-validity function	বৈধতা-অপেক্ষক
-variable assignment	চলরাশি-আরোপ
-variant	রূপভেদ
-veridicality	সত্য-অনুগামিতা
-verification of the representation	উপস্থাপনের যাচাই
-vertex	শীর্ষ
-vicious-circle principle	দুষ্টচক্র নীতি
-vitali paradox	ভিতালির কূটাভাস
-vocabulary	শব্দভাণ্ডার
-von neumann ordinal	ফন নয়মান ক্রমসংখ্যা
-weak church--rosser property	দুর্বল চার্চ--রসার ধর্ম
-weak generalization on constants	ধ্রুবকের ওপর দুর্বল সাধারণীকরণ
-weak kleene logic	দুর্বল ক্লিনি যুক্তিবিদ্যা
-weak reflection	দুর্বল প্রতিফলন
-weak second-order semantics	দুর্বল দ্বিতীয়-ক্রমের অর্থতত্ত্ব
-weakening rule	দুর্বলীকরণ-বিধি
-weakly connected	দুর্বলভাবে সংযুক্ত
-weakly dense	দুর্বলভাবে ঘন
-weakly directed	দুর্বলভাবে অভিমুখী
-well-founded	সুপ্রতিষ্ঠিত
-well-founded relation	সুপ্রতিষ্ঠিত সম্পর্ক
-well-order	সুক্রম
-well-ordered	সুক্রমিত
-well-ordering	সুক্রমবিন্যাস
-well-ordering axiom	সুক্রমবিন্যাসের স্বতঃসিদ্ধ
-well-typed	সঠিকভাবে টাইপযুক্ত
-well-typed term	সঠিকভাবে টাইপযুক্ত পদ
-width and height	প্রস্থ ও উচ্চতা
-witness	সাক্ষী
-word	শব্দ
-x-variant	x-বিকল্প
-y-combinator	Y-সমাবেশক
-zermelo-fraenkel set theory	জার্মেলো--ফ্রেঙ্কেল সেটতত্ত্ব
-zfc	নির্বাচন স্বতঃসিদ্ধসহ জার্মেলো--ফ্রেঙ্কেল সেটতত্ত্ব
-zig-zag method	আঁকাবাঁকা পথের পদ্ধতি
-Stages-are-key	পর্যায়গুলি মূলভিত্তি
-Stages-are-ordered	পর্যায়গুলি ক্রমবিন্যস্ত
-Stages-accumulate	পর্যায়গুলিতে সঞ্চয় হয়
-Stages-keep-going	পর্যায়গুলি চলতে থাকে
-Stages-hit-infinity	পর্যায়গুলি অসীমতায় পৌঁছয়
-Stages-are-inexhaustible	পর্যায়গুলি নিঃশেষ করা যায় না
-Stages-are-super-cofinal	সেট দ্বারা সূচিত প্রতিটি পর্যায়-পরিবারের পরে একটি পর্যায় আছে
-exercise.	অনুশীলনী।
-notation	সংকেতলিপি
-symbol	প্রতীক
-coding	কোডিং
-consequence	অনুসৃতি
-intuitive	স্বজ্ঞাগত
+english	translation	source
+set	সেট	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 316; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+element	উপাদান	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 316
+member	সদস্য	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 316
+set theory	সেটতত্ত্ব	Bengali Wikipedia
+subset	উপসেট	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 321; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+proper subset	প্রকৃত উপসেট	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 322; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+empty set	শূন্য সেট	SCERT Tripura, Mathematics XI, p. 8; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+power set	ঘাত সেট	SCERT Tripura, Mathematics XI, p. 9
+union	সংযোগ	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 344; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+intersection	ছেদ	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 344; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+difference (of sets)	অন্তর	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 344; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+disjoint	বিচ্ছিন্ন	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 344; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+ordered pair	ক্রমযুগল	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 344
+Cartesian product	কার্তেসীয় গুণফল	
+extensionality (axiom)	সদস্যভিত্তিক সমতার নীতি	our own term
+finite	সসীম	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 319; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+infinite	অসীম	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 319; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+transfinite	ট্রান্সফাইনাইট	
+Dedekind infinite	ডেডেকিন্ড-অসীম	
+countable	গণনীয়	
+enumerable	তালিকায়নযোগ্য	our own term
+nonenumerable	অতালিকায়নযোগ্য	our own term
+denumerable	অসীম গণনীয়	our own term
+enumeration	তালিকায়ন	our own term
+relation	সম্পর্ক	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 360
+binary relation	দ্বিপদ সম্পর্ক	
+reflexive	প্রতিবিম্বী	
+symmetric	প্রতিসম	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 360
+antisymmetric	বিপ্রতিসম	
+transitive	পরিযায়ী	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 361
+equivalence relation	তুল্যতা সম্পর্ক	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 361
+equivalence class	তুল্যতা শ্রেণি	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 362
+equivalent	সমতুল্য	
+partial order	আংশিক ক্রম	Bengali Wikipedia
+linear order	রৈখিক ক্রম	
+well-ordering	সুক্রমবিন্যাস	our own term
+well-founded	সুপ্রতিষ্ঠিত	our own term
+function	অপেক্ষক	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 365; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200; Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+domain (of a function)	সংজ্ঞাক্ষেত্র	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 365
+codomain	সহসংজ্ঞাক্ষেত্র	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 365
+range	বিস্তৃতি	
+value	মান	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+argument (of a function)	আর্গুমেন্ট	
+injective	একৈক	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 366
+surjective	সমাপতিত	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 366
+bijective	একৈক সমাপতিত	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 367
+inverse	বিপরীত	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 367
+composition	মিশ্রণ	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 369
+partial function	আংশিক অপেক্ষক	
+sequence	অনুক্রম	Bengali Wikipedia
+symbol	প্রতীক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+string of symbols	প্রতীকক্রম	our own term
+natural number	স্বাভাবিক সংখ্যা	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 318
+integer	পূর্ণসংখ্যা	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 318
+rational number	মূলদ সংখ্যা	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 318
+irrational	অমূলদ	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 318
+real number	বাস্তব সংখ্যা	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 318
+prime number	মৌলিক সংখ্যা	
+limit	সীমা	
+Dedekind cut	ডেডেকিন্ড কর্তন	our own term
+upper bound	ঊর্ধ্বসীমা	
+ring	বলয়	
+field	ক্ষেত্র	
+ordinal	ক্রমসংখ্যা	
+cardinal	অঙ্কবাচক সংখ্যা	NSOU, EMT-03 Classical Algebra and Abstract Algebra, p. 320
+order type	ক্রমপ্রকার	our own term
+continuum	সতত সমষ্টি	
+Axiom of Choice	নির্বাচন স্বতঃসিদ্ধ	Bengali Wikipedia
+Separation	পৃথকীকরণ	our own term
+Replacement	প্রতিস্থাপন	
+Foundation	ভিত্তি	
+Infinity (axiom)	অসীমতা	
+cumulative-iterative	সঞ্চয়ী-পর্যায়ক্রমিক	our own term
+stage	পর্যায়	our own term
+urelement	উর-উপাদান	our own term
+successor	উত্তরসূরি	our own term
+logic	যুক্তিবিদ্যা	Juktibidya (HSC logic, Bangladesh)
+propositional logic	বচনমূলক যুক্তিবিদ্যা	
+first-order logic	প্রথম-ক্রমের যুক্তিবিদ্যা	
+second-order logic	দ্বিতীয়-ক্রমের যুক্তিবিদ্যা	
+modal logic	মোডাল যুক্তিবিদ্যা	Bengali Wikipedia
+intuitionistic logic	স্বজ্ঞাবাদী যুক্তিবিদ্যা	Bengali Wikipedia
+classical	ধ্রুপদি	
+many-valued	বহুমানী	
+sentence	বাক্য	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+statement	উক্তি	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200; SCERT Tripura, Mathematics XI, p. 153
+proposition	বচন	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200; Suri Vidyasagar College, Quantification Theory, p. 120
+predicate	বিধেয়	P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978); Juktibidya (HSC logic, Bangladesh)
+constant	ধ্রুবক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+variable	চলরাশি	A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200
+propositional variable	বচনচল	our own term
+formula	সূত্র	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 250
+subformula	উপসূত্র	our own term
+term	পদ	
+argument (reasoning)	যুক্তি	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+premise	হেতুবাক্য	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978); P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+conclusion	সিদ্ধান্ত	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 250
+assumption	প্রকল্প	Ramaprasad Das, Bidheyakalan, p. 103
+hypothesis	প্রকল্প	Juktibidya (HSC logic, Bangladesh); P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+inference	অনুমান	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+valid	বৈধ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+validity	বৈধতা	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+true	সত্য	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200
+false	মিথ্যা	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+truth	সত্যতা	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200
+falsity	মিথ্যাত্ব	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+connective	সংযোজক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 250; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200; SCERT Tripura, Mathematics XI, p. 153
+negation	নিষেধ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+double negation	দ্বিনিষেধ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+conjunction	সংযৌগিক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+conjunct	সংযোগী	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 250
+disjunction	বৈকল্পিক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+disjunct	বিকল্প	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+exclusive (or)	বিসংবাদী	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+inclusive (or)	অবিসংবাদী	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+conditional	প্রাকল্পিক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+biconditional	দ্বিপ্রাকল্পিক	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978)
+antecedent	পূর্বগ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200
+consequent; succedent	অনুগ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200
+implication	প্রতিপত্তি	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978); P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+imply	প্রতিপাদন	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978); P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+truth value	সত্যমান	A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200
+truth table	সত্যসারণি	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249; A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 200
+truth function	সত্যাপেক্ষক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+truth-functional	সত্যাপেক্ষ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 249
+tautology	স্বতঃসত্য	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 250
+contradiction	স্ববিরোধ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 250
+contingent (formula)	অনির্দিষ্টমান	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247; P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+contingent (modal)	আপতিক	
+law of excluded middle	নির্মধ্যম নিয়ম	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978); Juktibidya (HSC logic, Bangladesh)
+paradox	কূটাভাস	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+quantifier	পরিমাণসূচক	Suri Vidyasagar College, Quantification Theory, p. 120
+universal	সার্বিক	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248; Juktibidya (HSC logic, Bangladesh)
+existential	অস্তিত্বমূলক	Suri Vidyasagar College, Quantification Theory, p. 122
+scope	পরিধি	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248; Suri Vidyasagar College, Quantification Theory, p. 122
+free	মুক্ত	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+bound	বদ্ধ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+substitution	প্রতিস্থাপন	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+instance	দৃষ্টান্ত	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+variable assignment	চলরাশি-আরোপ	our own term
+valuation	সত্যমান-আরোপ	our own term
+structure	গঠন	
+domain (of a structure)	আধার	our own term
+interpretation	ব্যাখ্যা	P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+satisfaction	পরিতৃপ্তি	our own term
+satisfiable	পরিতৃপ্তিযোগ্য	our own term
+entailment	অনুসৃতি	our own term
+model	মডেল	
+standard model	মানক মডেল	
+non-standard	অমানক	
+isomorphism	সমরূপতা	
+syntax	সংকেতবিন্যাস	our own term
+semantics	অর্থতত্ত্ব	Bengali Wikipedia
+language	ভাষা	P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+theory	তত্ত্ব	
+axiom	স্বতঃসিদ্ধ	Juktibidya (HSC logic, Bangladesh); Bengali Wikipedia
+axiom schema	স্বতঃসিদ্ধ-ছক	our own term
+theorem	উপপাদ্য	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978)
+lemma	সহায়ক উপপাদ্য	
+corollary	অনুসিদ্ধান্ত	Keshab Basu, Elements of Discrete Mathematics IX (Calcutta Book House, 1974)
+definition	সংজ্ঞা	A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199; Juktibidya (HSC logic, Bangladesh)
+proof	প্রমাণ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+indirect proof	পরোক্ষ প্রমাণ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248
+conditional proof	প্রাকল্পিক প্রমাণ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 248; Ramaprasad Das, Bidheyakalan, p. 103
+provable	প্রমাণযোগ্য	
+derivation; derive	নিষ্কাশন	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978); Ramaprasad Das, Bidheyakalan, p. 98
+derivable	নিষ্কাশনযোগ্য	our own term
+deduction; deductive	অবরোহ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+natural deduction	স্বাভাবিক অবরোহ	Indra Kumar Ray, Pratiki Nyay (West Bengal State Book Board, 1977), p. 247
+deduction theorem	অবরোহ উপপাদ্য	our own term
+sequent	সিকোয়েন্ট	
+sequent calculus	সিকোয়েন্ট কলন	our own term
+tableau	ট্যাবলো	
+introduction (rule)	প্রবর্তন	our own term
+elimination (rule)	অপসারণ	our own term
+discharge	অবমুক্ত করা	our own term
+undischarged	অনবমুক্ত	our own term
+weakening	দুর্বলীকরণ	our own term
+contraction	সংকোচন	our own term
+exchange	অদলবদল	our own term
+cut	কর্তন	our own term
+cut elimination	কর্তন-বর্জন	our own term
+eigenvariable	আইগেনচল	our own term
+normal form	স্বাভাবিক রূপ	our own term
+normalization	স্বাভাবিকীকরণ	our own term
+consistent	সঙ্গত	
+inconsistent	অসঙ্গত	Ramaprasad Das, Bakyakalan (West Bengal State Book Board, 1978)
+consistency	সঙ্গতি	P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978); Juktibidya (HSC logic, Bangladesh)
+soundness	বিশুদ্ধতা	our own term
+completeness	পূর্ণতা	
+incompleteness	অসম্পূর্ণতা	Bengali Wikipedia
+compactness	সংহতি	our own term
+decidable	নির্ণেয়	
+undecidable	অনির্ণেয়	
+axiomatizable	স্বতঃসিদ্ধযোগ্য	our own term
+induction	আরোহ	Juktibidya (HSC logic, Bangladesh); P. Sengupta and M. Basu, Pashchatya Juktibijnan (Banerjee Publishers, 1978)
+induction hypothesis	আরোহের প্রকল্প	our own term
+inductive definition	আরোহী সংজ্ঞা	our own term
+recursion	পুনরাবৃত্তি	
+primitive recursive	আদিম পুনরাবৃত্ত	our own term
+minimization	ন্যূনীকরণ	our own term
+computable	গণনাযোগ্য	Bengali Wikipedia
+computably enumerable	গণনাযোগ্যভাবে তালিকায়নযোগ্য	our own term
+algorithm	অ্যালগরিদম	Bengali Wikipedia
+Turing machine	টুরিং যন্ত্র	Bengali Wikipedia
+state	দশা	our own term
+tape	ফিতা	our own term
+halting problem	থামার সমস্যা	our own term
+Church–Turing thesis	চার্চ--টুরিং থিসিস	
+input	ইনপুট	
+output	আউটপুট	
+reducibility, reduction	হ্রাসকরণ	our own term
+lambda calculus	ল্যাম্বডা ক্যালকুলাস	Bengali Wikipedia
+abstraction	বিমূর্তন	
+application	প্রয়োগ	
+redex	রিডেক্স	
+type	টাইপ	
+arithmetic	পাটিগণিত	Bengali Wikipedia
+numeral	সংখ্যাপদ	our own term
+representable	উপস্থাপনযোগ্য	our own term
+diagonal method	কর্ণ পদ্ধতি	
+diagonalization	কর্ণীকরণ	our own term
+possible world	সম্ভাব্য জগৎ	
+accessibility relation	অভিগম্যতা সম্পর্ক	our own term
+frame	কাঠামো	our own term
+filtration	ফিল্ট্রেশন	
+bisimulation	দ্বি-অনুকৃতি	our own term
+counterfactual conditional	প্রতিবাস্তব প্রাকল্পিক	our own term
+strict conditional	কঠোর প্রাকল্পিক	our own term
+temporal	কালগত	our own term
+epistemic	জ্ঞানতাত্ত্বিক	
+designated (value)	মনোনীত	our own term
+initial segment	প্রারম্ভিক খণ্ড	our own term
+counterexample	প্রতিদৃষ্টান্ত	Bengali Wikipedia
+impredicative	ইমপ্রেডিকেটিভ	
+tree	বৃক্ষ	
+branch	শাখা	
+graph	গ্রাফ	
+interpolation	ইন্টারপোলেশন	
+definability	সংজ্ঞেয়তা	our own term
+reduct	হ্রাসিত গঠন	our own term
+expansion	সম্প্রসারণ	our own term
+saturated	সম্পৃক্ত	our own term
+unique	অনন্য	A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+unique readability	একক পাঠযোগ্যতা	our own term
+property	ধর্ম	A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199
+closed	বদ্ধ	A. B. Ray and P. K. Sarkar, Bishlishta Ganit (Orient Longman, 1974), p. 199

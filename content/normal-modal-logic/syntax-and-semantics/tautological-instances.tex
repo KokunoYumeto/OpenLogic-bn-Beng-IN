@@ -8,25 +8,25 @@
 
 \olfileid[bn]{nml}{syn}{tau}
 
-\olsection{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত দৃষ্টান্ত}
+\olsection{স্বতঃসত্য সূত্রের প্রতিস্থাপনজাত দৃষ্টান্ত}
 
 \begin{explain}
 মোডাল অপারেটরবিহীন কোনো সূত্র প্রত্যেক সত্যমান-আরোপে সত্য হলে সেটি
-সর্বতঃসত্য। স্পষ্টতই, প্রত্যেক সর্বতঃসত্য সূত্র প্রত্যেক মডেলের প্রত্যেক
+স্বতঃসত্য। স্পষ্টতই, প্রত্যেক স্বতঃসত্য সূত্র প্রত্যেক মডেলের প্রত্যেক
 জগতে সত্য। কিন্তু $\Box$ ও~$\Diamond$-যুক্ত !!{formula}s-এর জন্য
-সর্বতঃসত্যতার ধারণাটি সংজ্ঞায়িত নয়। যেমন, বর্জিত-মধ্যম
+স্বতঃসত্যতার ধারণাটি সংজ্ঞায়িত নয়। যেমন, বর্জিত-মধ্যম
 নীতির একটি দৃষ্টান্ত $\Box p \lor \lnot \Box p$ কি বৈধ? এখানে
-\emph{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত দৃষ্টান্ত} ধারণাটি কাজে লাগে:
-এটি কোনো (মোডাল অপারেটরবিহীন) সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত
+\emph{স্বতঃসত্য সূত্রের প্রতিস্থাপনজাত দৃষ্টান্ত} ধারণাটি কাজে লাগে:
+এটি কোনো (মোডাল অপারেটরবিহীন) স্বতঃসত্য সূত্রের প্রতিস্থাপনজাত
 !!a{formula}। এমন প্রত্যেকটি দৃষ্টান্ত বৈধ---বিষয়টি অপ্রত্যাশিত না হলেও
 এর প্রমাণ প্রয়োজন।
 \end{explain}
 
 \begin{defn}
-  একটি মোডাল !!{formula}~$!B$ \emph{সর্বতঃসত্য সূত্রের প্রতিস্থাপনজাত
+  একটি মোডাল !!{formula}~$!B$ \emph{স্বতঃসত্য সূত্রের প্রতিস্থাপনজাত
   দৃষ্টান্ত} তখনই এবং কেবল তখনই, যখন $p_1$, \dots,~$p_n$
   !!{propositional
-    variable}s-যুক্ত কোনো মোডাল অপারেটরবিহীন সর্বতঃসত্য
+    variable}s-যুক্ত কোনো মোডাল অপারেটরবিহীন স্বতঃসত্য
   সূত্র~$!A$ এবং !!{formula}s $!D_1$, \dots,~$!D_n$ আছে, যাতে
   $!B \ident \SSubst{!A}{\subst{!D_1}{p_1},
     \dots, \subst{!D_n}{p_n}}$।
@@ -56,7 +56,7 @@
       \pSat{v}{p_i} \Leftrightarrow {} & \pAssign{v}(p_i) = \True \\
       & \qquad \text{$\pSat{v}{p_i}$-এর সংজ্ঞা অনুসারে}\\
       \Leftrightarrow {} & \mSat{M}{!D_i}[w] \\
-      &\qquad \text{অনুমিতি অনুসারে}\\
+      &\qquad \text{প্রকল্প অনুসারে}\\
       \Leftrightarrow {} & \mSat{M}{\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
       &\qquad \text{কারণ $\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
@@ -68,7 +68,7 @@
         &\qquad \text{$\pSat{v}{}$-এর সংজ্ঞা অনুসারে};\\
         \Leftrightarrow {} & \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহের অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের প্রকল্প অনুসারে}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -84,7 +84,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ এবং } \\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহের অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের প্রকল্প অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \land !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -99,7 +99,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ অথবা }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহের অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের প্রকল্প অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lor !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -115,7 +115,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ অথবা }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{আরোহের অনুমান অনুসারে}\\
+        &\qquad \text{আরোহের প্রকল্প অনুসারে}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lif !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -136,7 +136,7 @@
             \subst{!D_n}{p_n}}}[w] \text{ এবং }\\
         & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad\text{আরোহের অনুমান অনুসারে}\\
+        &\qquad\text{আরোহের প্রকল্প অনুসারে}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{(!B \liff !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -146,7 +146,7 @@
   \end{proof}
 
 \begin{prop}\ollabel{prop:valid-taut}
-  সর্বতঃসত্য সূত্রের সব প্রতিস্থাপনজাত দৃষ্টান্ত বৈধ।
+  স্বতঃসত্য সূত্রের সব প্রতিস্থাপনজাত দৃষ্টান্ত বৈধ।
 \end{prop}
 
 \begin{proof}
@@ -158,7 +158,7 @@
   $\mSat{M}{!D_i}[w]$ (আর $q \notin \{p_1, \dots, p_n \}$ হলে
   $\pAssign{v}$ যেকোনো সত্যমান আরোপ করতে পারে)। তখন
   \olref{lem:valid-taut} অনুসারে $\pSat/{v}{!A}$; তাই $!A$
-  সর্বতঃসত্য নয়।
+  স্বতঃসত্য নয়।
 \end{proof}
 
 \end{document}

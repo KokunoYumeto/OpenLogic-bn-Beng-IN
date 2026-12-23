@@ -13,12 +13,12 @@
 \olsection{বিশুদ্ধতা}
 
 \begin{explain}
-স্বাভাবিক নিষ্পাদনের মতো কোনো !!^a{derivation} পদ্ধতি
+স্বাভাবিক অবরোহের মতো কোনো !!^a{derivation} পদ্ধতি
 \emph{বিশুদ্ধ}, যদি প্রকৃতপক্ষে অনুসৃত হয় না এমন কিছু সেটি !!{derive} করতে না পারে। তাই বিশুদ্ধতা !!{derivation} পদ্ধতির এক ধরনের নিশ্চিত
 নিরাপত্তা-ধর্ম। কোন প্রমাণতাত্ত্বিক ধর্মটি বিবেচ্য তার ওপর নির্ভর করে
 আমরা যেমন জানতে চাই যে
 \begin{enumerate}
-\item প্রত্যেক !!{derivable} !!{sentence} \iftag{FOL}{বৈধ}{সর্বতঃসত্য};
+\item প্রত্যেক !!{derivable} !!{sentence} \iftag{FOL}{বৈধ}{স্বতঃসত্য};
 \item কোনো !!a{sentence} অন্য কয়েকটি থেকে !!{derivable} হলে সেটি তাদের অনুসৃতিও;
 \item !!{sentence}s-এর কোনো সেট অসঙ্গত হলে সেটি অপরিতৃপ্তিযোগ্য।
 \end{enumerate}
@@ -30,7 +30,7 @@
 
 \begin{thm}[বিশুদ্ধতা]
 \ollabel{thm:soundness}
-$!A$ যদি !!{undischarged} অনুমিতি~$\Gamma$ থেকে !!{derivable} হয়,
+$!A$ যদি !!{undischarged} প্রকল্প~$\Gamma$ থেকে !!{derivable} হয়,
 তবে $\Gamma \Entails !A$।
 \end{thm}
 
@@ -39,23 +39,23 @@ $!A$-এর কোনো !!a{derivation}~$\delta$ ধরি। $\delta$-র অ�
 সংখ্যার ওপর আরোহ প্রয়োগ করি।
 
 আরোহের ভিত্তি হিসেবে, অনুমানের সংখ্যা~$0$ হলে দাবিটি দেখাই। এই ক্ষেত্রে
-$\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ একটি অনুমিতি, নিয়ে
-গঠিত। অনুমিতিটি !!{undischarged}, কারণ শুধু অনুমানের দ্বারাই অনুমিতি
+$\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ একটি প্রকল্প, নিয়ে
+গঠিত। প্রকল্পটি !!{undischarged}, কারণ শুধু অনুমানের দ্বারাই প্রকল্প
 !!{discharged} হতে পারে, আর এখানে কোনো অনুমান নেই। তাই
 \iftag{FOL}{যেকোনো !!{structure}~$\Struct{M}$}{যেকোনো !!{valuation}~$\pAssign{v}$}
-যা প্রমাণটির সব !!{undischarged} অনুমিতি পরিতৃপ্ত করে, সেটি~$!A$-কেও
+যা প্রমাণটির সব !!{undischarged} প্রকল্প পরিতৃপ্ত করে, সেটি~$!A$-কেও
 পরিতৃপ্ত করে।
 
 এবার আরোহের ধাপ। ধরা যাক, $\delta$-তে~$n$-টি অনুমান আছে। সর্বনিম্ন
-অনুমানের পূর্বধারণা(গুলি) এমন উপ-!!{derivation}s ব্যবহার করে নিষ্পন্ন, যাদের প্রত্যেকটিতে~$n$-এর চেয়ে কম অনুমান আছে। আরোহের
-অনুমান ধরি: সর্বনিম্ন অনুমানের পূর্বধারণাগুলি ওই পূর্বধারণাগুলিতে শেষ
-হওয়া উপ-!!{derivation}s-এর !!{undischarged} অনুমিতি থেকে অনুসৃত।
-দেখাতে হবে, সিদ্ধান্ত~$!A$ গোটা প্রমাণের !!{undischarged} অনুমিতি
+অনুমানের হেতুবাক্য(গুলি) এমন উপ-!!{derivation}s ব্যবহার করে নিষ্কাশিত, যাদের প্রত্যেকটিতে~$n$-এর চেয়ে কম অনুমান আছে। আরোহের
+প্রকল্প ধরি: সর্বনিম্ন অনুমানের হেতুবাক্যগুলি ওই হেতুবাক্যগুলিতে শেষ
+হওয়া উপ-!!{derivation}s-এর !!{undischarged} প্রকল্প থেকে অনুসৃত।
+দেখাতে হবে, সিদ্ধান্ত~$!A$ গোটা প্রমাণের !!{undischarged} প্রকল্প
 থেকে অনুসৃত।
 
 সর্বনিম্ন অনুমানের ধরন অনুযায়ী ক্ষেত্রবিভাগ করি।
 আগে মাত্র একটি
-পূর্বধারণা-যুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি।
+হেতুবাক্য-যুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি।
 
 \begin{enumerate}
 \item ধরা যাক শেষ অনুমানটি \Intro{\lnot}: !!{derivation}-টির রূপ
@@ -66,8 +66,8 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \DischargeRule{\Intro{\lnot}}{n}
     \UnaryInfC{$\lnot !A$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে~$\lfalse$, $\delta_1$-এর !!{undischarged}
-  অনুমিতি $\Gamma \cup \{!A\}$ থেকে অনুসৃত।
+  আরোহের প্রকল্প অনুসারে~$\lfalse$, $\delta_1$-এর !!{undischarged}
+  প্রকল্প $\Gamma \cup \{!A\}$ থেকে অনুসৃত।
   \iftag{FOL}{কোনো !!a{structure}~$\Struct{M}$}{কোনো !!a{valuation}~$\pAssign{v}$}
   বিবেচনা করো। দেখাতে হবে, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$
   হলে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$। বিপরীত ধরে নাও,
@@ -75,10 +75,10 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, অর্থাৎ
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। তাহলে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$ হতো। এটি
-  আমাদের আরোহের অনুমানের বিরোধী। অতএব
+  আমাদের আরোহের প্রকল্পের বিরোধী। অতএব
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$।
 
-\item শেষ অনুমানটি \Elim{\land}: এর দুটি রূপ আছে---পূর্বধারণা
+\item শেষ অনুমানটি \Elim{\land}: এর দুটি রূপ আছে---হেতুবাক্য
   $!A \land !B$ থেকে~$!A$ বা~$!B$ অনুমান করা যায়। প্রথম ক্ষেত্রটি
   বিবেচনা করি। !!{derivation}~$\delta$-র রূপ:
   \begin{prooftree}
@@ -88,12 +88,12 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \RightLabel{\Elim{\land}}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে~$!A \land !B$, $\delta_1$-এর !!{undischarged}
-  অনুমিতি~$\Gamma$ থেকে অনুসৃত।
+  আরোহের প্রকল্প অনুসারে~$!A \land !B$, $\delta_1$-এর !!{undischarged}
+  প্রকল্প~$\Gamma$ থেকে অনুসৃত।
   কোনো !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} বিবেচনা
   করো। দেখাতে হবে, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ হলে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। ধরা যাক
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$। আমাদের আরোহের অনুমান
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$। আমাদের আরোহের প্রকল্প
   ($\Gamma \Entails !A \land !B$) থেকে জানি,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$। সংজ্ঞা অনুযায়ী,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ যদি এবং কেবল যদি
@@ -101,8 +101,8 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$। ($!A \land !B$ থেকে~$!B$
   অনুমান করার ক্ষেত্রটিও একইভাবে হয়।)
 
-\item শেষ অনুমানটি \Intro{\lor}: এর দুটি রূপ আছে---পূর্বধারণা~$!A$ বা
-  পূর্বধারণা~$!B$ থেকে $!A \lor !B$ অনুমান করা যায়। প্রথম ক্ষেত্রটি
+\item শেষ অনুমানটি \Intro{\lor}: এর দুটি রূপ আছে---হেতুবাক্য~$!A$ বা
+  হেতুবাক্য~$!B$ থেকে $!A \lor !B$ অনুমান করা যায়। প্রথম ক্ষেত্রটি
   বিবেচনা করি। !!{derivation}-টির রূপ
   \begin{prooftree}
     \AxiomC{$\Gamma$}
@@ -111,18 +111,18 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \RightLabel{\Intro{\lor}}
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে~$!A$, $\delta_1$-এর !!{undischarged}
-  অনুমিতি~$\Gamma$ থেকে অনুসৃত।
+  আরোহের প্রকল্প অনুসারে~$!A$, $\delta_1$-এর !!{undischarged}
+  প্রকল্প~$\Gamma$ থেকে অনুসৃত।
   \iftag{FOL}{কোনো !!a{structure}~$\Struct{M}$}{কোনো !!a{valuation}~$\pAssign{v}$}
   বিবেচনা করো। দেখাতে হবে, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$
   হলে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$। ধরা যাক
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$; আরোহের অনুমান
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$; আরোহের প্রকল্প
   $\Gamma \Entails !A$ বলে তখন
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। অতএব
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$-ও সত্য। (~$!B$ থেকে
   $!A \lor !B$ অনুমান করার ক্ষেত্রটিও একইভাবে হয়।)
 
-\item শেষ অনুমানটি \Intro{\lif}: অনুমিতি~$!A$ ও সিদ্ধান্ত~$!B$-যুক্ত
+\item শেষ অনুমানটি \Intro{\lif}: প্রকল্প~$!A$ ও সিদ্ধান্ত~$!B$-যুক্ত
   কোনো উপপ্রমাণ থেকে $!A \lif !B$ অনুমান করা হয়, অর্থাৎ
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
@@ -131,19 +131,19 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \DischargeRule{\Intro{\lif}}{n}
     \UnaryInfC{$!A \lif !B$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে~$!B$, $\delta_1$-এর !!{undischarged}
-  অনুমিতিগুলি থেকে অনুসৃত; অর্থাৎ $\Gamma \cup \{!A\} \Entails
+  আরোহের প্রকল্প অনুসারে~$!B$, $\delta_1$-এর !!{undischarged}
+  প্রকল্পগুলি থেকে অনুসৃত; অর্থাৎ $\Gamma \cup \{!A\} \Entails
   !B$। কোনো
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   বিবেচনা করো। $!A$ শেষ অনুমানে অবমুক্ত হয় বলে~$\delta$-র
-  !!{undischarged} অনুমিতি শুধু~$\Gamma$। তাই দেখাতে হবে, $\Gamma
+  !!{undischarged} প্রকল্প শুধু~$\Gamma$। তাই দেখাতে হবে, $\Gamma
   \Entails !A \lif !B$। বিপরীত ধরে নাও, কোনো
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}-এর
   জন্য $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ কিন্তু
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$। তাহলে
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ এবং
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$। কিন্তু অনুমান অনুযায়ী
-  $!B$ হলো $\Gamma \cup \{!A\}$-এর অনুসৃতি; অর্থাৎ
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$। কিন্তু প্রকল্প
+অনুযায়ী $!B$ হলো $\Gamma \cup \{!A\}$-এর অনুসৃতি; অর্থাৎ
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$---এটি স্ববিরোধ। অতএব $\Gamma
   \Entails !A \lif !B$।
 
@@ -155,13 +155,13 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \RightLabel{\FalseInt}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে $\Gamma \Entails \lfalse$। দেখাতে হবে,
+  আরোহের প্রকল্প অনুসারে $\Gamma \Entails \lfalse$। দেখাতে হবে,
   $\Gamma \Entails !A$। তা না হওয়ার কথা ধরে নাও; তাহলে কোনো
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$-এর জন্য
     $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ এবং
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$। কিন্তু সবসময়
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$; তাই এর অর্থ হতো
-    $\Gamma \Entails/ \lfalse$, যা আরোহের অনুমানের বিরোধী।
+    $\Gamma \Entails/ \lfalse$, যা আরোহের প্রকল্পের বিরোধী।
 
 \item শেষ অনুমানটি \FalseCl: অনুশীলনী।
 
@@ -174,8 +174,8 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \RightLabel{\Intro{\lforall}}
     \UnaryInfC{$\lforall[x][!A(x)]$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে পূর্বধারণা~$!A(a)$, !!{undischarged}
-  অনুমিতি~$\Gamma$-র অনুসৃতি। এমন কোনো গঠন~$\Struct{M}$
+  আরোহের প্রকল্প অনুসারে হেতুবাক্য~$!A(a)$, !!{undischarged}
+  প্রকল্প~$\Gamma$-র অনুসৃতি। এমন কোনো গঠন~$\Struct{M}$
   বিবেচনা করো যাতে $\Sat{M}{\Gamma}$। দেখাতে হবে,
   $\Sat{M}{\lforall[x][!A(x)]}$। $\lforall[x][!A(x)]$ একটি
   !!a{sentence} বলে এর অর্থ হলো প্রত্যেক চলরাশি-আরোপ~$s$-এর জন্য
@@ -200,12 +200,12 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
 }{}
 \end{enumerate}
 
-এবার একাধিক পূর্বধারণা-যুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি:
+এবার একাধিক হেতুবাক্য-যুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি:
 \Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} এবং
   \Elim{\lexists}}{এবং \Elim{\lif}}।
 \begin{enumerate}
 
-\item শেষ অনুমানটি \Intro{\land}। পূর্বধারণা~$!A$ ও~$!B$ থেকে
+\item শেষ অনুমানটি \Intro{\land}। হেতুবাক্য~$!A$ ও~$!B$ থেকে
   $!A \land !B$ অনুমান করা হয় এবং~$\delta$-র রূপ
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
@@ -217,10 +217,10 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \RightLabel{\Intro{\land}}
     \BinaryInfC{$!A \land !B$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে~$!A$, $\delta_1$-এর !!{undischarged}
-  অনুমিতি~$\Gamma_1$ থেকে এবং~$!B$, $\delta_2$-এর !!{undischarged}
-  অনুমিতি~$\Gamma_2$ থেকে অনুসৃত। $\delta$-র !!{undischarged}
-  অনুমিতিগুলি হলো $\Gamma_1 \cup \Gamma_2$; তাই দেখাতে হবে
+  আরোহের প্রকল্প অনুসারে~$!A$, $\delta_1$-এর !!{undischarged}
+  প্রকল্প~$\Gamma_1$ থেকে এবং~$!B$, $\delta_2$-এর !!{undischarged}
+  প্রকল্প~$\Gamma_2$ থেকে অনুসৃত। $\delta$-র !!{undischarged}
+  প্রকল্পগুলি হলো $\Gamma_1 \cup \Gamma_2$; তাই দেখাতে হবে
   $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$। এমন কোনো
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   বিবেচনা করো যাতে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup
@@ -233,7 +233,7 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
 
 \item শেষ অনুমানটি \Elim{\lor}: অনুশীলনী।
 
-\item শেষ অনুমানটি \Elim{\lif}। পূর্বধারণা $!A \lif !B$ ও~$!A$
+\item শেষ অনুমানটি \Elim{\lif}। হেতুবাক্য $!A \lif !B$ ও~$!A$
   থেকে~$!B$ অনুমান করা হয়। !!{derivation}~$\delta$-র রূপ:
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
@@ -245,9 +245,9 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
     \RightLabel{\Elim{\lif}}
     \BinaryInfC{$!B$}
   \end{prooftree}
-  আরোহের অনুমান অনুসারে $!A \lif !B$, $\delta_1$-এর
-  !!{undischarged} অনুমিতি~$\Gamma_1$ থেকে এবং~$!A$, $\delta_2$-এর
-  !!{undischarged} অনুমিতি~$\Gamma_2$ থেকে অনুসৃত। কোনো
+  আরোহের প্রকল্প অনুসারে $!A \lif !B$, $\delta_1$-এর
+  !!{undischarged} প্রকল্প~$\Gamma_1$ থেকে এবং~$!A$, $\delta_2$-এর
+  !!{undischarged} প্রকল্প~$\Gamma_2$ থেকে অনুসৃত। কোনো
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   বিবেচনা করো। দেখাতে হবে, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup
     \Gamma_2}$ হলে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$। ধরা যাক
@@ -281,7 +281,7 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-$\Proves !A$ হলে $!A$ \iftag{FOL}{বৈধ}{সর্বতঃসত্য}।
+$\Proves !A$ হলে $!A$ \iftag{FOL}{বৈধ}{স্বতঃসত্য}।
 \end{cor}
 
 \begin{cor}
@@ -292,7 +292,7 @@ $\Gamma$ পরিতৃপ্তিযোগ্য হলে সেটি স�
 \begin{proof}
 প্রতিবিপরীত রূপ প্রমাণ করি। ধরা যাক~$\Gamma$ সঙ্গত নয়। তাহলে
 $\Gamma \Proves \lfalse$; অর্থাৎ~$\Gamma$-তে থাকা !!{undischarged}
-অনুমিতি থেকে~$\lfalse$-এর কোনো !!a{derivation} আছে।
+প্রকল্প থেকে~$\lfalse$-এর কোনো !!a{derivation} আছে।
 \olref{thm:soundness} অনুযায়ী,
 \iftag{FOL}{যেকোনো !!{structure}~$\Struct{M}$}{যেকোনো !!{valuation}~$\pAssign{v}$}
 যা~$\Gamma$-কে পরিতৃপ্ত করে, সেটিকে~$\lfalse$ পরিতৃপ্ত করতে হবে।

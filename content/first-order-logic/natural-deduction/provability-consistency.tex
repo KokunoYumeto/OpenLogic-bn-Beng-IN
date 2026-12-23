@@ -37,7 +37,7 @@ $\delta_2$ ধরি। তখন নিচেরটি !!{derive} করা য
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-নতুন !!{derivation}-এ অনুমিতি~$!A$ !!{discharged}; তাই এটি
+নতুন !!{derivation}-এ প্রকল্প~$!A$ !!{discharged}; তাই এটি
 $\Gamma$ থেকে একটি !!a{derivation}।
 \end{proof}
 
@@ -48,7 +48,7 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
 
 \begin{proof}
 প্রথমে ধরা যাক $\Gamma \Proves !A$; অর্থাৎ !!{undischarged}
-অনুমিতি~$\Gamma$ থেকে~$!A$-এর কোনো !!a{derivation}~$\delta_0$ আছে।
+প্রকল্প~$\Gamma$ থেকে~$!A$-এর কোনো !!a{derivation}~$\delta_0$ আছে।
 নিচের মতো করে $\Gamma \cup \{\lnot !A\}$ থেকে~$\lfalse$-এর একটি !!a{derivation} পাই:
 \begin{prooftree}
   \AxiomC{$\lnot !A$}
@@ -59,7 +59,7 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
 
-এবার ধরা যাক $\Gamma \cup \{\lnot !A\}$ অসঙ্গত, এবং~$\Gamma \cup \{\lnot !A\}$-র অন্তর্গত !!{undischarged} অনুমিতি থেকে~$\lfalse$-এর সংশ্লিষ্ট !!{derivation}-টিকে~$\delta_1$ ধরি। শুধু~$\Gamma$ থেকে~$!A$-এর একটি !!a{derivation} পেতে~$\FalseCl$ ব্যবহার করি:
+এবার ধরা যাক $\Gamma \cup \{\lnot !A\}$ অসঙ্গত, এবং~$\Gamma \cup \{\lnot !A\}$-র অন্তর্গত !!{undischarged} প্রকল্প থেকে~$\lfalse$-এর সংশ্লিষ্ট !!{derivation}-টিকে~$\delta_1$ ধরি। শুধু~$\Gamma$ থেকে~$!A$-এর একটি !!a{derivation} পেতে~$\FalseCl$ ব্যবহার করি:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
   \RightLabel{$\delta_1$}
@@ -91,7 +91,7 @@ $\Gamma \Proves \lnot !A$ যদি এবং কেবল যদি $\Gamma \cu
     \RightLabel{\Elim{\lnot}}
     \BinaryInfC{$\lfalse$}
   \end{prooftree}
-  $\lnot !A \in \Gamma$ বলে সব !!{undischarged} অনুমিতি~$\Gamma$-তে
+  $\lnot !A \in \Gamma$ বলে সব !!{undischarged} প্রকল্প~$\Gamma$-তে
   আছে; এটি দেখায় যে $\Gamma \Proves \lfalse$।
 \end{proof}
 
@@ -118,7 +118,7 @@ $\delta_2$ আছে। তখন নিচেরটি !!{derive} করা য
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-অনুমিতি $!A$ ও $\lnot !A$ !!{discharged} বলে এটি শুধু~$\Gamma$ থেকে~$\lfalse$-এর একটি !!a{derivation}। অতএব $\Gamma$ অসঙ্গত।
+প্রকল্প $!A$ ও $\lnot !A$ !!{discharged} বলে এটি শুধু~$\Gamma$ থেকে~$\lfalse$-এর একটি !!a{derivation}। অতএব $\Gamma$ অসঙ্গত।
 \end{proof}
 
 \end{document}

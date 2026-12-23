@@ -129,18 +129,18 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
   \item \indcase{!A}{\lnot !B}{\iftag{probNot}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\False}{!B}[\sigma] \in \Delta$।
-      আরোহের অনুমানে $\mSat/{M(\Delta)}{!B}[\sigma]$; তাই
+      আরোহের প্রকল্পে $\mSat/{M(\Delta)}{!B}[\sigma]$; তাই
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$।
-      আরোহের অনুমানে $\mSat{M(\Delta)}{!B}[\sigma]$; তাই
+      আরোহের প্রকল্পে $\mSat{M(\Delta)}{!B}[\sigma]$; তাই
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
   \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$
       এবং $\sFmla{\True}{!C}[\sigma] \in \Delta$।
-      আরোহের অনুমানে
+      আরোহের প্রকল্পে
       $\mSat{M(\Delta)}{!B}[\sigma]$ এবং
       $\mSat{M(\Delta)}{!C}[\sigma]$। তাই
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
@@ -148,7 +148,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ অথবা
-      $\sFmla{\False}{!C}[\sigma] \in \Delta$। আরোহের অনুমানে
+      $\sFmla{\False}{!C}[\sigma] \in \Delta$। আরোহের প্রকল্পে
       $\mSat/{M(\Delta)}{!B}[\sigma]$ অথবা
       $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
@@ -156,14 +156,14 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$
       অথবা $\sFmla{\True}{!C}[\sigma] \in \Delta$।
-      আরোহের অনুমানে $\mSat{M(\Delta)}{!B}[\sigma]$
+      আরোহের প্রকল্পে $\mSat{M(\Delta)}{!B}[\sigma]$
       অথবা $\mSat{M(\Delta)}{!C}[\sigma]$। তাই
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\False}{!B}[\sigma] \in \Delta$
       এবং $\sFmla{\False}{!C}[\sigma] \in \Delta$।
-      আরোহের অনুমানে $\mSat/{M(\Delta)}{!B}[\sigma]$
+      আরোহের প্রকল্পে $\mSat/{M(\Delta)}{!B}[\sigma]$
       এবং
       $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
@@ -171,14 +171,14 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\False}{!B}[\sigma] \in \Delta$
       অথবা $\sFmla{\True}{!C}[\sigma] \in \Delta$।
-      আরোহের অনুমানে $\mSat/{M(\Delta)}{!B}[\sigma]$
+      আরোহের প্রকল্পে $\mSat/{M(\Delta)}{!B}[\sigma]$
       অথবা $\mSat{M(\Delta)}{!C}[\sigma]$। তাই
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে $\sFmla{\True}{!B}[\sigma] \in \Delta$
       এবং $\sFmla{\False}{!C}[\sigma] \in \Delta$।
-      আরোহের অনুমানে $\mSat{M(\Delta)}{!B}[\sigma]$
+      আরোহের প্রকল্পে $\mSat{M(\Delta)}{!B}[\sigma]$
       এবং
       $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
@@ -188,14 +188,14 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       জন্য $\sFmla{\True}{!B}[\sigma.n] \in \Delta$।
       অর্থাৎ, $R\sigma\sigma'$ মেনে চলা প্রত্যেক
       $\sigma' \in P(\Delta)$-র জন্যও তাই।
-      আরোহের অনুমানে $R\sigma\sigma'$ মেনে চলা প্রত্যেক $\sigma'$-তে
+      আরোহের প্রকল্পে $R\sigma\sigma'$ মেনে চলা প্রত্যেক $\sigma'$-তে
       $\mSat{M(\Delta)}{!B}[\sigma']$। অতএব
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে কোনো $\sigma.n$-এর জন্য
       $\sFmla{\False}{!B}[\sigma.n] \in \Delta$।
-      আরোহের অনুমানে $\mSat/{M(\Delta)}{!B}[\sigma.n]$।
+      আরোহের প্রকল্পে $\mSat/{M(\Delta)}{!B}[\sigma.n]$।
       যেহেতু $R\sigma(\sigma.n)$, এমন একটি
       $\sigma'$ আছে যার জন্য
       $\mSat/{M(\Delta)}{!B}[\sigma']$। তাই
@@ -204,7 +204,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
       শাখা পূর্ণ বলে কোনো $\sigma.n$-এর জন্য
       $\sFmla{\True}{!B}[\sigma.n] \in \Delta$।
-      আরোহের অনুমানে $\mSat{M(\Delta)}{!B}[\sigma.n]$।
+      আরোহের প্রকল্পে $\mSat{M(\Delta)}{!B}[\sigma.n]$।
       যেহেতু $R\sigma(\sigma.n)$, এমন একটি
       $\sigma'$ আছে যার জন্য
       $\mSat{M(\Delta)}{!B}[\sigma']$। তাই
@@ -215,7 +215,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       জন্য $\sFmla{\False}{!B}[\sigma.n] \in \Delta$।
       অর্থাৎ, $R\sigma\sigma'$ মেনে চলা প্রত্যেক
       $\sigma' \in P(\Delta)$-র জন্যও তাই।
-      আরোহের অনুমানে $R\sigma\sigma'$ মেনে চলা প্রত্যেক $\sigma'$-তে
+      আরোহের প্রকল্পে $R\sigma\sigma'$ মেনে চলা প্রত্যেক $\sigma'$-তে
       $\mSat/{M(\Delta)}{!B}[\sigma']$। অতএব
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
 \end{enumerate}

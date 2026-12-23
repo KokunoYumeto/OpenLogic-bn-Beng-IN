@@ -16,13 +16,13 @@
 !!{sentence}~$(!A \land !B) \lif !A$-এর জন্য একটি বদ্ধ
 !!{tableau} খুঁজি।
 
-শুরুতে সংশ্লিষ্ট অনুমিতিটি !!{tableau}-এর একেবারে ওপরে লিখি।
+শুরুতে সংশ্লিষ্ট প্রকল্পটি !!{tableau}-এর একেবারে ওপরে লিখি।
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
     just = \TAss]
 \end{oltableau}
 
-এখানে একটিই অনুমিতি, তাই বিধি প্রয়োগের উপযোগী !!{signed formula}-ও
+এখানে একটিই প্রকল্প, তাই বিধি প্রয়োগের উপযোগী !!{signed formula}-ও
 একটি। (প্রতিটি !!{signed formula}-এ সর্বাধিক একটি বিধিই প্রয়োগ করা
 যায়: সেটি হলো !!{sentence}-টির সংশ্লিষ্ট চিহ্ন ও !!{main operator}-এর
 বিধি।) এখানে তাই $\TRule{\False}{\lif}$ প্রয়োগ করতেই হবে।
@@ -69,7 +69,7 @@ $\sFmla{\False}{!A}$ উভয়ই আছে বলে শাখাটি ব�
 এবার $(\lnot !A \lor !B) \lif (!A \lif !B)$-এর জন্য একটি বদ্ধ
 !!{tableau} খুঁজি।
 
-সংশ্লিষ্ট অনুমিতি দিয়ে শুরু করি:
+সংশ্লিষ্ট প্রকল্প দিয়ে শুরু করি:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss]
@@ -166,11 +166,11 @@ $\sFmla{\False}{!A}$ পাওয়া যায় এবং বাঁ শা�
 \end{ex}
 
 \begin{ex}
-যেকোনো সংখ্যক !!{signed formula}s-কে অনুমিতি ধরে !!{tableau}s দেওয়া
+যেকোনো সংখ্যক !!{signed formula}s-কে প্রকল্প ধরে !!{tableau}s দেওয়া
 যায়। অনেক সময় একাধিক শাখা-বিভাজক বিধি প্রয়োগ করাও দরকার; সাধারণভাবে
 !!a{tableau}-তে যেকোনো সংখ্যক শাখা থাকতে পারে। যেমন,
 $\{\sFmla{\True}{!A \lor (!B \land !C)}, \sFmla{\False}{(!A \lor !B) \land (!A
-  \lor !C)}\}$-এর জন্য !!a{tableau} বিবেচনা করো। প্রথম অনুমিতিতে
+  \lor !C)}\}$-এর জন্য !!a{tableau} বিবেচনা করো। প্রথম প্রকল্পে
 $\TRule{\True}{\lor}$ প্রয়োগ করে শুরু করি:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
@@ -353,7 +353,7 @@ $\TRule{\True}{\land}$ প্রয়োগ করে একটি বদ্ধ
   ]
 \end{oltableau}
 
-তুলনার জন্য একই অনুমিতি-সেটের একটি বদ্ধ !!{tableau} নিচে দেওয়া
+তুলনার জন্য একই প্রকল্প-সেটের একটি বদ্ধ !!{tableau} নিচে দেওয়া
 হলো, যেখানে বিধিগুলি অন্য ক্রমে প্রয়োগ করা হয়েছে:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},

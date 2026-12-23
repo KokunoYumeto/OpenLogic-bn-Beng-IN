@@ -81,7 +81,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
       \text{\olref{defn:substitution-4} অনুসারে}\\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} &&
       \text{\olref[fv]{def:fv} \olref[fv]{def:fv2} অনুসারে}\\
-      & = \FV{P} \setminus \{y\} && \text{আরোহের অনুমান অনুসারে} \\
+      & = \FV{P} \setminus \{y\} && \text{আরোহের প্রকল্প অনুসারে} \\
       & = \FV{\lambd[y][P]} && \text{\olref[fv]{def:fv} \olref[fv]{def:fv2} অনুসারে}
     \end{aligned}
     \end{multline*}
@@ -118,7 +118,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
       & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
-       && \text{আরোহের অনুমান অনুসারে} \\
+       && \text{আরোহের প্রকল্প অনুসারে} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
        && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
@@ -159,7 +159,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
       \Subst{\Subst{(PQ)}{y}{x}}{x}{y}
       &=\Subst{((\Subst{P}{y}{x})(\Subst{Q}{y}{x}))}{x}{y} \\
       &= (\Subst{\Subst{P}{y}{x}}{x}{y})(\Subst{\Subst{Q}{y}{x}}{x}{y}) \\
-      &= (PQ) \text{ আরোহের অনুমান অনুসারে।}
+      &= (PQ) \text{ আরোহের প্রকল্প অনুসারে।}
     \end{align*}
   \item $M$-এর রূপ $\lambd[z][N]$। যেহেতু
     $\Subst{\lambd[z][N]}{y}{x}$ সংজ্ঞায়িত, আমরা জানি
@@ -168,7 +168,7 @@ $y$ বসানো যায় না, অর্থাৎ $\Subst{\lambd[y][x]
       \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}\\
       & = \Subst{(\lambd[z][\Subst{N}{y}{x}])}{x}{y} \\
       & = \lambd[z][\Subst{\Subst{N}{y}{x}}{x}{y}] \\
-      &= \lambd[z][N] \text{ আরোহের অনুমান অনুসারে।}
+      &= \lambd[z][N] \text{ আরোহের প্রকল্প অনুসারে।}
     \end{align*}
   \end{enumerate}
 \end{proof}

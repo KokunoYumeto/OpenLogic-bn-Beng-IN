@@ -37,7 +37,9 @@ latexmk -r ../../../latexmkrc completeness
 
 ## সংশোধন
 
-পাঠের সংশোধন `content/` ফোল্ডারের ফাইলগুলিতে পুল রিকোয়েস্ট (*pull request*) হিসেবে পাঠান। কোনো শব্দের অন্য অনুবাদ হওয়া উচিত মনে হলে একটি *issue* খুলুন: “X শব্দটির অনুবাদ Y হওয়া উচিত”। পরিভাষা আছে `open-logic-config.sty` ও [TERMS.tsv](TERMS.tsv) ফাইলে।
+পাঠের সংশোধন `content/` ফোল্ডারের ফাইলগুলিতে পুল রিকোয়েস্ট (*pull request*) হিসেবে পাঠান। কোনো শব্দের অন্য অনুবাদ হওয়া উচিত মনে হলে একটি *issue* খুলুন: “X শব্দটির অনুবাদ Y হওয়া উচিত”। পরিভাষা আছে `open-logic-config.sty` ও [TERMS.tsv](TERMS.tsv) ফাইলে। `TERMS.tsv`-এর তৃতীয় স্তম্ভে শব্দটির উৎস দেওয়া আছে। যুক্তিবিদ্যার শব্দগুলি নেওয়া হয়েছে প্রচলিত বাংলা পাঠ্যবই থেকে: ইন্দ্র কুমার রায়ের _প্রতীকী ন্যায়_ (1977), রমাপ্রসাদ দাসের _সাংকেতিক যুক্তিবিজ্ঞান_ (_বাক্যকলন_, 1978, ও _বিধেয়কলন_) এবং প্রমোদবন্ধু সেনগুপ্ত ও মৃন্ময় বসুর _পাশ্চাত্ত্য যুক্তিবিজ্ঞান_ (1978); সেটতত্ত্বের শব্দগুলি নেতাজি সুভাষ মুক্ত বিশ্ববিদ্যালয়ের পাঠ EMT-03 ও _বিশ্লিষ্ট গণিত_ (1974) থেকে। যেসব ধারণার প্রচলিত বাংলা নাম পাওয়া যায়নি, তাদের নাম আমাদের দেওয়া; তালিকায় সেগুলি “our own term” বলে চিহ্নিত।
+
+*In English:* the third column of `TERMS.tsv` names the Bengali book that has the term, with the page where we have it. Most logic terms follow the textbooks of Indra Kumar Ray and Ramaprasad Das (West Bengal State Book Board, 1977 and 1978). Where no established Bengali term was found, the word is ours and marked “our own term”.
 
 ## কৃতজ্ঞতা ও লাইসেন্স
 

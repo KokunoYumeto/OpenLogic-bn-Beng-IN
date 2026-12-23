@@ -16,7 +16,7 @@ $\mSat/{M}{!A}$।
 
 ধ্রুপদি যুক্তিবিদ্যায় !!{derivability}-র সম্পর্কটিকে সঙ্গতির ধারণায়
 নামিয়ে আনা যায়: !!{formula}~$!A$ একটি !!{formula}s-এর সেট থেকে
-!!{derivable} হবে ঠিক তখনই, যখন সেটটির সঙ্গে~$!A$-এর নঞর্থকরণ
+!!{derivable} হবে ঠিক তখনই, যখন সেটটির সঙ্গে~$!A$-এর নিষেধ
 যোগ করলে সেটটি অসঙ্গত হয়। স্বজ্ঞাবাদী যুক্তিবিদ্যায় তা সম্ভব নয়।
 এখানে $\lnot!A$ অসঙ্গত হলে কেবল $\Proves \lnot\lnot !A$ পাওয়া যায়।
 সাধারণভাবে $\lnot\lnot!A \lif !A$ স্বজ্ঞাবাদীভাবে সিদ্ধ নয়; তাই
@@ -54,7 +54,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$।
   !!{formula} নিয়ে। সব~$\Gamma_n$-এর সংযোগই হবে $\Gamma^*$।
   নতুন !!{formula}s এমনভাবে বাছব যাতে $\Gamma^*$ প্রাইম হয়, অথচ
   $\Gamma^* \Proves/ !A$ বজায় থাকে। প্রতি ধাপে তাই প্রথম এমন
-  বিয়োজন~$!B_i \lor !C_i$ খুঁজব যার জন্য:
+  বৈকল্পিক~$!B_i \lor !C_i$ খুঁজব যার জন্য:
   \begin{enumerate}
   \item\ollabel{gamma-1} $\Gamma_n \Proves !B_i \lor !C_i$
   \item\ollabel{gamma-2} $!B_i \notin \Gamma_n$ এবং $!C_i \notin \Gamma_n$
@@ -78,7 +78,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$।
   $\Gamma^* = \bigcup_{n=0}^\infty \Gamma_n$ নিই।
 
   প্রথমে দেখাই, সব $n$-এর জন্য $\Gamma_n \Proves/ !A$।
-  $n$-এর ওপর আরোহে এগোই। $n = 0$-তে দাবিটি উপপাদ্যের অনুমিতি
+  $n$-এর ওপর আরোহে এগোই। $n = 0$-তে দাবিটি উপপাদ্যের প্রকল্প
   $\Gamma \Proves/ !A$ থেকেই আসে। $n>0$ হলে দেখাতে হবে:
   $\Gamma_n \Proves/ !A$ থেকে $\Gamma_{n+1} \Proves/ !A$।
   $i(n)$ অসংজ্ঞায়িত হলে $\Gamma_{n+1} = \Gamma_n$, তাই আর কিছু
@@ -117,16 +117,16 @@ $\Gamma^* \Proves !A \lor \lnot !A$।
   হলে অবশ্যই $\Gamma^* \Proves !B \lor !C$। তাই ধরি,
   $\Gamma^* \Proves !B \lor !C$, অথচ $!B \notin \Gamma^*$ এবং
   $!C \notin \Gamma^*$। যেহেতু $\Gamma^* \Proves !B \lor !C$, তাই
-  কোনো~$n$-এর জন্য $\Gamma_n \Proves !B \lor !C$। সমস্ত বিয়োজনের
+  কোনো~$n$-এর জন্য $\Gamma_n \Proves !B \lor !C$। সমস্ত বৈকল্পিকের
   তালিকায়নে $!B \lor !C$-টি $!B_j \lor !C_j$ হিসেবে আসে। তাই
   $!B_j \lor !C_j$ সূচক~$i(n)$-এর সংজ্ঞার শর্ত পূরণ করে:
   $\Gamma_n \Proves !B_j \lor !C_j$, কিন্তু
   $!B_j \notin \Gamma_n$ ও $!C_j \notin \Gamma_n$।
-  প্রতিটি ধাপে অন্তত একটি কম বিয়োজন $!B_i \lor !C_i$ শর্তগুলি
+  প্রতিটি ধাপে অন্তত একটি কম বৈকল্পিক $!B_i \lor !C_i$ শর্তগুলি
   পূরণ করে (কারণ প্রতিটি ধাপে আমরা $!B_i$ অথবা $!C_i$ যোগ করি),
   তাই কোনো ধাপ~$m$-এ আমরা $j = i(m)$ পাব। কিন্তু তখন হয়
   $!B \in \Gamma_{m+1}$, নয় $!C \in \Gamma_{m+1}$;
-  এটি $!B \notin \Gamma^*$ ও $!C \notin \Gamma^*$-এর অনুমিতির বিরোধী।
+  এটি $!B \notin \Gamma^*$ ও $!C \notin \Gamma^*$-এর প্রকল্পের বিরোধী।
 
   এখন ধরি $\Gamma^* \Proves !B$। তাহলে
   $\Gamma^* \Proves !B \lor !B$। এইমাত্র প্রমাণ করেছি,

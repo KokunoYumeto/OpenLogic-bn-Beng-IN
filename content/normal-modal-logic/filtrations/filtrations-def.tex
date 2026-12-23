@@ -41,7 +41,7 @@ $V^*(p)$ আসলে কী, তা ভেবে দেখা ভালো: $\m
 
 \begin{proof}
   $\Gamma$ উপসূত্রের অধীনে বদ্ধ, এই তথ্য ব্যবহার করে $!A$-র উপর আরোহ করি। $!A \in \Gamma$ এবং $\Gamma$ উপ-!!{formula}s-এর অধীনে বদ্ধ বলে~$!A$-র সব উপ-!!{formula}s-ও $\in
-  \Gamma$। তাই প্রতিটি আরোহের ধাপে $!A$-র উপ-!!{formula}s-এর জন্য আরোহের অনুমান প্রযোজ্য।
+  \Gamma$। তাই প্রতিটি আরোহের ধাপে $!A$-র উপ-!!{formula}s-এর জন্য আরোহের প্রকল্প প্রযোজ্য।
   \begin{enumerate}
     \tagitem{prvFalse}{\indcase{!A}{\lfalse}{না
         $\mSat{M}{\indfrm}[w]$, না $\mSat{M^*}{\indfrm}[{[w]}]$।}}{}
@@ -49,27 +49,27 @@ $V^*(p)$ আসলে কী, তা ভেবে দেখা ভালো: $\m
         $\mSat{M}{\indfrm}[w]$ এবং $\mSat{M^*}{\indfrm}[{[w]}]$।}}{}
     \item \indcase{!A}{p}{বাম থেকে ডানে যাওয়া সরাসরি: $\mSat{M}{\indfrm}[w]$ হলে $w \in V(p)$, ফলে $[w]
       \in V^*(p)$; অর্থাৎ $\mSat{M^*}{\indfrm}[{[w]}]$। বিপরীত দিকে ধরি $\mSat{M^*}{\indfrm}[{[w]}]$, অর্থাৎ $[w] \in
-      V^*(p)$। তখন কোনো $v \in V(p)$-র জন্য $w \equiv v$। অবশ্যই তখন $\mSat{M}{p}[v]$-ও। $w \equiv v$ বলে $w$ ও $v$-তে $\Gamma$-র একই !!{formula}s সত্য। অনুমিতি অনুসারে $p
+      V^*(p)$। তখন কোনো $v \in V(p)$-র জন্য $w \equiv v$। অবশ্যই তখন $\mSat{M}{p}[v]$-ও। $w \equiv v$ বলে $w$ ও $v$-তে $\Gamma$-র একই !!{formula}s সত্য। প্রকল্প অনুসারে $p
       \in \Gamma$ এবং $\mSat{M}{p}[v]$; সুতরাং $\mSat{M}{\indfrm}[w]$।}
 
-    \tagitem{prvNot}{\indcase{!A}{\lnot !B}{\iftag{probNot}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M}{!B}[w]$। আরোহের অনুমানে $\mSat/{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M^*}{!B}[{[w]}]$। অবশেষে $\mSat/{M^*}{!B}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{\indfrm}[{[w]}]$।}}}{}
+    \tagitem{prvNot}{\indcase{!A}{\lnot !B}{\iftag{probNot}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M}{!B}[w]$। আরোহের প্রকল্পে $\mSat/{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M^*}{!B}[{[w]}]$। অবশেষে $\mSat/{M^*}{!B}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{\indfrm}[{[w]}]$।}}}{}
 
-    \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{\iftag{probAnd}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M}{!B}[w]$ এবং $\mSat{M}{!C}[w]$। আরোহের অনুমানে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$ এবং $\mSat{M^*}{!C}[{[w]}]$।}}}{}
+    \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{\iftag{probAnd}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M}{!B}[w]$ এবং $\mSat{M}{!C}[w]$। আরোহের প্রকল্পে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$ এবং $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
-    \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{\iftag{probOr}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M}{!B}[w]$ অথবা $\mSat{M}{!C}[w]$। আরোহের অনুমানে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$ অথবা $\mSat{M^*}{!C}[{[w]}]$।}}}{}
+    \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{\iftag{probOr}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M}{!B}[w]$ অথবা $\mSat{M}{!C}[w]$। আরোহের প্রকল্পে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$ অথবা $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
-    \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{\iftag{probIf}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M}{!B}[w]$ অথবা $\mSat{M}{!C}[w]$। আরোহের অনুমানে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M^*}{!B}[{[w]}]$ অথবা $\mSat{M^*}{!C}[{[w]}]$।}}}{}
+    \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{\iftag{probIf}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M}{!B}[w]$ অথবা $\mSat{M}{!C}[w]$। আরোহের প্রকল্পে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat/{M^*}{!B}[{[w]}]$ অথবা $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
-    \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{\iftag{probIff}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M}{!B}[w]$ ও $\mSat{M}{!C}[w]$ উভয়ই, অথবা $\mSat/{M}{!B}[w]$ ও $\mSat/{M}{!C}[w]$ উভয়ই। আরোহের অনুমানে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$ ও $\mSat{M^*}{!C}[{[w]}]$ উভয়ই, অথবা $\mSat/{M^*}{!B}[{[w]}]$ ও $\mSat/{M^*}{!C}[{[w]}]$ উভয়ই।}}}{}
+    \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{\iftag{probIff}{অনুশীলনী।}{$\mSat{M}{\indfrm}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M}{!B}[w]$ ও $\mSat{M}{!C}[w]$ উভয়ই, অথবা $\mSat/{M}{!B}[w]$ ও $\mSat/{M}{!C}[w]$ উভয়ই। আরোহের প্রকল্পে $\mSat{M}{!B}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$, এবং $\mSat{M}{!C}[w]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!C}[{[w]}]$। আবার $\mSat{M^*}{\indfrm}[{[w]}]$ তখনই এবং কেবল তখনই, যখন $\mSat{M^*}{!B}[{[w]}]$ ও $\mSat{M^*}{!C}[{[w]}]$ উভয়ই, অথবা $\mSat/{M^*}{!B}[{[w]}]$ ও $\mSat/{M^*}{!C}[{[w]}]$ উভয়ই।}}}{}
 
-    \tagitem{prvBox}{\indcase{!A}{\Box !B}{\iftag{probBox}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। $\mSat{M^*}{\indfrm}[{[w]}]$ দেখাতে এমন যেকোনো $v$ নিই যার জন্য $R^*[w][v]$। \olref{defn:filtration} \olref{defn:filtration-R2} থেকে $\mSat{M}{!B}[v]$ এবং আরোহের অনুমান থেকে $\mSat{M^*}{!B}[{[v]}]$। $v$ যেকোনো জগৎ হতে পারত, তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
+    \tagitem{prvBox}{\indcase{!A}{\Box !B}{\iftag{probBox}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। $\mSat{M^*}{\indfrm}[{[w]}]$ দেখাতে এমন যেকোনো $v$ নিই যার জন্য $R^*[w][v]$। \olref{defn:filtration} \olref{defn:filtration-R2} থেকে $\mSat{M}{!B}[v]$ এবং আরোহের প্রকল্প থেকে $\mSat{M^*}{!B}[{[v]}]$। $v$ যেকোনো জগৎ হতে পারত, তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
 
-          বিপরীত দিকে ধরি $\mSat{M^*}{\indfrm}[{[w]}]$ এবং এমন যেকোনো $v$ নিই যার জন্য $Rwv$। \olref{defn:filtration} \olref{defn:filtration-R1} থেকে $R^*[w][v]$, ফলে $\mSat{M^*}{!B}[{[v]}]$। আরোহের অনুমান থেকে $\mSat{M}{!B}[v]$; $v$ যেকোনো জগৎ হতে পারত বলে $\mSat{M}{\indfrm}[w]$।}}}{}
+          বিপরীত দিকে ধরি $\mSat{M^*}{\indfrm}[{[w]}]$ এবং এমন যেকোনো $v$ নিই যার জন্য $Rwv$। \olref{defn:filtration} \olref{defn:filtration-R1} থেকে $R^*[w][v]$, ফলে $\mSat{M^*}{!B}[{[v]}]$। আরোহের প্রকল্প থেকে $\mSat{M}{!B}[v]$; $v$ যেকোনো জগৎ হতে পারত বলে $\mSat{M}{\indfrm}[w]$।}}}{}
 
-    \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{\iftag{probDiamond}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। তবে কোনো $v \in W$-র জন্য $Rwv$ এবং $\mSat{M}{!B}[v]$। আরোহের অনুমানে $\mSat{M^*}{!B}[{[v]}]$; আর \olref{defn:filtration} \olref{defn:filtration-R1} থেকে $R^*[w][v]$। তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
+    \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{\iftag{probDiamond}{অনুশীলনী।}{ধরি $\mSat{M}{\indfrm}[w]$। তবে কোনো $v \in W$-র জন্য $Rwv$ এবং $\mSat{M}{!B}[v]$। আরোহের প্রকল্পে $\mSat{M^*}{!B}[{[v]}]$; আর \olref{defn:filtration} \olref{defn:filtration-R1} থেকে $R^*[w][v]$। তাই $\mSat{M^*}{\indfrm}[{[w]}]$।
 
           এবার ধরি $\mSat{M^*}{\indfrm}[{[w]}]$। তবে কোনো $[v]
-          \in W^*$-র জন্য $R^*[w][v]$ এবং $\mSat{M^*}{!B}[{[v]}]$। আরোহের অনুমানে $\mSat{M}{!B}[v]$। \olref{defn:filtration} \olref{defn:filtration-R3} থেকে $\mSat{M}{\indfrm}[w]$।}}}{}
+          \in W^*$-র জন্য $R^*[w][v]$ এবং $\mSat{M^*}{!B}[{[v]}]$। আরোহের প্রকল্পে $\mSat{M}{!B}[v]$। \olref{defn:filtration} \olref{defn:filtration-R3} থেকে $\mSat{M}{\indfrm}[w]$।}}}{}
   \end{enumerate}
 \end{proof}
 

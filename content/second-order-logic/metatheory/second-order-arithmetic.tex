@@ -56,15 +56,15 @@ $\Sat{M}{\Th{PA^2}}$। অবশ্যই, যেকোনো $n \in \Nat$-এ�
 $\Value{\num{n}}{M} \in \Domain{M}$; তাই $N \subseteq \Domain{M}$।
 
 এবার বিপরীত অন্তর্ভুক্তিটি দেখি। $s(X) = N$ এমন একটি চলরাশি-আরোপ~$s$
-বিবেচনা করি। অনুমিতি অনুসারে,
+বিবেচনা করি। প্রকল্প অনুসারে,
 \begin{align*}
 \Sat{M}{\lforall[X][((X(\Obj 0) \land \lforall[x][(X(x)
       \lif X(x'))]) \lif \lforall[x][X(x)])]}, & \text{ তাই}\\
 \Sat{M}{(X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]) \lif
   \lforall[x][X(x)]}[s]. &
 \end{align*}
-এই শর্তবচনের পূর্বপক্ষটি বিবেচনা করি। $\Value{\Obj{0}}{M} \in N$, তাই
-$\Sat{M}{X(\Obj{0})}[s]$। দ্বিতীয় সংযোজিত সূত্র
+এই প্রাকল্পিকের পূর্বগটি বিবেচনা করি। $\Value{\Obj{0}}{M} \in N$, তাই
+$\Sat{M}{X(\Obj{0})}[s]$। দ্বিতীয় সংযোগী
 $\lforall[x][(X(x) \lif X(x'))]$-ও পরিতৃপ্ত। কারণ, ধরি $x \in N$।
 $N$-এর সংজ্ঞা অনুসারে, কোনো~$n$-এর জন্য $x =
 \Value{\num{n}}{M}$। ফলে $\Assign{\prime}{M}(x) =

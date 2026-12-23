@@ -19,7 +19,7 @@
 
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$
 !!{sentence}-টির জন্য কীভাবে !!a{tableau} দেব তা দেখি।
-যথারীতি সংশ্লিষ্ট অনুমিতি লিখে শুরু করি:
+যথারীতি সংশ্লিষ্ট প্রকল্প লিখে শুরু করি:
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss]
@@ -99,7 +99,7 @@ $\TRule{\True}{\lforall}$ প্রয়োগ করে একটি বদ্
 \sFmla{\True}{\lexists[x][(!A(x) \land !B(x))]},
 \sFmla{\True}{\lforall[x][(!B(x) \lif !C(x,b))]}.
 \]
-যথারীতি অনুমিতিগুলি দিয়ে শুরু করি:
+যথারীতি প্রকল্পগুলি দিয়ে শুরু করি:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -110,7 +110,7 @@ $\TRule{\True}{\lforall}$ প্রয়োগ করে একটি বদ্
   ]
 \end{oltableau}
 আইগেনচল-শর্তযুক্ত বিধি সব সময় আগে প্রয়োগ করা উচিত; এখানে সেটি
-পংক্তি~$2$-এ $\TRule{\True}{\lexists}$। অনুমিতিগুলিতে
+পংক্তি~$2$-এ $\TRule{\True}{\lexists}$। প্রকল্পগুলিতে
 !!{constant}~$b$ আছে বলে অন্য একটি নিতে হবে; আবারও~$a$ বেছে নিই।
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
@@ -215,7 +215,7 @@ $\TRule{\True}{\land}$ প্রয়োগ করি:
 \sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)]
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
 \]
-যথারীতি অনুমিতিগুলি লিখে শুরু করি:
+যথারীতি প্রকল্পগুলি লিখে শুরু করি:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif

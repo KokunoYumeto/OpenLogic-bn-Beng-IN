@@ -18,7 +18,7 @@
 !!{derivation} পদ্ধতির এক ধরনের নিশ্চিত নিরাপত্তা-ধর্ম। প্রমাণতাত্ত্বিক
 কোন ধর্মটি আলোচিত হচ্ছে তার উপর নির্ভর করে আমরা যেমন জানতে চাই যে
 \begin{enumerate}
-\item প্রত্যেক !!{derivable}~$!A$ \iftag{FOL}{বৈধ}{সর্বতঃসত্য};
+\item প্রত্যেক !!{derivable}~$!A$ \iftag{FOL}{বৈধ}{স্বতঃসত্য};
 \item কোনো !!a{sentence} অন্য কয়েকটি থেকে !!{derivable} হলে সেটি
   তাদের অনুসৃতিও;
 \item !!{sentence}s-এর কোনো সেট অসঙ্গত হলে সেটি অপরিতৃপ্তিযোগ্য।
@@ -63,11 +63,11 @@ $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, নয়তো
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
 
 অনুমানের সংখ্যা~0-র বেশি হলে সবচেয়ে নিচের অনুমানের ধরন অনুসারে ক্ষেত্রবিচার
-করি। আরোহের অনুমান অনুসারে সেই অনুমানের পূর্বধারণাগুলি বৈধ ধরে নিতে
-পারি, কারণ যেকোনো পূর্বধারণার !!{derivation}-এ অনুমানের সংখ্যা~$n$-এর
+করি। আরোহের প্রকল্প অনুসারে সেই অনুমানের হেতুবাক্যগুলি বৈধ ধরে নিতে
+পারি, কারণ যেকোনো হেতুবাক্যের !!{derivation}-এ অনুমানের সংখ্যা~$n$-এর
 চেয়ে কম।
 
-প্রথমে একটিমাত্র পূর্বধারণাযুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি।
+প্রথমে একটিমাত্র হেতুবাক্যযুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি।
 \begin{enumerate}
 \item শেষ অনুমানটি দুর্বলীকরণ। তখন $\Theta \Sequent \Xi$ হয়
   $!A, \Gamma \Sequent \Delta$ (শেষ অনুমান \LeftR{\Weakening} হলে),
@@ -84,7 +84,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
     \RightLabel{\RightR{\Weakening}}
     \UnaryInf$\Gamma \fCenter \Delta, !A$
   \end{prooftree}
-  আরোহের অনুমান অনুসারে $\Gamma \Sequent \Delta$ বৈধ। অর্থাৎ প্রত্যেক
+  আরোহের প্রকল্প অনুসারে $\Gamma \Sequent \Delta$ বৈধ। অর্থাৎ প্রত্যেক
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}-এর
   জন্য হয় এমন কোনো $!C \in \Gamma$ আছে যাতে
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, নয়তো এমন কোনো $!C \in
@@ -97,7 +97,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ হলে $!C \in \Xi$ বলে কোনো
   $!C \in \Xi$-র জন্য $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$। অতএব
   $\Theta \Sequent \Xi$ বৈধ।
-\item শেষ অনুমানটি \LeftR{\lnot}। তখন শেষ অনুমানের পূর্বধারণা হলো
+\item শেষ অনুমানটি \LeftR{\lnot}। তখন শেষ অনুমানের হেতুবাক্য হলো
   $\Gamma \Sequent \Delta, !A$ এবং সিদ্ধান্ত হলো
   $\lnot !A, \Gamma \Sequent \Delta$; অর্থাৎ !!{derivation}-টি শেষ হয়
   \begin{prooftree}
@@ -108,7 +108,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   \end{prooftree}
   দিয়ে; আর $\Theta = \lnot !A, \Gamma$ এবং $\Xi = \Delta$।
 
-  আরোহের অনুমান জানায় $\Gamma \Sequent \Delta, !A$ বৈধ। অর্থাৎ প্রত্যেক
+  আরোহের প্রকল্প জানায় $\Gamma \Sequent \Delta, !A$ বৈধ। অর্থাৎ প্রত্যেক
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}-এর জন্য হয় (a) কোনো
   $!C \in \Gamma$-র জন্য $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$,
   নয়তো (b) কোনো $!C \in \Delta$-র জন্য
@@ -126,7 +126,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$। অতএব $\Theta
   \Sequent \Xi$ বৈধ।
 \item শেষ অনুমানটি \RightR{\lnot}: অনুশীলনী।
-\item শেষ অনুমানটি \LeftR{\land}। এর দুটি রূপ আছে: পূর্বধারণার বাঁদিকে
+\item শেষ অনুমানটি \LeftR{\land}। এর দুটি রূপ আছে: হেতুবাক্যের বাঁদিকে
   থাকা $!A$ অথবা $!B$ থেকে সিদ্ধান্তের বাঁদিকে $!A \land !B$ অনুমান
   করা যায়। প্রথম ক্ষেত্রে~$\pi$ শেষ হয়
   \begin{prooftree}
@@ -137,7 +137,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   \end{prooftree}
   দিয়ে; আর $\Theta = !A \land !B, \Gamma$ এবং $\Xi = \Delta$। কোনো
   \iftag{FOL}{!!a{structure}~$\Struct
-    M$}{!!a{valuation}~$\pAssign{v}$} বিবেচনা করি। আরোহের অনুমানে
+    M$}{!!a{valuation}~$\pAssign{v}$} বিবেচনা করি। আরোহের প্রকল্পে
   $!A, \Gamma \Sequent \Delta$ বৈধ বলে হয় (a)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, নয়তো (b) কোনো
   $!C \in \Gamma$-র জন্য $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$,
@@ -156,7 +156,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   $\Theta \Sequent \Xi$ বৈধ।
   $!B$ থেকে $!A \land !B$ অনুমান করার ক্ষেত্রটিও একইভাবে হয়; শুধু
   $!A$-এর বদলে $!B$ বসাতে হবে।
-\item শেষ অনুমানটি \RightR{\lor}। এর দুটি রূপ আছে: পূর্বধারণার ডানদিকে
+\item শেষ অনুমানটি \RightR{\lor}। এর দুটি রূপ আছে: হেতুবাক্যের ডানদিকে
   থাকা $!A$ অথবা $!B$ থেকে সিদ্ধান্তের ডানদিকে $!A \lor !B$ অনুমান
   করা যায়। প্রথম ক্ষেত্রে~$\pi$ শেষ হয়
   \begin{prooftree}
@@ -188,7 +188,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\Gamma \fCenter \Delta, !A \lif !B$
   \end{prooftree}
-  দিয়ে। আবারও আরোহের অনুমান অনুসারে পূর্বধারণাটি বৈধ; সিদ্ধান্তটিও যে বৈধ, তা দেখাতে চাই। কোনো যথেচ্ছ
+  দিয়ে। আবারও আরোহের প্রকল্প অনুসারে হেতুবাক্যটি বৈধ; সিদ্ধান্তটিও যে বৈধ, তা দেখাতে চাই। কোনো যথেচ্ছ
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} নিই। $!A, \Gamma
   \Sequent \Delta, !B$ বৈধ বলে নিচের অন্তত একটি ক্ষেত্র ঘটে: (a)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, (b)
@@ -213,7 +213,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   \end{prooftree}
   দিয়ে। দেখাতে হবে সিদ্ধান্ত $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$ বৈধ। কোনো !!a{structure}~$\Struct M$ বিবেচনা করি।
-  পূর্বধারণা $!A(t), \Gamma \Sequent \Delta$ বৈধ বলে হয় (a)
+  হেতুবাক্য $!A(t), \Gamma \Sequent \Delta$ বৈধ বলে হয় (a)
   $\Sat/{M}{!A(t)}$, নয়তো (b) কোনো $!C \in \Gamma$-র জন্য
   $\Sat/{M}{!C}$, নয়তো (c) কোনো $!C \in \Delta$-র জন্য
   $\Sat{M}{!C}$। (a)-তে \olref[syn][sem]{prop:quant-terms} অনুসারে
@@ -232,7 +232,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
   \end{prooftree}
   দিয়ে; এখানে আইগেনচল-শর্ত পূর্ণ, অর্থাৎ $a$ ধ্রুবকটি $!A(x)$,
-  $\Gamma$ বা $\Delta$-তে নেই। আরোহের অনুমানে শেষ অনুমানের পূর্বধারণা
+  $\Gamma$ বা $\Delta$-তে নেই। আরোহের প্রকল্পে শেষ অনুমানের হেতুবাক্য
   বৈধ। সিদ্ধান্তটিও বৈধ দেখাতে হবে; অর্থাৎ যেকোনো
   !!{structure}~$\Struct M$-এর জন্য হয় (a)
   $\Sat{M}{\lforall[x][!A(x)]}$, নয়তো (b) কোনো $!C \in \Gamma$-র
@@ -249,7 +249,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
   গঠন~$\Struct{M'}$ বিবেচনা করি যা~$\Struct{M}$-এর মতোই, শুধু
   $\Assign{a}{M'} = s(x)$। \olref[syn][ext]{cor:extensionality-sent}
   অনুসারে যেকোনো $!C \in \Gamma$-র জন্য $\Sat{M'}{!C}$, কারণ $\Gamma$-তে~$a$ নেই; আর যেকোনো $!C \in \Delta$-র জন্য
-  $\Sat/{M'}{!C}$। কিন্তু পূর্বধারণাটি বৈধ, তাই $\Sat{M'}{!A(a)}$।
+  $\Sat/{M'}{!C}$। কিন্তু হেতুবাক্যটি বৈধ, তাই $\Sat{M'}{!A(a)}$।
   \olref[syn][ass]{prop:sentence-sat-true} অনুসারে
   $\Sat{M'}{!A(a)}[s]$, কারণ $!A(a)$ একটি বাক্য। এখন $\varAssign{s}{s}{x}$ এবং $s(x) = \Value{a}{M'}[s]$, কারণ $\Struct{M'}$-কে এভাবেই সংজ্ঞায়িত করেছি। তাই
   \olref[syn][ext]{prop:ext-formulas} প্রযোজ্য এবং পাই
@@ -260,7 +260,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
 \item শেষ অনুমানটি \LeftR{\lexists}: অনুশীলনী।
 }{}
 \end{enumerate}
-এবার দুটি পূর্বধারণাযুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি।
+এবার দুটি হেতুবাক্যযুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি।
 \begin{enumerate}
 \item শেষ অনুমানটি কর্তন। তখন~$\pi$ শেষ হয়
   \begin{prooftree}
@@ -272,13 +272,13 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
     \BinaryInf$\Gamma, \Pi \fCenter \Delta, \Lambda$
   \end{prooftree}
   দিয়ে। কোনো \iftag{FOL}{$\Struct{M}$ নামের !!a{structure}}{$\pAssign{v}$
-  নামের !!a{valuation}} নিই। আরোহের অনুমানে পূর্বধারণাদুটি বৈধ, তাই
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} উভয় পূর্বধারণা পরিতৃপ্ত করে।
+  নামের !!a{valuation}} নিই। আরোহের প্রকল্পে হেতুবাক্যদুটি বৈধ, তাই
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} উভয় হেতুবাক্য পরিতৃপ্ত করে।
   দুটি ক্ষেত্র আলাদা করি: (a) $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$
   এবং (b) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। (a)-তে বাঁদিকের
-  পূর্বধারণা পরিতৃপ্ত করতে হলে \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}-কে
+  হেতুবাক্য পরিতৃপ্ত করতে হলে \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}-কে
   $\Gamma \Sequent \Delta$ পরিতৃপ্ত করতে হবে। কিন্তু তাহলে সেটি
-  সিদ্ধান্তটিও পরিতৃপ্ত করে। (b)-তে ডানদিকের পূর্বধারণা পরিতৃপ্ত করতে
+  সিদ্ধান্তটিও পরিতৃপ্ত করে। (b)-তে ডানদিকের হেতুবাক্য পরিতৃপ্ত করতে
   হলে \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}-কে
   $\Pi \Sequent \Lambda$ পরিতৃপ্ত করতে হবে। আবারও
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} সিদ্ধান্তটি পরিতৃপ্ত করে।
@@ -295,7 +295,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
     M$}{!!a{valuation}~$\pAssign{v}$} বিবেচনা করি।
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} যদি $\Gamma \Sequent
   \Delta$ পরিতৃপ্ত করে, তবে কাজ শেষ। তাই ধরা যাক সেটি এই সিকোয়েন্ট
-  পরিতৃপ্ত করে না। আরোহের অনুমানে $\Gamma \Sequent \Delta, !A$ বৈধ,
+  পরিতৃপ্ত করে না। আরোহের প্রকল্পে $\Gamma \Sequent \Delta, !A$ বৈধ,
   তাই $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। একইভাবে, $\Gamma
   \Sequent \Delta, !B$ বৈধ বলে $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$।
   অতএব $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$।
@@ -335,7 +335,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$।
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-$\Proves !A$ হলে $!A$ \iftag{FOL}{বৈধ}{সর্বতঃসত্য}।
+$\Proves !A$ হলে $!A$ \iftag{FOL}{বৈধ}{স্বতঃসত্য}।
 \end{cor}
 
 \begin{cor}

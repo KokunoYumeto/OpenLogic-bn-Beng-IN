@@ -64,8 +64,8 @@ $\Gamma \Proves !B$।}{}
 \item ধরি, $\Gamma_0 \cup \{!A\} \Proves \lfalse$।
 
 \begin{derivation}
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & পূর্বধারণা \\
-2. & $\Gamma_1 \Proves !A$ & পূর্বধারণা \\
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & হেতুবাক্য \\
+2. & $\Gamma_1 \Proves !A$ & হেতুবাক্য \\
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & কর্তন \\
 \end{derivation}
 
@@ -75,8 +75,8 @@ $\Gamma \Proves !B$।}{}
 \item ধরি, $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$।
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & পূর্বধারণা \\
-2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & নিষ্পাদন উপপাদ্য \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & হেতুবাক্য \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & অবরোহ উপপাদ্য \\
 3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0 \\
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
@@ -85,9 +85,9 @@ $\Gamma \Proves !B$।}{}
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & পূর্বধারণা \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & নিষ্পাদন উপপাদ্য \\
-3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & পূর্বধারণা \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & হেতুবাক্য \\
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & অবরোহ উপপাদ্য \\
+3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & হেতুবাক্য \\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
 5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4 \\
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & কর্তন 3, 5 \\
@@ -105,7 +105,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 ধরি, $\Gamma_0 \Proves !A$।
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & পূর্বধারণা \\
+1. & $\Gamma_0 \Proves !A$ & হেতুবাক্য \\
 2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0 \\
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
@@ -118,7 +118,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 ধরি, $\Gamma_0 \Proves !A \land !B$।
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A \land !B$ & পূর্বধারণা \\
+1. & $\Gamma_0 \Proves !A \land !B$ & হেতুবাক্য \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0 \\
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
@@ -134,8 +134,8 @@ $\Gamma \Proves !B$ পাওয়া যায়।}}
 $\Gamma_0 \Proves !A$ এবং $\Gamma_0 \Proves !A \lif !B $---উভয়ই ধরি।
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & পূর্বধারণা \\
-2. & $\Gamma_0 \Proves !A \lif !B $ & পূর্বধারণা \\
+1. & $\Gamma_0 \Proves !A$ & হেতুবাক্য \\
+2. & $\Gamma_0 \Proves !A \lif !B $ & হেতুবাক্য \\
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -147,7 +147,7 @@ $\Gamma_0 \Proves !A$ এবং $\Gamma_0 \Proves !A \lif !B $---উভয়ই
 ধরি, $\Gamma \Proves \lnot !A$।
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lnot !A$ & পূর্বধারণা \\
+1. & $\Gamma_0 \Proves \lnot !A$ & হেতুবাক্য \\
 2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0 \\
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1,
 2 \\ \end{derivation}
@@ -155,7 +155,7 @@ $\Gamma_0 \Proves !A$ এবং $\Gamma_0 \Proves !A \lif !B $---উভয়ই
 $\Gamma \Proves !B$ হলে প্রমাণটি একই রকম:
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !B$ & পূর্বধারণা \\
+1. & $\Gamma_0 \Proves !B$ & হেতুবাক্য \\
 2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0 \\
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2 \\
 \end{derivation}}}
@@ -177,7 +177,7 @@ $\lforall[x][!A]$-ও স্বতঃসিদ্ধ। $!A\in \Gamma$ হলে
 তাই $!A \lif \lforall[x][!A]$ স্বতঃসিদ্ধ (\textbf{Ax3}); তখন MP থেকে
 $\Gamma \Proves \lforall[x][!A]$। এবার ধরি, $\Gamma \Proves !B$
 ও $\Gamma \Proves !B \lif !A$ বলে MP থেকে $!A$ পাওয়া গেছে। আরোহের
-অনুমান অনুসারে $\Gamma \Proves \lforall[x][!B]$ এবং $\Gamma \Proves
+প্রকল্প অনুসারে $\Gamma \Proves \lforall[x][!B]$ এবং $\Gamma \Proves
 \lforall[x][( !B \lif !A)]$। আবার \textbf{Ax2} অনুসারে \[ \Gamma \Proves
 \lforall[x][( !B \lif !A)] \lif (\lforall[x][ !B] \lif \lforall[x][!A]), \]
 এবং MP দুবার প্রয়োগ করে কাঙ্ক্ষিত $\Gamma \Proves \lforall[x][!A]$ পাই।
@@ -225,9 +225,9 @@ $!A$-তে $c$-র জন্য $x$ মুক্তভাবে প্রতি
 
 \begin{proof} ধরি, $\Subst{!A}{y}{x}$-এ $y$-র জন্য $x$
 !!{free for} নয়। তাহলে $\Subst{!A}{y}{c}$-এ $y$-এর কোনো মুক্ত
-সংঘটন $\lforall[x]$-এর পরিসরে পড়ে। কিন্তু পূর্বধারণা অনুসারে $!A$-তে
+সংঘটন $\lforall[x]$-এর পরিধিতে পড়ে। কিন্তু প্রকল্প অনুসারে $!A$-তে
 $y$ মুক্ত নয়; তাই এমন সব সংঘটন এসেছে $\Subst{}{y}{c}$ প্রতিস্থাপন
-থেকে। অর্থাৎ $c$-র কোনো সংঘটন $\lforall[x]$-এর পরিসরে পড়ে,
+থেকে। অর্থাৎ $c$-র কোনো সংঘটন $\lforall[x]$-এর পরিধিতে পড়ে,
 তাই $!A$-তে $c$-র জন্য $x$ !!{free for} নয়।
 \end{proof}
 
@@ -239,7 +239,7 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \end{lem}
 
 \begin{proof}
-পূর্বধারণা অনুসারে $!A$-তে $c$-র জন্য $y$ !!{free for} এবং
+প্রকল্প অনুসারে $!A$-তে $c$-র জন্য $y$ !!{free for} এবং
 $!A$-তে $x$ মুক্ত নয়। তাই আগের \olref{lem:free-for} অনুসারে
 $\Subst{!A}{x}{c}$-এ $x$-এর জন্য $y$ !!{free for}।
 ফলে নিচেরটি একটি স্বতঃসিদ্ধ (\textbf{Ax1}):
@@ -249,11 +249,11 @@ $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$; অতএব
 \[
 \Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c},
 \]
-এবং নিষ্পাদন উপপাদ্য অনুসারে $\lforall[x][\Subst{!A}{x}{c}] \Proves
+এবং অবরোহ উপপাদ্য অনুসারে $\lforall[x][\Subst{!A}{x}{c}] \Proves
 \Subst{!A}{y}{c}$। যেহেতু $!A$-তে $y$ মুক্ত নয়, তাই
 $\lforall[x][\Subst{!A}{x}{c}]$-এও তা মুক্ত নয়। সাধারণীকরণ থেকে
 $\lforall[x][\Subst{!A}{x}{c}] \Proves \lforall[y][\Subst{!A}{y}{c}]$,
-আর নিষ্পাদন উপপাদ্য আবার প্রয়োগ করে $\Proves
+আর অবরোহ উপপাদ্য আবার প্রয়োগ করে $\Proves
 \lforall[x][\Subst{!A}{x}{c}] \lif \lforall[y][\Subst{!A}{y}{c}]$।
 $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 [\Subst{!A}{x}{c}]$-এর প্রমাণ পুরোপুরি প্রতিসম; তাই Taut থেকে সিদ্ধান্তটি
@@ -272,7 +272,7 @@ $\Gamma \Proves !A$ এবং $\Gamma$-তে $c$ আসে না বলে দ
 সাধারণীকরণ থেকে $!A$-তে আসে না এমন !!a{variable}~$y$ পাই যেন
 $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$। যেহেতু $y$
 $!A$-তে একেবারেই আসে না, তাই $!A$-তে তা মুক্তও নয় এবং $!A$-তে $c$-র জন্য
-!!{free for}। পূর্বধারণা অনুসারে $x$-ও $!A$-তে মুক্ত নয় এবং $!A$-তে $c$-র জন্য
+!!{free for}। প্রকল্প অনুসারে $x$-ও $!A$-তে মুক্ত নয় এবং $!A$-তে $c$-র জন্য
 !!{free for}; ফলে বদ্ধ !!{variable} পরিবর্তনের সব শর্ত পূরণ হয়। তাই
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$, এবং সেখান থেকে
@@ -296,7 +296,7 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।
 \tagitem{prvAll} {ধরি, $\Gamma_0 \Proves \lforall[x][!A(x)]$।
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & পূর্বধারণা \\
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & হেতুবাক্য \\
 2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\
 \end{derivation}}{}

@@ -17,10 +17,10 @@
 \item কোনো !!^a{formula}~$!A$ \emph{পরিতৃপ্তিযোগ্য}, যদি কোনো
   $\pAssign{v}$-এর জন্য $\pSat{v}{!A}$ হয়; কোনো $\pAssign{v}$-এর
   জন্যই $\pSat{v}{!A}$ না হলে সেটি \emph{অপরিতৃপ্তিযোগ্য};
-\item কোনো !!^a{formula}~$!A$ \emph{সর্বতঃসত্য}, যদি সব
+\item কোনো !!^a{formula}~$!A$ \emph{স্বতঃসত্য}, যদি সব
   !!{valuation}s~$\pAssign{v}$-এর জন্য $\pSat{v}{!A}$ হয়;
-\item কোনো !!^a{formula}~$!A$ \emph{আপতিক}, যদি সেটি পরিতৃপ্তিযোগ্য
-  হয় কিন্তু সর্বতঃসত্য না হয়;
+\item কোনো !!^a{formula}~$!A$ \emph{অনির্দিষ্টমান}, যদি সেটি পরিতৃপ্তিযোগ্য
+  হয় কিন্তু স্বতঃসত্য না হয়;
 \item $\Gamma$ যদি !!{formula}s-এর একটি সেট হয়, তবে
   $\Gamma \Entails !A$ (``$\Gamma$ থেকে $!A$ অর্থগতভাবে অনুসৃত হয়'')
   তখনই এবং কেবল তখনই, যখন $\pSat{v}{\Gamma}$ হয় এমন প্রত্যেক
@@ -34,7 +34,7 @@
 
 \begin{prob}
  নিচের চারটি !!{formula}s-এর প্রত্যেকটির জন্য নির্ধারণ করো, সেটি
- (a)~পরিতৃপ্তিযোগ্য, (b)~সর্বতঃসত্য এবং (c)~আপতিক কি না।
+ (a)~পরিতৃপ্তিযোগ্য, (b)~স্বতঃসত্য এবং (c)~অনির্দিষ্টমান কি না।
 \begin{enumerate}
   \item \( ( \Obj p_0 \lif ( \lnot \Obj p_1 \lif \lnot \Obj p_0 ) ) \).
   \item \( ( ( \Obj p_0 \land \lnot \Obj p_1 ) \lif ( \lnot \Obj p_0 \land \Obj p_2 )) \liff ( ( \Obj p_2 \lif \Obj p_0 ) \lif ( \Obj p_0 \lif \Obj p_1 )) \).
@@ -46,7 +46,7 @@
 \begin{prop}
 \ollabel{prop:semanticalfacts}
 \begin{enumerate}
-\item $!A$ সর্বতঃসত্য তখনই এবং কেবল তখনই, যখন
+\item $!A$ স্বতঃসত্য তখনই এবং কেবল তখনই, যখন
   $\emptyset \Entails !A$;
 \item যদি $\Gamma \Entails !A$ ও $\Gamma \Entails !A \lif !B$ হয়,
   তবে $\Gamma \Entails !B$;
@@ -81,7 +81,7 @@
 \olref[pl][syn][sem]{prop:entails-unsat} প্রমাণ করো।
 \end{prob}
 
-\begin{thm}[অর্থগত নিষ্পাদন উপপাদ্য]
+\begin{thm}[অর্থগত অবরোহ উপপাদ্য]
   \ollabel{thm:sem-deduction} $\Gamma \Entails !A \lif !B$ তখনই এবং কেবল তখনই,
   যখন $\Gamma \cup \{!A\} \Entails !B$।
 \end{thm}

@@ -189,7 +189,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
     {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$ যদি
     এবং কেবল যদি
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$
-    (পরিতৃপ্তির সংজ্ঞা অনুসারে)। আরোহের অনুমান অনুসারে
+    (পরিতৃপ্তির সংজ্ঞা অনুসারে)। আরোহের প্রকল্প অনুসারে
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$ যদি
     এবং কেবল যদি $!B \notin \Gamma^*$। $\Gamma^*$ সঙ্গত ও !!{complete}
     বলে $!B \notin \Gamma^*$ যদি এবং কেবল যদি $\lnot !B \in
@@ -204,7 +204,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ এবং
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$ উভয়ই
     সত্য (পরিতৃপ্তির সংজ্ঞা অনুসারে), যদি এবং কেবল যদি $!B \in
-    \Gamma^*$ এবং $!C \in \Gamma^*$ উভয়ই সত্য (আরোহের অনুমান
+    \Gamma^*$ এবং $!C \in \Gamma^*$ উভয়ই সত্য (আরোহের প্রকল্প
     অনুসারে)। \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-and} অনুসারে এটি
     সত্য যদি এবং কেবল যদি $(!B \land !C) \in \Gamma^*$।}}}{}
 
@@ -217,7 +217,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ অথবা
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$
     (পরিতৃপ্তির সংজ্ঞা অনুসারে), যদি এবং কেবল যদি $!B \in \Gamma^*$
-    অথবা $!C \in \Gamma^*$ (আরোহের অনুমান অনুসারে)।
+    অথবা $!C \in \Gamma^*$ (আরোহের প্রকল্প অনুসারে)।
     \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-or} অনুসারে এটি সত্য যদি এবং
     কেবল যদি $(!B \lor !C) \in \Gamma^*$।}}}{}
 
@@ -230,7 +230,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}}{\pSat/{v(\Gamma^*)}}{!B}$ অথবা
     $\iftag{FOL}{\Sat{M (\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$
     (পরিতৃপ্তির সংজ্ঞা অনুসারে), যদি এবং কেবল যদি $!B \notin
-    \Gamma^*$ অথবা $!C \in \Gamma^*$ (আরোহের অনুমান অনুসারে)।
+    \Gamma^*$ অথবা $!C \in \Gamma^*$ (আরোহের প্রকল্প অনুসারে)।
     \olref[ccs]{prop:ccs} \olref[ccs]{prop:ccs-if} অনুসারে এটি সত্য যদি
     এবং কেবল যদি $(!B \lif !C) \in \Gamma^*$।}}}{}
 
@@ -241,7 +241,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ যদি
       এবং কেবল যদি সব পদ~$t$-এর জন্য
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel})। আরোহের
-      অনুমান অনুসারে এটি সত্য যদি এবং কেবল যদি সব পদ~$t$-এর
+      প্রকল্প অনুসারে এটি সত্য যদি এবং কেবল যদি সব পদ~$t$-এর
       জন্য $!B(t) \in \Gamma^*$; আর \olref[hen]{prop:saturated-instances} অনুসারে এটি আবার সত্য যদি এবং কেবল যদি $\lforall[x][!A(x)] \in \Gamma^*$।}}}{}
 
 \tagitem{prvEx}{%
@@ -250,7 +250,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ যদি এবং ক
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ যদি
       এবং কেবল যদি অন্তত একটি পদ~$t$-এর জন্য
       $\Sat{M(\Gamma^*)}{!B(t)}$ (\olref{prop:quant-termmodel})। আরোহের
-      অনুমান অনুসারে এটি সত্য যদি এবং কেবল যদি অন্তত একটি
+      প্রকল্প অনুসারে এটি সত্য যদি এবং কেবল যদি অন্তত একটি
       পদ~$t$-এর জন্য $!B(t) \in \Gamma^*$।
       \olref[hen]{prop:saturated-instances} অনুসারে এটি আবার সত্য যদি এবং কেবল যদি $\lexists[x][!B(x)] \in \Gamma^*$।}}}{}
 }{}

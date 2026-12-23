@@ -13,7 +13,7 @@
 \olsection{প্রমাণতাত্ত্বিক ধারণা}
 
 \begin{editorial}
-এই অনুচ্ছেদে স্বাভাবিক নিষ্পাদনের প্রমাণযোগ্যতা-সম্পর্ক ও সঙ্গতির সংজ্ঞাগুলি
+এই অনুচ্ছেদে স্বাভাবিক অবরোহের প্রমাণযোগ্যতা-সম্পর্ক ও সঙ্গতির সংজ্ঞাগুলি
 একত্র করা হয়েছে।
 \end{editorial}
 
@@ -30,7 +30,7 @@
 
 \begin{defn}[উপপাদ্য]
 কোনো !!{sentence}~$!A$ একটি \emph{উপপাদ্য}, যদি স্বাভাবিক
-নিষ্পাদনে~$!A$-এর এমন কোনো !!a{derivation} থাকে যেখানে সব অনুমিতি
+অবরোহে~$!A$-এর এমন কোনো !!a{derivation} থাকে যেখানে সব প্রকল্প
 !!{discharged}। $!A$ উপপাদ্য হলে $\Proves !A$ এবং উপপাদ্য না হলে
 $\Proves/ !A$ লিখি।
 \end{defn}
@@ -38,7 +38,7 @@ $\Proves/ !A$ লিখি।
 \begin{defn}[!!^{derivability}]
 কোনো !!^a{sentence}~$!A$ !!{sentence}s-এর সেট~$\Gamma$ \emph{থেকে
 !!{derivable}}, অর্থাৎ $\Gamma \Proves !A$, যদি সিদ্ধান্ত~$!A$-যুক্ত
-এমন একটি !!{derivation} থাকে যার প্রত্যেক অনুমিতি হয় !!{discharged},
+এমন একটি !!{derivation} থাকে যার প্রত্যেক প্রকল্প হয় !!{discharged},
 নয়তো~$\Gamma$-তে আছে। $!A$ যদি~$\Gamma$ থেকে !!{derivable} না হয়,
 তবে $\Gamma \Proves/ !A$ লিখি।
 \end{defn}
@@ -55,8 +55,8 @@ $!A \in \Gamma$ হলে $\Gamma \Proves !A$।
 \end{prop}
 
 \begin{proof}
-অনুমিতি~$!A$ নিজেই~$!A$-এর এমন একটি !!a{derivation}, যার প্রত্যেক
-!!{undischarged} অনুমিতি (অর্থাৎ~$!A$) $\Gamma$-তে আছে।
+প্রকল্প~$!A$ নিজেই~$!A$-এর এমন একটি !!a{derivation}, যার প্রত্যেক
+!!{undischarged} প্রকল্প (অর্থাৎ~$!A$) $\Gamma$-তে আছে।
 \end{proof}
 
 
@@ -78,7 +78,7 @@ $\Gamma \Proves !A$ এবং $\{!A\} \cup \Delta \Proves
 \end{prop}
 
 \begin{proof}
-$\Gamma \Proves !A$ হলে $!A$-এর এমন একটি !!a{derivation}~$\delta_0$ আছে, যার সব !!{undischarged} অনুমিতি~$\Gamma$-র অন্তর্গত। $\{!A\} \cup \Delta \Proves !B$ হলে~$!B$-এর এমন একটি !!a{derivation}~$\delta_1$ আছে, যার সব !!{undischarged} অনুমিতি~$\{!A\} \cup \Delta$-র অন্তর্গত। এবার
+$\Gamma \Proves !A$ হলে $!A$-এর এমন একটি !!a{derivation}~$\delta_0$ আছে, যার সব !!{undischarged} প্রকল্প~$\Gamma$-র অন্তর্গত। $\{!A\} \cup \Delta \Proves !B$ হলে~$!B$-এর এমন একটি !!a{derivation}~$\delta_1$ আছে, যার সব !!{undischarged} প্রকল্প~$\{!A\} \cup \Delta$-র অন্তর্গত। এবার
 বিবেচনা করো:
 \begin{prooftree}
   \AxiomC{$\Delta, \Discharge{!A}{1}$}
@@ -92,7 +92,7 @@ $\Gamma \Proves !A$ হলে $!A$-এর এমন একটি !!a{derivation}
   \RightLabel{\Elim{\lif}}
   \BinaryInfC{$!B$}
 \end{prooftree}
-এখন সব !!{undischarged} অনুমিতি $\Gamma \cup \Delta$-তে আছে; তাই
+এখন সব !!{undischarged} প্রকল্প $\Gamma \cup \Delta$-তে আছে; তাই
 এটি $\Gamma \cup \Delta \Proves !B$ দেখায়।
 \end{proof}
 
@@ -145,7 +145,7 @@ $\{!A\} \Proves !B$।
   \begin{enumerate}
     \item $\Gamma \Proves !A$ হলে~$\Gamma$ থেকে~$!A$-এর কোনো
       !!a{derivation}~$\delta$ আছে। $\delta$-র !!{undischarged}
-      অনুমিতিগুলির সেটকে~$\Gamma_0$ ধরি। প্রত্যেক !!{derivation}
+      প্রকল্পগুলির সেটকে~$\Gamma_0$ ধরি। প্রত্যেক !!{derivation}
       সসীম বলে~$\Gamma_0$-তে শুধু সসীমসংখ্যক !!{sentence}s থাকতে পারে।
       তাই $\delta$ কোনো সসীম~$\Gamma_0 \subseteq \Gamma$ থেকে~$!A$-এর
       !!a{derivation}।

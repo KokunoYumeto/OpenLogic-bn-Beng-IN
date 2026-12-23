@@ -8,11 +8,11 @@
 
 \olfileid[bn]{int}{sc}{snd}
 
-\olsection{স্বাভাবিক নিষ্পাদনের বিশুদ্ধতা}
+\olsection{স্বাভাবিক অবরোহের বিশুদ্ধতা}
 
-এবার সম্পর্কমূলক অর্থতত্ত্বের সাপেক্ষে স্বাভাবিক নিষ্পাদনের
-বিশুদ্ধতা প্রমাণ করব: অনুমিতিগুলির একটি সেট থেকে !!a{formula}
-!!{derivable} হলে সেই অনুমিতি-সেট থেকে !!{formula}টি অনুসৃত হয়।
+এবার সম্পর্কমূলক অর্থতত্ত্বের সাপেক্ষে স্বাভাবিক অবরোহের
+বিশুদ্ধতা প্রমাণ করব: প্রকল্পগুলির একটি সেট থেকে !!a{formula}
+!!{derivable} হলে সেই প্রকল্প-সেট থেকে !!{formula}টি অনুসৃত হয়।
 
 \begin{thm}[বিশুদ্ধতা]
   \ollabel{thm:soundness}
@@ -25,19 +25,19 @@
   !!{derivation}-এর ওপর আরোহের সাহায্যে প্রমাণ হবে।
 
   \begin{enumerate}
-  \item !!{derivation}-এ কেবল অনুমিতি~$!A$ থাকলে
+  \item !!{derivation}-এ কেবল প্রকল্প~$!A$ থাকলে
     $!A \Proves !A$; দেখাতে হবে $!A \Entails !A$। ধরি
     $\mSat{M}{!A}[w]$। তবে তুচ্ছভাবেই $\mSat{M}{!A}[w]$।
 
   \item !!{derivation}-এর শেষ বিধি $\Intro{\land}$:
     \iftag{probAnd}{অনুশীলনী।}{!!{undischarged}
-      অনুমিতি~$\Gamma$ থেকে পূর্বধারণা~$!B$-এর এবং
-      !!{undischarged} অনুমিতি~$\Delta$ থেকে~$!C$-এর
+      প্রকল্প~$\Gamma$ থেকে হেতুবাক্য~$!B$-এর এবং
+      !!{undischarged} প্রকল্প~$\Delta$ থেকে~$!C$-এর
       !!{derivation}s দেখায় যে $\Gamma \Proves !B$ এবং
-      $\Delta \Proves !C$। আরোহের অনুমানে তাই
+      $\Delta \Proves !C$। আরোহের প্রকল্পে তাই
       $\Gamma \Entails !B$ এবং $\Delta \Entails !C$।
       দেখাতে হবে $\Gamma \cup \Delta \Entails !A \land !B$,
-      কারণ সম্পূর্ণ !!{derivation}-এর !!{undischarged} অনুমিতিগুলি
+      কারণ সম্পূর্ণ !!{derivation}-এর !!{undischarged} প্রকল্পগুলি
       $\Gamma$ ও $\Delta$ একত্রে। ধরি
       $\mSat{M}{\Gamma \cup \Delta}[w]$। তবে
       $\mSat{M}{\Gamma}[w]$-ও। $\Gamma \Entails !B$ বলে
@@ -46,9 +46,9 @@
 
   \item !!{derivation}-এর শেষ বিধি $\Elim{\land}$:
     \iftag{probAnd}{অনুশীলনী।}{!!{undischarged}
-      অনুমিতি~$\Gamma$ থেকে পূর্বধারণা $!B \land !C$-এর
+      প্রকল্প~$\Gamma$ থেকে হেতুবাক্য $!B \land !C$-এর
       !!{derivation} দেখায় যে $\Gamma \Proves !B \land !C$।
-      আরোহের অনুমানে $\Gamma \Entails !B \land !C$। দেখাতে হবে
+      আরোহের প্রকল্পে $\Gamma \Entails !B \land !C$। দেখাতে হবে
       $\Gamma \Entails !B$। ধরি $\mSat{M}{\Gamma}[w]$। যেহেতু
       $\Gamma \Entails !B \land !C$, তাই
       $\mSat{M}{!B \land !C}[w]$। ফলে $\mSat{M}{!B}[w]$-ও।
@@ -56,24 +56,24 @@
       $\Gamma \Entails !C$।}
 
   \item !!{derivation}-এর শেষ বিধি $\Intro{\lor}$:
-    \iftag{probOr}{অনুশীলনী।}{ধরি পূর্বধারণা $!B$ এবং $!B$-তে শেষ
-      হওয়া !!{derivation}-এর !!{undischarged} অনুমিতিগুলি
-      $\Gamma$। তবে $\Gamma \Proves !B$; আরোহের অনুমানে
+    \iftag{probOr}{অনুশীলনী।}{ধরি হেতুবাক্য $!B$ এবং $!B$-তে শেষ
+      হওয়া !!{derivation}-এর !!{undischarged} প্রকল্পগুলি
+      $\Gamma$। তবে $\Gamma \Proves !B$; আরোহের প্রকল্পে
       $\Gamma \Entails !B$। দেখাতে হবে
       $\Gamma \Entails !B \lor !C$। ধরি
       $\mSat{M}{\Gamma}[w]$। $\Gamma \Entails !B$ বলে
       $\mSat{M}{!B}[w]$। তাই $\mSat{M}{!B \lor !C}[w]$-ও।
-      একইভাবে পূর্বধারণা~$!C$ হলে $\Gamma \Entails !C$।}
+      একইভাবে হেতুবাক্য~$!C$ হলে $\Gamma \Entails !C$।}
 
   \item !!{derivation}-এর শেষ বিধি~$\Elim{\lor}$:
-    \iftag{probOr}{অনুশীলনী।}{তিনটি পূর্বধারণায় শেষ হওয়া
-      !!{derivation}s যথাক্রমে !!{undischarged} অনুমিতি~$\Gamma$
-      থেকে $!B \lor !C$, !!{undischarged} অনুমিতি
+    \iftag{probOr}{অনুশীলনী।}{তিনটি হেতুবাক্যে শেষ হওয়া
+      !!{derivation}s যথাক্রমে !!{undischarged} প্রকল্প~$\Gamma$
+      থেকে $!B \lor !C$, !!{undischarged} প্রকল্প
       $\Delta_1 \cup \{!B\}$ থেকে $!D$, এবং !!{undischarged}
-      অনুমিতি~$\Delta_2 \cup \{!C\}$ থেকে $!D$ প্রতিষ্ঠা করে।
+      প্রকল্প~$\Delta_2 \cup \{!C\}$ থেকে $!D$ প্রতিষ্ঠা করে।
       তাই $\Gamma \Proves !B \lor !C$,
       $\Delta_1 \cup \{!B\} \Proves !D$ এবং
-      $\Delta_2 \cup \{!C\} \Proves !D$। আরোহের অনুমানে
+      $\Delta_2 \cup \{!C\} \Proves !D$। আরোহের প্রকল্পে
       $\Gamma \Entails !B \lor !C$,
       $\Delta_1 \cup \{!B\} \Entails !D$ এবং
       $\Delta_2 \cup \{!C\} \Entails !D$। প্রমাণ করতে হবে
@@ -93,10 +93,10 @@
     $\mSat{M}{!D}[w]$, যা দেখাতে চেয়েছিলাম।}
 
   \item !!{derivation}-এর শেষে $\Intro{\lif}$ দিয়ে সিদ্ধান্ত
-    $!B\lif !C$। পূর্বধারণা~$!C$; সেই পূর্বধারণায় শেষ হওয়া
-    !!{derivation}-এর !!{undischarged} অনুমিতিগুলি
+    $!B\lif !C$। হেতুবাক্য~$!C$; সেই হেতুবাক্যে শেষ হওয়া
+    !!{derivation}-এর !!{undischarged} প্রকল্পগুলি
     $\Gamma \cup \{!B\}$। তাই
-    $\Gamma \cup \{!B\} \Proves !C$; আরোহের অনুমানে
+    $\Gamma \cup \{!B\} \Proves !C$; আরোহের প্রকল্পে
     $\Gamma \cup \{!B\} \Entails !C$। দেখাতে হবে
     $\Gamma \Entails !B \lif !C$।
 
@@ -109,10 +109,10 @@
     $\mSat{M}{!C}[w']$; এটাই দেখাতে চেয়েছিলাম।
 
   \item !!{derivation}-এর শেষ বিধি $\Elim{\lif}$ এবং সিদ্ধান্ত
-    $!C$। পূর্বধারণা দুটি $!B \lif !C$ ও $!B$; এগুলির
-    !!{derivation}s-এর !!{undischarged} অনুমিতি যথাক্রমে
+    $!C$। হেতুবাক্য দুটি $!B \lif !C$ ও $!B$; এগুলির
+    !!{derivation}s-এর !!{undischarged} প্রকল্প যথাক্রমে
     $\Gamma$ ও $\Delta$। তাই $\Gamma \Proves !B \lif !C$
-    এবং $\Delta \Proves !B$। আরোহের অনুমানে
+    এবং $\Delta \Proves !B$। আরোহের প্রকল্পে
     $\Gamma \Entails !B \lif !C$ ও $\Delta \Entails !B$।
     দেখাতে হবে $\Gamma \cup \Delta \Entails !C$।
 
@@ -128,9 +128,9 @@
     $\mSat{M}{!C}[w]$, যা দেখাতে চেয়েছিলাম।
 
   \item !!{derivation}-এর শেষে $\FalseInt$, সিদ্ধান্ত~$!A$।
-    পূর্বধারণা $\lfalse$; সেই পূর্বধারণার !!{derivation}-এর
-    !!{undischarged} অনুমিতি~$\Gamma$। তাই
-    $\Gamma \Proves \lfalse$। আরোহের অনুমানে
+    হেতুবাক্য $\lfalse$; সেই হেতুবাক্যের !!{derivation}-এর
+    !!{undischarged} প্রকল্প~$\Gamma$। তাই
+    $\Gamma \Proves \lfalse$। আরোহের প্রকল্পে
     $\Gamma \Entails \lfalse$। দেখাতে হবে
     $\Gamma \Entails !A$।
 

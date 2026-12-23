@@ -91,7 +91,7 @@
   ধরা যাক $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত। ``কেবল যদি'' দিকটি সহজ: $\Box !A \in \Gamma$ এবং $\Box^{-1}\Gamma \subseteq \Delta$ ধরি। $\Box!A \in \Gamma$ হওয়ায় $!A
   \in \Box^{-1}\Gamma \subseteq \Delta$; তাই $!A \in \Delta$।
 
-  ``যদি'' দিকটি প্রতিবিপরীত রূপে প্রমাণ করি: ধরা যাক $\Box!A \notin \Gamma$। $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় নিষ্পাদনের অধীনে বদ্ধ; তাই $\Gamma
+  ``যদি'' দিকটি প্রতিবিপরীত রূপে প্রমাণ করি: ধরা যাক $\Box!A \notin \Gamma$। $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় অবরোহের অধীনে বদ্ধ; তাই $\Gamma
   \Proves/[\Sigma] \Box !A$। \olref{lem:box2} থেকে $\Box^{-1}\Gamma \Proves/[\Sigma] !A$। \olref[prf][con]{prop:consistencyfacts} \olref[prf][con]{prop:consistencyfacts-b} অনুযায়ী $\Box^{-1}\Gamma \cup \{ \lnot!A \}$ $\Sigma$-সঙ্গত। লিন্ডেনবাউমের সহায়ক উপপাদ্য থেকে এমন একটি পূর্ণ $\Sigma$-সঙ্গত সেট~$\Delta$ আছে যাতে $\Box^{-1}\Gamma \cup \{ \lnot!A \} \subseteq
   \Delta$। সঙ্গতির কারণে $!A \notin \Delta$।
 \end{proof}
@@ -107,7 +107,7 @@
 \begin{proof}
   ধরা যাক $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত। ডান থেকে বাম দিকটি সহজ: $\Delta$ পূর্ণ $\Sigma$-সঙ্গত, $\Diamond\Delta \subseteq \Gamma$, এবং $!A \in \Delta$ ধরি। তাহলে $\Diamond!A \in \Diamond\Delta \subseteq \Gamma$; অর্থাৎ $\Diamond!A \in \Gamma$।
 
-  বাম থেকে ডান দিকটির জন্য $\Diamond !A \in \Gamma$ ধরি। আমাদের দেখাতে হবে, এমন একটি পূর্ণ $\Sigma$-সঙ্গত $\Delta$ আছে যাতে $!A \in \Delta$ এবং $\Diamond\Delta \subseteq \Gamma$। $\Diamond !A \in \Gamma$ এবং $\Gamma$ $\Sigma$-সঙ্গত হওয়ায় $\Box\lnot !A \notin \Gamma$। $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় নিষ্পাদনের অধীনে বদ্ধ; তাই $\Gamma
+  বাম থেকে ডান দিকটির জন্য $\Diamond !A \in \Gamma$ ধরি। আমাদের দেখাতে হবে, এমন একটি পূর্ণ $\Sigma$-সঙ্গত $\Delta$ আছে যাতে $!A \in \Delta$ এবং $\Diamond\Delta \subseteq \Gamma$। $\Diamond !A \in \Gamma$ এবং $\Gamma$ $\Sigma$-সঙ্গত হওয়ায় $\Box\lnot !A \notin \Gamma$। $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় অবরোহের অধীনে বদ্ধ; তাই $\Gamma
   \Proves/[\Sigma] \Box\lnot !A$। \olref{lem:box2} থেকে $\Box^{-1}\Gamma \Proves/[\Sigma] \lnot !A$। \olref[prf][con]{prop:consistencyfacts} \olref[prf][con]{prop:consistencyfacts-b} অনুযায়ী $\Box^{-1}\Gamma \cup \{ !A \}$ $\Sigma$-সঙ্গত। লিন্ডেনবাউমের সহায়ক উপপাদ্য থেকে এমন একটি পূর্ণ $\Sigma$-সঙ্গত সেট~$\Delta$ আছে যাতে $\Box^{-1}\Gamma \cup \{ !A \} \subseteq
   \Delta$। স্পষ্টতই $!A \in \Delta$। $\Diamond\Delta
   \subseteq \Gamma$ দেখাতে এর বিপরীতটি ধরি: কোনো $!B \in \Delta$-র জন্য $\Diamond !B \notin \Gamma$। তাহলে $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় $\Box\lnot !B \in \Gamma$। ফলে $\lnot
@@ -121,11 +121,11 @@
 
 \begin{proof}
   ``কেবল যদি'' দিক: $\Box^{-1}\Gamma \subseteq \Delta$ ধরি; আর $\Diamond!A \in \Diamond\Delta$ (অর্থাৎ $!A \in \Delta$) ধরি। $\Diamond!A \in \Gamma$ দেখাতে $\Box\lnot!A \notin \Gamma$ দেখালেই যথেষ্ট; কারণ তখন সর্বাধিকত্ব থেকে $\lnot\Box\lnot
-  !A \in \Gamma$। এখন, $\Box\lnot!A \in \Gamma$ হলে পূর্বধারণা থেকে $\lnot!A \in \Delta$; কিন্তু $!A \in \Delta$ হওয়ায় তা $\Delta$-র সঙ্গতির বিরুদ্ধে। অতএব প্রয়োজনমতো $\Box\lnot!A \notin \Gamma$।
+  !A \in \Gamma$। এখন, $\Box\lnot!A \in \Gamma$ হলে প্রকল্প থেকে $\lnot!A \in \Delta$; কিন্তু $!A \in \Delta$ হওয়ায় তা $\Delta$-র সঙ্গতির বিরুদ্ধে। অতএব প্রয়োজনমতো $\Box\lnot!A \notin \Gamma$।
 
   ``যদি'' দিক: $\Diamond\Delta
   \subseteq \Gamma$ ধরি। প্রতিবিপরীত রূপটি প্রমাণ করি: $!A
-  \notin \Delta$ ধরে $\Box!A \notin \Gamma$ দেখাব। $!A \notin \Delta$ হলে সর্বাধিকত্ব থেকে $\lnot!A \in \Delta$; তাই পূর্বধারণা থেকে $\Diamond\lnot!A \in \Gamma$। কিন্তু স্বাভাবিক মোডাল যুক্তিবিদ্যায় $\Diamond\lnot!A$ এবং $\lnot\Box !A$ সমতুল্য। শেষের সূত্রটি $\Gamma$-তে থাকলে সঙ্গতির কারণে প্রয়োজনমতো $\Box!A \notin\Gamma$।
+  \notin \Delta$ ধরে $\Box!A \notin \Gamma$ দেখাব। $!A \notin \Delta$ হলে সর্বাধিকত্ব থেকে $\lnot!A \in \Delta$; তাই প্রকল্প থেকে $\Diamond\lnot!A \in \Gamma$। কিন্তু স্বাভাবিক মোডাল যুক্তিবিদ্যায় $\Diamond\lnot!A$ এবং $\lnot\Box !A$ সমতুল্য। শেষের সূত্রটি $\Gamma$-তে থাকলে সঙ্গতির কারণে প্রয়োজনমতো $\Box!A \notin\Gamma$।
 \end{proof}
 
 \iftag{prvBox}{%

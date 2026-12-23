@@ -29,17 +29,20 @@
   formula}s নতুন শাখা দুটির প্রান্ত গঠন করে।
 
 কোনো জটিল !!{signed formula}ে বিধি প্রয়োগ করলে যেসব
-!!{signed formula}s যোগ হয়, সেগুলি তার অব্যবহিত উপ-!!{formula}s।
-প্রতিটি সত্যমান-চিহ্নের জন্য একটি করে, অর্থাৎ বিধিগুলি জোড়ায় আসে।
+!!{signed formula}s যোগ হয়, সেগুলি তার অব্যবহিত উপ-!!{formula}s\iftag{FOL}{
+(বা, পরিমাণসূচকের ক্ষেত্রে, তাদের প্রতিস্থাপন-দৃষ্টান্ত)}{}। প্রতিটি
+সত্যমান-চিহ্নের জন্য একটি করে, অর্থাৎ বিধিগুলি জোড়ায় আসে।
 যেমন, $\TRule{\True}{\land}$ বিধি $\sFmla{\True}{!A \land !B}$-তে
 প্রযোজ্য এবং $\sFmla{\True}{!A \land !B}$-যুক্ত যেকোনো শাখার শেষে
 $\sFmla{\True}{!A}$ ও~$\sFmla{\True}{!B}$---এই দুটি
 !!{signed formula}sই যোগ করতে দেয়। আর
-$\TRule{\False}{!A \land !B}$ বিধি $\sFmla{\False}{!A}$ ও
+$\TRule{\False}{\land}$ বিধি $\sFmla{\False}{!A}$ ও
 $\sFmla{\False}{!B}$ পাশাপাশি যোগ করে কোনো শাখাকে দুভাগে ভাগ করতে দেয়।
 কোনো !!^a{tableau} বদ্ধ, যদি তার প্রতিটি শাখায়
 $\sFmla{\True}{!A}$ ও $\sFmla{\False}{!A}$ রূপের পরস্পর-মেলা
-!!{signed formula}sের একটি যুগল থাকে।
+!!{signed formula}sের একটি যুগল\iftag{prvTrue}{, অথবা
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, অথবা $\sFmla{\True}{\lfalse}$}{}
+থাকে।
 
 !!{tableau}s-ভিত্তিক $\Proves$ সম্পর্কটি নিচের মতো সংজ্ঞায়িত:
 $\Gamma \Proves !A$ তখনই এবং কেবল তখনই, যখন এমন কোনো সসীম সেট~$\Gamma_0 = \{!B_1,
@@ -54,8 +57,8 @@ $\Gamma \Proves !A$ তখনই এবং কেবল তখনই, যখন 
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
@@ -76,11 +79,13 @@ $\Gamma \Proves !A$ তখনই এবং কেবল তখনই, যখন 
 !!{tableau}s কম্পিউটারেও সহজে রূপায়ণ করা যায়। তবে কোনো !!a{tableau}
 প্রায়ই পড়া কঠিন এবং প্রমাণের সঙ্গে তার সম্পর্কও কখনো কখনো সহজে ধরা
 পড়ে না। পন্থাটি বেশ সাধারণও বটে; বহু ভিন্ন যুক্তিবিদ্যার
-!!{tableau} পদ্ধতি আছে। প্রদত্ত !!{sentence}sকে (বা !!{sentence}sের সেটকে) পরিতৃপ্ত করে এমন !!{structure}s খুঁজতেও !!^{tableau}s সাহায্য করে:
+!!{tableau} পদ্ধতি আছে। প্রদত্ত !!{sentence}sকে (বা !!{sentence}sের সেটকে)
+পরিতৃপ্ত করে এমন \iftag{FOL}{!!{structure}s}{!!{valuation}s} খুঁজতেও
+!!^{tableau}s সাহায্য করে:
 সেটটি পরিতৃপ্তিযোগ্য হলে তার কোনো বদ্ধ !!{tableau} থাকবে না; অর্থাৎ
 যেকোনো !!{tableau}তে একটি উন্মুক্ত শাখা থাকবে। সেই শাখায় প্রয়োগযোগ্য
 প্রতিটি বিধি প্রয়োগ করা হয়ে থাকলে, উন্মুক্ত শাখাটি থেকে পরিতৃপ্তিকারী
-!!{structure} ``পড়ে নেওয়া'' যায়। সিকোয়েন্ট কলনের সঙ্গেও এর অত্যন্ত
+\iftag{FOL}{!!{structure}}{!!{valuation}} ``পড়ে নেওয়া'' যায়। সিকোয়েন্ট কলনের সঙ্গেও এর অত্যন্ত
 ঘনিষ্ঠ সম্পর্ক আছে: মূলত কোনো বদ্ধ !!{tableau} হলো সিকোয়েন্ট কলনের
 একটি সংক্ষিপ্ত !!{derivation}, যা উল্টো করে লেখা।
 

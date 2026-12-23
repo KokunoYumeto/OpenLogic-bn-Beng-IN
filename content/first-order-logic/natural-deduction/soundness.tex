@@ -90,9 +90,9 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
   \end{prooftree}
   আরোহের প্রকল্প অনুসারে~$!A \land !B$, $\delta_1$-এর !!{undischarged}
   প্রকল্প~$\Gamma$ থেকে অনুসৃত।
-  কোনো !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} বিবেচনা
-  করো। দেখাতে হবে, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ হলে
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। ধরা যাক
+  কোনো \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+বিবেচনা করো। দেখাতে হবে, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ হলে
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। ধরা যাক
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$। আমাদের আরোহের প্রকল্প
   ($\Gamma \Entails !A \land !B$) থেকে জানি,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$। সংজ্ঞা অনুযায়ী,
@@ -181,8 +181,8 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
   !!a{sentence} বলে এর অর্থ হলো প্রত্যেক চলরাশি-আরোপ~$s$-এর জন্য
   $\Sat{M}{!A(x)}[s]$ দেখাতে হবে
   (\olref[syn][ass]{prop:sat-quant})। $\Gamma$ শুধু বাক্য দিয়ে গঠিত
-  বলে \olref[syn][sat]{defn:satisfaction} অনুযায়ী প্রত্যেক
-  $!B \in \Gamma$-র জন্য $\Sat{M}{!B}[s]$। $\Struct{M'}$-কে
+  বলে \olref[syn][ass]{defn:sat} ও \olref[syn][ass]{defn:satisfaction}
+অনুযায়ী প্রত্যেক $!B \in \Gamma$-র জন্য $\Sat{M}{!B}[s]$। $\Struct{M'}$-কে
   $\Struct{M}$-এর মতোই ধরি, শুধু $\Assign{a}{M'} = s(x)$। যেহেতু $\Gamma$-তে $a$ আসে না, তাই \olref[syn][ext]{cor:extensionality-sent}
   অনুযায়ী $\Sat{M'}{\Gamma}$। $\Gamma \Entails !A(a)$ বলে
   $\Sat{M'}{!A(a)}$। $!A(a)$ একটি !!a{sentence} বলে
@@ -201,8 +201,8 @@ $\delta$ শুধু একটি !!{sentence}~$!A$, অর্থাৎ এক�
 \end{enumerate}
 
 এবার একাধিক হেতুবাক্য-যুক্ত সম্ভাব্য অনুমানগুলি বিবেচনা করি:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} এবং
-  \Elim{\lexists}}{এবং \Elim{\lif}}।
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif}
+এবং \Elim{\lexists}}{এবং \Elim{\lif}}।
 \begin{enumerate}
 
 \item শেষ অনুমানটি \Intro{\land}। হেতুবাক্য~$!A$ ও~$!B$ থেকে

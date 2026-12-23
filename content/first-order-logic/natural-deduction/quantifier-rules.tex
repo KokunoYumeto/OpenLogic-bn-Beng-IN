@@ -54,10 +54,8 @@ $\lexists[x][!A(x)]$-এ, সিদ্ধান্ত~$!C$-তে অথবা �
 ($!A(a)$ প্রকল্পগুলি ছাড়া)। \Elim{\lexists} অনুমানের~$a$-কে তার
 \emph{আইগেনচল} বলি।
 
-\Intro{\lforall} বা \Elim{\lexists} অনুমানের ক্ষেত্রে আইগেনচলটি
-হেতুবাক্যগুলিতেও আসবে না এবং হেতুবাক্যগুলির দিকে নিয়ে যাওয়া
-!!{derivation}sের কোনো !!{undischarged} প্রকল্পেও আসবে না---এই
-শর্তটিকে \emph{আইগেনচল-শর্ত} বলা হয়।
+\Intro{\lforall} ও \Elim{\lexists} অনুমানে~$a$-এর ওপর এই
+বিধিনিষেধগুলিকে \emph{আইগেনচল-শর্ত} বলা হয়।
 
 \begin{explain}
 এই রীতিটি স্মরণ করো: $!A$ যদি এমন !!a{formula} হয় যাতে !!{variable}~$x$ মুক্ত, তবে $!A(x)$ লিখে আমরা তা দেখাই। একই প্রসঙ্গে $!A(t)$ হলো~$\Subst{!A}{t}{x}$-এর
@@ -90,7 +88,7 @@ $\lforall[x][\Atom{\Obj P}{a,x}]$ অনুমান করতে $\Intro\lforal
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 কিন্তু $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$।

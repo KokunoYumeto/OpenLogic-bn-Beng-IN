@@ -20,7 +20,7 @@ ${} \Sequent \eq[t][t]$ আকারের প্রারম্ভিক সি
 করো, পদ~$t$-কে আমরা বদ্ধ ধরে নিচ্ছি, অর্থাৎ এতে কোনো চলরাশি নেই; তাই
 চলরাশি-আরোপ প্রাসঙ্গিক নয়।)
 
-ধরা যাক, কোনো !!a{derivation}ের শেষ অনুমানটি $=$। তাহলে হেতুবাক্য
+ধরা যাক, কোনো !!a{derivation}ের শেষ অনুমানটি $\eq$-এর প্রথম বিধি। তাহলে হেতুবাক্য
 $\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_1)$ এবং সিদ্ধান্ত
 $\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_2)$। কোনো
 !!a{structure}~$\Struct M$ বিবেচনা করি। দেখাতে হবে যে সিদ্ধান্তটি
@@ -39,7 +39,8 @@ $\Sat{M}{\eq[t_1][t_2]}$ বলে $\Value{t_1}{M} = \Value{t_2}{M}$, এবং
 তাই $s(x) = \Value{t_2}{M}$। পুনরায়
 \olref[syn][ext]{prop:ext-formulas} প্রয়োগ করে
 $\Sat{M}{!A(t_2)}[s]$-ও পাই। শেষে
-\olref[syn][ass]{prop:sentence-sat-true} অনুসারে $\Sat{M}{!A(t_2)}$।
+\olref[syn][ass]{prop:sentence-sat-true} অনুসারে $\Sat{M}{!A(t_2)}$। $\eq$-এর
+দ্বিতীয় বিধিটির ক্ষেত্রেও একই তুল্যতা খাটে, শুধু $t_1$ ও~$t_2$ জায়গা বদলায়।
 \end{proof}
 
 \end{document}

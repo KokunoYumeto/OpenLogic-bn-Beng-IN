@@ -49,22 +49,24 @@ $\Gamma \Proves !A$ যদি এবং কেবল যদি $\Gamma \cup \{\l
 \end{prop}
 
 \begin{proof}
-প্রথমে ধরা যাক $\Gamma \Proves !A$; অর্থাৎ $\Gamma \Sequent !A$-এর
-কোনো !!a{derivation}~$\pi_0$ আছে। একটি $\LeftR{\lnot}$ বিধি যোগ করলে
-$\lnot !A, \Gamma \Sequent \quad$-এর একটি !!a{derivation} পাই;
+প্রথমে ধরা যাক $\Gamma \Proves !A$; অর্থাৎ কোনো সসীম $\Gamma_0
+\subseteq \Gamma$-র জন্য $\Gamma_0 \Sequent !A$-এর !!a{derivation}~$\pi_0$
+আছে। একটি $\LeftR{\lnot}$ বিধি যোগ করলে
+$\lnot !A, \Gamma_0 \Sequent \quad$-এর একটি !!a{derivation} পাই;
 অর্থাৎ $\Gamma \cup \{\lnot !A\}$ অসঙ্গত।
 
-$\Gamma \cup \{\lnot !A\}$ অসঙ্গত হলে $\lnot !A, \Gamma
-\Sequent \quad$-এর কোনো !!a{derivation}~$\pi_1$ আছে। নিচেরটি
-$\Gamma \Sequent !A$-এর একটি !!a{derivation}: \begin{prooftree}
+$\Gamma \cup \{\lnot !A\}$ অসঙ্গত হলে কোনো সসীম
+$\Gamma_0 \subseteq \Gamma$-র জন্য $\lnot !A, \Gamma_0 \Sequent \quad$-এর
+!!a{derivation}~$\pi_1$ আছে। নিচেরটি
+$\Gamma_0 \Sequent !A$-এর একটি !!a{derivation}: \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 

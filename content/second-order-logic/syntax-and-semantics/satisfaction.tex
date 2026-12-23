@@ -69,23 +69,23 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমে
   $s$ যদি !!a{structure}~$\Struct M$-এর জন্য !!a{variable} আরোপ
   এবং $m \in \Domain{M}$ হয়, তবে আরোপ~$\Subst{s}{m}{x}$ হলো
   নিচে সংজ্ঞায়িত !!{variable} আরোপ:
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{যদি } y \ident x\\
     s(y) & \text{অন্যথায়},
   \end{cases}\]
   $X$ যদি একটি $n$-স্থানীয় সম্পর্ক-!!{variable} এবং $M \subseteq
   \Domain{M}^n$ হয়, তবে $\Subst{s}{M}{X}$ হলো নিচে সংজ্ঞায়িত
   !!{variable} আরোপ:
-  \[\Subst{s}{M}{y} = \begin{cases}
-    M & \text{যদি } y \ident X\\
-    s(y) & \text{অন্যথায়}.
+  \[\Subst{s}{M}{X}(Y) = \begin{cases}
+    M & \text{যদি } Y \ident X\\
+    s(Y) & \text{অন্যথায়}.
   \end{cases}\]
   $u$ যদি একটি $n$-স্থানীয় অপেক্ষক-!!{variable} এবং $f\colon
   \Domain{M}^n \to \Domain{M}$ হয়, তবে $\Subst{s}{f}{u}$ হলো নিচে
   সংজ্ঞায়িত !!{variable} আরোপ:
-  \[\Subst{s}{f}{y} = \begin{cases}
-    f & \text{যদি } y \ident u\\
-    s(y) & \text{অন্যথায়}.
+  \[\Subst{s}{f}{u}(v) = \begin{cases}
+    f & \text{যদি } v \ident u\\
+    s(v) & \text{অন্যথায়}.
   \end{cases}\]
   প্রতিটি ক্ষেত্রেই $y$ যেকোনো প্রথম- বা দ্বিতীয়-ক্রমের
   !!{variable} হতে পারে।
@@ -127,8 +127,8 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমে
   নেই, কিন্তু দ্বিতীয়-ক্রমের !!{variable}s $X$ ও~$Y$ আছে (এখানে
   এক-স্থানীয় বলে ধরা হয়েছে)। অনুরূপ প্রথম-ক্রমের !!{sentence}
   $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$ বলে,
-  $P$-এর ব্যাখ্যার অধীনে যা পড়ে তা $R$-এর ব্যাখ্যার অধীনে পড়ে না এবং
-  বিপরীতটিও সত্য। কোনো !!a{structure}ে !!a{predicate}~$P$-এর ব্যাখ্যা
+  প্রতিটি বস্তু $P$-এর ব্যাখ্যার অধীনে পড়ে যদি এবং কেবল যদি সেটি $R$-এর
+  ব্যাখ্যার অধীনে না পড়ে। কোনো !!a{structure}ে !!a{predicate}~$P$-এর ব্যাখ্যা
   পাওয়া যায় ব্যাখ্যা~$\Assign{P}{M}$ থেকে। কিন্তু $X$ ও~$Y$-এর
   মতো দ্বিতীয়-ক্রমের !!{variable}sর ব্যাখ্যা !!{structure} নিজে নয়,
   !!a{variable} আরোপ দেয়। দ্বিতীয়-ক্রমের !!{formula}টি কোনো
@@ -136,10 +136,9 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমে
   শুধু !!a{structure}~$\Struct{M}$ এবং !!a{variable} আরোপ~$s$
   উভয়ের সাপেক্ষে পরিতৃপ্ত হয়।
 
-  $s(X)$-এর !!{element}s যখন $s(Y)$-এর !!{element}s নয় এবং বিপরীতটিও
-  সত্য, অর্থাৎ যদি এবং কেবল যদি $s(Y) = \Domain{M} \setminus s(X)$,
-  তখন
-  $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$।
+  $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$
+  যদি এবং কেবল যদি প্রতিটি বস্তু~$s(X)$ ও~$s(Y)$-এর ঠিক একটিতে থাকে,
+  অর্থাৎ যদি এবং কেবল যদি $s(Y) = \Domain{M} \setminus s(X)$।
   যেমন, $\Domain{M} = \{1, 2, 3\}$ নাও। কোনো !!{predicate}s,
   !!{function}s বা !!{constant}s জড়িত নেই বলে এখানে শুধু
   $\Struct{M}$-এর আধারটিই প্রাসঙ্গিক। এবার $s_1(X) = \{1, 2\}$ এবং
@@ -203,8 +202,9 @@ $\varAssign{s'}{s}{x}$ লিখি। (দ্বিতীয়-ক্রমে
   অন্য সংযোজকগুলি সংজ্ঞায়িত করা যায়:
   \begin{enumerate}
     \item প্রমাণ করো, দ্বিতীয়-ক্রমের যুক্তিবিদ্যায় $!A \land !B$,
-    $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$-এর সমতুল্য।
+    $\lforall[X][((!A \lif (!B \lif \lforall[x][X(x)])) \lif
+    \lforall[x][X(x)])]$-এর সমতুল্য, যেখানে $!A$-তে
+    বা~$!B$-তে এক-স্থানীয় সম্পর্ক-চলরাশি~$X$-এর কোনো মুক্ত সংঘটন নেই।
     \item শুধু $\lforall$ ও~$\lif$ ব্যবহার করে $!A \lor !B$-এর
     সমতুল্য একটি দ্বিতীয়-ক্রমের সূত্র খুঁজে বার করো।
   \end{enumerate}

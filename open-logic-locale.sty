@@ -289,6 +289,25 @@
 % no word for "In:"
 \renewbibmacro*{in:}{}
 
+% Works that have been translated into this language: the translation is printed
+% together with the original (bib/open-logic-bn.bib)
+\DeclareSourcemap{\maps[datatype=bibtex]{%
+  \map{
+    \step[fieldsource=entrykey, match=\regexp{\A(Russell1967|Russell1968|Russell1969)\Z}, final]
+    \step[fieldset=related, fieldvalue={$1-bn}]
+    \step[fieldset=relatedtype, fieldvalue={translationas}]}
+  \map{\step[fieldsource=publisher, match=\regexp{\AAllen\s+and\s+Unwin\Z}, replace=\regexp{{Allen\x20and\x20Unwin}}]}
+}}
+\DefineBibliographyStrings{bengali}{%
+  translationas = {বাংলা অনুবাদ:},
+  bytranslator = {অনুবাদ:}}
+% With texencoding=ascii (above, for the accents) biber writes the letters of
+% this script as \x{0915}. In the list of works they become letters again.
+\ExplSyntaxOn
+\cs_new:Npn\olpbibletter#1{\char_generate:nn{\int_from_hex:n{#1}}{11}}
+\ExplSyntaxOff
+\AtBeginBibliography{\let\x\olpbibletter}
+
 % The imprint of the textbooks is longer here than in English, because it names
 % the models that made the translation. All of it is set in the size of the
 % licence at its foot, so that it stays on one page.

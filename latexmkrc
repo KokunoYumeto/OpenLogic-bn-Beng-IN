@@ -26,3 +26,7 @@ sub olgloss {
 
 # With biblatex, a text needs a few more passes than the default of 5
 $max_repeat = 8;
+
+# The accents in the list of works are written as commands, the Bengali letters as they are. (With
+# texencoding=ascii alone biber writes \x{...} for them, and then now and then cuts a letter in two.)
+$biber = 'biber --output-safechars --output-encoding=UTF-8 %O %S';

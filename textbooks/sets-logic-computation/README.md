@@ -13,6 +13,7 @@ _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_-এর বাং
 
 - [পর্দায় পড়ার সংস্করণ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-screen-bn.pdf)
 - [ছাপার সংস্করণ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-print-bn.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-bn.epub)
 - [প্রচ্ছদ (PDF)](https://github.com/KokunoYumeto/OpenLogic-bn-Beng-IN/releases/latest/download/slc-print-cover-bn.pdf)
 
 অনুবাদটি কৃত্রিম বুদ্ধিমত্তার করা, কোনো মানুষ এটি পর্যালোচনা করেননি। এই বইয়ের

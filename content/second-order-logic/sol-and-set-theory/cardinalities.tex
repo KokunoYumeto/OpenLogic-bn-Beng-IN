@@ -19,9 +19,9 @@
 \begin{prop}
 নিচের সূত্রটি $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 কোনো চলরাশি-আরোপ~$s$-এর সাপেক্ষে পরিতৃপ্ত হয় যদি এবং কেবল যদি $s(X)$
 অসীম।
@@ -30,9 +30,10 @@
 \begin{prop}
 নিচের সূত্রটি $\fn{Count}(X) \ident $
 \begin{multline*}
+\lforall[x][\lnot X(x)] \lor {} \\
 \lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 কোনো চলরাশি-আরোপ~$s$-এর সাপেক্ষে পরিতৃপ্ত হয় যদি এবং কেবল যদি $s(X)$
 !!{enumerable}।
@@ -48,11 +49,11 @@ $\aleph_1$। কোনো সেট গণনীয় (অর্থাৎ,~$\a
 না-হয়ে যে ক্ষুদ্রতম আকারের হতে পারে, এটি সেই আকার। ``$X$-এর আকার
 $\aleph_0$''-কে আমরা $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land
 \fn{Count}(X)$ হিসেবে সংজ্ঞায়িত করতে পারি। $X$-এর আকার~$\aleph_1$ যদি
-এবং কেবল যদি তার সব উপসেট সসীম বা~$\aleph_0$ আকারের হয়,
-কিন্তু তার নিজের আকার~$\aleph_0$ না হয়। তাই নিচের সূত্রে এটি প্রকাশ করা যায়:
-$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
-  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$।
+এবং কেবল যদি সেটি অসীম, তার আকার~$\aleph_0$ নয়, এবং তার সঙ্গে সমসংখ্যক
+নয় এমন প্রতিটি উপসেট সসীম বা~$\aleph_0$ আকারের। তাই নিচের সূত্রে এটি প্রকাশ করা যায়:
+$\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$।
 $\aleph_2$ আকারের হওয়া একইভাবে সংজ্ঞায়িত হয়, ইত্যাদি।
 
 বিশেষ আগ্রহের একটি আকার আছে, যাকে সতত সমষ্টির অঙ্কবাচকতা বলা হয়। এটি

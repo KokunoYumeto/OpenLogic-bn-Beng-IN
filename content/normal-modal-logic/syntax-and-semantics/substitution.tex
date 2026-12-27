@@ -10,8 +10,7 @@
 
 \olsection{যুগপৎ প্রতিস্থাপন}
 
-!!a{formula}~$!A$-এর !!a{propositional variable}ের সব সংঘটন
-অন্য কোনো !!{formula} দিয়ে বদলে যে ফল পাওয়া যায়, তা $!A$-এর
+!!a{formula}~$!A$-এর এক বা একাধিক !!{propositional variable}sের প্রত্যেকটির সব সংঘটন তার জন্য নির্দিষ্ট !!{formula} দিয়ে একযোগে বদলে যে ফল পাওয়া যায়, তা $!A$-এর
 একটি \emph{দৃষ্টান্ত}। বৈধতা ও !!{derivability} আলোচনায় !!{formula}sের
 দৃষ্টান্ত বারবার আসবে। তাই ধারণাটি নির্ভুলভাবে সংজ্ঞায়িত করে নেওয়া সুবিধাজনক।
 
@@ -85,12 +84,12 @@
     \intertext{লক্ষ করো, যুগপৎ প্রতিস্থাপন সাধারণভাবে পর্যায়ক্রমিক প্রতিস্থাপনের
       সমান নয়। যেমন, উপরের $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$-এর
       সঙ্গে $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$ তুলনা করো, যা হলো:}
-    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ অর্থাৎ,}\\
+    & \Subst{(\Diamond(p_2 \lif p_3) \lif \Box(\Diamond(p_2 \lif p_3) \land p_2))}{\lnot\Box p_1}{p_2}, \text{ অর্থাৎ,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{আর $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$-এর সঙ্গে তুলনা করো:}
-    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ অর্থাৎ,}\\
+    & \Subst{(p_1 \lif \Box(p_1 \land \lnot\Box p_1))}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ অর্থাৎ,}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).

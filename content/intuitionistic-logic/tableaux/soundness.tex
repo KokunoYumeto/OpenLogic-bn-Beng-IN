@@ -28,8 +28,8 @@
   !!{formula}sের সেট দিয়ে শুরু করা যেকোনো !!{tableau}তে
   অন্তত একটি উন্মুক্ত শাখা থাকবে।
 
-  মোডাল ক্ষেত্রে এই কৌশল প্রয়োগ করতে
-  ``পরিতৃপ্তিযোগ্য''-র সংজ্ঞা সম্পর্কমূলক ও পূর্বসূচির জন্য প্রসারিত
+  স্বজ্ঞাবাদী ক্ষেত্রে এই কৌশল প্রয়োগ করতে
+  ``পরিতৃপ্তিযোগ্য''-র সংজ্ঞা সম্পর্কমূলক মডেল ও পূর্বসূচির জন্য প্রসারিত
   করতে হবে। তবে তা হয়ে গেলে প্রমাণটি সরল।
 \end{explain}
 
@@ -38,8 +38,8 @@
   $P \subseteq (\PosInt)^* \setminus \{\emptyseq\}$,
   আর $\mModel{M}$ একটি মডেল। অপেক্ষক~$f\colon P \to W$-কে
   $\mModel{M}$-এ~$P$-র \emph{ব্যাখ্যা} বলি, যদি
-  $\sigma$ ও $\sigma.n$ উভয়ই~$P$-তে থাকলে
-  $Rf(\sigma)f(\sigma.n)$ হয়।
+  $\sigma$ ও $\sigma'$ উভয়ই~$P$-তে থাকলে এবং $\sigma'$,~$\sigma$-র সম্প্রসারণ হলে
+  $Rf(\sigma)f(\sigma')$ হয়।
 
   পূর্বসূচি~$P$-র একটি ব্যাখ্যার সাপেক্ষে সংজ্ঞায়িত করি:
   \begin{enumerate}
@@ -50,9 +50,9 @@
   \end{enumerate}
 \end{defn}
 
-লক্ষ করো, $R$ প্রতিবিম্বী ও পরিযায়ী, আর $\sigma.{*}$
-বোঝায় $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots।
-তাই $Rf(\sigma)f(\sigma.{*})$-ও হয়।
+সুতরাং $\sigma$ ও $\sigma.{*}$ উভয়ই~$P$-তে থাকলে
+$Rf(\sigma)f(\sigma.{*})$ হয়; শূন্য সম্প্রসারণের ক্ষেত্রটি
+$R$-এর প্রতিবিম্বধর্ম থেকেও পাওয়া যায়।
 
 \begin{defn}
   $\Gamma$ পূর্বসূচিযুক্ত !!{formula}sের সেট এবং
@@ -76,13 +76,13 @@
 
 \begin{proof}
   সব সময় $\mSat/{M}{\lfalse}[f(\sigma)]$; তাই
-  $\sFmla{\True}{\lfalse}$-যুক্ত $\Gamma$
+  $\sFmla{\True}{\lfalse}[\sigma]$-যুক্ত $\Gamma$
   অপরিতৃপ্তিযোগ্য।
 
   এমন কোনো মডেল~$\mModel{M}$ এবং $P(\Gamma)$-র ব্যাখ্যা~$f$-ও
-  থাকতে পারে না যার জন্য উভয়ই হয়। $\mSat{M}{!A}[f(\sigma)]$ হলে,
+  থাকতে পারে না যার জন্য $\mSat{M}{!A}[f(\sigma)]$ এবং $\mSat/{M}{!A}[f(\sigma.{*})]$ উভয়ই হয়। $\mSat{M}{!A}[f(\sigma)]$ হলে,
   \olref[sem][rel]{prop:true-monotonic} অনুযায়ী, যেহেতু
-  $Rf(\sigma)(\sigma.{*})$, তাই $\mSat{M}{!A}[f(\sigma)]$। ফলে
+  $Rf(\sigma)f(\sigma.{*})$, তাই $\mSat{M}{!A}[f(\sigma.{*})]$। ফলে
   $\mSat{M}{!A}[f(\sigma)]$ এবং
   $\mSat/{M}{!A}[f(\sigma.{*})]$ উভয়ই থাকতে পারে না।
 \end{proof}
@@ -147,7 +147,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
   $\sFmla{\True}{!B}[\sigma]$ ও
   $\sFmla{\True}{!C}[\sigma]$ উভয়কে $f$-এর সাপেক্ষে
   পরিতৃপ্ত করে।
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$-তে
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\lor}$ প্রয়োগে শাখা প্রসারিত হলে:
   অনুশীলনী।
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$-তে
@@ -161,7 +161,8 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
   $P(\Gamma)$-র ব্যাখ্যা~$f$ আছে, যাতে
   $\mSat{M}{\Gamma}[f]$; বিশেষত
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$। দেখাতে হবে,
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$
   পরিতৃপ্তিযোগ্য। এজন্য $P(\Gamma) \cup \{\sigma.n\}$-র একটি ব্যাখ্যা নিচের মতো সংজ্ঞায়িত করি:
 
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$ বলে এমন
@@ -170,16 +171,21 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ বলি। বিধিতে শাখা
   $f'$ অপেক্ষকটি $f$-এর মতোই নিই, শুধু
   $f'(\sigma.n) = w$। যেহেতু
   $f'(\sigma) = f(\sigma)$ এবং $Rf(\sigma)w$, তাই
-  $Rf'(\sigma)f'(\sigma.n)$; সুতরাং $f'$ হলো
+  $Rf'(\sigma)f'(\sigma.n)$। $\sigma$ যদি কোনো
+  $\sigma' \in P(\Gamma)$-র সম্প্রসারণ হয়, তবে $Rf(\sigma')f(\sigma)$;
+  আর $R$ পরিযায়ী বলে $Rf'(\sigma')f'(\sigma.n)$-ও হয়।
+  $P(\Gamma)$-র কোনো পূর্বসূচিই~$\sigma.n$-এর সম্প্রসারণ নয়: সব প্রকল্পের
+  পূর্বসূচি একই বলে $\sigma.n.k$ পূর্বসূচিটি কেবল এমন শাখাতেই আসতে পারে
+  যেখানে $\sigma.n$ আগে থেকেই আছে, অথচ $\sigma.n$ নতুন। সুতরাং $f'$ হলো
   $P(\Gamma) \cup \{\sigma.n\}$-র একটি ব্যাখ্যা। স্পষ্টতই
   $\mSat{M}{!B}[f'(\sigma.n)]$ ও
   $\mSat/{M}{!C}[f'(\sigma.n)]$। সব
   $\sigma' \in P(\Gamma)$-র জন্য
   $f(\sigma') = f'(\sigma')$ বলে $\mSat{M}{\Gamma}[f']$।
   অতএব $\mModel{M}, f'$ নিচের সেট পরিতৃপ্ত করে:
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$।
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$।
 \end{enumerate}
-এবার দুটি হেতুবাক্যবিশিষ্ট সম্ভাব্য অনুমানগুলি বিবেচনা করি।
+এবার যে সম্ভাব্য অনুমানগুলি একটি শাখাকে দুটি শাখায় ভাগ করে, সেগুলি বিবেচনা করি।
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\land}$ প্রয়োগ করলে দুটি শাখা হয়:
@@ -227,7 +233,7 @@ $\Gamma \Proves !A$ হলে $\Gamma \Entails !A$।
   $\mModel{M}$, $\Delta$-কে $f$-এর সাপেক্ষে পরিতৃপ্ত করে।
   কিন্তু \olref{thm:tableau-soundness} অনুযায়ী
   বদ্ধ !!{tableau} থাকায় $\Delta$ অপরিতৃপ্তিযোগ্য---স্ববিরোধ।
-  সুতরাং আসলে $\Gamma \Proves !A$ হতেই হবে।
+  সুতরাং আসলে $\Gamma \Entails !A$ হতেই হবে।
 \end{proof}
 
 \begin{cor}

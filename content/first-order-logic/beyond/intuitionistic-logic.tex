@@ -131,6 +131,8 @@ $!A^N$-কে ভাবো):
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -205,6 +207,7 @@ $u$-তে আরোপিত বচনচলগুলি হলো সেইস
 \item $\mSat{M}{(!A \lif !B)}[w]$ হবে যদি এবং কেবল যদি, যখনই
   $w' \geq w$ এবং $\mSat{M}{!A}[w']$, তখন $\mSat{M}{!B}[w']$।
 \end{enumerate}
+($\lnot !A$, $\ltrue$ ও $!A \liff !B$-কে যথাক্রমে $!A \lif \lfalse$, $\lfalse \lif \lfalse$ ও $(!A \lif !B) \land (!B \lif !A)$ বলে পড়ো।)
 $\lnot (p \land q) \lif (\lnot p \lor \lnot q)$ স্বজ্ঞাবাদীভাবে
 বৈধ নয় দেখানোর চেষ্টা একটি ভালো অনুশীলনী: একটি ক্রিপকে
 !!{structure} বানাও যা তার একটি প্রতিদৃষ্টান্ত দেয়।

@@ -32,7 +32,7 @@
   থামে, তবে একইভাবে একটি সসীম মডেল~$\Struct M'$ গড়তে পারি। ধরা যাক,
   ইনপুট~$w$-তে শুরু করা $M$ $k$ ধাপ পরে থামে। আধার
   $\Domain{M'}$ হিসেবে $\{0,\dots,n\}$ নিই, যেখানে $n$ হলো $k$ ও
-  $w$-এর দৈর্ঘ্যের মধ্যে বড়টি, এবং ধরি
+  $w$-এর দৈর্ঘ্যের মধ্যে বড়টির সঙ্গে~$1$ যোগ করলে যা হয়, এবং ধরি
   \[
     \Assign{\prime}{M'}(x) =
     \begin{cases}
@@ -64,9 +64,10 @@
 
   \begin{prob}
     $M$ এমন একটি টুরিং যন্ত্র হোক যার একমাত্র দশা~$q_0$ এবং একমাত্র
-    নির্দেশ $\delta(q_0,\TMblank)=\tuple{q,\TMblank,\TMstay}$।
+    নির্দেশ $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$।
     ধরি $\Domain{M''}=\{0,1,2\}$,
-    $\Assign{\prime}{M''}(0)=\Assign{\prime}{M'}(1)=1$ এবং
+    $\Assign{\prime}{M''}(0) =
+    \Assign{\prime}{M''}(1) = 1$ এবং
     $\Assign{\prime}{M''}(2)=2$, আর
     $\Assign{<}{M''}=\{\tuple{0,1},\tuple{1,1},\tuple{2,2}\}$।
     $\Assign{\Obj Q_{q_0}}{M''}$,
@@ -113,7 +114,7 @@ $\delta(q_i,\sigma)=\tuple{q_j,\sigma',\TMleft}$-এর জন্য !!{sentence
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x, y))) \land {}\\
+!A(x', y) \land !B(y'))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -174,13 +175,13 @@ $!T'(M,w)$ বলা হবে।
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{ যদি এবং কেবল যদি $x < y$ অথবা $x = y = n$,}
   \end{align*}
-  যেখানে $n=\max(k,\len{w})$ এবং $k$ হলো এমন ক্ষুদ্রতম সংখ্যা যাতে
+  যেখানে $n = \max(k,\len{w}) + 1$ এবং $k$ হলো এমন ক্ষুদ্রতম সংখ্যা যাতে
   ইনপুট~$w$-তে শুরু করা $M$ $k$ ধাপ পরে থামে।
   $\Sat{M'}{!T'(M,w)\land !E(M,w)}$---এর যাচাই অনুশীলনী হিসেবে রাখা হলো।
 \end{proof}
 
 \begin{prob}
-  $\Sat{M'}{!T(M,w)\land E(M,w)}$ প্রমাণ করে
+  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$ প্রমাণ করে
   \olref[tur][und][tra]{lem:halts-sat}-এর প্রমাণ পূর্ণ করো।
 \end{prob}
 
@@ -192,13 +193,13 @@ $!T'(M,w)$ বলা হবে।
 \begin{proof}
   আমরা প্রতিবিপরীত রূপ দেখাই। ধরা যাক, ইনপুট~$w$-তে শুরু করা $M$ থামে
   না। $!T'(M,w)\land !E(M,w)$-এর কোনো মডেলই না থাকলে কাজ শেষ। অতএব
-  ধরি $\Struct{M}$ হলো $!T(M,w)\land !E(M,w)$-এর একটি মডেল। দেখাতে
+  ধরি $\Struct{M}$ হলো $!T'(M,w) \land !E(M, w)$-এর একটি মডেল। দেখাতে
   হবে এটি সসীম হতে পারে না।
 
   \olref[ver]{lem:config}-এর মতোই প্রমাণ করা যায়: ইনপুট~$w$-তে শুরু
   করা $M$ যদি $n$ ধাপ পরে না থেমে থাকে, তবে
-  $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$। $M$ ইনপুট~$w$-তে
-  শুরু করে থামে না বলে সব~$n\in\Nat$-এর জন্য
+  $!T'(M,w) \Entails !C(M, w, n)$, আর $n > 0$ হলে $!T'(M,w) \Entails !B(\num{n})$-ও। $M$ ইনপুট~$w$-তে
+  শুরু করে থামে না বলে সব~$n > 0$-এর জন্য
   $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$। লক্ষ করো,
   \olref[rep]{prop:mlessk} অনুসারে সব $k<n$-এর জন্য
   $!T'(M,w)\Entails\num{k}<\num{n}$। আবার
@@ -211,7 +212,7 @@ $!T'(M,w)$ বলা হবে।
 \end{proof}
 
 \begin{prob}
-  ইনপুট~$w$-তে শুরু করা $M$ যদি $n$ ধাপ পরে না থেমে থাকে, তবে
+  ইনপুট~$w$-তে শুরু করা $M$ যদি $n$ ধাপ পরে না থেমে থাকে এবং $n > 0$ হয়, তবে
   $!T'(M,w)\Entails !B(\num{n})$---এটি প্রমাণ করে
   \olref[tur][und][tra]{lem:sat-halts}-এর প্রমাণ পূর্ণ করো।
 \end{prob}

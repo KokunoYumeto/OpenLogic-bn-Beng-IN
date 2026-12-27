@@ -145,7 +145,10 @@ $\fn{concat}(s,t)$-এর বদলে আমরা $s \concat t$ লিখব�
 সর্বাধিক~$p_{k-1}$, এবং~$s$-এর মৌলিক উৎপাদক বিশ্লেষণে প্রত্যেকটির ঘাত
 সর্বাধিক $x+1$। অন্যভাবে বললে, আমরা যদি
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) = \begin{cases}
+1 & \text{যদি $k=0$},\\
+p_{k-1}^{k \cdot (x+1)} & \text{যদি $k>0$},
+\end{cases}
 \]
 সংজ্ঞায়িত করি, তবে উপরে বর্ণিত অনুক্রম~$s$-এর সাংখ্যিক কোড সর্বাধিক
 $\fn{sequenceBound}(x,k)$।
@@ -159,8 +162,9 @@ $\fn{concat}$-কে সংজ্ঞায়িত করা যায়। �
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}
@@ -182,7 +186,7 @@ $\fn{concat}$-কে সংজ্ঞায়িত করা যায়। �
 \begin{prop}
   \ollabel{prop:subseq}
   অপেক্ষক $\fn{subseq}(s, i, n)$, $s$-এর $i$-তম উপাদান থেকে শুরু হওয়া
-  দৈর্ঘ্য~$n$-এর উপ-অনুক্রমটি ফেরত দেয়; এই অপেক্ষক আদিম পুনরাবৃত্ত।
+  দৈর্ঘ্য~$n$-এর উপ-অনুক্রমটি ফেরত দেয়, আর তেমন কোনো উপ-অনুক্রম না থাকলে~$0$ ফেরত দেয়; এই অপেক্ষক আদিম পুনরাবৃত্ত।
 \end{prop}
 
 \begin{proof}

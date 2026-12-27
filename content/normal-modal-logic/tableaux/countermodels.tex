@@ -27,8 +27,8 @@
   নতুন পূর্বসূচি তৈরি হয় কেবল
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     ও }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{বিধিতে}{বিধিগুলিতে},
-  এবং এদেরও কেবল একবার প্রয়োগ করতে হয় (এবং একটিমাত্র নতুন পূর্বসূচি
+  \iftag{notprvBox,notprvDiamond}{বিধিতে, আর সেটিকেও}{বিধিগুলিতে, আর এদের প্রত্যেকটিকেও}
+  কেবল একবার প্রয়োগ করতে হয় (এবং তাতে একটিমাত্র নতুন পূর্বসূচি
   তৈরি হয়)।
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     ও }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
@@ -43,8 +43,8 @@
   মূল পূর্বসূচিযুক্ত !!{formula}s-সেটকে পরিতৃপ্ত করা
   একটি নির্দিষ্ট মডেল দেয়। তাই $\Gamma \Entails !A$
   হলে একটি বদ্ধ !!{tableau} থাকে এবং $\Gamma \Proves !A$---শুধু
-  তা-ই নয়; বদ্ধ !!{tableau}টি ঠিকভাবে খুঁজে শেষে একটি
-  ``পূর্ণ'' !!{tableau} পেলে আমরা কেবল $\Gamma \Entails/ !A$-ই
+  তা-ই নয়; সসীম $\Gamma$-র জন্য বদ্ধ !!{tableau}টি ঠিকভাবে খুঁজে একটি
+  উন্মুক্ত পূর্ণ শাখা পেলে আমরা কেবল $\Gamma \Entails/ !A$-ই
   জানব না, সত্যিই একটি প্রতিমডেলও নির্মাণ করতে পারব।
 \end{explain}
 
@@ -78,7 +78,7 @@
   !!{tableau} অবশ্যই এখনও শেষ হয়নি। পরের ধাপে টিকচিহ্নবিহীন একমাত্র পংক্তিটি, অর্থাৎ $2$ নম্বর পংক্তির
   পূর্বসূচিযুক্ত !!{formula}
   $\sFmla{\True}{\Box(p \lor q)}[1]$ বিবেচনা করি।
-  বদ্ধ ট্যাবলোর নির্মাণ বলে, শাখায় ব্যবহৃত প্রত্যেক পূর্বসূচির জন্য,
+  পূর্ণ ট্যাবলোর নির্মাণ বলে, শাখায় ব্যবহৃত প্রত্যেক পূর্বসূচির জন্য,
   অর্থাৎ $1.1$ ও $1.2$ উভয়ের জন্য, $\TRule{\True}{\Box}$ বিধি প্রয়োগ
   করতে হবে:
   \begin{oltableau}
@@ -212,10 +212,10 @@
   \end{oltableau}
   !!{tableau} অবশ্যই এখনও শেষ হয়নি। পরের ধাপে টিকচিহ্নবিহীন একমাত্র পংক্তিটি, অর্থাৎ $3$ নম্বর পংক্তির
   পূর্বসূচিযুক্ত !!{formula}
-  $\sFmla{\True}{\Diamond(p \land q)}[1]$
-  বিবেচনা করি। বদ্ধ ট্যাবলোর নির্মাণ বলে, শাখায় ব্যবহৃত প্রত্যেক পূর্বসূচির জন্য, অর্থাৎ $1.1$ ও $1.2$ উভয়ের জন্য, $\TRule{\True}{\Diamond}$ বিধি প্রয়োগ করতে হবে:
+  $\sFmla{\False}{\Diamond(p \land q)}[1]$
+  বিবেচনা করি। পূর্ণ ট্যাবলোর নির্মাণ বলে, শাখায় ব্যবহৃত প্রত্যেক পূর্বসূচির জন্য, অর্থাৎ $1.1$ ও $1.2$ উভয়ের জন্য, $\TRule{\False}{\Diamond}$ বিধি প্রয়োগ করতে হবে:
   \begin{oltableau}
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -294,7 +294,7 @@
   $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$। সত্যমান-আরোপে
   6 নম্বর পংক্তিতে $\sFmla{\True}{p}[1.1]$
   থাকায় $V(p) = \{1.1\}$; আর 7 নম্বর
-  পংক্তিতে $\sFmla{\True}{q}[1.1]$ থাকায়
+  পংক্তিতে $\sFmla{\True}{q}[1.2]$ থাকায়
   $V(q) = \{1.2\}$।
   মডেলটি \olref{fig:counter-Diamond}-এ আঁকা আছে, আর
   তুমি যাচাই করতে পারো যে এটি

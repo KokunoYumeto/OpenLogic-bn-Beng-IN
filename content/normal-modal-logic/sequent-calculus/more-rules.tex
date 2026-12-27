@@ -173,21 +173,21 @@
       \hline
       যুক্তিবিদ্যা & $R$ হলো \dots & বিধি\\
       \hline
-      $\Log{T} = \Log{KT}$ & প্রতিবিম্বী & $\Box$,
+      $\Log{T} = \Log{KT}$ & প্রতিবিম্বী & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}
       \\ \hline
-      $\Log{D} = \Log{KD}$ & সিরিয়াল & $\Box$,
+      $\Log{D} = \Log{KD}$ & সিরিয়াল & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{%
         \iftag{prvDiamond}{D}{D$\Box$}}{D$\Diamond$}
       \\ \hline
-      $\Log{K4}$ & পরিযায়ী & $\Box$,
+      $\Log{K4}$ & পরিযায়ী & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{4$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{B} = \Log{KTB}$ & প্রতিবিম্বী, & $\Box$,
+      $\Log{B} = \Log{KTB}$ & প্রতিবিম্বী, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -196,7 +196,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{B$\Diamond$}{}
       \\ \hline
-      $\Log{S4} = \Log{KT4}$ & প্রতিবিম্বী, & $\Box$,
+      $\Log{S4} = \Log{KT4}$ & প্রতিবিম্বী, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -205,7 +205,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{S5} = \Log{KT5}$ & প্রতিবিম্বী, & $\Box$,
+      $\Log{S5} = \Log{KT5}$ & প্রতিবিম্বী, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -273,6 +273,8 @@
     \UnaryInf$\fCenter \Box\lnot!A, \lnot\Box\lnot!A$
     \RightLabel{5$\Box$}
     \UnaryInf$ \fCenter \Box\lnot!A, \Box\lnot\Box\lnot!A$
+    \RightLabel{\RightR{\Exchange}}
+    \UnaryInf$ \fCenter \Box\lnot\Box\lnot!A, \Box\lnot!A$
     \RightLabel{\LeftR{\lnot}}
     \UnaryInf$\lnot\Box\lnot!A \fCenter \Box\lnot\Box\lnot!A$
     \RightLabel{\RightR{\lif}}
@@ -302,8 +304,9 @@
 বিধি ছাড়া পূর্ণ নয়; যেমন
 \iftag{prvBox}{$\Diamond\Box !A \lif !A$}{$!A \lif
 \Box\Diamond !A$}~$\Log{S5}$-এ বৈধ, কিন্তু
+$!A$ একটি !!{propositional variable} হলে
 \Cut{} ছাড়া এর প্রমাণ নেই। \Cut{} ব্যবহার করে
-একটি !!a{derivation} নিচে দেওয়া হলো:
+একটি !!a{derivation} নিচে দেওয়া হলো, যা যেকোনো $!A$-র জন্যই বৈধ:
 \begin{prooftree}
 \iftag{prvBox}{\iftag{prvDiamond}{% both [] and <> primitive
 \Axiom$\Box !A \fCenter \Box!A$
@@ -331,6 +334,8 @@
 \UnaryInf$\Box!A \fCenter !A$
 \RightLabel{\Cut}
 \BinaryInf$ \fCenter \Box\lnot\Box!A, !A$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ \fCenter !A, \Box\lnot\Box!A$
 \RightLabel{\LeftR{\lnot}}
 \UnaryInf$\lnot\Box\lnot\Box!A \fCenter !A$
 \RightLabel{\RightR{\lif}}
@@ -345,11 +350,13 @@
 \UnaryInf$\lnot\Diamond!A , \Diamond!A \fCenter$
 \RightLabel{5$\Diamond$}
 \UnaryInf$\Diamond\lnot\Diamond!A , \Diamond!A\fCenter$
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCenter $
 
 \RightLabel{\Cut}
-\BinaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
+\BinaryInf$!A, \Diamond\lnot\Diamond!A\fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$!A \fCenter \lnot\Diamond\lnot\Diamond!A$
 \RightLabel{\RightR{\lif}}

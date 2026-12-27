@@ -32,7 +32,7 @@ $M \frown M'$ পেতে নিচের কাজগুলি করো:
     \item অবস্থান্তর অপেক্ষক হলো নিচে দেওয়া অপেক্ষক~$\delta''$:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{যদি $q \in Q$}\\
+      \delta(q,\sigma) & \text{যদি $q \in Q$ এবং $\delta(q,\sigma)$ সংজ্ঞায়িত হয়}\\
       \delta'(q,\sigma) & \text{যদি $q \in Q'$}\\
       \tuple{q_0', \sigma, \TMstay} & \text{যদি $q \in Q$ এবং
       $\delta(q,\sigma)$ অসংজ্ঞায়িত হয়}
@@ -142,13 +142,15 @@ $2(m+n)$টি $\TMstroke$-এর একটিমাত্র খণ্ড র�
 \begin{prop}
     যদি $M$ ও~$M'$ শৃঙ্খলাবদ্ধ হয় এবং যথাক্রমে অপেক্ষক
     $f\colon \Nat^k \to \Nat$ ও $f'\colon \Nat \to \Nat$ গণনা করে,
-    তবে $M \frown M'$ শৃঙ্খলাবদ্ধ এবং~$\comp{f}{f'}$ গণনা করে।
+    তবে $M \frown M'$ যন্ত্রটি~$\comp{f}{f'}$ গণনা করে। $M$ ও~$M'$-এর
+    ফিতার বর্ণমালা একই হলে $M \frown M'$ শৃঙ্খলাবদ্ধও হয়।
 \end{prop}
 
 \begin{proof}
     $M$ শৃঙ্খলাবদ্ধ বলে সেটি $f(n_1,\dots,n_k) = m$ আউটপুট নিয়ে থামার
     সময় হেডটি ঘর~$1$ পড়ে। এবার~$M'$-এর আরম্ভিক দশায় প্রবেশ করলে যন্ত্রটি
     আবার ঘর~$1$ পড়তে পড়তে আউটপুট $f'(m)$ নিয়ে থামবে।
+    ফিতার বর্ণমালা দুটি একই হলে
     \olref[dis]{defn:disciplined}-এর অন্য শর্তগুলিও পূরণ হয়।
 \end{proof}
 

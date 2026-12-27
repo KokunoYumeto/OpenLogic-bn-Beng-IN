@@ -47,29 +47,30 @@
 \end{defn}
 
 \begin{explain}
-যেমন, পূর্ণ শাখায় $\sFmla{\True}{!B \land !C}$
+যেমন, পূর্ণ শাখায় $\sFmla{\True}{!B
+  \land !C}[\sigma]$
 থাকলে $\sFmla{\True}{!B}[\sigma]$ ও
 $\sFmla{\True}{!C}[\sigma]$-ও থাকে।
 $\sFmla{\True}{!B \lor !C}[\sigma]$ থাকলে
-$\sFmla{\False}{!B}[\sigma]$ অথবা
+$\sFmla{\True}{!B}[\sigma]$ অথবা
 $\sFmla{\True}{!C}[\sigma]$ অন্তত একটি থাকে।
 আর \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma]$}
-{$\sFmla{\True}{\Diamond}[\sigma]$}
+{$\sFmla{\False}{\Box !B}[\sigma]$}
+{$\sFmla{\True}{\Diamond !B}[\sigma]$}
 থাকলে অন্তত একটি~$n$-এর জন্য \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$}-ও থাকে।
+{$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$}-ও থাকে।
 অন্যদিকে \iftag{prvBox}
-{$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$}
+{$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$}
 থাকলে শাখায় $\sigma.n$ ব্যবহৃত হয়েছে এমন প্রত্যেক~$n$-এর জন্য
-\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$}-ও থাকে।
+\iftag{prvBox}{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$}-ও থাকে।
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
   প্রত্যেক সসীম $\Gamma$-র এমন একটি !!a{tableau} আছে যার
-  প্রত্যেক শাখা পূর্ণ।
+  প্রত্যেক শাখা বদ্ধ অথবা পূর্ণ।
 \end{prop}
 
 \begin{proof}
@@ -83,20 +84,19 @@ $\sFmla{\True}{!C}[\sigma]$ অন্তত একটি থাকে।
   ব্যবহৃত পূর্বসূচির সংখ্যাও সসীম হওয়ায়, এই প্রক্রিয়া শেষ পর্যন্ত
   মূল শাখাকে প্রসারিত করে (সম্ভবত বহু) শাখা দেয়।
   প্রত্যেকটিতে প্রক্রিয়াটি প্রয়োগ করি, এবং পুনরাবৃত্তি করি।
-  কিন্তু নির্মাণ অনুসারে প্রত্যেক শাখাই বদ্ধ।
+  নির্মাণ অনুসারে, উন্মুক্ত থেকে যাওয়া প্রত্যেক শাখাই পূর্ণ।
 \end{proof}
 
 \begin{thm}[পূর্ণতা]
   \ollabel{thm:tableau-completeness}
-  $\Gamma$-র কোনো বদ্ধ !!{tableau} না থাকলে
+  $\Gamma$ সসীম হলে এবং তার কোনো বদ্ধ !!{tableau} না থাকলে
   $\Gamma$ পরিতৃপ্তিযোগ্য।
 \end{thm}
 
 \begin{proof}
 প্রস্তাবটি অনুযায়ী, $\Gamma$-র এমন একটি !!a{tableau} আছে যার
-প্রত্যেক শাখা পূর্ণ। এর কোনো বদ্ধ !!{tableau}
-নেই বলে এর এমন একটি !!a{tableau} আছে যার
-অন্তত একটি শাখা উন্মুক্ত ও পূর্ণ।
+প্রত্যেক শাখা বদ্ধ অথবা পূর্ণ। $\Gamma$-র কোনো বদ্ধ !!{tableau}
+নেই বলে অন্তত একটি শাখা উন্মুক্ত ও পূর্ণ।
 সেই শাখার পূর্বসূচিযুক্ত !!{formula}sের সেট $\Delta$,
 আর তাতে উপস্থিত পূর্বসূচিগুলির সেট $P(\Delta)$ ধরি।
 
@@ -118,6 +118,12 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$ হলে
 $\mSat/{M(\Delta)}{!A}[\sigma]$।
 
 \begin{enumerate}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$,
+    কারণ অন্যথায় শাখাটি বদ্ধ হতো। আর সংজ্ঞা অনুসারে
+    $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\sFmla{\False}{\indfrm}[\sigma] \notin \Delta$,
+    কারণ অন্যথায় শাখাটি বদ্ধ হতো। আর সংজ্ঞা অনুসারে
+    $\mSat{M(\Delta)}{\indfrm}[\sigma]$।}}{}
   \item \indcase{!A}{p}{$\sFmla{\True}{\indfrm}[\sigma] \in \Delta$
     হলে $V$-এর সংজ্ঞা অনুসারে $\sigma \in V(p)$; তাই
     $\mSat{M(\Delta)}{\indfrm}[\sigma]$।
@@ -150,7 +156,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ অথবা
       $\sFmla{\False}{!C}[\sigma] \in \Delta$। আরোহের প্রকল্পে
       $\mSat/{M(\Delta)}{!B}[\sigma]$ অথবা
-      $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
+      $\mSat/{M(\Delta)}{!C}[\sigma]$। তাই
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
@@ -165,7 +171,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       এবং $\sFmla{\False}{!C}[\sigma] \in \Delta$।
       আরোহের প্রকল্পে $\mSat/{M(\Delta)}{!B}[\sigma]$
       এবং
-      $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
+      $\mSat/{M(\Delta)}{!C}[\sigma]$। তাই
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
@@ -180,7 +186,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       এবং $\sFmla{\False}{!C}[\sigma] \in \Delta$।
       আরোহের প্রকল্পে $\mSat{M(\Delta)}{!B}[\sigma]$
       এবং
-      $\mSat/{M(\Delta)}{!B}[\sigma]$। তাই
+      $\mSat/{M(\Delta)}{!C}[\sigma]$। তাই
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{অনুশীলনী।}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ হলে
@@ -229,7 +235,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-$\Gamma \Entails !A$ হলে $\Gamma \Proves !A$।
+$\Gamma$ সসীম এবং $\Gamma \Entails !A$ হলে $\Gamma \Proves !A$।
 \end{cor}
 
 \begin{cor}

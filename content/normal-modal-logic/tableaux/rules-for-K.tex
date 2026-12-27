@@ -15,8 +15,8 @@
 !!{formula} $\sFmla{S}{!A}[\sigma]$-তে বিধি প্রয়োগ করলে যে নতুন
 !!{formula}s পাওয়া যায়, তাদেরও পূর্বসূচি~$\sigma$। এটি স্বজ্ঞাগতভাবেই স্পষ্ট হওয়ার কথা:
 যেমন, $\sigma$-র নামাঙ্কিত জগতে $!A \land !B$ সত্য হলে, $\sigma$-তেই
-$!A$ ও $!B$ সত্য (এবং অন্য কোনো জগতে নয়)।
-বচনমূলক বিধিগুলি \olref{tab:prop-rules}-এ একত্র দেওয়া হয়েছে।
+$!A$ ও $!B$ সত্য (অন্য জগৎগুলি সম্বন্ধে বিধিটি কিছু দাবি করে না)।
+বচনমূলক বিধিগুলি \olref{tab:prop-rules}-এ একত্র দেওয়া হয়েছে।\iftag{prvIff}{ ($!A \liff !B$-কে আমরা $(!A \lif !B) \land (!B \lif !A)$-এর সংক্ষিপ্ত রূপ ধরি।)}{}
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -84,7 +84,7 @@ $!A$ ও $!B$ সত্য (এবং অন্য কোনো জগতে ন
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{ও}\quad \sFmla{\False}{!A}[\sigma]
 \]
-উভয়ই থাকলে, কোনো পূর্বসূচি $\sigma$ ও !!{formula}~$!A$-এর জন্য,
+উভয়ই থাকলে, কোনো পূর্বসূচি $\sigma$ ও !!{formula}~$!A$-এর জন্য\iftag{prvFalse}{, অথবা $\sFmla{\True}{\lfalse}[\sigma]$ থাকলে}{}\iftag{prvTrue}{, অথবা $\sFmla{\False}{\ltrue}[\sigma]$ থাকলে}{},
 শাখাটি বদ্ধ।
 
 প্রকল্প স্থাপনের বিধিও সাধারণ !!{tableau}sর মতোই, শুধু প্রকল্পের
@@ -198,7 +198,7 @@ $\True$ না~$\False$, তার উপর নির্ভর করে।
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -227,7 +227,7 @@ $\Diamond \formula{A} \Entails/ \Box \formula{A}$; কিন্তু
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

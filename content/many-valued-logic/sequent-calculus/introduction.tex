@@ -19,7 +19,7 @@
 
 এবার স্মরণ করো, একটি সিকোয়েন্ট
 \begin{align*}
-    !A_1, \dots, !A_n & \Sequent !B_1, \dots, !B_n
+    !A_1, \dots, !A_m & \Sequent !B_1, \dots, !B_n
 \intertext{নিচের !!{formula} হিসেবে ব্যাখ্যা করা যায়:}
     (!A_1 \land \cdots \land !A_m) & \lif (!B_1 \lor \cdots \lor
 !B_n)
@@ -30,7 +30,8 @@ $\Gamma \Sequent \Delta$-কে \emph{পরিতৃপ্ত করে} তখ
 অথবা কোনো $!A \in \Delta$-র জন্য $\pValue{v}(!A) = \True$ হয়।
 এই ব্যাখ্যায় প্রারম্ভিক সিকোয়েন্ট $!A \Sequent !A$ সর্বদা
 পরিতৃপ্ত হয়, কারণ হয় $\pValue v(!A) = \True$,
-নয়তো $\pValue(!A) = \False$।
+নয়তো $\pValue v(!A) =
+\False$।
 
 পাশের সূত্রগুলি $\Gamma$, $\Delta$ বাদ দিয়ে $\Log{LK}$-এ
 প্রাকল্পিকের অনুমানবিধিগুলি নিচে দেওয়া হলো:

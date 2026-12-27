@@ -25,7 +25,7 @@
     অন্তত একটি } \Delta' \text{-এর জন্য, যেখানে } R^\Sigma\Delta\Delta'}
 \]
 \iftag{prvBox}{বাম থেকে ডান দিকটি বিবেচনা করো: এতে বলা হচ্ছে, $\Box !A \in \Delta$ হলে যেকোনো $!A$ ও $R^\Sigma\Delta\Delta'$ এমন যেকোনো $\Delta'$-এর জন্য $!A \in \Delta'$। আমরা যদি স্থির করি, $R^\Sigma\Delta\Delta'$ তখনই এবং কেবল তখনই, যখন প্রতিটি $\Box!A \in \Delta$-র জন্য $!A \in \Delta'$, তাহলে এই দাবি সত্য হবে। ``তখনই এবং কেবল তখনই''-এর ডান দিকের শর্তটি সংক্ষেপে লেখা যায়: $\Setabs{!A}{\Box!A \in \Delta}
-  \subseteq \Delta'$।}{ডান থেকে বাম দিকটি বিবেচনা করো: এতে বলা হচ্ছে, যেকোনো $!A$ এবং $R^\Sigma\Delta\Delta'$ এমন যেকোনো $\Delta'$-তে $!A \in \Delta'$ হলে $\Diamond!A \in \Delta$। আমরা যদি স্থির করি, প্রতিটি $!A \in \Delta'$-এর জন্য $\Diamond!A \in \Delta$ হলেই $R^\Sigma\Delta\Delta'$ হবে, তাহলে এই দাবি সত্য হবে।
+  \subseteq \Delta'$।}{ডান থেকে বাম দিকটি বিবেচনা করো: এতে বলা হচ্ছে, যেকোনো $!A$ এবং $R^\Sigma\Delta\Delta'$ এমন যেকোনো $\Delta'$-তে $!A \in \Delta'$ হলে $\Diamond!A \in \Delta$। আমরা যদি স্থির করি, $R^\Sigma\Delta\Delta'$ তখনই এবং কেবল তখনই, যখন প্রতিটি $!A \in \Delta'$-এর জন্য $\Diamond!A \in \Delta$, তাহলে এই দাবি সত্য হবে।
 ``তখনই এবং কেবল তখনই''-এর ডান দিকের শর্তটি সংক্ষেপে লেখা যায়: $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$।}
 
 তাহলে প্রশ্ন: $R^\Sigma$-র এই সংজ্ঞা কি সত্যিই নিশ্চিত করে যে \iftag{prvBox}{$\Box !A \in \Delta$ তখনই এবং কেবল তখনই, যখন
@@ -60,8 +60,8 @@
 \begin{proof}
   $\Gamma \Proves[\Sigma] !A$ হলে এমন $!B_1$, \dots, $!B_k
   \in \Gamma$ আছে যাতে $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
-  (!B_n \lif !A)\cdots)$। $\Sigma$ স্বাভাবিক হওয়ায় বিধি \RK{} অনুসারে
-  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_n \lif
+  (!B_k \lif !A)\cdots)$। $\Sigma$ স্বাভাবিক হওয়ায় বিধি \RK{} অনুসারে
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
   \Box!A)\cdots)$; এখানে অবশ্যই $\Box!B_1$, \dots, $\Box!B_k \in
   \Box\Gamma$। তাই সংজ্ঞা অনুযায়ী $\Box\Gamma \Proves[\Sigma] \Box
   !A$।

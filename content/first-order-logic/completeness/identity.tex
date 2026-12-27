@@ -82,11 +82,11 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$-এর জন্য।
 
 \begin{defn}
 ধরা যাক $\Gamma^*$ কোনো ভাষা~$\Lang L$-এর একটি সঙ্গত ও !!{complete}
-সেট, $t$ একটি বদ্ধ পদ, এবং $\approx$ আগের সংজ্ঞার মতো। তাহলে:
+সেট, $t$ একটি বদ্ধ পদ, এবং $\approx$ আগের সংজ্ঞার মতো। $\Lang L$-এর বদ্ধ পদগুলির সেটকে $T_0$ ধরি। তাহলে:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-এবং $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$।
+এবং $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$।
 \end{defn}
 
 \begin{defn}
@@ -95,7 +95,7 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$-এর জন্য।
 \Struct M(\Gamma^*)$ ধরি। তাহলে $\Struct{\equivclass{M}{\approx}}$ হলো
 নিচের !!{structure}:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$।
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$।
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -107,7 +107,7 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$-এর জন্য।
 \end{defn}
 
 \begin{explain}
-লক্ষ করো, $\equivclass{\Trm[L]}{\approx}$-এর উপাদানগুলিকে
+লক্ষ করো, $\equivclass{T_0}{\approx}$-এর উপাদানগুলিকে
 $\equivrep{t}{\approx}$ হিসেবে উল্লেখ করে---অর্থাৎ
 \emph{প্রতিনিধি}~$t \in \equivrep{t}{\approx}$-এর মাধ্যমে---আমরা
 $\Assign{f}{\equivclass{M}{\approx}}$ ও

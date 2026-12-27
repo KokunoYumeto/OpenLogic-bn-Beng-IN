@@ -19,7 +19,7 @@ $V^+ = \{\True, \Undef\}$ স্থির করে একটি যুক্ত
 \begin{defn}
 \emph{কূটাভাসের যুক্তিবিদ্যা}~$\LogLP$ নিচের ম্যাট্রিক্স দিয়ে সংজ্ঞায়িত:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$-সহ মানক বচনমূলক ভাষা $\Lang L_0$।
+  \item $\Lang L_0$ ভাষার সেই অংশ, যাতে সংযোজক বলতে কেবল $\lnot$, $\land$, $\lor$, $\lif$ আছে।
   \item সত্যমানের সেট $V = \{\True, \Undef, \False\}$।
   \item $\True$ ও~$\Undef$ মনোনীত; অর্থাৎ
   $V^+ = \{\True, \Undef\}$।
@@ -31,8 +31,8 @@ $V^+ = \{\True, \Undef\}$ স্থির করে একটি যুক্ত
 হালডেনের \emph{অর্থহীনতার যুক্তিবিদ্যা}~$\LogHal$ নিচের ম্যাট্রিক্স
 দিয়ে সংজ্ঞায়িত:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ এবং একটি $1$-স্থানীয় সংযোজক~$+$-সহ
-  মানক বচনমূলক ভাষা $\Lang L_0$।
+  \item $\Lang L_0$ ভাষার সেই অংশ, যাতে সংযোজক বলতে কেবল $\lnot$, $\land$, $\lor$, $\lif$ আছে;
+  তার সঙ্গে যোগ করা হয় একটি $1$-স্থানীয় সংযোজক~$+$।
   \item সত্যমানের সেট $V = \{\True, \Undef, \False\}$।
   \item $\True$ ও~$\Undef$ মনোনীত; অর্থাৎ
   $V^+ = \{\True, \Undef\}$।
@@ -89,9 +89,10 @@ $V^+ = \{\True, \Undef\}$ স্থির করে একটি যুক্ত
   $\pValue {v'}(!A)[\LogCL] = \True$।
   \begin{enumerate}
     \item আরোহের ভিত্তি: $!A \ident p$।
-    \olref[syn][val]{defn:pValue} অনুযায়ী, $\pValue v(!A)[\LogKs]
-    = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$, যা (ক) ও~(খ)
-    উভয়ই প্রতিপন্ন করে।
+    \olref[syn][val]{defn:pValue} অনুযায়ী, $\pValue v(!A)[\LogKs] = \pAssign v(p)$ এবং
+    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$; আর
+    $\pAssign v(p) \in \{\True, \False\}$ হলে $\pAssign {v'}(p) = \pAssign v(p)$।
+    এটি (ক) ও~(খ) উভয়ই প্রতিপন্ন করে।
 
     আরোহের ধাপের জন্য ক্ষেত্রগুলি বিবেচনা করি:
     \item $!A \ident \lnot !B$।
@@ -113,14 +114,14 @@ $V^+ = \{\True, \Undef\}$ স্থির করে একটি যুক্ত
       \item ধরা যাক, $\pValue v(!B \land !C)[\LogKs] = \False$।
       $\tf{\land}[\LogKs]$-এর সংজ্ঞা অনুযায়ী
       $\pValue v(!B)[\LogKs] = \False$ অথবা
-      $\pValue v(!B)[\LogKs] = \False$। আরোহের প্রকল্প, ক্ষেত্র~(ক), থেকে
+      $\pValue v(!C)[\LogKs]  = \False$। আরোহের প্রকল্প, ক্ষেত্র~(ক), থেকে
       $\pValue {v'}(!B)[\LogCL] = \False$ অথবা
       $\pValue {v'}(!C)[\LogCL] = \False$; তাই
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$।
       \item ধরা যাক, $\pValue v(!B \land !C)[\LogKs] = \True$।
       $\tf{\land}[\LogKs]$-এর সংজ্ঞা অনুযায়ী
       $\pValue v(!B)[\LogKs] = \True$ এবং
-      $\pValue v(!B)[\LogKs] = \True$। আরোহের প্রকল্প, ক্ষেত্র~(খ), থেকে
+      $\pValue v(!C)[\LogKs]  = \True$। আরোহের প্রকল্প, ক্ষেত্র~(খ), থেকে
       $\pValue {v'}(!B)[\LogCL] = \True$ এবং
       $\pValue {v'}(!C)[\LogCL] = \True$; তাই
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$।
@@ -165,7 +166,7 @@ $\lnot !A, !A \Entails !B$ সাধারণভাবে সত্য নয়
   \end{enumerate}
 \end{prob}
 
-$\LogLuk[3]$-এ $\Undef$-কে মনোনীত করলে কী হয়?
+$\Undef$ মনোনীত, এমন অন্য আকর্ষণীয় যুক্তিবিদ্যাও আছে; যেমন~$\LogRM[3]$।
 
 \begin{defn}
   \emph{3-মানী R-Mingle যুক্তিবিদ্যা}~$\LogRM[3]$ নিচের ম্যাট্রিক্স
@@ -176,7 +177,17 @@ $\LogLuk[3]$-এ $\Undef$-কে মনোনীত করলে কী হয�
     \item সত্যমানের সেট $V = \{\True, \Undef, \False\}$।
     \item $\True$ ও~$\Undef$ মনোনীত; অর্থাৎ
     $V^+ = \{\True, \Undef\}$।
-    \item সত্যাপেক্ষকগুলি লুকাশেভিচ যুক্তিবিদ্যা~$\LogLuk[3]$-এর মতোই।
+    \item $\lif$-এর সত্যাপেক্ষকটি নিচের সারণি দিয়ে দেওয়া হয়:
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    আর অন্য সত্যাপেক্ষকগুলি লুকাশেভিচ যুক্তিবিদ্যা~$\LogLuk[3]$-এর মতোই (সঙ্গে $\tf{\lfalse} = \False$)।
   \end{enumerate}
 \end{defn}
 

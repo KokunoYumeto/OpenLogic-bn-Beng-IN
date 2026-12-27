@@ -70,10 +70,12 @@
   \tagitem{prvIff}{\iftag{probIff}{অনুশীলনী।}{ধরা যাক $!A \liff !B \in
       \Gamma$। $!A \in \Gamma$ হলে $!B \in \Gamma$; কারণ $(!A \liff !B) \lif (!A \lif !B)$ একটি স্বতঃসত্য সূত্রের দৃষ্টান্ত। একইভাবে $!B \in \Gamma$ হলে $!A \in \Gamma$। অতএব হয় $!A \in \Gamma$ এবং $!B \in \Gamma$ উভয়ই, নয়তো $!A \in \Gamma$ এবং $!B \in \Gamma$---কোনোটিই নয়।
 
-      বিপরীতক্রমে, $!A \lif !B \notin \Gamma$ ধরি।
+      বিপরীতক্রমে, $!A \liff !B \notin \Gamma$ ধরি।
       $\Gamma$ পূর্ণ $\Sigma$-সঙ্গত হওয়ায় $\lnot (!A \liff !B) \in
       \Gamma$। যেহেতু $\lnot(!A \liff !B) \lif (!A \lif \lnot !B)$ একটি স্বতঃসত্য সূত্রের দৃষ্টান্ত, $!A \in \Gamma$ হলে $\lnot !B \in \Gamma$; আর $\Gamma$ $\Sigma$-সঙ্গত হওয়ায় $!B \notin
       \Gamma$। একইভাবে $!B \in \Gamma$ হলে $!A \notin \Gamma$।
+      আবার $!A \notin \Gamma$ হলে, $\Gamma$ পূর্ণ হওয়ায় $\lnot !A \in \Gamma$; আর
+      $\lnot(!A \liff !B) \lif (\lnot !A \lif !B)$ একটি স্বতঃসত্য সূত্রের দৃষ্টান্ত হওয়ায় $!B \in \Gamma$।
       অতএব $!A \in \Gamma$ ও $!B \in \Gamma$ একসঙ্গে সত্য নয়, আবার $!A \notin \Gamma$ ও $!B \notin \Gamma$-ও একসঙ্গে সত্য নয়।}}{}
   \end{enumerate}
 \end{proof}

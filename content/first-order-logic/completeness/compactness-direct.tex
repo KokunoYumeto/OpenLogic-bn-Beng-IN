@@ -139,7 +139,12 @@ $\Gamma^*$ যে সঙ্গত (এমনকি !!{complete} বা সম্
 যদি \olref[ccs]{prop:ccs}\iftag{FOL}{ ও
 \olref[hen]{prop:saturated-instances}}{}-এর উল্লেখের বদলে
 \olref{prop:fsat-ccs}\iftag{FOL}{ ও \olref{prop:fsat-instances}-এর, যথাক্রমে,}{-এর}
-উল্লেখ বসাই।
+উল্লেখ বসাই।\iftag{FOL}{ $\Gamma$-তে~$\eq$ থাকলে এর বদলে আমরা
+\olref[ide]{defn:term-model-factor}-এর !!{structure}~$\Struct{\equivclass{M}{\approx}}$ এবং
+\olref[ide]{lem:truth} ব্যবহার করি। !!{complete} ও সসীমভাবে পরিতৃপ্তিযোগ্য~$\Gamma^*$-এর
+জন্যও \olref[ide]{prop:approx-equiv} সত্য: সেখানে তালিকাভুক্ত ধর্মগুলির কোনো একটি না খাটলে
+$\Gamma^*$-র একটি সসীম অপরিতৃপ্তিযোগ্য উপসেট থাকত; যেমন, $\approx$ পরিযায়ী না হলে
+$\{\eq[t][t'], \eq[t'][t''], \eq/[t][t'']\}$।}{}
 \end{proof}
 
 \tagprob{FOL}

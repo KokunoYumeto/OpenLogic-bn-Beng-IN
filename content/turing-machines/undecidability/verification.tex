@@ -47,7 +47,7 @@ $\Entails !T(M,w)\lif !E(M,w)$ এবং প্রমাণ করতে হব�
 এর আধার হবে~$\Nat$, আর $M$-কে ইনপুট~$w$-তে চালানোর সময়কার
 কনফিগারেশনগুলি দিয়ে সব $\Obj Q_q$ ও $\Obj S_\sigma$-এর ব্যাখ্যা দেওয়া
 হবে। যেমন,
-$\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ যদি এবং কেবল যদি $T$-কে
+$\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ যদি এবং কেবল যদি $M$-কে
 ইনপুট~$w$-তে $n$ ধাপ চালানোর পর সেটি দশা~$q$-তে থাকে এবং ঘর~$m$ পড়ে।
 এখন প্রকল্প অনুসারে $!T(M,w)\Entails !E(M,w)$ এবং নির্মাণ অনুসারে
 $\Sat{M}{!T(M,w)}$; অতএব $\Sat{M}{!E(M,w)}$। কিন্তু
@@ -64,8 +64,8 @@ $!C(M,w,n)$ বলতে নিচের !!{sentence} বোঝানো হব�
 \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}))]
 \]
 এখানে $n$ সময়ে $M$-এর দশা~$q$, $n$ সময়ে $M$ ঘর~$m$ পড়ছে, $n$ সময়ে
-$0\le i\le k$ ঘর~$i$-তে প্রতীক~$\sigma_i$, এবং $k$ হলো সময়~$0$-তে
-ফিতার সবচেয়ে ডানের অ-ফাঁকা ঘর অথবা $n$ ধাপ পরে ফিতা-হেডের দেখা সবচেয়ে
+$0\le i\le k$ ঘর~$i$-তে প্রতীক~$\sigma_i$, এবং $k$ হলো সম্পূর্ণ
+ইনপুট-প্রতীকক্রম~$w$-এর দৈর্ঘ্য ও সময়~$n$ পর্যন্ত (আরম্ভিক অবস্থান~$1$-সহ) ফিতা-হেডের দেখা সবচেয়ে
 ডানের ঘর---এই দুটির মধ্যে বড়টি।
 \end{defn}
 
@@ -90,10 +90,9 @@ $!E(M,w)$ অনুসৃত হয়:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-কারণ $\Obj Q_{q'}(\num{m},\num{n})\land S_{\sigma'}(\num{m},\num{n})
-\Entails \bigvee_{\tuple{q,\sigma}\in X}
-(\Obj Q_q(\num{m},\num{n})\land
-\Obj S_{\sigma}(\num{m},\num{n}))$, যেহেতু $\tuple{q',\sigma'}\in X$।
+কারণ $\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$, যেহেতু $\tuple{q,\sigma} \in X$।
 \end{proof}
 
 \begin{explain}
@@ -104,20 +103,25 @@ $!T(M,w)\Entails !C(M,w,n)$।
 
 \begin{lem}
 \ollabel{lem:config}
-প্রতিটি~$n$-এর জন্য, $M$ যদি $n$ ধাপ পরে না থেমে থাকে, তবে
+প্রতিটি~$n$-এর জন্য, $M$ যদি $n$-তম ধাপের আগে না থেমে থাকে, তবে
 $!T(M,w)\Entails !C(M,w,n)$।
 \end{lem}
 
 \begin{proof}
-আরোহের ভিত্তি: $n=0$ হলে $!C(M,w,0)$-এর সংযোগীগুলি
-$!T(M,w)$-এরও সংযোগী, তাই সেটি থেকে অনুসৃত হয়।
+আরোহের ভিত্তি: $n = 0$ এবং $w$ ফাঁকা না হলে $!C(M,w,0)$-এর সংযোগীগুলি
+$!T(M,w)$-এরও সংযোগী, তাই সেটি থেকে অনুসৃত হয়। $w$ ফাঁকা হলে $!C(M, w, 0)$-তে থাকে
+$\Obj S_\TMblank(\num{1}, \num{0})$ ও
+$\lforall[x][(\num{1} < x \lif \Obj S_\TMblank(x, \num{0}))]$, আর $!T(M, w)$-তে থাকে
+$\lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{0}))]$। শেষেরটি থেকে আগের দুটি
+অনুসৃত হয়, কারণ~$<$-এর স্বতঃসিদ্ধগুলি অনুসারে $\num{0} < \num{1}$, এবং
+$\num{1} < x$ হলেই $\num{0} < x$।
 
 আরোহের প্রকল্প: $M$ যদি $n$-তম ধাপের আগে না থামে, তবে
 $!T(M,w)\Entails !C(M,w,n)$। দেখাতে হবে যে $!C(M,w,n)$ যদি থামার
 কনফিগারেশন না বর্ণনা করে, তবে
 $!T(M,w)\Entails !C(M,w,n+1)$।
 
-ধরা যাক $n > 0$, এবং $w$-তে শুরু করা $M$ যন্ত্রটি $n$ ধাপ পরে
+ধরা যাক, $w$-তে শুরু করা $M$ যন্ত্রটি $n$ ধাপ পরে
 দশা~$q$-তে থেকে ঘর~$m$ পড়ছে। যেহেতু $M$ ঠিক $n$ ধাপ পরে থামে না, তাই $M$-এর
 প্রোগ্রামে নিচের তিন আকারের কোনো একটি নির্দেশ অবশ্যই আছে:
 
@@ -199,21 +203,21 @@ $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$। (এটির
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
+& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{হলো $!T(M,w)$-এর একটি সংযোগী। $m>0$ হলে $l=m-1$
   (অর্থাৎ $m=l+1$) ধরি। উপরের !!{sentence}টির প্রথম সংযোগীটি থেকে অনুসৃত হয়:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}, \num{n}))
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{অন্যথায় $l=m=0$ ধরি এবং দ্বিতীয়
   সংযোগীটি থেকে যে নিচের !!{sentence}টি অনুসৃত হয় তা বিবেচনা করি:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n})))
 \intertext{দুটি বাক্যের যেটিই প্রযোজ্য হোক, সেটি থেকে অনুসৃত হয়}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
@@ -239,8 +243,8 @@ $!T(M,w)\Entails !C(M,w,n)$।
 \end{prob}
 
 \begin{prob}
-$\Obj S_{\sigma_i}(\num{i},\num{n})$ এবং
-$!A(m, n)$ থেকে
+$\Obj S_{\sigma_i}(\num{i},\num{n})$ ও
+$!A(\num{m}, \num{n})$ এবং সেই সঙ্গে $!T(M, w)$-তে থাকা~$<$-এর স্বতঃসিদ্ধগুলি থেকে
 $\Obj S_{\sigma_i}(\num{i},\num{n}')$-এর একটি !!a{derivation} দাও
 (ধরে নাও $i\neq m$, অর্থাৎ $i<m$ অথবা $m<i$)।
 \end{prob}

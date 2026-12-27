@@ -47,13 +47,13 @@
 ইনপুট $I \in \Sigma^*$-এর জন্য $M$-এর \emph{আরম্ভিক
 কনফিগারেশন} হলো
 \[
-\tuple{\TMendtape \frown I, 1, q_0}.
+\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}.
 \]
 \end{defn}
 
 \begin{explain}
 $\frown$ প্রতীকটি \emph{সংযুক্তি} বোঝায়---ইনপুট-প্রতীকক্রমটি বাঁ প্রান্তের
-চিহ্নটির ঠিক পাশে শুরু হয়।
+চিহ্নটির ঠিক ডান পাশে শুরু হয়। শেষের~$\TMblank$ নিশ্চিত করে যে ইনপুট ফাঁকা হলেও ঘর~$1$ থাকে।
 \end{explain}
 
 \begin{defn}

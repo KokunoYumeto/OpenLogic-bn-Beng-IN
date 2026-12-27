@@ -34,9 +34,10 @@ $\lnot$, $\land$, $\lor$, $\lif$-এর সত্যাপেক্ষকগু�
     যদি $x, y \in \{\True, \False\}$।
   \end{enumerate}
   তাহলে $V$-তে মান নেওয়া এমন যেকোনো সত্যমান-আরোপ
-  $\pAssign v$-এর জন্য, যার ক্ষেত্রে
-  $\pAssign v(p) \in \{\True,\False\}$, $\pValue v[\Log L](!A) = \pValue
-  v[\LogCL](!A)$।
+  $\pAssign v$-এর জন্য, যার ক্ষেত্রে প্রত্যেক !!{propositional variable}~$p$-এর জন্য
+  $\pAssign v(p) \in \{\True,\False\}$, এবং !!{propositional variable}s থেকে কেবল এই
+  সংযোজকগুলি ব্যবহার করে গঠিত প্রত্যেক !!{formula}~$!A$-এর জন্য
+  $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$।
 \end{prop}
 
 \begin{proof}
@@ -88,7 +89,7 @@ $!A \ident (!B \lor !C)$ এবং $!A \ident (!B \lif !C)$ ক্ষেত্�
   !!a{valuation}। \olref{prop:mvl-cl} অনুসারে, প্রতিটি
   $!A \in \Gamma$-এর জন্য $\pValue v[\Log L](!A) =
   \True$ এবং $\pValue v[\Log L](!B) = \False$। যেহেতু $\True \in V^+$
-  এবং $\False \notin V^+$, তার মানে $\pAssign v \Entails[\Log L] \Gamma$ এবং
-  $\pAssign v \Entails/[\Log L] !B$; অর্থাৎ $\Gamma \Entails/[\Log L] !B$।
+  এবং $\False \notin V^+$, তার মানে $\pSat{v}{\Gamma}[\Log L]$ এবং
+  $\pSat/{v}{!B}[\Log L]$; অর্থাৎ $\Gamma \Entails/[\Log L] !B$।
 \end{proof}
 \end{document}

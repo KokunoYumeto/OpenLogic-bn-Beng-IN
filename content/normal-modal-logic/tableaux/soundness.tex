@@ -74,14 +74,14 @@
 \begin{prop}
   কোনো !!{formula}~$!A$ ও পূর্বসূচি~$\sigma$-র জন্য
   $\Gamma$-তে $\sFmla{\True}{!A}[\sigma]$ এবং
-  $\sFmla{\False}{!A}[\sigma]$ উভয়ই থাকলে
+  $\sFmla{\False}{!A}[\sigma]$ উভয়ই থাকলে\iftag{prvFalse}{, অথবা $\sFmla{\True}{\lfalse}[\sigma]$ থাকলে}{}\iftag{prvTrue}{, অথবা $\sFmla{\False}{\ltrue}[\sigma]$ থাকলে}{},
   $\Gamma$ অপরিতৃপ্তিযোগ্য।
 \end{prop}
 
 \begin{proof}
   এমন কোনো মডেল~$\mModel{M}$ ও $P(\Gamma)$-এর ব্যাখ্যা~$f$
   থাকতে পারে না, যাতে $\mSat{M}{!A}[f(\sigma)]$ এবং
-  $\mSat/{M}{!A}[f(\sigma)]$ উভয়ই হয়।
+  $\mSat/{M}{!A}[f(\sigma)]$ উভয়ই হয়।\iftag{prvFalse}{ সব সময়ই $\mSat/{M}{\lfalse}[f(\sigma)]$, তাই $\mModel{M}$, $\sFmla{\True}{\lfalse}[\sigma]$-কেও পরিতৃপ্ত করতে পারে না।}{}\iftag{prvTrue}{ সব সময়ই $\mSat{M}{\ltrue}[f(\sigma)]$, তাই $\mModel{M}$, $\sFmla{\False}{\ltrue}[\sigma]$-কেও পরিতৃপ্ত করতে পারে না।}{}
 \end{proof}
 
 \begin{thm}[বিশুদ্ধতা]
@@ -115,8 +115,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
 দেখাতে হবে, প্রসারিত শাখাটি, অর্থাৎ বিধির সিদ্ধান্তগুলিসহ $\Gamma$,
 এখনও পরিতৃপ্তিযোগ্য। শাখা বিভক্ত হলে দেখাতে
 হবে, ফলের দুটি শাখার অন্তত একটি পরিতৃপ্তিযোগ্য।
-\tagfalse{prvDiamond}
-প্রথমে কেবল একটি হেতুবাক্যবিশিষ্ট সম্ভাব্য অনুমানগুলি বিবেচনা করি।
+প্রথমে শাখা বিভক্ত করে না এমন বিধিগুলি বিবেচনা করি।
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$-তে
   $\TRule{\True}{\lnot}$ প্রয়োগ করে শাখাটি প্রসারিত করা হলো।
@@ -139,7 +138,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\mSat{M}{!C}[f(\sigma)]$। অর্থাৎ $\mModel{M}$,
   $f$ সাপেক্ষে $\sFmla{\True}{!B}[\sigma]$ ও
   $\sFmla{\True}{!C}[\sigma]$ উভয়কেই পরিতৃপ্ত করে।
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$-তে
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\lor}$ প্রয়োগে শাখাটি প্রসারিত হয়:
   অনুশীলনী।
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$-তে
@@ -173,7 +172,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\TRule{\False}{\Box}$ প্রয়োগ করে শাখাটি প্রসারিত হয়:
   \iftag{probBox}{অনুশীলনী।}{এতে নতুন
     !!{signed
-      formula}~$\sFmla{\False}{!A}[\sigma.n]$ পাওয়া যায়;
+      formula}~$\sFmla{\False}{!B}[\sigma.n]$ পাওয়া যায়;
     $\sigma.n$ শাখায় নতুন পূর্বসূচি, অর্থাৎ
     $\sigma.n \notin P(\Gamma)$। $\Gamma$ পরিতৃপ্তিযোগ্য হওয়ায়
     কোনো $\mModel{M}$ এবং $P(\Gamma)$-এর ব্যাখ্যা~$f$ আছে,
@@ -201,7 +200,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
   $\TRule{\True}{\Diamond}$ প্রয়োগ করে শাখাটি প্রসারিত হয়:
   \iftag{probDiamond}{অনুশীলনী।}{এতে নতুন
     !!{signed
-      formula}~$\sFmla{\True}{!A}[\sigma.n]$ পাওয়া যায়;
+      formula}~$\sFmla{\True}{!B}[\sigma.n]$ পাওয়া যায়;
     $\sigma.n$ শাখায় নতুন পূর্বসূচি, অর্থাৎ
     $\sigma.n \notin P(\Gamma)$। $\Gamma$ পরিতৃপ্তিযোগ্য হওয়ায়
     কোনো $\mModel{M}$ এবং $P(\Gamma)$-এর ব্যাখ্যা~$f$ আছে,
@@ -236,7 +235,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ ধরি। বিধি শাখাকে 
     $\mModel{M}, f$, $\sFmla{\False}{!B}[\sigma.n]$-কে পরিতৃপ্ত করে।}
   }{}
 \end{enumerate}
-এবার দুটি হেতুবাক্যবিশিষ্ট সম্ভাব্য অনুমানগুলি বিবেচনা করি।
+এবার শাখা বিভক্ত করে এমন বিধিগুলি বিবেচনা করি।
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$-তে
   $\TRule{\False}{\land}$ প্রয়োগে দুটি শাখা হয়: বাম শাখায়
@@ -282,7 +281,7 @@ $\Gamma \Proves !A$ হলে $\Gamma \Entails !A$।
   $f$ সাপেক্ষে~$\Delta$-কে পরিতৃপ্ত করে। কিন্তু
   \olref{thm:tableau-soundness} অনুসারে বদ্ধ !!{tableau}
   থাকায় $\Delta$ অপরিতৃপ্তিযোগ্য---স্ববিরোধ। অতএব আসলে
-  $\Gamma \Proves !A$ হতেই হবে।
+  $\Gamma \Entails !A$ হতেই হবে।
 \end{proof}
 
 \begin{cor}

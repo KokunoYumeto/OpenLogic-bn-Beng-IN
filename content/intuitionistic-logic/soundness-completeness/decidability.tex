@@ -23,26 +23,25 @@ $\Gamma \Proves/ !A$-র জন্য অসীমসংখ্যক জগৎ�
 
 \begin{proof}
   ধরি, $\mModel{M}=\tuple{W, R, V}$ এমন একটি মডেল যাতে
-  $\mSat/{M}{!A}$ এবং $P$ হলো~$!A$-তে উপস্থিত
-  !!{propositional variable}sের সেট।
+  $\mSat/{M}{!A}$ এবং $\Sigma$ হলো~$!A$-এর
+  !!{subformula}sের সেট।
   $\mModel{M'}=\tuple{W', R', V'}$ সংজ্ঞায়িত করি:
   $W' = \Setabs{[w]}{w \in W}$, যেখানে
-  $[w] = \Setabs{p \in P}{w \in V(p)}$, $R'$ হলো উপসেট-সম্পর্ক,
+  $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$, $R'$ হলো উপসেট-সম্পর্ক,
   এবং $V'(p)=\Setabs{[w]}{p \in [w]}$। এটি স্পষ্ট হওয়া উচিত যে
   $W'$ একটি সসীম সেট এবং $\mModel{M'}$ একটি !!a{relational model}।
 
-  $!A$-এর ওপর আরোহের সাহায্যে দেখানো যায় যে
+  $!B$-এর ওপর আরোহের সাহায্যে দেখানো যায় যে
   \[
-    \mSat{M}{!A}[w] \text{ যদি এবং কেবল যদি } \mSat{M'}{!A}[{[w]}]
+    \mSat{M}{!B}[w] \text{ যদি এবং কেবল যদি } \mSat{M'}{!B}[{[w]}]
   \]
-  কেবল~$P$-র !!{propositional variable}s-যুক্ত সমস্ত !!{formula}s
-  $!A$-এর জন্য। এটি পাঠকের জন্য অনুশীলনী হিসেবে রাখা হলো।
+  সমস্ত $!B \in \Sigma$-এর জন্য। এটি পাঠকের জন্য অনুশীলনী হিসেবে রাখা হলো।
 \end{proof}
 
 \begin{prob}
   \olref[int][sc][dec]{thm:decidability}-এর প্রমাণ সম্পূর্ণ করো:
-  দেখাও যে কেবল~$P$-র বচনচলযুক্ত সমস্ত !!{formula}s~$!A$-এর জন্য
-  $\mSat{M,w}{!A}$ যদি এবং কেবল যদি $\mSat{M',[w]}{!A}$।
+  দেখাও যে সমস্ত $!B \in \Sigma$-এর জন্য
+  $\mSat{M,w}{!B}$ যদি এবং কেবল যদি $\mSat{M',[w]}{!B}$।
 \end{prob}
 
 \olref{thm:decidability} থেকে অনুসৃত হয় যে

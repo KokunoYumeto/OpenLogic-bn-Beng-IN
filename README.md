@@ -57,6 +57,7 @@ latexmk -r ../../../latexmkrc completeness
 - ইংরেজি পাঠের 23 ডিসেম্বর 2026 পর্যন্ত পরিবর্তনগুলি (সংস্করণ `1e06e297`) অনুবাদে আনা: Claude Opus 5.6 (Anthropic, effort max)
 - ইংরেজি পাঠের 27 ডিসেম্বর 2026 পর্যন্ত পরিবর্তনগুলি (সংস্করণ `b7816c38`) অনুবাদে আনা: Claude Opus 5.6 (Anthropic, effort high); ইংরেজির সঙ্গে মিলিয়ে পড়া: Claude Opus 5.6 (Anthropic, effort medium)
 - ইংরেজি পাঠের 29 ডিসেম্বর 2026 পর্যন্ত পরিবর্তনগুলির (সংস্করণ `f7981a64`) অনুবাদ: GPT-6.2 Sol (OpenAI, reasoning effort max); অনুবাদে আনা ও যাচাই: GPT-6.3 Astra (OpenAI, reasoning effort max); ইংরেজির সঙ্গে মিলিয়ে পড়া: Claude Opus 5.6 (Anthropic, effort max)
+- ইংরেজি পাঠের 31 ডিসেম্বর 2026-এর পরিবর্তনগুলির (সংস্করণ `38dc3088`) অনুবাদ ও দ্বিতীয় পাঠ: Gemini 4 Carbon (Google, effort high); অনুবাদে আনা, যাচাই ও ইংরেজির সঙ্গে মিলিয়ে পড়া: Claude Opus 5.6 (Anthropic, effort max)
 - বর্তমান বিন্যাস, সংকলন ও পরীক্ষা: Claude Opus 5.6 (Anthropic, effort max)
 - 2026 সালের 21 ডিসেম্বরের আগের প্রকাশনা: Gemini 4 Neon (Google, effort extra high)
 - সমন্বয়: Floris Alderliefste

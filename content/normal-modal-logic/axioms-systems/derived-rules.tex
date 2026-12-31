@@ -48,9 +48,11 @@
 \end{prop}
 
 \begin{proof}
+কঠোর অর্থে নিচেরটি কোনো নিষ্কাশন নয়, কারণ এতে নিষ্কাশিত বিধি ব্যবহার করা
+হয়েছে। পংক্তির শুরুতে $\Log{K} \Proves$ বসিয়ে আমরা এটি নির্দেশ করি।
   \begin{derivation}
-    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\
-    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\
+    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\*
+    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\*
     3. & $\Log{K} \Proves (\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \PL, 2
   \end{derivation}
 \end{proof}
@@ -70,8 +72,8 @@
 
 বিশেষত $\Diamond$-কে $\Box$-এ (বা বিপরীতক্রমে) রূপান্তর করতে অথবা !!a{formula}ের ভিতর থেকে দ্বিনিষেধ সরাতে এই প্রস্তাব কাজে লাগে। এরপর যখনই !!a{formula}~$!C(!B)$ লিখব~$!C(!A)$-এর জায়গায়, তখন \olref{prop:rewriting}-এর প্রয়োগকে ``$!A$-এর বদলে $!B$'' বলে নির্দেশ করব। অন্য কথায়, ``$!A$-এর বদলে $!B$'' হলো নিচের সংক্ষিপ্ত রূপ:
   \begin{derivation}
-    & $\Proves !C(!A)$ \\
-    & $\Proves !A \liff !B$\\
+    & $\Proves !C(!A)$ \\*
+    & $\Proves !A \liff !B$\\*
     & $\Proves !C(!B)$ & \olref{prop:rewriting} দ্বারা
   \end{derivation}
 যেমন:
@@ -81,16 +83,17 @@
 \end{prop}
 
 \begin{proof}
+  আমরা আবার নিষ্কাশিত বিধি ব্যবহার করি:
   \iftag{prvDiamond}{% Diamond is primitive
   \begin{derivation}
     1. & $\Log{K} \Proves \Diamond \lnot p \liff \lnot\Box\lnot\lnot p$ &
-    \Dual\\
-    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\
+    \Dual\\*
+    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\*
     3. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $\lnot\lnot p$-এর বদলে $p$\\
   \end{derivation}
   }{% Diamond is defined
   \begin{derivation}
-    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\
+    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\*
     2. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $\lnot\lnot p$-এর বদলে $p$\\
   \end{derivation}
   $1$ নম্বর পংক্তির সূত্রটি $\lnot q \lif \lnot q$-এর একটি দৃষ্টান্ত; এখানে~$q$-এর জায়গায় $\Box\lnot\lnot p$ বসানো হয়েছে। $\Diamond\lnot p$ এবং $\lnot\Box\lnot\lnot p$ অভিন্ন, কারণ $\Diamond$-এর সংজ্ঞা~$\lnot\Box\lnot$।}
@@ -99,8 +102,8 @@
 উপরের !!{derivation}ে শেষ ধাপ ``$\lnot\lnot p$-এর বদলে $p$'' হলো নিচের সংক্ষিপ্ত রূপ:
   \begin{derivation}
     & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot
-    p$\\
-    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\
+    p$\\*
+    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\*
     & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & \olref{prop:rewriting} দ্বারা
   \end{derivation}
 \olref{prop:rewriting}-এ $!C(q)$, $!A$ ও $!B$-এর ভূমিকা এখানে যথাক্রমে $\lnot \Box q \lif \Diamond \lnot p$, $\lnot\lnot p$ এবং~$p$ পালন করছে।
